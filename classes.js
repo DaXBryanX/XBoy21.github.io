@@ -4899,11 +4899,15 @@ nmcg_Gui__init_0 = var_0 => {
     return var_1;
 },
 nmcg_Gui_render = ($this, $poseStack, $partialTick) => {
-    let $fps, $window, $guiWidth, $guiHeight, $$je;
+    let $fps, $p, $px, $py, $pz, $window, $guiWidth, $guiHeight, $$je;
     a: {
         try {
             $fps = $this.$minecraft4.$getFps();
-            cmc_CleanHudRenderer_renderHud($fps, 0.0, 0.0, 0.0);
+            $p = $this.$minecraft4.$getPlayer();
+            $px = $p === null ? 0.0 : $p.$x0;
+            $py = $p === null ? 0.0 : $p.$y0;
+            $pz = $p === null ? 0.0 : $p.$z;
+            cmc_CleanHudRenderer_renderHud($fps, $px, $py, $pz);
             break a;
         } catch ($$e) {
             $$je = $rt_wrapException($$e);
@@ -18998,9 +19002,9 @@ nmcgc_EditBox_scrollToShowCursor = $this => {
     return $this.$displayPos;
 },
 nmcgsm_DirectConnectScreen$1 = $rt_classWithoutFields(nmcgc_EditBox),
-nmcgsm_DirectConnectScreen$1__init_ = ($this, $this$0, $x, $y, $width, $height, $hint) => {
+nmcgsm_DirectConnectScreen$1__init_ = ($this, $this$0, $arg0, $arg1, $arg2, $arg3, $arg4) => {
     ju_Objects_requireNonNull($this$0);
-    nmcgc_EditBox__init_($this, $x, $y, $width, $height, $hint);
+    nmcgc_EditBox__init_($this, $arg0, $arg1, $arg2, $arg3, $arg4);
 },
 nmcgsm_DirectConnectScreen$1__init_0 = (var_0, var_1, var_2, var_3, var_4, var_5) => {
     let var_6 = new nmcgsm_DirectConnectScreen$1();
@@ -36449,9 +36453,9 @@ otpp_AsyncCallbackWrapper_error = ($this, $e) => {
     $this.$realAsyncCallback.$error($e);
 },
 nmcgsm_EditServerScreen$1 = $rt_classWithoutFields(nmcgc_EditBox),
-nmcgsm_EditServerScreen$1__init_ = ($this, $this$0, $x, $y, $width, $height, $hint) => {
+nmcgsm_EditServerScreen$1__init_ = ($this, $this$0, $arg0, $arg1, $arg2, $arg3, $arg4) => {
     ju_Objects_requireNonNull($this$0);
-    nmcgc_EditBox__init_($this, $x, $y, $width, $height, $hint);
+    nmcgc_EditBox__init_($this, $arg0, $arg1, $arg2, $arg3, $arg4);
 },
 nmcgsm_EditServerScreen$1__init_0 = (var_0, var_1, var_2, var_3, var_4, var_5) => {
     let var_6 = new nmcgsm_EditServerScreen$1();
@@ -36767,9 +36771,9 @@ nlevi_PlatformOpenGL_getParameterString$js_body$_2 = (var$1, var$2) => {
     return r ? '' + r : '';
 },
 nmcgsm_EditServerScreen$2 = $rt_classWithoutFields(nmcgc_EditBox),
-nmcgsm_EditServerScreen$2__init_ = ($this, var$1, var$2, $y, $width, $height, $hint) => {
+nmcgsm_EditServerScreen$2__init_ = ($this, var$1, var$2, $arg1, $arg2, $arg3, $arg4) => {
     ju_Objects_requireNonNull(var$1);
-    nmcgc_EditBox__init_($this, var$2, $y, $width, $height, $hint);
+    nmcgc_EditBox__init_($this, var$2, $arg1, $arg2, $arg3, $arg4);
 },
 nmcgsm_EditServerScreen$2__init_0 = (var_0, var_1, var_2, var_3, var_4, var_5) => {
     let var_6 = new nmcgsm_EditServerScreen$2();
