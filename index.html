@@ -3,50 +3,77 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, viewport-fit=cover">
-    <meta name="description" content="Play Minecraft 26.1.2 in your browser - EaglerCraftX">
-    <meta name="theme-color" content="#1a1a2e">
-    <meta property="og:title" content="EaglerCraftX 26.1.2">
+    <meta name="description" content="Play Mabvex Client 26.1.2 in your browser">
+    <meta name="theme-color" content="#050812">
+    <meta property="og:title" content="Mabvex Client 26.1.2">
     <meta property="og:description" content="Play Minecraft 26.1.2 in your browser">
     <meta property="og:type" content="website">
-    <title>EaglerCraftX 26.1.2</title>
+    <title>Mabvex Client 26.1.2</title>
     <link rel="icon" type="image/png" href="favicon.png">
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
-        html, body { width: 100%; height: 100%; overflow: hidden; background: #1a1a2e; }
+        html, body { width: 100%; height: 100%; overflow: hidden; background: #050812; }
         
         /* Loading screen */
         #loading-screen {
             position: fixed; top: 0; left: 0; width: 100%; height: 100%;
-            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            background: radial-gradient(circle at 50% 42%, #131c38 0%, #070a15 55%, #020308 100%);
             display: flex; flex-direction: column; align-items: center; justify-content: center;
-            z-index: 1000; color: #e0e0e0; font-family: 'Segoe UI', system-ui, sans-serif;
-            transition: opacity 0.5s ease-out;
+            z-index: 1000; color: #e2e8f0; font-family: 'Segoe UI', system-ui, sans-serif;
+            transition: opacity 0.5s ease-out; overflow: hidden;
+        }
+        #loading-screen::before, #loading-screen::after {
+            content: ""; position: absolute; top: 0; left: 0; width: 2px; height: 2px;
+            background: transparent; pointer-events: none; border-radius: 50%;
+            box-shadow:
+                8vw 14vh #e2e8f0, 18vw 72vh #5ce1e6, 26vw 28vh #ffffff, 34vw 86vh #8a4fff,
+                44vw 12vh #e2e8f0, 52vw 64vh #5ce1e6, 63vw 22vh #ffffff, 71vw 78vh #8a4fff,
+                82vw 18vh #e2e8f0, 91vw 52vh #5ce1e6, 12vw 48vh #8a4fff, 29vw 62vh #ffffff,
+                47vw 38vh #e2e8f0, 68vw 46vh #5ce1e6, 79vw 34vh #ffffff, 88vw 82vh #8a4fff,
+                5vw 88vh #ffffff, 38vw 8vh #5ce1e6, 58vw 90vh #e2e8f0, 94vw 10vh #ffffff;
+            animation: mtwinkle 3.2s ease-in-out infinite alternate;
+        }
+        #loading-screen::after {
+            width: 3px; height: 3px; opacity: 0.7;
+            box-shadow:
+                14vw 24vh #5ce1e6, 31vw 42vh #e2e8f0, 55vw 18vh #8a4fff, 74vw 60vh #5ce1e6,
+                86vw 28vh #e2e8f0, 22vw 82vh #8a4fff, 61vw 74vh #ffffff, 42vw 68vh #5ce1e6;
+            animation: mtwinkle 4.4s ease-in-out infinite alternate-reverse;
         }
         #loading-screen.hidden { opacity: 0; pointer-events: none; }
-        
+        .mabvex-crest {
+            width: 84px; height: 84px; margin-bottom: 14px; position: relative; z-index: 2;
+            filter: drop-shadow(0 0 18px rgba(92,225,230,0.45));
+            animation: mfloat 3s ease-in-out infinite;
+        }
         .loading-title {
-            font-size: 2.5rem; font-weight: 700; margin-bottom: 0.5rem;
-            background: linear-gradient(90deg, #00d2ff, #3a7bd5, #00d2ff);
+            position: relative; z-index: 2; font-size: 2.35rem; font-weight: 800; letter-spacing: 1px;
+            margin-bottom: 0.3rem;
+            background: linear-gradient(90deg, #5ce1e6, #8a4fff, #5ce1e6);
             background-size: 200% auto;
             -webkit-background-clip: text; -webkit-text-fill-color: transparent;
             animation: shimmer 3s linear infinite;
         }
-        .loading-subtitle { font-size: 1rem; opacity: 0.7; margin-bottom: 2rem; }
-        
+        .loading-subtitle {
+            position: relative; z-index: 2; font-size: 0.92rem; color: #94a3b8;
+            letter-spacing: 2px; text-transform: uppercase; margin-bottom: 1.8rem;
+        }
         .progress-container {
-            width: 320px; height: 6px; background: rgba(255,255,255,0.1);
-            border-radius: 3px; overflow: hidden; margin-bottom: 0.75rem;
+            position: relative; z-index: 2; width: 300px; height: 6px;
+            background: rgba(255,255,255,0.09); border: 1px solid rgba(92,225,230,0.28);
+            border-radius: 99px; overflow: hidden; margin-bottom: 0.75rem;
         }
         .progress-bar {
-            height: 100%; width: 0%; border-radius: 3px;
-            background: linear-gradient(90deg, #3a7bd5, #00d2ff);
+            height: 100%; width: 0%; border-radius: 99px;
+            background: linear-gradient(90deg, #5ce1e6, #8a4fff);
+            box-shadow: 0 0 12px rgba(92,225,230,0.55);
             transition: width 0.3s ease;
         }
-        .progress-text { font-size: 0.85rem; opacity: 0.6; }
-        
-        @keyframes shimmer {
-            to { background-position: 200% center; }
-        }
+        .progress-text { position: relative; z-index: 2; font-size: 0.85rem; color: #94a3b8; }
+        #title-overlay { display: none !important; visibility: hidden !important; }
+        @keyframes shimmer { to { background-position: 200% center; } }
+        @keyframes mfloat { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
+        @keyframes mtwinkle { 0% { opacity: 0.3; } 100% { opacity: 1; } }
 
         /* Game canvas */
         #game_frame {
@@ -69,8 +96,18 @@
 <body>
     <!-- Loading Screen -->
     <div id="loading-screen">
-        <div class="loading-title">EaglerCraftX 26.1.2</div>
-        <div class="loading-subtitle">Minecraft in your browser</div>
+        <svg class="mabvex-crest" viewBox="0 0 100 100" aria-hidden="true">
+            <defs>
+                <linearGradient id="mvGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#5ce1e6"/>
+                    <stop offset="100%" stop-color="#8a4fff"/>
+                </linearGradient>
+            </defs>
+            <polygon points="50,6 94,50 50,94 6,50" fill="rgba(11,14,23,0.9)" stroke="url(#mvGrad)" stroke-width="4.5"/>
+            <path d="M31 66 V34 L50 52 L69 34 V66" fill="none" stroke="url(#mvGrad)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <div class="loading-title">Mabvex Client</div>
+        <div class="loading-subtitle">26.1.2 &middot; Dark Cosmos</div>
         <div class="progress-container">
             <div class="progress-bar" id="progress-bar"></div>
         </div>
@@ -83,11 +120,11 @@
     <!-- Title Screen Overlay (shown after WebGL2 initializes) -->
     <div id="title-overlay" style="position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:100;display:none;font-family:'Segoe UI',system-ui,sans-serif;">
         <div style="position:absolute;top:12%;left:50%;transform:translateX(-50%);text-align:center;">
-            <div style="font-size:3rem;font-weight:800;color:#fff;text-shadow:0 2px 8px rgba(0,0,0,0.5);letter-spacing:2px;">EaglerCraftX</div>
-            <div style="font-size:1.2rem;color:rgba(255,255,255,0.8);margin-top:4px;">Minecraft 26.1.2</div>
+            <div style="display:none;"></div>
+            <div style="display:none;"></div>
         </div>
         <div style="position:absolute;bottom:8%;left:50%;transform:translateX(-50%);text-align:center;">
-            <div style="font-size:0.9rem;color:rgba(255,255,255,0.6);">WebGL2 Client - Protocol 775</div>
+            <div style="display:none;"></div>
             <div style="font-size:0.75rem;color:rgba(255,255,255,0.4);margin-top:4px;" id="title-fps"></div>
         </div>
     </div>
@@ -243,7 +280,7 @@
         script.src = "classes.js";
         script.onload = function() {
             console.log("[EaglerCraft] classes.js loaded, calling main()...");
-            setProgress(50, "Starting game engine...");
+            setProgress(50, "Launching Mabvex engine...");
             // TeaVM exports a UMD module with main() — call it
             setTimeout(function() {
                 try {
