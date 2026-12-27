@@ -2466,7 +2466,7 @@ function jl_Thread() {
     a.$id1 = Long_ZERO;
     a.$timeSliceStart = Long_ZERO;
     a.$finishedLock = null;
-    a.$name10 = null;
+    a.$name11 = null;
     a.$alive = 0;
     a.$target = null;
 }
@@ -2494,7 +2494,7 @@ jl_Thread__init_ = ($this, $target, $name) => {
     jl_Object__init_($this);
     $this.$finishedLock = jl_Object__init_0();
     $this.$alive = 1;
-    $this.$name10 = $name;
+    $this.$name11 = $name;
     $this.$target = $target;
     var$3 = jl_Thread_nextId;
     jl_Thread_nextId = var$3 + 1 | 0;
@@ -2540,11 +2540,11 @@ jur_AbstractCharClass$LazyAlpha_computeValue = $this => {
 nmcgso_SoundOptionsScreen$VolumeSink = $rt_classWithoutFields(0);
 function nmcgso_SoundOptionsScreen$init$lambda$_1_0() {
     jl_Object.call(this);
-    this.$_023 = null;
+    this.$_034 = null;
 }
 let nmcgso_SoundOptionsScreen$init$lambda$_1_0__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_023 = var$1;
+    var$0.$_034 = var$1;
 },
 nmcgso_SoundOptionsScreen$init$lambda$_1_0__init_0 = var_0 => {
     let var_1 = new nmcgso_SoundOptionsScreen$init$lambda$_1_0();
@@ -2552,15 +2552,15 @@ nmcgso_SoundOptionsScreen$init$lambda$_1_0__init_0 = var_0 => {
     return var_1;
 },
 nmcgso_SoundOptionsScreen$init$lambda$_1_0_accept = (var$0, var$1) => {
-    nmcgso_SoundOptionsScreen_lambda$init$0(var$0.$_023, var$1);
+    nmcgso_SoundOptionsScreen_lambda$init$0(var$0.$_034, var$1);
 };
 function nmcgso_SoundOptionsScreen$init$lambda$_1_1() {
     jl_Object.call(this);
-    this.$_045 = null;
+    this.$_061 = null;
 }
 let nmcgso_SoundOptionsScreen$init$lambda$_1_1__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_045 = var$1;
+    var$0.$_061 = var$1;
 },
 nmcgso_SoundOptionsScreen$init$lambda$_1_1__init_0 = var_0 => {
     let var_1 = new nmcgso_SoundOptionsScreen$init$lambda$_1_1();
@@ -2568,7 +2568,7 @@ nmcgso_SoundOptionsScreen$init$lambda$_1_1__init_0 = var_0 => {
     return var_1;
 },
 nmcgso_SoundOptionsScreen$init$lambda$_1_1_accept = (var$0, var$1) => {
-    nmcgso_SoundOptionsScreen_lambda$init$1(var$0.$_045, var$1);
+    nmcgso_SoundOptionsScreen_lambda$init$1(var$0.$_061, var$1);
 },
 otj_JSObject = $rt_classWithoutFields(0),
 otjde_EventListener = $rt_classWithoutFields(0),
@@ -2659,11 +2659,11 @@ nmcp_LocalPlayer$Vec3__init_ = (var_0, var_1, var_2) => {
 };
 function nmcgso_SoundOptionsScreen$init$lambda$_1_4() {
     jl_Object.call(this);
-    this.$_016 = null;
+    this.$_022 = null;
 }
 let nmcgso_SoundOptionsScreen$init$lambda$_1_4__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_016 = var$1;
+    var$0.$_022 = var$1;
 },
 nmcgso_SoundOptionsScreen$init$lambda$_1_4__init_0 = var_0 => {
     let var_1 = new nmcgso_SoundOptionsScreen$init$lambda$_1_4();
@@ -2671,15 +2671,15 @@ nmcgso_SoundOptionsScreen$init$lambda$_1_4__init_0 = var_0 => {
     return var_1;
 },
 nmcgso_SoundOptionsScreen$init$lambda$_1_4_accept = (var$0, var$1) => {
-    nmcgso_SoundOptionsScreen_lambda$init$4(var$0.$_016, var$1);
+    nmcgso_SoundOptionsScreen_lambda$init$4(var$0.$_022, var$1);
 };
 function nmcgso_SoundOptionsScreen$init$lambda$_1_5() {
     jl_Object.call(this);
-    this.$_019 = null;
+    this.$_029 = null;
 }
 let nmcgso_SoundOptionsScreen$init$lambda$_1_5__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_019 = var$1;
+    var$0.$_029 = var$1;
 },
 nmcgso_SoundOptionsScreen$init$lambda$_1_5__init_0 = var_0 => {
     let var_1 = new nmcgso_SoundOptionsScreen$init$lambda$_1_5();
@@ -2687,7 +2687,7 @@ nmcgso_SoundOptionsScreen$init$lambda$_1_5__init_0 = var_0 => {
     return var_1;
 },
 nmcgso_SoundOptionsScreen$init$lambda$_1_5_accept = (var$0, var$1) => {
-    nmcgso_SoundOptionsScreen_lambda$init$5(var$0.$_019, var$1);
+    nmcgso_SoundOptionsScreen_lambda$init$5(var$0.$_029, var$1);
 },
 nleva_EaglerShaderImpl = $rt_classWithoutFields(),
 nleva_EaglerShaderImpl_cachingEnabled = 0,
@@ -3020,11 +3020,11 @@ jur_AbstractCharClass$LazyNonWord_computeValue = $this => {
 };
 function nmcgso_SoundOptionsScreen$init$lambda$_1_2() {
     jl_Object.call(this);
-    this.$_055 = null;
+    this.$_075 = null;
 }
 let nmcgso_SoundOptionsScreen$init$lambda$_1_2__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_055 = var$1;
+    var$0.$_075 = var$1;
 },
 nmcgso_SoundOptionsScreen$init$lambda$_1_2__init_0 = var_0 => {
     let var_1 = new nmcgso_SoundOptionsScreen$init$lambda$_1_2();
@@ -3032,15 +3032,15 @@ nmcgso_SoundOptionsScreen$init$lambda$_1_2__init_0 = var_0 => {
     return var_1;
 },
 nmcgso_SoundOptionsScreen$init$lambda$_1_2_accept = (var$0, var$1) => {
-    nmcgso_SoundOptionsScreen_lambda$init$2(var$0.$_055, var$1);
+    nmcgso_SoundOptionsScreen_lambda$init$2(var$0.$_075, var$1);
 };
 function nmcgso_SoundOptionsScreen$init$lambda$_1_3() {
     jl_Object.call(this);
-    this.$_059 = null;
+    this.$_080 = null;
 }
 let nmcgso_SoundOptionsScreen$init$lambda$_1_3__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_059 = var$1;
+    var$0.$_080 = var$1;
 },
 nmcgso_SoundOptionsScreen$init$lambda$_1_3__init_0 = var_0 => {
     let var_1 = new nmcgso_SoundOptionsScreen$init$lambda$_1_3();
@@ -3048,15 +3048,15 @@ nmcgso_SoundOptionsScreen$init$lambda$_1_3__init_0 = var_0 => {
     return var_1;
 },
 nmcgso_SoundOptionsScreen$init$lambda$_1_3_accept = (var$0, var$1) => {
-    nmcgso_SoundOptionsScreen_lambda$init$3(var$0.$_059, var$1);
+    nmcgso_SoundOptionsScreen_lambda$init$3(var$0.$_080, var$1);
 };
 function nmcgso_SoundOptionsScreen$init$lambda$_1_8() {
     jl_Object.call(this);
-    this.$_063 = null;
+    this.$_087 = null;
 }
 let nmcgso_SoundOptionsScreen$init$lambda$_1_8__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_063 = var$1;
+    var$0.$_087 = var$1;
 },
 nmcgso_SoundOptionsScreen$init$lambda$_1_8__init_0 = var_0 => {
     let var_1 = new nmcgso_SoundOptionsScreen$init$lambda$_1_8();
@@ -3064,7 +3064,7 @@ nmcgso_SoundOptionsScreen$init$lambda$_1_8__init_0 = var_0 => {
     return var_1;
 },
 nmcgso_SoundOptionsScreen$init$lambda$_1_8_accept = (var$0, var$1) => {
-    nmcgso_SoundOptionsScreen_lambda$init$8(var$0.$_063, var$1);
+    nmcgso_SoundOptionsScreen_lambda$init$8(var$0.$_087, var$1);
 },
 cgcc_Platform = $rt_classWithoutFields(),
 cgcc_Platform_newHashMapWithExpectedSize = $expectedSize => {
@@ -3156,11 +3156,11 @@ jur_CISequenceSet_getName = $this => {
 };
 function nmcgso_SoundOptionsScreen$init$lambda$_1_6() {
     jl_Object.call(this);
-    this.$_036 = null;
+    this.$_052 = null;
 }
 let nmcgso_SoundOptionsScreen$init$lambda$_1_6__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_036 = var$1;
+    var$0.$_052 = var$1;
 },
 nmcgso_SoundOptionsScreen$init$lambda$_1_6__init_0 = var_0 => {
     let var_1 = new nmcgso_SoundOptionsScreen$init$lambda$_1_6();
@@ -3168,7 +3168,7 @@ nmcgso_SoundOptionsScreen$init$lambda$_1_6__init_0 = var_0 => {
     return var_1;
 },
 nmcgso_SoundOptionsScreen$init$lambda$_1_6_accept = (var$0, var$1) => {
-    nmcgso_SoundOptionsScreen_lambda$init$6(var$0.$_036, var$1);
+    nmcgso_SoundOptionsScreen_lambda$init$6(var$0.$_052, var$1);
 };
 function cmbp_Window() {
     let a = this; jl_Object.call(a);
@@ -3567,11 +3567,11 @@ otciu_CLDRHelper_getCurrencyMap$$create = () => {
 };
 function nmcgso_SoundOptionsScreen$init$lambda$_1_7() {
     jl_Object.call(this);
-    this.$_042 = null;
+    this.$_058 = null;
 }
 let nmcgso_SoundOptionsScreen$init$lambda$_1_7__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_042 = var$1;
+    var$0.$_058 = var$1;
 },
 nmcgso_SoundOptionsScreen$init$lambda$_1_7__init_0 = var_0 => {
     let var_1 = new nmcgso_SoundOptionsScreen$init$lambda$_1_7();
@@ -3579,7 +3579,7 @@ nmcgso_SoundOptionsScreen$init$lambda$_1_7__init_0 = var_0 => {
     return var_1;
 },
 nmcgso_SoundOptionsScreen$init$lambda$_1_7_accept = (var$0, var$1) => {
-    nmcgso_SoundOptionsScreen_lambda$init$7(var$0.$_042, var$1);
+    nmcgso_SoundOptionsScreen_lambda$init$7(var$0.$_058, var$1);
 },
 jl_CharSequence = $rt_classWithoutFields(0),
 ju_Map = $rt_classWithoutFields(0),
@@ -3831,11 +3831,11 @@ nlevi_PlatformInput$registerTouchListeners$lambda$_6_1_handleEvent$exported$0 = 
 nmcgc_Button$OnPress = $rt_classWithoutFields(0);
 function nmcgsm_DisconnectedScreen$init$lambda$_1_0() {
     jl_Object.call(this);
-    this.$_03 = null;
+    this.$_06 = null;
 }
 let nmcgsm_DisconnectedScreen$init$lambda$_1_0__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_03 = var$1;
+    var$0.$_06 = var$1;
 },
 nmcgsm_DisconnectedScreen$init$lambda$_1_0__init_0 = var_0 => {
     let var_1 = new nmcgsm_DisconnectedScreen$init$lambda$_1_0();
@@ -3843,7 +3843,7 @@ nmcgsm_DisconnectedScreen$init$lambda$_1_0__init_0 = var_0 => {
     return var_1;
 },
 nmcgsm_DisconnectedScreen$init$lambda$_1_0_onPress = (var$0, var$1) => {
-    nmcgsm_DisconnectedScreen_lambda$init$0(var$0.$_03, var$1);
+    nmcgsm_DisconnectedScreen_lambda$init$0(var$0.$_06, var$1);
 };
 function jur_CIBackReferenceSet() {
     let a = this; jur_JointSet.call(a);
@@ -4181,15 +4181,161 @@ nlevit_ClientMain$startGameLoop$lambda$_6_0_tick$exported$0 = var$1 => {
     var$1.$tick();
 },
 jur_RandomGenerator = $rt_classWithoutFields(0);
+function nmcgc_AbstractWidget() {
+    let a = this; jl_Object.call(a);
+    a.$x = 0;
+    a.$y = 0;
+    a.$width0 = 0;
+    a.$height0 = 0;
+    a.$visible = 0;
+    a.$active = 0;
+    a.$hovered = 0;
+}
+let nmcgc_AbstractWidget__init_ = ($this, $x, $y, $width, $height) => {
+    jl_Object__init_($this);
+    $this.$visible = 1;
+    $this.$active = 1;
+    $this.$hovered = 0;
+    $this.$x = $x;
+    $this.$y = $y;
+    $this.$width0 = $width;
+    $this.$height0 = $height;
+},
+nmcgc_AbstractWidget_mouseClicked = ($this, $mouseX, $mouseY, $button) => {
+    if ($this.$visible && $this.$active && !$button) {
+        if (!$this.$isInside($mouseX, $mouseY))
+            return 0;
+        $this.$onClick();
+        return 1;
+    }
+    return 0;
+},
+nmcgc_AbstractWidget_mouseReleased = ($this, $mouseX, $mouseY, $button) => {
+    return $this.$visible && $this.$active && $this.$isInside($mouseX, $mouseY) ? 1 : 0;
+},
+nmcgc_AbstractWidget_mouseMoved = ($this, $mouseX, $mouseY) => {
+    $this.$hovered = $this.$visible && $this.$isInside($mouseX, $mouseY) ? 1 : 0;
+},
+nmcgc_AbstractWidget_isInside = ($this, $mouseX, $mouseY) => {
+    return $mouseX >= $this.$x && $mouseX < ($this.$x + $this.$width0 | 0) && $mouseY >= $this.$y && $mouseY < ($this.$y + $this.$height0 | 0) ? 1 : 0;
+},
+nmcgc_AbstractWidget_onClick = $this => {
+    return;
+},
+nmcgc_AbstractWidget_getTelemetryId = $this => {
+    return null;
+},
+nmcgc_AbstractWidget_getX = $this => {
+    return $this.$x;
+},
+nmcgc_AbstractWidget_getY = $this => {
+    return $this.$y;
+},
+nmcgc_AbstractWidget_getWidth = $this => {
+    return $this.$width0;
+},
+nmcgc_AbstractWidget_getHeight = $this => {
+    return $this.$height0;
+},
+nmcgc_AbstractWidget_isVisible = $this => {
+    return $this.$visible;
+},
+nmcgc_AbstractWidget_setVisible = ($this, $visible) => {
+    $this.$visible = $visible;
+},
+nmcgc_AbstractWidget_isActive = $this => {
+    return $this.$active;
+},
+nmcgc_AbstractWidget_setActive = ($this, $active) => {
+    $this.$active = $active;
+};
+function cmc_MabvexButton() {
+    let a = this; nmcgc_AbstractWidget.call(a);
+    a.$label3 = null;
+    a.$primary = 0;
+    a.$danger = 0;
+    a.$onPress0 = null;
+}
+let cmc_MabvexButton__init_ = ($this, $x, $y, $w, $h, $label, $primary, $danger, $onPress) => {
+    nmcgc_AbstractWidget__init_($this, $x, $y, $w, $h);
+    if ($label === null)
+        $label = $rt_s(74);
+    $this.$label3 = $label;
+    $this.$primary = $primary;
+    $this.$danger = $danger;
+    $this.$onPress0 = $onPress;
+},
+cmc_MabvexButton__init_0 = (var_0, var_1, var_2, var_3, var_4, var_5, var_6, var_7) => {
+    let var_8 = new cmc_MabvexButton();
+    cmc_MabvexButton__init_(var_8, var_0, var_1, var_2, var_3, var_4, var_5, var_6, var_7);
+    return var_8;
+},
+cmc_MabvexButton_brighten = ($argb, $amt) => {
+    let $a, $r, $g, $b;
+    $a = ($argb >>> 24 | 0) & 255;
+    $r = jl_Math_min(255, ($argb >> 16 & 255) + $amt | 0);
+    $g = jl_Math_min(255, ($argb >> 8 & 255) + $amt | 0);
+    $b = jl_Math_min(255, ($argb & 255) + $amt | 0);
+    return $a << 24 | $r << 16 | $g << 8 | $b;
+},
+cmc_MabvexButton_render = ($this, $poseStack, $mouseX, $mouseY, $partialTick) => {
+    let $hov, $border, $bg, $textCol, $border_0, $tw, $tx, $ty;
+    if (!$this.$visible)
+        return;
+    a: {
+        b: {
+            if ($this.$active) {
+                if ($this.$hovered)
+                    break b;
+                if ($this.$isInside($mouseX, $mouseY))
+                    break b;
+            }
+            $hov = 0;
+            break a;
+        }
+        $hov = 1;
+    }
+    $border = cmc_MabvexTheme_accent();
+    if (!$this.$active) {
+        $bg = cmc_MabvexTheme_cardBg();
+        $border = 520093695;
+        $textCol = (-7629396);
+    } else if ($this.$danger) {
+        $bg = !$hov ? (-869658087) : (-432072670);
+        $border = (-495247);
+        $textCol = (-495247);
+    } else if ($this.$primary) {
+        $bg = !$hov ? $border : cmc_MabvexButton_brighten($border, 28);
+        if ($hov)
+            $border = cmc_MabvexButton_brighten($border, 42);
+        $textCol = (-16511721);
+    } else {
+        $bg = !$hov ? cmc_MabvexTheme_cardBg() : cmc_MabvexTheme_cardHover();
+        $border_0 = !$hov ? 520093695 : cmc_MabvexTheme_borderHov();
+        if (!$hov)
+            $border = (-460036);
+        $textCol = $border;
+        $border = $border_0;
+    }
+    cmc_MabvexTheme_drawRoundedOutline($this.$x, $this.$y, $this.$width0, $this.$height0, $bg, $border);
+    $tw = nleva_EaglerGuiImpl_widthOf($this.$label3);
+    $tx = $this.$x + (($this.$width0 - $tw | 0) / 2 | 0) | 0;
+    $ty = $this.$y + (($this.$height0 - 7 | 0) / 2 | 0) | 0;
+    nleva_EaglerGuiImpl_drawText($this.$label3, $tx, $ty, $textCol, $this.$primary ? 0 : 1);
+},
+cmc_MabvexButton_onClick = $this => {
+    if ($this.$active && $this.$onPress0 !== null)
+        $this.$onPress0.$run();
+};
 function otrfm_AbstractInMemoryVirtualFile() {
     let a = this; jl_Object.call(a);
-    a.$name9 = null;
+    a.$name10 = null;
     a.$lastModified = Long_ZERO;
 }
 let otrfm_AbstractInMemoryVirtualFile__init_ = ($this, $name) => {
     jl_Object__init_($this);
     $this.$lastModified = jl_System_currentTimeMillis();
-    $this.$name9 = $name;
+    $this.$name10 = $name;
 };
 function jur_LowHighSurrogateRangeSet() {
     let a = this; jur_JointSet.call(a);
@@ -5056,7 +5202,7 @@ nmcg_Gui_iconTexture = $blockId => {
     if ($item === null)
         var$3 = null;
     else {
-        var$3 = $item.$name3;
+        var$3 = $item.$name4;
         var$4 = jl_StringBuilder__init_();
         jl_StringBuilder_append(jl_StringBuilder_append(var$4, $rt_s(32)), var$3);
         var$3 = jl_StringBuilder_toString(var$4);
@@ -6138,16 +6284,16 @@ nlevi_PlatformInput$registerMouseListeners$lambda$_5_2_handleEvent$exported$0 = 
 };
 function jl_Enum() {
     let a = this; jl_Object.call(a);
-    a.$name6 = null;
+    a.$name7 = null;
     a.$ordinal1 = 0;
 }
 let jl_Enum__init_ = ($this, $name, $ordinal) => {
     jl_Object__init_($this);
-    $this.$name6 = $name;
+    $this.$name7 = $name;
     $this.$ordinal1 = $ordinal;
 },
 jl_Enum_name = $this => {
-    return $this.$name6;
+    return $this.$name7;
 },
 jl_Enum_ordinal = $this => {
     return $this.$ordinal1;
@@ -7421,7 +7567,301 @@ jur_CIDecomposedCharSet__init_0 = (var_0, var_1) => {
     let var_2 = new jur_CIDecomposedCharSet();
     jur_CIDecomposedCharSet__init_(var_2, var_0, var_1);
     return var_2;
+};
+function nmcgs_Screen() {
+    let a = this; jl_Object.call(a);
+    a.$minecraft = null;
+    a.$font0 = null;
+    a.$width = 0;
+    a.$height = 0;
+    a.$widgets = null;
+}
+let nmcgs_Screen__init_ = $this => {
+    jl_Object__init_($this);
+    $this.$widgets = ju_ArrayList__init_();
 },
+nmcgs_Screen__init_0 = () => {
+    let var_0 = new nmcgs_Screen();
+    nmcgs_Screen__init_(var_0);
+    return var_0;
+},
+nmcgs_Screen_init0 = ($this, $minecraft, $width, $height) => {
+    $this.$minecraft = $minecraft;
+    $this.$font0 = $minecraft !== null ? $minecraft.$font : nmcg_Font__init_0();
+    $this.$width = $width;
+    $this.$height = $height;
+    $this.$clearWidgets();
+    $this.$init();
+},
+nmcgs_Screen_init = $this => {
+    return;
+},
+nmcgs_Screen_addRenderableWidget = ($this, $widget) => {
+    $this.$widgets.$add($widget);
+    return $widget;
+},
+nmcgs_Screen_clearWidgets = $this => {
+    $this.$widgets.$clear();
+},
+nmcgs_Screen_children = $this => {
+    return $this.$widgets;
+},
+nmcgs_Screen_resize = ($this, $minecraft, $width, $height) => {
+    $this.$init0($minecraft, $width, $height);
+},
+nmcgs_Screen_render = ($this, $poseStack, $mouseX, $mouseY, $partialTick) => {
+    let $i, $widget;
+    $i = 0;
+    while ($i < $this.$widgets.$size()) {
+        $widget = $this.$widgets.$get($i);
+        if ($widget.$isVisible())
+            $widget.$render($poseStack, $mouseX, $mouseY, $partialTick);
+        $i = $i + 1 | 0;
+    }
+},
+nmcgs_Screen_keyPressed = ($this, $keyCode, $scanCode, $modifiers) => {
+    return 0;
+},
+nmcgs_Screen_keyReleased = ($this, $keyCode, $scanCode, $modifiers) => {
+    return 0;
+},
+nmcgs_Screen_charTyped = ($this, $codePoint, $modifiers) => {
+    return 0;
+},
+nmcgs_Screen_mouseClicked = ($this, $mouseX, $mouseY, $button) => {
+    let $i, $widget;
+    $i = $this.$widgets.$size() - 1 | 0;
+    while ($i >= 0) {
+        $widget = $this.$widgets.$get($i);
+        if ($widget.$isVisible() && $widget.$mouseClicked($mouseX, $mouseY, $button))
+            return 1;
+        $i = $i + (-1) | 0;
+    }
+    return 0;
+},
+nmcgs_Screen_mouseReleased = ($this, $mouseX, $mouseY, $button) => {
+    let $i, $widget;
+    $i = $this.$widgets.$size() - 1 | 0;
+    while ($i >= 0) {
+        $widget = $this.$widgets.$get($i);
+        if ($widget.$isVisible() && $widget.$mouseReleased($mouseX, $mouseY, $button))
+            return 1;
+        $i = $i + (-1) | 0;
+    }
+    return 0;
+},
+nmcgs_Screen_mouseMoved = ($this, $mouseX, $mouseY) => {
+    let $i;
+    $i = $this.$widgets.$size() - 1 | 0;
+    while ($i >= 0) {
+        ($this.$widgets.$get($i)).$mouseMoved($mouseX, $mouseY);
+        $i = $i + (-1) | 0;
+    }
+},
+nmcgs_Screen_mouseScrolled = ($this, $mouseX, $mouseY, $delta) => {
+    return 0;
+},
+nmcgs_Screen_tick = $this => {
+    return;
+},
+nmcgs_Screen_isPauseScreen = $this => {
+    return 0;
+},
+nmcgs_Screen_shouldBlurBackground = $this => {
+    return 1;
+},
+nmcgs_Screen_shouldCloseOnEsc = $this => {
+    return 1;
+},
+nmcgs_Screen_removed = $this => {
+    return;
+},
+nmcgs_Screen_onClose = $this => {
+    if ($this.$minecraft !== null)
+        $this.$minecraft.$setScreen(null);
+};
+function cmc_MabvexOptionsScreen() {
+    nmcgs_Screen.call(this);
+    this.$parent1 = null;
+}
+let cmc_MabvexOptionsScreen_CULL_STEPS = null,
+cmc_MabvexOptionsScreen_$callClinit = () => {
+    cmc_MabvexOptionsScreen_$callClinit = $rt_eraseClinit(cmc_MabvexOptionsScreen);
+    cmc_MabvexOptionsScreen__clinit_();
+},
+cmc_MabvexOptionsScreen__init_ = ($this, $parent) => {
+    cmc_MabvexOptionsScreen_$callClinit();
+    nmcgs_Screen__init_($this);
+    $this.$parent1 = $parent;
+},
+cmc_MabvexOptionsScreen__init_0 = var_0 => {
+    let var_1 = new cmc_MabvexOptionsScreen();
+    cmc_MabvexOptionsScreen__init_(var_1, var_0);
+    return var_1;
+},
+cmc_MabvexOptionsScreen_refresh = $this => {
+    cmc_MabvexCleanModules_saveState();
+    $this.$clearWidgets();
+    $this.$init();
+},
+cmc_MabvexOptionsScreen_cycleCull = $this => {
+    let $cur, $i;
+    cmc_MabvexCleanModules_$callClinit();
+    $cur = cmc_MabvexCleanModules_entityCullDistance;
+    $i = 0;
+    while (true) {
+        cmc_MabvexOptionsScreen_$callClinit();
+        if ($i >= (__safe(cmc_MabvexOptionsScreen_CULL_STEPS).data||[]).length)
+            break;
+        if ((__safe(cmc_MabvexOptionsScreen_CULL_STEPS).data||[])[$i] == $cur) {
+            cmc_MabvexCleanModules_entityCullDistance = (__safe(cmc_MabvexOptionsScreen_CULL_STEPS).data||[])[($i + 1 | 0) % (__safe(cmc_MabvexOptionsScreen_CULL_STEPS).data||[]).length | 0];
+            cmc_MabvexOptionsScreen_refresh($this);
+            return;
+        }
+        $i = $i + 1 | 0;
+    }
+    cmc_MabvexCleanModules_entityCullDistance = 48;
+    cmc_MabvexOptionsScreen_refresh($this);
+},
+cmc_MabvexOptionsScreen_init = $this => {
+    let $colW, $gap, $totalW, $leftX, $rightX, $startY, var$7, var$8, var$9, var$10, var$11, var$12, var$13, var$14, $doneW;
+    nmcgs_Screen_init($this);
+    $this.$clearWidgets();
+    cmc_MabvexCleanModules_loadState();
+    $colW = jl_Math_min(162, ($this.$width - 52 | 0) / 2 | 0);
+    $gap = 12;
+    $totalW = ($colW * 2 | 0) + $gap | 0;
+    $leftX = ($this.$width - $totalW | 0) / 2 | 0;
+    $rightX = ($leftX + $colW | 0) + $gap | 0;
+    $startY = jl_Math_max(46, ($this.$height / 2 | 0) - 58 | 0);
+    var$7 = new cmc_MabvexButton;
+    var$8 = !cmc_MabvexCleanModules_fullbright ? $rt_s(344) : $rt_s(345);
+    var$9 = jl_StringBuilder__init_();
+    jl_StringBuilder_append(jl_StringBuilder_append(var$9, $rt_s(346)), var$8);
+    cmc_MabvexButton__init_(var$7, $leftX, $startY, $colW, 20, jl_StringBuilder_toString(var$9), cmc_MabvexCleanModules_fullbright, 0, cmc_MabvexOptionsScreen$init$lambda$_3_0__init_0($this));
+    $this.$addRenderableWidget(var$7);
+    var$7 = new cmc_MabvexButton;
+    var$10 = $startY + 25 | 0;
+    var$8 = !cmc_MabvexCleanModules_watermark ? $rt_s(344) : $rt_s(345);
+    var$9 = jl_StringBuilder__init_();
+    jl_StringBuilder_append(jl_StringBuilder_append(var$9, $rt_s(347)), var$8);
+    cmc_MabvexButton__init_(var$7, $leftX, var$10, $colW, 20, jl_StringBuilder_toString(var$9), cmc_MabvexCleanModules_watermark, 0, cmc_MabvexOptionsScreen$init$lambda$_3_1__init_0($this));
+    $this.$addRenderableWidget(var$7);
+    var$8 = new cmc_MabvexButton;
+    var$11 = $startY + 50 | 0;
+    var$7 = cmc_MabvexCleanModules_getThemeName();
+    var$9 = jl_StringBuilder__init_();
+    jl_StringBuilder_append(jl_StringBuilder_append(var$9, $rt_s(348)), var$7);
+    cmc_MabvexButton__init_(var$8, $leftX, var$11, $colW, 20, jl_StringBuilder_toString(var$9), 0, 0, cmc_MabvexOptionsScreen$init$lambda$_3_2__init_0($this));
+    $this.$addRenderableWidget(var$8);
+    var$12 = new cmc_MabvexButton;
+    var$13 = $startY + 75 | 0;
+    cmc_MabvexButton__init_(var$12, $leftX, var$13, $colW, 20, $rt_s(349), 0, 0, cmc_MabvexOptionsScreen$init$lambda$_3_3__init_0($this));
+    $this.$addRenderableWidget(var$12);
+    $this.$addRenderableWidget(cmc_MabvexButton__init_0($rightX, $startY, $colW, 20, $rt_s(350), 0, 0, cmc_MabvexOptionsScreen$init$lambda$_3_4__init_0($this)));
+    $this.$addRenderableWidget(cmc_MabvexButton__init_0($rightX, var$10, $colW, 20, $rt_s(351), 0, 0, cmc_MabvexOptionsScreen$init$lambda$_3_5__init_0($this)));
+    var$7 = new cmc_MabvexButton;
+    var$14 = cmc_MabvexCleanModules_entityCullDistance;
+    var$9 = jl_StringBuilder__init_();
+    jl_StringBuilder_append1(jl_StringBuilder_append0(jl_StringBuilder_append(var$9, $rt_s(352)), var$14), 109);
+    cmc_MabvexButton__init_(var$7, $rightX, var$11, $colW, 20, jl_StringBuilder_toString(var$9), 0, 0, cmc_MabvexOptionsScreen$init$lambda$_3_6__init_0($this));
+    $this.$addRenderableWidget(var$7);
+    var$7 = new cmc_MabvexButton;
+    var$8 = !cmc_MabvexCleanModules_overdriveUnlocked ? $rt_s(344) : $rt_s(345);
+    var$9 = jl_StringBuilder__init_();
+    jl_StringBuilder_append(jl_StringBuilder_append(var$9, $rt_s(353)), var$8);
+    cmc_MabvexButton__init_(var$7, $rightX, var$13, $colW, 20, jl_StringBuilder_toString(var$9), cmc_MabvexCleanModules_overdriveUnlocked, cmc_MabvexCleanModules_overdriveUnlocked, cmc_MabvexOptionsScreen$init$lambda$_3_7__init_0($this));
+    $this.$addRenderableWidget(var$7);
+    $doneW = jl_Math_min(176, $totalW);
+    $this.$addRenderableWidget(cmc_MabvexButton__init_0(($this.$width - $doneW | 0) / 2 | 0, $startY + 108 | 0, $doneW, 22, $rt_s(354), 1, 0, cmc_MabvexOptionsScreen$init$lambda$_3_8__init_0($this)));
+},
+cmc_MabvexOptionsScreen_render = ($this, $poseStack, $mouseX, $mouseY, $partialTick) => {
+    let $colW, $gap, $totalW, $leftX, $rightX, $startY, var$11, var$12, var$13, var$14, var$15, var$16, var$17, $title;
+    $colW = jl_Math_min(162, ($this.$width - 52 | 0) / 2 | 0);
+    $gap = 12;
+    $totalW = ($colW * 2 | 0) + $gap | 0;
+    $leftX = ($this.$width - $totalW | 0) / 2 | 0;
+    $rightX = ($leftX + $colW | 0) + $gap | 0;
+    $startY = jl_Math_max(46, ($this.$height / 2 | 0) - 58 | 0);
+    var$11 = $this.$width;
+    var$12 = $this.$height;
+    cmc_MabvexCleanModules_$callClinit();
+    var$13 = !cmc_MabvexCleanModules_overdriveUnlocked ? (-1207563757) : (-1122892278);
+    nleva_EaglerGuiImpl_fillRect(0.0, 0.0, var$11, var$12, var$13);
+    cmc_MabvexTheme_drawStarfield($this.$width, $this.$height, 0.47999998927116394);
+    var$14 = $leftX - 14 | 0;
+    var$15 = $startY - 38 | 0;
+    var$16 = $totalW + 28 | 0;
+    var$17 = cmc_MabvexTheme_panelBg();
+    var$13 = cmc_MabvexTheme_accentBorder();
+    cmc_MabvexTheme_drawRoundedOutline(var$14, var$15, var$16, 180, var$17, var$13);
+    $title = $rt_s(355);
+    nleva_EaglerGuiImpl_drawText($title, ($this.$width / 2 | 0) - (nleva_EaglerGuiImpl_widthOf($title) / 2 | 0) | 0, $startY - 28 | 0, (-460036), 1);
+    var$11 = $leftX + 2 | 0;
+    var$12 = $startY - 13 | 0;
+    nleva_EaglerGuiImpl_drawText($rt_s(356), var$11, var$12, (-7629396), 1);
+    nleva_EaglerGuiImpl_drawText($rt_s(357), $rightX + 2 | 0, var$12, (-7629396), 1);
+    nmcgs_Screen_render($this, $poseStack, $mouseX, $mouseY, $partialTick);
+},
+cmc_MabvexOptionsScreen_keyPressed = ($this, $keyCode, $scanCode, $modifiers) => {
+    if ($keyCode != 1)
+        return nmcgs_Screen_keyPressed($this, $keyCode, $scanCode, $modifiers);
+    $this.$onClose();
+    return 1;
+},
+cmc_MabvexOptionsScreen_shouldBlurBackground = $this => {
+    return 0;
+},
+cmc_MabvexOptionsScreen_onClose = $this => {
+    if ($this.$minecraft !== null)
+        $this.$minecraft.$setScreen($this.$parent1);
+},
+cmc_MabvexOptionsScreen_lambda$init$6 = $this => {
+    cmc_MabvexCleanModules_$callClinit();
+    cmc_MabvexCleanModules_overdriveUnlocked = cmc_MabvexCleanModules_overdriveUnlocked ? 0 : 1;
+    cmc_MabvexOptionsScreen_refresh($this);
+},
+cmc_MabvexOptionsScreen_lambda$init$5 = $this => {
+    if ($this.$minecraft !== null)
+        $this.$minecraft.$setScreen(cmc_MabvexModsScreen__init_($this));
+},
+cmc_MabvexOptionsScreen_lambda$init$4 = $this => {
+    let var$1, var$2, var$3, var$4;
+    if ($this.$minecraft !== null) {
+        var$1 = $this.$minecraft;
+        var$2 = new nmcgso_OptionsScreen;
+        var$3 = $this.$minecraft.$getOptions();
+        var$4 = $this.$minecraft;
+        nmcgso_OptionsScreen__init_(var$2, $this, var$3, var$4.$isLevelLoaded());
+        var$1.$setScreen(var$2);
+    }
+},
+cmc_MabvexOptionsScreen_lambda$init$3 = $this => {
+    if ($this.$minecraft !== null)
+        $this.$minecraft.$setScreen(cmc_MabvexProfileScreen__init_0($this));
+},
+cmc_MabvexOptionsScreen_lambda$init$2 = $this => {
+    cmc_MabvexCleanModules_$callClinit();
+    cmc_MabvexCleanModules_overdriveUnlocked = 0;
+    cmc_MabvexCleanModules_watermarkTheme = (cmc_MabvexCleanModules_watermarkTheme + 1 | 0) % 5 | 0;
+    cmc_MabvexOptionsScreen_refresh($this);
+},
+cmc_MabvexOptionsScreen_lambda$init$1 = $this => {
+    cmc_MabvexCleanModules_$callClinit();
+    cmc_MabvexCleanModules_watermark = cmc_MabvexCleanModules_watermark ? 0 : 1;
+    cmc_MabvexOptionsScreen_refresh($this);
+},
+cmc_MabvexOptionsScreen_lambda$init$0 = $this => {
+    cmc_MabvexCleanModules_$callClinit();
+    cmc_MabvexCleanModules_fullbright = cmc_MabvexCleanModules_fullbright ? 0 : 1;
+    cmc_MabvexOptionsScreen_refresh($this);
+},
+cmc_MabvexOptionsScreen__clinit_ = () => {
+try {
+
+    cmc_MabvexOptionsScreen_CULL_STEPS = $rt_createIntArrayFromData([24, 32, 48, 64, 96]);
+
+} catch(__e) { if(typeof window!=="undefined"){if(!window.__eaglerClinitErrors)window.__eaglerClinitErrors=0;if(window.__eaglerClinitErrors<10)console.warn("[ClinitWrap] "+(__e&&__e.message?__e.message:String(__e)));window.__eaglerClinitErrors++;} }},
 nmcs_SoundManager = $rt_classWithoutFields(),
 nmcs_SoundManager__init_ = $this => {
     jl_Object__init_($this);
@@ -7445,7 +7885,7 @@ jur_AheadFSet_matches = ($this, $stringIndex, $testString, $matchResult) => {
     return $stringIndex;
 },
 jur_AheadFSet_getName = $this => {
-    return $rt_s(344);
+    return $rt_s(358);
 },
 jur_NonCapJointSet = $rt_classWithoutFields(jur_JointSet),
 jur_NonCapJointSet__init_ = ($this, $children, $fSet) => {
@@ -7476,7 +7916,7 @@ jur_NonCapJointSet_matches = ($this, $stringIndex, $testString, $matchResult) =>
     return $shift;
 },
 jur_NonCapJointSet_getName = $this => {
-    return $rt_s(345);
+    return $rt_s(359);
 },
 jur_NonCapJointSet_hasConsumed = ($this, $matchResult) => {
     let $cons;
@@ -7512,7 +7952,7 @@ jur_AtomicJointSet_setNext = ($this, $next) => {
     $this.$next3 = $next;
 },
 jur_AtomicJointSet_getName = $this => {
-    return $rt_s(345);
+    return $rt_s(359);
 },
 jur_PositiveLookAhead = $rt_classWithoutFields(jur_AtomicJointSet),
 jur_PositiveLookAhead__init_ = ($this, $children, $fSet) => {
@@ -7540,7 +7980,7 @@ jur_PositiveLookAhead_hasConsumed = ($this, $matchResult) => {
     return 0;
 },
 jur_PositiveLookAhead_getName = $this => {
-    return $rt_s(346);
+    return $rt_s(360);
 },
 jur_NegativeLookAhead = $rt_classWithoutFields(jur_AtomicJointSet),
 jur_NegativeLookAhead__init_ = ($this, $children, $fSet) => {
@@ -7567,81 +8007,9 @@ jur_NegativeLookAhead_matches = ($this, $stringIndex, $testString, $matchResult)
 },
 jur_NegativeLookAhead_hasConsumed = ($this, $matchResult) => {
     return 0;
-},
-jur_NegativeLookAhead_getName = $this => {
-    return $rt_s(347);
 };
-function nmcgc_AbstractWidget() {
-    let a = this; jl_Object.call(a);
-    a.$x = 0;
-    a.$y = 0;
-    a.$width0 = 0;
-    a.$height0 = 0;
-    a.$visible = 0;
-    a.$active = 0;
-    a.$hovered = 0;
-}
-let nmcgc_AbstractWidget__init_ = ($this, $x, $y, $width, $height) => {
-    jl_Object__init_($this);
-    $this.$visible = 1;
-    $this.$active = 1;
-    $this.$hovered = 0;
-    $this.$x = $x;
-    $this.$y = $y;
-    $this.$width0 = $width;
-    $this.$height0 = $height;
-},
-nmcgc_AbstractWidget_mouseClicked = ($this, $mouseX, $mouseY, $button) => {
-    if ($this.$visible && $this.$active && !$button) {
-        if (!$this.$isInside($mouseX, $mouseY))
-            return 0;
-        $this.$onClick();
-        return 1;
-    }
-    return 0;
-},
-nmcgc_AbstractWidget_mouseReleased = ($this, $mouseX, $mouseY, $button) => {
-    return $this.$visible && $this.$active && $this.$isInside($mouseX, $mouseY) ? 1 : 0;
-},
-nmcgc_AbstractWidget_mouseMoved = ($this, $mouseX, $mouseY) => {
-    $this.$hovered = $this.$visible && $this.$isInside($mouseX, $mouseY) ? 1 : 0;
-},
-nmcgc_AbstractWidget_isInside = ($this, $mouseX, $mouseY) => {
-    return $mouseX >= $this.$x && $mouseX < ($this.$x + $this.$width0 | 0) && $mouseY >= $this.$y && $mouseY < ($this.$y + $this.$height0 | 0) ? 1 : 0;
-},
-nmcgc_AbstractWidget_onClick = $this => {
-    return;
-},
-nmcgc_AbstractWidget_getTelemetryId = $this => {
-    return null;
-},
-nmcgc_AbstractWidget_getX = $this => {
-    return $this.$x;
-},
-nmcgc_AbstractWidget_getY = $this => {
-    return $this.$y;
-},
-nmcgc_AbstractWidget_getWidth = $this => {
-    return $this.$width0;
-},
-nmcgc_AbstractWidget_getHeight = $this => {
-    return $this.$height0;
-},
-nmcgc_AbstractWidget_setPosition = ($this, $x, $y) => {
-    $this.$x = $x;
-    $this.$y = $y;
-},
-nmcgc_AbstractWidget_isVisible = $this => {
-    return $this.$visible;
-},
-nmcgc_AbstractWidget_setVisible = ($this, $visible) => {
-    $this.$visible = $visible;
-},
-nmcgc_AbstractWidget_isActive = $this => {
-    return $this.$active;
-},
-nmcgc_AbstractWidget_setActive = ($this, $active) => {
-    $this.$active = $active;
+let jur_NegativeLookAhead_getName = $this => {
+    return $rt_s(361);
 };
 function nmcgs_CreateWorldScreen$TabButtonWidget() {
     let a = this; nmcgc_AbstractWidget.call(a);
@@ -7713,7 +8081,7 @@ nmcgs_CreateWorldScreen$TabButtonWidget_getTelemetryId = $this => {
     let var$1, var$2;
     var$1 = jl_String_toLowerCase($this.$label2);
     var$2 = jl_StringBuilder__init_();
-    jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(348)), var$1);
+    jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(362)), var$1);
     return jl_StringBuilder_toString(var$2);
 },
 otjt_ArrayBufferView = $rt_classWithoutFields(),
@@ -7823,24 +8191,24 @@ nmc_KeyMapping$Category_$values = () => {
 nmc_KeyMapping$Category__clinit_ = () => {
 try {
 
-    nmc_KeyMapping$Category_MOVEMENT = nmc_KeyMapping$Category__init_($rt_s(349), 0);
-    nmc_KeyMapping$Category_GAMEPLAY = nmc_KeyMapping$Category__init_($rt_s(350), 1);
-    nmc_KeyMapping$Category_INVENTORY = nmc_KeyMapping$Category__init_($rt_s(351), 2);
-    nmc_KeyMapping$Category_INTERFACE = nmc_KeyMapping$Category__init_($rt_s(352), 3);
-    nmc_KeyMapping$Category_CREATIVE = nmc_KeyMapping$Category__init_($rt_s(353), 4);
-    nmc_KeyMapping$Category_MULTIPLAYER = nmc_KeyMapping$Category__init_($rt_s(354), 5);
-    nmc_KeyMapping$Category_MISC = nmc_KeyMapping$Category__init_($rt_s(355), 6);
+    nmc_KeyMapping$Category_MOVEMENT = nmc_KeyMapping$Category__init_($rt_s(363), 0);
+    nmc_KeyMapping$Category_GAMEPLAY = nmc_KeyMapping$Category__init_($rt_s(364), 1);
+    nmc_KeyMapping$Category_INVENTORY = nmc_KeyMapping$Category__init_($rt_s(365), 2);
+    nmc_KeyMapping$Category_INTERFACE = nmc_KeyMapping$Category__init_($rt_s(366), 3);
+    nmc_KeyMapping$Category_CREATIVE = nmc_KeyMapping$Category__init_($rt_s(367), 4);
+    nmc_KeyMapping$Category_MULTIPLAYER = nmc_KeyMapping$Category__init_($rt_s(368), 5);
+    nmc_KeyMapping$Category_MISC = nmc_KeyMapping$Category__init_($rt_s(369), 6);
     nmc_KeyMapping$Category_$VALUES = nmc_KeyMapping$Category_$values();
     nmc_KeyMapping$Category_SORTED = nmc_KeyMapping$Category_values();
 
 } catch(__e) { if(typeof window!=="undefined"){if(!window.__eaglerClinitErrors)window.__eaglerClinitErrors=0;if(window.__eaglerClinitErrors<10)console.warn("[ClinitWrap] "+(__e&&__e.message?__e.message:String(__e)));window.__eaglerClinitErrors++;} }};
 function nmcgsm_JoinMultiplayerScreen$init$lambda$_1_6() {
     jl_Object.call(this);
-    this.$_013 = null;
+    this.$_019 = null;
 }
 let nmcgsm_JoinMultiplayerScreen$init$lambda$_1_6__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_013 = var$1;
+    var$0.$_019 = var$1;
 },
 nmcgsm_JoinMultiplayerScreen$init$lambda$_1_6__init_0 = var_0 => {
     let var_1 = new nmcgsm_JoinMultiplayerScreen$init$lambda$_1_6();
@@ -7848,7 +8216,7 @@ nmcgsm_JoinMultiplayerScreen$init$lambda$_1_6__init_0 = var_0 => {
     return var_1;
 },
 nmcgsm_JoinMultiplayerScreen$init$lambda$_1_6_onPress = (var$0, var$1) => {
-    nmcgsm_JoinMultiplayerScreen_lambda$init$6(var$0.$_013, var$1);
+    nmcgsm_JoinMultiplayerScreen_lambda$init$6(var$0.$_019, var$1);
 },
 jur_AbstractCharClass$LazyJavaDigit = $rt_classWithoutFields(jur_AbstractCharClass$LazyCharClass),
 jur_AbstractCharClass$LazyJavaDigit__init_ = $this => {
@@ -7867,11 +8235,11 @@ jur_AbstractCharClass$LazyJavaDigit_computeValue = $this => {
 };
 function nmcgsm_JoinMultiplayerScreen$init$lambda$_1_5() {
     jl_Object.call(this);
-    this.$_018 = null;
+    this.$_028 = null;
 }
 let nmcgsm_JoinMultiplayerScreen$init$lambda$_1_5__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_018 = var$1;
+    var$0.$_028 = var$1;
 },
 nmcgsm_JoinMultiplayerScreen$init$lambda$_1_5__init_0 = var_0 => {
     let var_1 = new nmcgsm_JoinMultiplayerScreen$init$lambda$_1_5();
@@ -7879,7 +8247,7 @@ nmcgsm_JoinMultiplayerScreen$init$lambda$_1_5__init_0 = var_0 => {
     return var_1;
 },
 nmcgsm_JoinMultiplayerScreen$init$lambda$_1_5_onPress = (var$0, var$1) => {
-    nmcgsm_JoinMultiplayerScreen_lambda$init$5(var$0.$_018, var$1);
+    nmcgsm_JoinMultiplayerScreen_lambda$init$5(var$0.$_028, var$1);
 },
 jl_Iterable = $rt_classWithoutFields(0),
 ju_Collection = $rt_classWithoutFields(0),
@@ -7941,14 +8309,14 @@ ju_AbstractCollection_toString = $this => {
     if ($iter.$hasNext()) {
         $e = $iter.$next();
         if ($e === $this)
-            $e = $rt_s(356);
+            $e = $rt_s(370);
         $sb.$append($e);
     }
     while ($iter.$hasNext()) {
         $e = $iter.$next();
-        var$4 = $sb.$append3($rt_s(357));
+        var$4 = $sb.$append3($rt_s(371));
         if ($e === $this)
-            $e = $rt_s(356);
+            $e = $rt_s(370);
         var$4.$append($e);
     }
     $sb.$append0(93);
@@ -7968,7 +8336,7 @@ otci_IntegerUtil = $rt_classWithoutFields(),
 otci_IntegerUtil_toUnsignedLogRadixString = ($value, $radixLog2) => {
     let $radix, $mask, $sz, $chars, $pos, $target, var$9, $target_0;
     if (!$value)
-        return $rt_s(358);
+        return $rt_s(372);
     $radix = 1 << $radixLog2;
     $mask = $radix - 1 | 0;
     $sz = (((32 - jl_Integer_numberOfLeadingZeros($value) | 0) + $radixLog2 | 0) - 1 | 0) / $radixLog2 | 0;
@@ -7987,7 +8355,7 @@ otci_IntegerUtil_toUnsignedLogRadixString = ($value, $radixLog2) => {
 otci_IntegerUtil_toUnsignedLogRadixString0 = ($value, $radixLog2) => {
     let $radix, $mask, $sz, $chars, $pos, $target, var$9, $target_0;
     if (Long_eq($value, Long_ZERO))
-        return $rt_s(358);
+        return $rt_s(372);
     $radix = 1 << $radixLog2;
     $mask = $radix - 1 | 0;
     $sz = (((64 - jl_Long_numberOfLeadingZeros($value) | 0) + $radixLog2 | 0) - 1 | 0) / $radixLog2 | 0;
@@ -8040,7 +8408,7 @@ jur_LeafQuantifierSet_matches = ($this, $stringIndex, $testString, $matchResult)
     return var$5;
 },
 jur_LeafQuantifierSet_getName = $this => {
-    return $rt_s(359);
+    return $rt_s(373);
 },
 jur_AltQuantifierSet = $rt_classWithoutFields(jur_LeafQuantifierSet),
 jur_AltQuantifierSet__init_ = ($this, $innerSet, $next, $type) => {
@@ -8080,112 +8448,6 @@ jur_PossessiveAltQuantifierSet_matches = ($this, $stringIndex, $testString, $mat
     }
     return $this.$next3.$matches($stringIndex, $testString, $matchResult);
 };
-function nmcgs_Screen() {
-    let a = this; jl_Object.call(a);
-    a.$minecraft = null;
-    a.$font0 = null;
-    a.$width = 0;
-    a.$height = 0;
-    a.$widgets = null;
-}
-let nmcgs_Screen__init_ = $this => {
-    jl_Object__init_($this);
-    $this.$widgets = ju_ArrayList__init_();
-},
-nmcgs_Screen__init_0 = () => {
-    let var_0 = new nmcgs_Screen();
-    nmcgs_Screen__init_(var_0);
-    return var_0;
-},
-nmcgs_Screen_init = ($this, $minecraft, $width, $height) => {
-    $this.$minecraft = $minecraft;
-    $this.$font0 = $minecraft !== null ? $minecraft.$font : nmcg_Font__init_0();
-    $this.$width = $width;
-    $this.$height = $height;
-    $this.$clearWidgets();
-    $this.$init();
-},
-nmcgs_Screen_addRenderableWidget = ($this, $widget) => {
-    $this.$widgets.$add($widget);
-    return $widget;
-},
-nmcgs_Screen_clearWidgets = $this => {
-    $this.$widgets.$clear();
-},
-nmcgs_Screen_children = $this => {
-    return $this.$widgets;
-},
-nmcgs_Screen_resize = ($this, $minecraft, $width, $height) => {
-    $this.$init0($minecraft, $width, $height);
-},
-nmcgs_Screen_render = ($this, $poseStack, $mouseX, $mouseY, $partialTick) => {
-    let $i, $widget;
-    $i = 0;
-    while ($i < $this.$widgets.$size()) {
-        $widget = $this.$widgets.$get($i);
-        if ($widget.$isVisible())
-            $widget.$render($poseStack, $mouseX, $mouseY, $partialTick);
-        $i = $i + 1 | 0;
-    }
-},
-nmcgs_Screen_keyPressed = ($this, $keyCode, $scanCode, $modifiers) => {
-    return 0;
-},
-nmcgs_Screen_keyReleased = ($this, $keyCode, $scanCode, $modifiers) => {
-    return 0;
-},
-nmcgs_Screen_charTyped = ($this, $codePoint, $modifiers) => {
-    return 0;
-},
-nmcgs_Screen_mouseClicked = ($this, $mouseX, $mouseY, $button) => {
-    let $i, $widget;
-    $i = $this.$widgets.$size() - 1 | 0;
-    while ($i >= 0) {
-        $widget = $this.$widgets.$get($i);
-        if ($widget.$isVisible() && $widget.$mouseClicked($mouseX, $mouseY, $button))
-            return 1;
-        $i = $i + (-1) | 0;
-    }
-    return 0;
-},
-nmcgs_Screen_mouseReleased = ($this, $mouseX, $mouseY, $button) => {
-    let $i, $widget;
-    $i = $this.$widgets.$size() - 1 | 0;
-    while ($i >= 0) {
-        $widget = $this.$widgets.$get($i);
-        if ($widget.$isVisible() && $widget.$mouseReleased($mouseX, $mouseY, $button))
-            return 1;
-        $i = $i + (-1) | 0;
-    }
-    return 0;
-},
-nmcgs_Screen_mouseMoved = ($this, $mouseX, $mouseY) => {
-    let $i;
-    $i = $this.$widgets.$size() - 1 | 0;
-    while ($i >= 0) {
-        ($this.$widgets.$get($i)).$mouseMoved($mouseX, $mouseY);
-        $i = $i + (-1) | 0;
-    }
-},
-nmcgs_Screen_mouseScrolled = ($this, $mouseX, $mouseY, $delta) => {
-    return 0;
-},
-nmcgs_Screen_tick = $this => {
-    return;
-},
-nmcgs_Screen_shouldBlurBackground = $this => {
-    return 1;
-},
-nmcgs_Screen_shouldCloseOnEsc = $this => {
-    return 1;
-},
-nmcgs_Screen_removed = $this => {
-    return;
-},
-nmcgs_Screen_onClose = $this => {
-    if ($this.$minecraft !== null)
-        $this.$minecraft.$setScreen(null);
-};
 function nmcgsm_DisconnectedScreen() {
     let a = this; nmcgs_Screen.call(a);
     a.$lastScreen = null;
@@ -8195,7 +8457,7 @@ function nmcgsm_DisconnectedScreen() {
 let nmcgsm_DisconnectedScreen__init_0 = ($this, $title, $reason, $lastScreen) => {
     nmcgs_Screen__init_($this);
     if ($title === null)
-        $title = $rt_s(360);
+        $title = $rt_s(374);
     $this.$title0 = $title;
     if ($reason === null)
         $reason = $rt_s(74);
@@ -8210,7 +8472,7 @@ nmcgsm_DisconnectedScreen__init_ = (var_0, var_1, var_2) => {
 nmcgsm_DisconnectedScreen_init = $this => {
     let $centerX;
     $centerX = $this.$width / 2 | 0;
-    $this.$addRenderableWidget(nmcgc_Button__init_($centerX - 100 | 0, $this.$height - 60 | 0, 200, 20, $rt_s(361), nmcgsm_DisconnectedScreen$init$lambda$_1_0__init_0($this)));
+    $this.$addRenderableWidget(nmcgc_Button__init_($centerX - 100 | 0, $this.$height - 60 | 0, 200, 20, $rt_s(375), nmcgsm_DisconnectedScreen$init$lambda$_1_0__init_0($this)));
 },
 nmcgsm_DisconnectedScreen_render = ($this, $poseStack, $mouseX, $mouseY, $partialTick) => {
     let $titleWidth, $reasonY, $lines, $i, $line, $lineWidth;
@@ -8248,11 +8510,11 @@ nmcgsm_DisconnectedScreen_lambda$init$0 = ($this, $b) => {
 };
 function nmcgsm_JoinMultiplayerScreen$init$lambda$_1_0() {
     jl_Object.call(this);
-    this.$_09 = null;
+    this.$_015 = null;
 }
 let nmcgsm_JoinMultiplayerScreen$init$lambda$_1_0__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_09 = var$1;
+    var$0.$_015 = var$1;
 },
 nmcgsm_JoinMultiplayerScreen$init$lambda$_1_0__init_0 = var_0 => {
     let var_1 = new nmcgsm_JoinMultiplayerScreen$init$lambda$_1_0();
@@ -8260,15 +8522,15 @@ nmcgsm_JoinMultiplayerScreen$init$lambda$_1_0__init_0 = var_0 => {
     return var_1;
 },
 nmcgsm_JoinMultiplayerScreen$init$lambda$_1_0_onPress = (var$0, var$1) => {
-    nmcgsm_JoinMultiplayerScreen_lambda$init$0(var$0.$_09, var$1);
+    nmcgsm_JoinMultiplayerScreen_lambda$init$0(var$0.$_015, var$1);
 };
 function nmcgsm_JoinMultiplayerScreen$init$lambda$_1_2() {
     jl_Object.call(this);
-    this.$_060 = null;
+    this.$_082 = null;
 }
 let nmcgsm_JoinMultiplayerScreen$init$lambda$_1_2__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_060 = var$1;
+    var$0.$_082 = var$1;
 },
 nmcgsm_JoinMultiplayerScreen$init$lambda$_1_2__init_0 = var_0 => {
     let var_1 = new nmcgsm_JoinMultiplayerScreen$init$lambda$_1_2();
@@ -8276,16 +8538,16 @@ nmcgsm_JoinMultiplayerScreen$init$lambda$_1_2__init_0 = var_0 => {
     return var_1;
 },
 nmcgsm_JoinMultiplayerScreen$init$lambda$_1_2_onPress = (var$0, var$1) => {
-    nmcgsm_JoinMultiplayerScreen_lambda$init$2(var$0.$_060, var$1);
+    nmcgsm_JoinMultiplayerScreen_lambda$init$2(var$0.$_082, var$1);
 },
 otjc_JSObjects = $rt_classWithoutFields();
 function nmcgsm_JoinMultiplayerScreen$init$lambda$_1_1() {
     jl_Object.call(this);
-    this.$_02 = null;
+    this.$_05 = null;
 }
 let nmcgsm_JoinMultiplayerScreen$init$lambda$_1_1__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_02 = var$1;
+    var$0.$_05 = var$1;
 },
 nmcgsm_JoinMultiplayerScreen$init$lambda$_1_1__init_0 = var_0 => {
     let var_1 = new nmcgsm_JoinMultiplayerScreen$init$lambda$_1_1();
@@ -8293,15 +8555,15 @@ nmcgsm_JoinMultiplayerScreen$init$lambda$_1_1__init_0 = var_0 => {
     return var_1;
 },
 nmcgsm_JoinMultiplayerScreen$init$lambda$_1_1_onPress = (var$0, var$1) => {
-    nmcgsm_JoinMultiplayerScreen_lambda$init$1(var$0.$_02, var$1);
+    nmcgsm_JoinMultiplayerScreen_lambda$init$1(var$0.$_05, var$1);
 };
 function nmcgsm_JoinMultiplayerScreen$init$lambda$_1_4() {
     jl_Object.call(this);
-    this.$_035 = null;
+    this.$_050 = null;
 }
 let nmcgsm_JoinMultiplayerScreen$init$lambda$_1_4__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_035 = var$1;
+    var$0.$_050 = var$1;
 },
 nmcgsm_JoinMultiplayerScreen$init$lambda$_1_4__init_0 = var_0 => {
     let var_1 = new nmcgsm_JoinMultiplayerScreen$init$lambda$_1_4();
@@ -8309,15 +8571,15 @@ nmcgsm_JoinMultiplayerScreen$init$lambda$_1_4__init_0 = var_0 => {
     return var_1;
 },
 nmcgsm_JoinMultiplayerScreen$init$lambda$_1_4_onPress = (var$0, var$1) => {
-    nmcgsm_JoinMultiplayerScreen_lambda$init$4(var$0.$_035, var$1);
+    nmcgsm_JoinMultiplayerScreen_lambda$init$4(var$0.$_050, var$1);
 };
 function nmcgsm_JoinMultiplayerScreen$init$lambda$_1_3() {
     jl_Object.call(this);
-    this.$_041 = null;
+    this.$_057 = null;
 }
 let nmcgsm_JoinMultiplayerScreen$init$lambda$_1_3__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_041 = var$1;
+    var$0.$_057 = var$1;
 },
 nmcgsm_JoinMultiplayerScreen$init$lambda$_1_3__init_0 = var_0 => {
     let var_1 = new nmcgsm_JoinMultiplayerScreen$init$lambda$_1_3();
@@ -8325,7 +8587,7 @@ nmcgsm_JoinMultiplayerScreen$init$lambda$_1_3__init_0 = var_0 => {
     return var_1;
 },
 nmcgsm_JoinMultiplayerScreen$init$lambda$_1_3_onPress = (var$0, var$1) => {
-    nmcgsm_JoinMultiplayerScreen_lambda$init$3(var$0.$_041, var$1);
+    nmcgsm_JoinMultiplayerScreen_lambda$init$3(var$0.$_057, var$1);
 },
 otji_JS = $rt_classWithoutFields(),
 otji_JS_unwrapIntArray = $array => {
@@ -8376,11 +8638,11 @@ jur_AbstractCharClass$LazyJavaUnicodeIdentifierStart$1_contains = ($this, $ch) =
 };
 function nmcgsm_DirectConnectScreen$init$lambda$_1_0() {
     jl_Object.call(this);
-    this.$_046 = null;
+    this.$_062 = null;
 }
 let nmcgsm_DirectConnectScreen$init$lambda$_1_0__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_046 = var$1;
+    var$0.$_062 = var$1;
 },
 nmcgsm_DirectConnectScreen$init$lambda$_1_0__init_0 = var_0 => {
     let var_1 = new nmcgsm_DirectConnectScreen$init$lambda$_1_0();
@@ -8388,15 +8650,15 @@ nmcgsm_DirectConnectScreen$init$lambda$_1_0__init_0 = var_0 => {
     return var_1;
 },
 nmcgsm_DirectConnectScreen$init$lambda$_1_0_onPress = (var$0, var$1) => {
-    nmcgsm_DirectConnectScreen_lambda$init$0(var$0.$_046, var$1);
+    nmcgsm_DirectConnectScreen_lambda$init$0(var$0.$_062, var$1);
 };
 function nmcgsm_DirectConnectScreen$init$lambda$_1_1() {
     jl_Object.call(this);
-    this.$_028 = null;
+    this.$_041 = null;
 }
 let nmcgsm_DirectConnectScreen$init$lambda$_1_1__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_028 = var$1;
+    var$0.$_041 = var$1;
 },
 nmcgsm_DirectConnectScreen$init$lambda$_1_1__init_0 = var_0 => {
     let var_1 = new nmcgsm_DirectConnectScreen$init$lambda$_1_1();
@@ -8404,7 +8666,7 @@ nmcgsm_DirectConnectScreen$init$lambda$_1_1__init_0 = var_0 => {
     return var_1;
 },
 nmcgsm_DirectConnectScreen$init$lambda$_1_1_onPress = (var$0, var$1) => {
-    nmcgsm_DirectConnectScreen_lambda$init$1(var$0.$_028, var$1);
+    nmcgsm_DirectConnectScreen_lambda$init$1(var$0.$_041, var$1);
 },
 otciu_UnicodeHelper = $rt_classWithoutFields(),
 otciu_UnicodeHelper_decodeIntPairsDiff = $text => {
@@ -8553,14 +8815,14 @@ otciu_UnicodeHelper_extractRle = $encoded => {
 otp_PlatformRunnable = $rt_classWithoutFields(0);
 function jl_Object$monitorEnterWait$lambda$_6_0() {
     let a = this; jl_Object.call(a);
-    a.$_05 = null;
+    a.$_09 = null;
     a.$_1 = null;
     a.$_2 = 0;
     a.$_3 = null;
 }
 let jl_Object$monitorEnterWait$lambda$_6_0__init_ = (var$0, var$1, var$2, var$3, var$4) => {
     jl_Object__init_(var$0);
-    var$0.$_05 = var$1;
+    var$0.$_09 = var$1;
     var$0.$_1 = var$2;
     var$0.$_2 = var$3;
     var$0.$_3 = var$4;
@@ -8571,7 +8833,7 @@ jl_Object$monitorEnterWait$lambda$_6_0__init_0 = (var_0, var_1, var_2, var_3) =>
     return var_4;
 },
 jl_Object$monitorEnterWait$lambda$_6_0_run = var$0 => {
-    jl_Object_lambda$monitorEnterWait$0(var$0.$_05, var$0.$_1, var$0.$_2, var$0.$_3);
+    jl_Object_lambda$monitorEnterWait$0(var$0.$_09, var$0.$_1, var$0.$_2, var$0.$_3);
 },
 ju_Objects = $rt_classWithoutFields(),
 ju_Objects_equals = ($a, $b) => {
@@ -8695,7 +8957,7 @@ jur_PositiveLookBehind_hasConsumed = ($this, $matchResult) => {
     return 0;
 },
 jur_PositiveLookBehind_getName = $this => {
-    return $rt_s(362);
+    return $rt_s(376);
 };
 function jur_SequenceSet() {
     let a = this; jur_LeafSet.call(a);
@@ -8758,7 +9020,7 @@ jur_SequenceSet_getName = $this => {
     let var$1, var$2;
     var$1 = $this.$string0;
     var$2 = jl_StringBuilder__init_();
-    jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(363)), var$1);
+    jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(377)), var$1);
     return jl_StringBuilder_toString(var$2);
 },
 jur_SequenceSet_first = ($this, $set) => {
@@ -8939,13 +9201,13 @@ nleva_WorldGlRenderer_ensureProgram = $gl => {
         b: {
             try {
                 $vs = nlevi_PlatformOpenGL__wglCreateShader(35633);
-                nlevi_PlatformOpenGL__wglShaderSource($vs, $rt_s(364));
+                nlevi_PlatformOpenGL__wglShaderSource($vs, $rt_s(378));
                 nlevi_PlatformOpenGL__wglCompileShader($vs);
                 if (nlevi_PlatformOpenGL__wglGetShaderCompiled($vs))
                     break b;
                 var$3 = nlevi_PlatformOpenGL__wglGetShaderInfoLog($vs);
                 var$4 = jl_StringBuilder__init_();
-                jl_StringBuilder_append(jl_StringBuilder_append(var$4, $rt_s(365)), var$3);
+                jl_StringBuilder_append(jl_StringBuilder_append(var$4, $rt_s(379)), var$3);
                 console.warn($rt_ustr(jl_StringBuilder_toString(var$4)));
             } catch ($$e) {
                 $$je = $rt_wrapException($$e);
@@ -8961,13 +9223,13 @@ nleva_WorldGlRenderer_ensureProgram = $gl => {
         c: {
             try {
                 $fs = nlevi_PlatformOpenGL__wglCreateShader(35632);
-                nlevi_PlatformOpenGL__wglShaderSource($fs, $rt_s(366));
+                nlevi_PlatformOpenGL__wglShaderSource($fs, $rt_s(380));
                 nlevi_PlatformOpenGL__wglCompileShader($fs);
                 if (nlevi_PlatformOpenGL__wglGetShaderCompiled($fs))
                     break c;
                 var$3 = nlevi_PlatformOpenGL__wglGetShaderInfoLog($fs);
                 var$4 = jl_StringBuilder__init_();
-                jl_StringBuilder_append(jl_StringBuilder_append(var$4, $rt_s(367)), var$3);
+                jl_StringBuilder_append(jl_StringBuilder_append(var$4, $rt_s(381)), var$3);
                 console.warn($rt_ustr(jl_StringBuilder_toString(var$4)));
             } catch ($$e) {
                 $$je = $rt_wrapException($$e);
@@ -8990,7 +9252,7 @@ nleva_WorldGlRenderer_ensureProgram = $gl => {
                     break d;
                 var$3 = nlevi_PlatformOpenGL__wglGetProgramInfoLog(nleva_WorldGlRenderer_program);
                 var$4 = jl_StringBuilder__init_();
-                jl_StringBuilder_append(jl_StringBuilder_append(var$4, $rt_s(368)), var$3);
+                jl_StringBuilder_append(jl_StringBuilder_append(var$4, $rt_s(382)), var$3);
                 console.warn($rt_ustr(jl_StringBuilder_toString(var$4)));
             } catch ($$e) {
                 $$je = $rt_wrapException($$e);
@@ -9004,9 +9266,9 @@ nleva_WorldGlRenderer_ensureProgram = $gl => {
             return 0;
         }
         try {
-            nleva_WorldGlRenderer_uMvp = nlevi_PlatformOpenGL__wglGetUniformLocation(nleva_WorldGlRenderer_program, $rt_s(369));
-            nleva_WorldGlRenderer_uTex = nlevi_PlatformOpenGL__wglGetUniformLocation(nleva_WorldGlRenderer_program, $rt_s(370));
-            nleva_WorldGlRenderer_uSkyLight = nlevi_PlatformOpenGL__wglGetUniformLocation(nleva_WorldGlRenderer_program, $rt_s(371));
+            nleva_WorldGlRenderer_uMvp = nlevi_PlatformOpenGL__wglGetUniformLocation(nleva_WorldGlRenderer_program, $rt_s(383));
+            nleva_WorldGlRenderer_uTex = nlevi_PlatformOpenGL__wglGetUniformLocation(nleva_WorldGlRenderer_program, $rt_s(384));
+            nleva_WorldGlRenderer_uSkyLight = nlevi_PlatformOpenGL__wglGetUniformLocation(nleva_WorldGlRenderer_program, $rt_s(385));
             nleva_WorldGlRenderer_vao = nlevi_PlatformOpenGL__wglCreateVertexArray();
             nlevi_PlatformOpenGL__wglBindVertexArray(nleva_WorldGlRenderer_vao);
             nlevi_PlatformOpenGL__wglEnableVertexAttribArray(0);
@@ -9029,7 +9291,7 @@ nleva_WorldGlRenderer_ensureProgram = $gl => {
     }
     var$3 = $t.$getMessage();
     var$4 = jl_StringBuilder__init_();
-    jl_StringBuilder_append(jl_StringBuilder_append(var$4, $rt_s(372)), var$3);
+    jl_StringBuilder_append(jl_StringBuilder_append(var$4, $rt_s(386)), var$3);
     console.warn($rt_ustr(jl_StringBuilder_toString(var$4)));
     return 0;
 },
@@ -9439,7 +9701,7 @@ try {
     var$7 = $rt_createIntArray(1);
     var$7.data[0] = 351;
     var$6[0] = var$7;
-    nmwic_CraftingRecipes$Recipe__init_(var$3, $rt_s(373), 0, 0, 0, var$4, var$5, 15, 4);
+    nmwic_CraftingRecipes$Recipe__init_(var$3, $rt_s(387), 0, 0, 0, var$4, var$5, 15, 4);
     var$2[0] = var$3;
     var$3 = new nmwic_CraftingRecipes$Recipe;
     var$4 = null;
@@ -9448,7 +9710,7 @@ try {
     var$7 = $rt_createIntArray(1);
     var$7.data[0] = 352;
     var$6[0] = var$7;
-    nmwic_CraftingRecipes$Recipe__init_(var$3, $rt_s(374), 0, 0, 0, var$4, var$5, 16, 4);
+    nmwic_CraftingRecipes$Recipe__init_(var$3, $rt_s(388), 0, 0, 0, var$4, var$5, 16, 4);
     var$2[1] = var$3;
     var$3 = new nmwic_CraftingRecipes$Recipe;
     var$4 = null;
@@ -9457,7 +9719,7 @@ try {
     var$7 = $rt_createIntArray(1);
     var$7.data[0] = 353;
     var$6[0] = var$7;
-    nmwic_CraftingRecipes$Recipe__init_(var$3, $rt_s(375), 0, 0, 0, var$4, var$5, 17, 4);
+    nmwic_CraftingRecipes$Recipe__init_(var$3, $rt_s(389), 0, 0, 0, var$4, var$5, 17, 4);
     var$2[2] = var$3;
     var$3 = new nmwic_CraftingRecipes$Recipe;
     var$4 = null;
@@ -9466,7 +9728,7 @@ try {
     var$7 = $rt_createIntArray(1);
     var$7.data[0] = 354;
     var$6[0] = var$7;
-    nmwic_CraftingRecipes$Recipe__init_(var$3, $rt_s(376), 0, 0, 0, var$4, var$5, 18, 4);
+    nmwic_CraftingRecipes$Recipe__init_(var$3, $rt_s(390), 0, 0, 0, var$4, var$5, 18, 4);
     var$2[3] = var$3;
     var$3 = new nmwic_CraftingRecipes$Recipe;
     var$4 = null;
@@ -9475,7 +9737,7 @@ try {
     var$7 = $rt_createIntArray(1);
     var$7.data[0] = 355;
     var$6[0] = var$7;
-    nmwic_CraftingRecipes$Recipe__init_(var$3, $rt_s(377), 0, 0, 0, var$4, var$5, 19, 4);
+    nmwic_CraftingRecipes$Recipe__init_(var$3, $rt_s(391), 0, 0, 0, var$4, var$5, 19, 4);
     var$2[4] = var$3;
     var$3 = new nmwic_CraftingRecipes$Recipe;
     var$4 = null;
@@ -9484,7 +9746,7 @@ try {
     var$7 = $rt_createIntArray(1);
     var$7.data[0] = 356;
     var$6[0] = var$7;
-    nmwic_CraftingRecipes$Recipe__init_(var$3, $rt_s(378), 0, 0, 0, var$4, var$5, 20, 4);
+    nmwic_CraftingRecipes$Recipe__init_(var$3, $rt_s(392), 0, 0, 0, var$4, var$5, 20, 4);
     var$2[5] = var$3;
     var$3 = new nmwic_CraftingRecipes$Recipe;
     var$4 = null;
@@ -9493,7 +9755,7 @@ try {
     var$7 = $rt_createIntArray(1);
     var$7.data[0] = 357;
     var$6[0] = var$7;
-    nmwic_CraftingRecipes$Recipe__init_(var$3, $rt_s(379), 0, 0, 0, var$4, var$5, 21, 4);
+    nmwic_CraftingRecipes$Recipe__init_(var$3, $rt_s(393), 0, 0, 0, var$4, var$5, 21, 4);
     var$2[6] = var$3;
     var$3 = new nmwic_CraftingRecipes$Recipe;
     var$4 = null;
@@ -9502,14 +9764,14 @@ try {
     var$7 = $rt_createIntArray(1);
     var$7.data[0] = 358;
     var$6[0] = var$7;
-    nmwic_CraftingRecipes$Recipe__init_(var$3, $rt_s(380), 0, 0, 0, var$4, var$5, 22, 4);
+    nmwic_CraftingRecipes$Recipe__init_(var$3, $rt_s(394), 0, 0, 0, var$4, var$5, 22, 4);
     var$2[7] = var$3;
     var$3 = new nmwic_CraftingRecipes$Recipe;
     var$5 = $rt_createArray($rt_arraycls($rt_intcls), 2);
     var$6 = var$5.data;
     var$6[0] = $rt_createIntArrayFromData([15, 16, 17, 18, 19, 20, 21, 22, 23]);
     var$6[1] = $rt_createIntArrayFromData([15, 16, 17, 18, 19, 20, 21, 22, 23]);
-    nmwic_CraftingRecipes$Recipe__init_(var$3, $rt_s(381), 1, 1, 2, var$5, null, 4096, 4);
+    nmwic_CraftingRecipes$Recipe__init_(var$3, $rt_s(395), 1, 1, 2, var$5, null, 4096, 4);
     var$2[8] = var$3;
     var$3 = new nmwic_CraftingRecipes$Recipe;
     var$5 = $rt_createArray($rt_arraycls($rt_intcls), 4);
@@ -9518,7 +9780,7 @@ try {
     var$6[1] = $rt_createIntArrayFromData([15, 16, 17, 18, 19, 20, 21, 22, 23]);
     var$6[2] = $rt_createIntArrayFromData([15, 16, 17, 18, 19, 20, 21, 22, 23]);
     var$6[3] = $rt_createIntArrayFromData([15, 16, 17, 18, 19, 20, 21, 22, 23]);
-    nmwic_CraftingRecipes$Recipe__init_(var$3, $rt_s(382), 1, 2, 2, var$5, null, 375, 1);
+    nmwic_CraftingRecipes$Recipe__init_(var$3, $rt_s(396), 1, 2, 2, var$5, null, 375, 1);
     var$2[9] = var$3;
     var$3 = new nmwic_CraftingRecipes$Recipe;
     var$5 = $rt_createArray($rt_arraycls($rt_intcls), 9);
@@ -9536,7 +9798,7 @@ try {
     var$7.data[0] = 4096;
     var$6[7] = var$7;
     var$6[8] = null;
-    nmwic_CraftingRecipes$Recipe__init_(var$3, $rt_s(383), 1, 3, 3, var$5, null, 4097, 1);
+    nmwic_CraftingRecipes$Recipe__init_(var$3, $rt_s(397), 1, 3, 3, var$5, null, 4097, 1);
     var$2[10] = var$3;
     var$3 = new nmwic_CraftingRecipes$Recipe;
     var$5 = $rt_createArray($rt_arraycls($rt_intcls), 6);
@@ -9551,7 +9813,7 @@ try {
     var$7 = $rt_createIntArray(1);
     var$7.data[0] = 4096;
     var$6[5] = var$7;
-    nmwic_CraftingRecipes$Recipe__init_(var$3, $rt_s(384), 1, 2, 3, var$5, null, 4098, 1);
+    nmwic_CraftingRecipes$Recipe__init_(var$3, $rt_s(398), 1, 2, 3, var$5, null, 4098, 1);
     var$2[11] = var$3;
     var$3 = new nmwic_CraftingRecipes$Recipe;
     var$5 = $rt_createArray($rt_arraycls($rt_intcls), 3);
@@ -9563,7 +9825,7 @@ try {
     var$7 = $rt_createIntArray(1);
     var$7.data[0] = 4096;
     var$6[2] = var$7;
-    nmwic_CraftingRecipes$Recipe__init_(var$3, $rt_s(385), 1, 1, 3, var$5, null, 4099, 1);
+    nmwic_CraftingRecipes$Recipe__init_(var$3, $rt_s(399), 1, 1, 3, var$5, null, 4099, 1);
     var$2[12] = var$3;
     var$3 = new nmwic_CraftingRecipes$Recipe;
     var$5 = $rt_createArray($rt_arraycls($rt_intcls), 3);
@@ -9573,7 +9835,7 @@ try {
     var$7 = $rt_createIntArray(1);
     var$7.data[0] = 4096;
     var$6[2] = var$7;
-    nmwic_CraftingRecipes$Recipe__init_(var$3, $rt_s(386), 1, 1, 3, var$5, null, 4100, 1);
+    nmwic_CraftingRecipes$Recipe__init_(var$3, $rt_s(400), 1, 1, 3, var$5, null, 4100, 1);
     var$2[13] = var$3;
     var$3 = new nmwic_CraftingRecipes$Recipe;
     var$5 = $rt_createArray($rt_arraycls($rt_intcls), 6);
@@ -9588,7 +9850,7 @@ try {
     var$7 = $rt_createIntArray(1);
     var$7.data[0] = 4096;
     var$6[5] = var$7;
-    nmwic_CraftingRecipes$Recipe__init_(var$3, $rt_s(387), 1, 2, 3, var$5, null, 4101, 1);
+    nmwic_CraftingRecipes$Recipe__init_(var$3, $rt_s(401), 1, 2, 3, var$5, null, 4101, 1);
     var$2[14] = var$3;
     var$3 = new nmwic_CraftingRecipes$Recipe;
     var$5 = $rt_createArray($rt_arraycls($rt_intcls), 9);
@@ -9606,7 +9868,7 @@ try {
     var$7.data[0] = 4096;
     var$6[7] = var$7;
     var$6[8] = null;
-    nmwic_CraftingRecipes$Recipe__init_(var$3, $rt_s(388), 1, 3, 3, var$5, null, 4102, 1);
+    nmwic_CraftingRecipes$Recipe__init_(var$3, $rt_s(402), 1, 3, 3, var$5, null, 4102, 1);
     var$2[15] = var$3;
     var$3 = new nmwic_CraftingRecipes$Recipe;
     var$5 = $rt_createArray($rt_arraycls($rt_intcls), 6);
@@ -9621,7 +9883,7 @@ try {
     var$7 = $rt_createIntArray(1);
     var$7.data[0] = 4096;
     var$6[5] = var$7;
-    nmwic_CraftingRecipes$Recipe__init_(var$3, $rt_s(389), 1, 2, 3, var$5, null, 4103, 1);
+    nmwic_CraftingRecipes$Recipe__init_(var$3, $rt_s(403), 1, 2, 3, var$5, null, 4103, 1);
     var$2[16] = var$3;
     var$3 = new nmwic_CraftingRecipes$Recipe;
     var$5 = $rt_createArray($rt_arraycls($rt_intcls), 3);
@@ -9633,7 +9895,7 @@ try {
     var$7 = $rt_createIntArray(1);
     var$7.data[0] = 4096;
     var$6[2] = var$7;
-    nmwic_CraftingRecipes$Recipe__init_(var$3, $rt_s(390), 1, 1, 3, var$5, null, 4104, 1);
+    nmwic_CraftingRecipes$Recipe__init_(var$3, $rt_s(404), 1, 1, 3, var$5, null, 4104, 1);
     var$2[17] = var$3;
     var$3 = new nmwic_CraftingRecipes$Recipe;
     var$5 = $rt_createArray($rt_arraycls($rt_intcls), 3);
@@ -9643,7 +9905,7 @@ try {
     var$7 = $rt_createIntArray(1);
     var$7.data[0] = 4096;
     var$6[2] = var$7;
-    nmwic_CraftingRecipes$Recipe__init_(var$3, $rt_s(391), 1, 1, 3, var$5, null, 4105, 1);
+    nmwic_CraftingRecipes$Recipe__init_(var$3, $rt_s(405), 1, 1, 3, var$5, null, 4105, 1);
     var$2[18] = var$3;
     var$3 = new nmwic_CraftingRecipes$Recipe;
     var$5 = $rt_createArray($rt_arraycls($rt_intcls), 6);
@@ -9658,7 +9920,7 @@ try {
     var$7 = $rt_createIntArray(1);
     var$7.data[0] = 4096;
     var$6[5] = var$7;
-    nmwic_CraftingRecipes$Recipe__init_(var$3, $rt_s(392), 1, 2, 3, var$5, null, 4106, 1);
+    nmwic_CraftingRecipes$Recipe__init_(var$3, $rt_s(406), 1, 2, 3, var$5, null, 4106, 1);
     var$2[19] = var$3;
     var$3 = new nmwic_CraftingRecipes$Recipe;
     var$5 = $rt_createArray($rt_arraycls($rt_intcls), 9);
@@ -9682,7 +9944,7 @@ try {
     var$7.data[0] = 4096;
     var$6[7] = var$7;
     var$6[8] = null;
-    nmwic_CraftingRecipes$Recipe__init_(var$3, $rt_s(393), 1, 3, 3, var$5, null, 4108, 1);
+    nmwic_CraftingRecipes$Recipe__init_(var$3, $rt_s(407), 1, 3, 3, var$5, null, 4108, 1);
     var$2[20] = var$3;
     var$3 = new nmwic_CraftingRecipes$Recipe;
     var$5 = $rt_createArray($rt_arraycls($rt_intcls), 6);
@@ -9703,7 +9965,7 @@ try {
     var$8 = $rt_createIntArray(1);
     var$8.data[0] = 4096;
     var$7[5] = var$8;
-    nmwic_CraftingRecipes$Recipe__init_(var$3, $rt_s(394), 1, 2, 3, var$5, null, 4109, 1);
+    nmwic_CraftingRecipes$Recipe__init_(var$3, $rt_s(408), 1, 2, 3, var$5, null, 4109, 1);
     var$2[21] = var$3;
     var$3 = new nmwic_CraftingRecipes$Recipe;
     var$5 = $rt_createArray($rt_arraycls($rt_intcls), 3);
@@ -9717,7 +9979,7 @@ try {
     var$7 = $rt_createIntArray(1);
     var$7.data[0] = 4096;
     var$6[2] = var$7;
-    nmwic_CraftingRecipes$Recipe__init_(var$3, $rt_s(395), 1, 1, 3, var$5, null, 4110, 1);
+    nmwic_CraftingRecipes$Recipe__init_(var$3, $rt_s(409), 1, 1, 3, var$5, null, 4110, 1);
     var$2[22] = var$3;
     var$3 = new nmwic_CraftingRecipes$Recipe;
     var$5 = $rt_createArray($rt_arraycls($rt_intcls), 3);
@@ -9731,7 +9993,7 @@ try {
     var$7 = $rt_createIntArray(1);
     var$7.data[0] = 4096;
     var$6[2] = var$7;
-    nmwic_CraftingRecipes$Recipe__init_(var$3, $rt_s(396), 1, 1, 3, var$5, null, 4111, 1);
+    nmwic_CraftingRecipes$Recipe__init_(var$3, $rt_s(410), 1, 1, 3, var$5, null, 4111, 1);
     var$2[23] = var$3;
     var$3 = new nmwic_CraftingRecipes$Recipe;
     var$5 = $rt_createArray($rt_arraycls($rt_intcls), 6);
@@ -9750,7 +10012,7 @@ try {
     var$7 = $rt_createIntArray(1);
     var$7.data[0] = 4096;
     var$6[5] = var$7;
-    nmwic_CraftingRecipes$Recipe__init_(var$3, $rt_s(397), 1, 2, 3, var$5, null, 4112, 1);
+    nmwic_CraftingRecipes$Recipe__init_(var$3, $rt_s(411), 1, 2, 3, var$5, null, 4112, 1);
     var$2[24] = var$3;
     nmwic_CraftingRecipes_ALL = var$1;
 
@@ -9781,8 +10043,126 @@ jur_UCIRangeSet_getName = $this => {
     var$1 = !$this.$alt1 ? $rt_s(137) : $rt_s(138);
     var$2 = $this.$chars1.$toString();
     var$3 = jl_StringBuilder__init_();
-    jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$3, $rt_s(398)), var$1), var$2);
+    jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$3, $rt_s(412)), var$1), var$2);
     return jl_StringBuilder_toString(var$3);
+};
+function cmc_MabvexProfileScreen() {
+    let a = this; nmcgs_Screen.call(a);
+    a.$parent = null;
+    a.$name1 = null;
+    a.$focused0 = 0;
+}
+let cmc_MabvexProfileScreen__init_ = ($this, $parent) => {
+    nmcgs_Screen__init_($this);
+    $this.$name1 = $rt_s(74);
+    $this.$focused0 = 1;
+    $this.$parent = $parent;
+},
+cmc_MabvexProfileScreen__init_0 = var_0 => {
+    let var_1 = new cmc_MabvexProfileScreen();
+    cmc_MabvexProfileScreen__init_(var_1, var_0);
+    return var_1;
+},
+cmc_MabvexProfileScreen_init = $this => {
+    let $cx, $cy, var$3, var$4, var$5;
+    nmcgs_Screen_init($this);
+    $this.$clearWidgets();
+    cmc_MabvexCleanModules_loadState();
+    $this.$name1 = cmc_MabvexCleanModules_getDisplayName($this.$minecraft);
+    $cx = $this.$width / 2 | 0;
+    $cy = $this.$height / 2 | 0;
+    var$3 = new cmc_MabvexButton;
+    var$4 = $cx - 95 | 0;
+    var$5 = $cy + 16 | 0;
+    cmc_MabvexButton__init_(var$3, var$4, var$5, 92, 22, $rt_s(413), 1, 0, cmc_MabvexProfileScreen$init$lambda$_1_0__init_0($this));
+    $this.$addRenderableWidget(var$3);
+    $this.$addRenderableWidget(cmc_MabvexButton__init_0($cx + 3 | 0, var$5, 92, 22, $rt_s(414), 0, 0, cmc_MabvexProfileScreen$init$lambda$_1_1__init_0($this)));
+},
+cmc_MabvexProfileScreen_render = ($this, $poseStack, $mouseX, $mouseY, $partialTick) => {
+    let $cx, $cy, $accent, var$8, var$9, var$10, $pw, $ph, $bx, $by, $bw, $bh, $title, $sub, $blink, var$20, var$21, var$22, $shown;
+    $cx = $this.$width / 2 | 0;
+    $cy = $this.$height / 2 | 0;
+    $accent = cmc_MabvexTheme_accent();
+    var$8 = $this.$width;
+    var$9 = $this.$height;
+    cmc_MabvexCleanModules_$callClinit();
+    var$10 = !cmc_MabvexCleanModules_overdriveUnlocked ? (-1207563757) : (-1122892278);
+    nleva_EaglerGuiImpl_fillRect(0.0, 0.0, var$8, var$9, var$10);
+    cmc_MabvexTheme_drawStarfield($this.$width, $this.$height, 0.47999998927116394);
+    $pw = 226;
+    $ph = 112;
+    cmc_MabvexTheme_drawRoundedOutline($cx - 113 | 0, $cy - 60 | 0, $pw, $ph, cmc_MabvexTheme_panelBg(), cmc_MabvexTheme_accentBorder());
+    $bx = $cx - 95 | 0;
+    $by = $cy - 14 | 0;
+    $bw = 190;
+    $bh = 22;
+    if (!$this.$focused0)
+        $accent = 520093695;
+    cmc_MabvexTheme_drawRoundedOutline($bx, $by, $bw, $bh, (-871954417), $accent);
+    $title = $rt_s(415);
+    $sub = $rt_s(416);
+    nleva_EaglerGuiImpl_drawText($title, $cx - (nleva_EaglerGuiImpl_widthOf($title) / 2 | 0) | 0, $cy - 46 | 0, (-460036), 1);
+    nleva_EaglerGuiImpl_drawText($sub, $cx - (nleva_EaglerGuiImpl_widthOf($sub) / 2 | 0) | 0, $cy - 32 | 0, (-7629396), 1);
+    $blink = $this.$focused0 && Long_eq(Long_rem(Long_div(jl_System_currentTimeMillis(), Long_fromInt(500)), Long_fromInt(2)), Long_ZERO) ? 1 : 0;
+    var$20 = $this.$name1;
+    var$21 = !$blink ? $rt_s(74) : $rt_s(417);
+    var$22 = jl_StringBuilder__init_();
+    jl_StringBuilder_append(jl_StringBuilder_append(var$22, var$20), var$21);
+    $shown = jl_StringBuilder_toString(var$22);
+    nleva_EaglerGuiImpl_drawText($shown, $bx + 7 | 0, $by + 7 | 0, (-460036), 0);
+    nmcgs_Screen_render($this, $poseStack, $mouseX, $mouseY, $partialTick);
+},
+cmc_MabvexProfileScreen_mouseClicked = ($this, $mouseX, $mouseY, $button) => {
+    let $cx, $cy;
+    $cx = $this.$width / 2 | 0;
+    $cy = $this.$height / 2 | 0;
+    $this.$focused0 = $mouseX >= ($cx - 95 | 0) && $mouseX <= ($cx + 95 | 0) && $mouseY >= ($cy - 14 | 0) && $mouseY <= ($cy + 8 | 0) ? 1 : 0;
+    return nmcgs_Screen_mouseClicked($this, $mouseX, $mouseY, $button);
+},
+cmc_MabvexProfileScreen_keyPressed = ($this, $keyCode, $scanCode, $modifiers) => {
+    if ($keyCode == 1) {
+        $this.$onClose();
+        return 1;
+    }
+    if ($this.$focused0 && !($keyCode != 14 && $scanCode != 14)) {
+        if (!jl_String_isEmpty($this.$name1))
+            $this.$name1 = jl_String_substring($this.$name1, 0, jl_String_length($this.$name1) - 1 | 0);
+        return 1;
+    }
+    a: {
+        if ($this.$focused0) {
+            if ($keyCode == 28)
+                break a;
+            if ($scanCode == 28)
+                break a;
+        }
+        return nmcgs_Screen_keyPressed($this, $keyCode, $scanCode, $modifiers);
+    }
+    cmc_MabvexCleanModules_setCustomUsername($this.$name1);
+    $this.$onClose();
+    return 1;
+},
+cmc_MabvexProfileScreen_charTyped = ($this, $codePoint, $modifiers) => {
+    let var$3, var$4;
+    if ($this.$focused0 && $codePoint >= 32 && $codePoint < 127 && jl_String_length($this.$name1) < 16) {
+        var$3 = $this.$name1;
+        var$4 = jl_StringBuilder__init_();
+        jl_StringBuilder_append1(jl_StringBuilder_append(var$4, var$3), $codePoint);
+        $this.$name1 = jl_StringBuilder_toString(var$4);
+        return 1;
+    }
+    return nmcgs_Screen_charTyped($this, $codePoint, $modifiers);
+},
+cmc_MabvexProfileScreen_shouldBlurBackground = $this => {
+    return 0;
+},
+cmc_MabvexProfileScreen_onClose = $this => {
+    if ($this.$minecraft !== null)
+        $this.$minecraft.$setScreen($this.$parent);
+},
+cmc_MabvexProfileScreen_lambda$init$0 = $this => {
+    cmc_MabvexCleanModules_setCustomUsername($this.$name1);
+    $this.$onClose();
 };
 function nmcgs_ConfirmScreen() {
     let a = this; nmcgs_Screen.call(a);
@@ -9807,7 +10187,7 @@ nmcgs_ConfirmScreen_init = $this => {
     let $centerX, $buttonY;
     $centerX = $this.$width / 2 | 0;
     $buttonY = $this.$height - 60 | 0;
-    $this.$addRenderableWidget(nmcgc_Button__init_($centerX - 155 | 0, $buttonY, 150, 20, $rt_s(399), nmcgs_ConfirmScreen$init$lambda$_1_0__init_0($this)));
+    $this.$addRenderableWidget(nmcgc_Button__init_($centerX - 155 | 0, $buttonY, 150, 20, $rt_s(418), nmcgs_ConfirmScreen$init$lambda$_1_0__init_0($this)));
     $this.$addRenderableWidget(nmcgc_Button__init_($centerX + 5 | 0, $buttonY, 150, 20, $rt_s(320), nmcgs_ConfirmScreen$init$lambda$_1_1__init_0($this)));
 },
 nmcgs_ConfirmScreen_answer = ($this, $accepted) => {
@@ -9864,12 +10244,12 @@ jur_AbstractCharClass$LazyJavaJavaIdentifierPart$1_contains = ($this, $ch) => {
 };
 function nmcgs_PauseScreen$init$lambda$_1_7() {
     let a = this; jl_Object.call(a);
-    a.$_058 = null;
+    a.$_078 = null;
     a.$_11 = 0;
 }
 let nmcgs_PauseScreen$init$lambda$_1_7__init_ = (var$0, var$1, var$2) => {
     jl_Object__init_(var$0);
-    var$0.$_058 = var$1;
+    var$0.$_078 = var$1;
     var$0.$_11 = var$2;
 },
 nmcgs_PauseScreen$init$lambda$_1_7__init_0 = (var_0, var_1) => {
@@ -9878,7 +10258,7 @@ nmcgs_PauseScreen$init$lambda$_1_7__init_0 = (var_0, var_1) => {
     return var_2;
 },
 nmcgs_PauseScreen$init$lambda$_1_7_onPress = (var$0, var$1) => {
-    nmcgs_PauseScreen_lambda$init$7(var$0.$_058, var$0.$_11, var$1);
+    nmcgs_PauseScreen_lambda$init$7(var$0.$_078, var$0.$_11, var$1);
 };
 function nmcgso_OptionsScreen$DifficultyCycleButton() {
     nmcgc_AbstractWidget.call(this);
@@ -9931,12 +10311,12 @@ nmcgso_OptionsScreen$DifficultyCycleButton_onClick = $this => {
     var$1.$setDifficulty(var$3);
 },
 nmcgso_OptionsScreen$DifficultyCycleButton_getTelemetryId = $this => {
-    return $rt_s(400);
+    return $rt_s(419);
 },
 nmcgso_OptionsScreen$DifficultyCycleButton__clinit_ = () => {
 try {
 
-    nmcgso_OptionsScreen$DifficultyCycleButton_NAMES = $rt_wrapArray(jl_String, [$rt_s(401), $rt_s(402), $rt_s(403), $rt_s(404)]);
+    nmcgso_OptionsScreen$DifficultyCycleButton_NAMES = $rt_wrapArray(jl_String, [$rt_s(420), $rt_s(421), $rt_s(422), $rt_s(423)]);
 
 } catch(__e) { if(typeof window!=="undefined"){if(!window.__eaglerClinitErrors)window.__eaglerClinitErrors=0;if(window.__eaglerClinitErrors<10)console.warn("[ClinitWrap] "+(__e&&__e.message?__e.message:String(__e)));window.__eaglerClinitErrors++;} }},
 otp_Platform = $rt_classWithoutFields(),
@@ -10015,7 +10395,7 @@ nleva_WorldTextures_buildNames = () => {
     $i = 0;
     while ($i < 10) {
         var$3 = jl_StringBuilder__init_();
-        jl_StringBuilder_append0(jl_StringBuilder_append(var$3, $rt_s(405)), $i);
+        jl_StringBuilder_append0(jl_StringBuilder_append(var$3, $rt_s(424)), $i);
         $names.$add(jl_StringBuilder_toString(var$3));
         $i = $i + 1 | 0;
     }
@@ -10084,14 +10464,14 @@ nleva_WorldTextures_requestAll = () => {
         var$2 = (__safe(nleva_WorldTextures_NAMES).data||[])[$i];
         var$3 = (__safe(nleva_WorldTextures_NAMES).data||[])[$i];
         var$4 = jl_StringBuilder__init_();
-        jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$4, $rt_s(406)), var$3), $rt_s(44));
+        jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$4, $rt_s(425)), var$3), $rt_s(44));
         var$3 = jl_StringBuilder_toString(var$4);
         nleva_WorldTextures_beginLoad$js_body$_15($rt_ustr(var$2), $rt_ustr(var$3));
         $i = $i + 1 | 0;
     }
     var$5 = (__safe(nleva_WorldTextures_NAMES).data||[]).length;
     var$2 = jl_StringBuilder__init_();
-    jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$2, $rt_s(407)), var$5), $rt_s(408));
+    jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$2, $rt_s(426)), var$5), $rt_s(427));
     console.log($rt_ustr(jl_StringBuilder_toString(var$2)));
 },
 nleva_WorldTextures_pollPending = () => {
@@ -10107,7 +10487,7 @@ nleva_WorldTextures_pollPending = () => {
             nleva_WorldTextures_pending.$remove0($i);
             if ($data.error ? 1 : 0) {
                 var$4 = jl_StringBuilder__init_();
-                jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$4, $rt_s(409)), $name), $rt_s(410));
+                jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$4, $rt_s(428)), $name), $rt_s(429));
                 console.warn($rt_ustr(jl_StringBuilder_toString(var$4)));
             } else {
                 $pixels = (__safe($data).data||[]);
@@ -10125,7 +10505,7 @@ nleva_WorldTextures_pollPending = () => {
             nleva_WorldTextures_arrayTexture = nleva_WorldTextures_buildArray($gl);
             var$8 = (__safe(nleva_WorldTextures_NAMES).data||[]).length;
             var$4 = jl_StringBuilder__init_();
-            jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$4, $rt_s(411)), var$8), $rt_s(412));
+            jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$4, $rt_s(430)), var$8), $rt_s(431));
             console.log($rt_ustr(jl_StringBuilder_toString(var$4)));
         }
     }
@@ -10411,12 +10791,12 @@ nmcgso_MouseSettingsScreen$SensitivitySlider__init_0 = (var_0, var_1, var_2, var
 nmcgso_MouseSettingsScreen$SensitivitySlider_label = $sensitivity => {
     let var$2, var$3;
     if ($sensitivity <= 0.0)
-        return $rt_s(413);
+        return $rt_s(432);
     if ($sensitivity >= 1.0)
-        return $rt_s(414);
+        return $rt_s(433);
     var$2 = $sensitivity * 200.0 | 0;
     var$3 = jl_StringBuilder__init_();
-    jl_StringBuilder_append1(jl_StringBuilder_append0(jl_StringBuilder_append(var$3, $rt_s(415)), var$2), 37);
+    jl_StringBuilder_append1(jl_StringBuilder_append0(jl_StringBuilder_append(var$3, $rt_s(434)), var$2), 37);
     return jl_StringBuilder_toString(var$3);
 },
 nmcgso_MouseSettingsScreen$SensitivitySlider_displayString = $this => {
@@ -10431,7 +10811,7 @@ nmcgso_MouseSettingsScreen$SensitivitySlider_applyValue = $this => {
     }
 },
 nmcgso_MouseSettingsScreen$SensitivitySlider_getTelemetryId = $this => {
-    return $rt_s(416);
+    return $rt_s(435);
 },
 nlevit_EPKLoader$LoadErrorNativeCallback = $rt_classWithoutFields(0),
 jlr_AnnotatedElement = $rt_classWithoutFields(0),
@@ -10480,7 +10860,7 @@ jur_NegativeLookBehind_hasConsumed = ($this, $matchResult) => {
     return 0;
 },
 jur_NegativeLookBehind_getName = $this => {
-    return $rt_s(417);
+    return $rt_s(436);
 },
 jur_BackReferenceSet = $rt_classWithoutFields(jur_CIBackReferenceSet),
 jur_BackReferenceSet__init_ = ($this, $groupIndex, $consCounter) => {
@@ -10553,7 +10933,7 @@ jur_BackReferenceSet_getName = $this => {
     let var$1, var$2;
     var$1 = $this.$groupIndex;
     var$2 = jl_StringBuilder__init_();
-    jl_StringBuilder_append0(jl_StringBuilder_append(var$2, $rt_s(418)), var$1);
+    jl_StringBuilder_append0(jl_StringBuilder_append(var$2, $rt_s(437)), var$1);
     return jl_StringBuilder_toString(var$2);
 };
 function jur_DotQuantifierSet() {
@@ -10616,7 +10996,7 @@ jur_DotQuantifierSet_findBackLineTerminator = ($this, $from, $i, $testString) =>
     return $i;
 },
 jur_DotQuantifierSet_getName = $this => {
-    return $rt_s(419);
+    return $rt_s(438);
 },
 jur_AbstractCharClass$LazyJavaJavaIdentifierPart = $rt_classWithoutFields(jur_AbstractCharClass$LazyCharClass),
 jur_AbstractCharClass$LazyJavaJavaIdentifierPart__init_ = $this => {
@@ -10666,7 +11046,7 @@ function ju_UnknownFormatConversionException() {
 let ju_UnknownFormatConversionException__init_0 = ($this, $conversion) => {
     let var$2;
     var$2 = jl_StringBuilder__init_();
-    jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(420)), $conversion);
+    jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(439)), $conversion);
     ju_IllegalFormatException__init_($this, jl_StringBuilder_toString(var$2));
     $this.$conversion1 = $conversion;
 },
@@ -10806,7 +11186,7 @@ jt_DecimalFormat__init_ = ($this, $pattern, $value) => {
     jt_NumberFormat__init_($this);
     $this.$positivePrefix = $rt_createArray(jt_DecimalFormat$FormatField, 0);
     var$3 = $rt_createArray(jt_DecimalFormat$FormatField, 1);
-    var$3.data[0] = jt_DecimalFormat$TextField__init_($rt_s(421));
+    var$3.data[0] = jt_DecimalFormat$TextField__init_($rt_s(440));
     $this.$negativePrefix = var$3;
     $this.$positiveSuffix = $rt_createArray(jt_DecimalFormat$FormatField, 0);
     $this.$negativeSuffix = $rt_createArray(jt_DecimalFormat$FormatField, 0);
@@ -11362,7 +11742,7 @@ jt_DecimalFormat_applyRounding0 = ($this, $mantissa, $mantissaLength, $exponent,
             case 5:
                 if (Long_eq(Long_rem($mantissa, $rounding), Long_ZERO))
                     break a;
-                $rt_throw(jl_ArithmeticException__init_($rt_s(422)));
+                $rt_throw(jl_ArithmeticException__init_($rt_s(441)));
             case 6:
                 var$6 = Long_rem($mantissa, $rounding);
                 var$7 = Long_div($rounding, Long_fromInt(2));
@@ -11427,7 +11807,7 @@ jt_DecimalFormat_applyRounding = ($this, $mantissa, $mantissaLength, $exponent) 
             case 5:
                 if (!($mantissa.$remainder($rounding)).$equals(jm_BigInteger_ZERO))
                     break a;
-                $rt_throw(jl_ArithmeticException__init_($rt_s(422)));
+                $rt_throw(jl_ArithmeticException__init_($rt_s(441)));
             case 6:
                 if (($mantissa.$remainder($rounding)).$equals($signedRounding.$divide(jm_BigInteger_valueOf(Long_fromInt(2))))) {
                     $mantissa = ($mantissa.$divide($rounding)).$multiply1($rounding);
@@ -11664,11 +12044,11 @@ jt_DecimalFormat$PerMillField_equals = ($this, $obj) => {
 };
 function nmcgso_AccessibilityOptionsScreen$init$lambda$_1_0() {
     jl_Object.call(this);
-    this.$_08 = null;
+    this.$_013 = null;
 }
 let nmcgso_AccessibilityOptionsScreen$init$lambda$_1_0__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_08 = var$1;
+    var$0.$_013 = var$1;
 },
 nmcgso_AccessibilityOptionsScreen$init$lambda$_1_0__init_0 = var_0 => {
     let var_1 = new nmcgso_AccessibilityOptionsScreen$init$lambda$_1_0();
@@ -11676,7 +12056,7 @@ nmcgso_AccessibilityOptionsScreen$init$lambda$_1_0__init_0 = var_0 => {
     return var_1;
 },
 nmcgso_AccessibilityOptionsScreen$init$lambda$_1_0_onPress = (var$0, var$1) => {
-    nmcgso_AccessibilityOptionsScreen_lambda$init$0(var$0.$_08, var$1);
+    nmcgso_AccessibilityOptionsScreen_lambda$init$0(var$0.$_013, var$1);
 };
 function nmcp_LocalPlayer() {
     let a = this; jl_Object.call(a);
@@ -12248,11 +12628,11 @@ nmcp_LocalPlayer_isWithinBlockInteractionRange = ($this, $bx, $by, $bz) => {
 };
 function nmcgs_PauseScreen$init$lambda$_1_5() {
     jl_Object.call(this);
-    this.$_00 = null;
+    this.$_02 = null;
 }
 let nmcgs_PauseScreen$init$lambda$_1_5__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_00 = var$1;
+    var$0.$_02 = var$1;
 },
 nmcgs_PauseScreen$init$lambda$_1_5__init_0 = var_0 => {
     let var_1 = new nmcgs_PauseScreen$init$lambda$_1_5();
@@ -12260,7 +12640,7 @@ nmcgs_PauseScreen$init$lambda$_1_5__init_0 = var_0 => {
     return var_1;
 },
 nmcgs_PauseScreen$init$lambda$_1_5_onPress = (var$0, var$1) => {
-    nmcgs_PauseScreen_lambda$init$5(var$0.$_00, var$1);
+    nmcgs_PauseScreen_lambda$init$5(var$0.$_02, var$1);
 },
 nmcgs_PauseScreen$init$lambda$_1_6 = $rt_classWithoutFields(),
 nmcgs_PauseScreen$init$lambda$_1_6__init_ = var$0 => {
@@ -12273,18 +12653,22 @@ nmcgs_PauseScreen$init$lambda$_1_6__init_0 = () => {
 },
 nmcgs_PauseScreen$init$lambda$_1_6_onPress = (var$0, var$1) => {
     nmcgs_PauseScreen_lambda$init$6(var$1);
-},
-nmcgs_TitleScreen$init$lambda$_1_6 = $rt_classWithoutFields(),
-nmcgs_TitleScreen$init$lambda$_1_6__init_ = var$0 => {
+};
+function nmcgs_TitleScreen$init$lambda$_1_6() {
+    jl_Object.call(this);
+    this.$_03 = null;
+}
+let nmcgs_TitleScreen$init$lambda$_1_6__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
+    var$0.$_03 = var$1;
 },
-nmcgs_TitleScreen$init$lambda$_1_6__init_0 = () => {
-    let var_0 = new nmcgs_TitleScreen$init$lambda$_1_6();
-    nmcgs_TitleScreen$init$lambda$_1_6__init_(var_0);
-    return var_0;
+nmcgs_TitleScreen$init$lambda$_1_6__init_0 = var_0 => {
+    let var_1 = new nmcgs_TitleScreen$init$lambda$_1_6();
+    nmcgs_TitleScreen$init$lambda$_1_6__init_(var_1, var_0);
+    return var_1;
 },
-nmcgs_TitleScreen$init$lambda$_1_6_onPress = (var$0, var$1) => {
-    nmcgs_TitleScreen_lambda$init$6(var$1);
+nmcgs_TitleScreen$init$lambda$_1_6_run = var$0 => {
+    nmcgs_TitleScreen_lambda$init$6(var$0.$_03);
 },
 nmcgs_PauseScreen$init$lambda$_1_3 = $rt_classWithoutFields(),
 nmcgs_PauseScreen$init$lambda$_1_3__init_ = var$0 => {
@@ -12307,8 +12691,8 @@ nmcgs_TitleScreen$init$lambda$_1_5__init_0 = () => {
     nmcgs_TitleScreen$init$lambda$_1_5__init_(var_0);
     return var_0;
 },
-nmcgs_TitleScreen$init$lambda$_1_5_onPress = (var$0, var$1) => {
-    nmcgs_TitleScreen_lambda$init$5(var$1);
+nmcgs_TitleScreen$init$lambda$_1_5_run = var$0 => {
+    nmcgs_TitleScreen_lambda$init$5();
 },
 nmcgs_PauseScreen$init$lambda$_1_4 = $rt_classWithoutFields(),
 nmcgs_PauseScreen$init$lambda$_1_4__init_ = var$0 => {
@@ -12337,7 +12721,7 @@ function ju_IllegalFormatCodePointException() {
 let ju_IllegalFormatCodePointException__init_ = ($this, $codePoint) => {
     let var$2;
     var$2 = jl_StringBuilder__init_();
-    jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$2, $rt_s(423)), $codePoint), $rt_s(424));
+    jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$2, $rt_s(442)), $codePoint), $rt_s(443));
     ju_IllegalFormatException__init_($this, jl_StringBuilder_toString(var$2));
     $this.$codePoint = $codePoint;
 },
@@ -12348,19 +12732,19 @@ ju_IllegalFormatCodePointException__init_0 = var_0 => {
 };
 function nmcgs_TitleScreen$init$lambda$_1_4() {
     jl_Object.call(this);
-    this.$_022 = null;
+    this.$_033 = null;
 }
 let nmcgs_TitleScreen$init$lambda$_1_4__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_022 = var$1;
+    var$0.$_033 = var$1;
 },
 nmcgs_TitleScreen$init$lambda$_1_4__init_0 = var_0 => {
     let var_1 = new nmcgs_TitleScreen$init$lambda$_1_4();
     nmcgs_TitleScreen$init$lambda$_1_4__init_(var_1, var_0);
     return var_1;
 },
-nmcgs_TitleScreen$init$lambda$_1_4_onPress = (var$0, var$1) => {
-    nmcgs_TitleScreen_lambda$init$4(var$0.$_022, var$1);
+nmcgs_TitleScreen$init$lambda$_1_4_run = var$0 => {
+    nmcgs_TitleScreen_lambda$init$4(var$0.$_033);
 },
 nmcgs_PauseScreen$init$lambda$_1_1 = $rt_classWithoutFields(),
 nmcgs_PauseScreen$init$lambda$_1_1__init_ = var$0 => {
@@ -12373,18 +12757,22 @@ nmcgs_PauseScreen$init$lambda$_1_1__init_0 = () => {
 },
 nmcgs_PauseScreen$init$lambda$_1_1_onPress = (var$0, var$1) => {
     nmcgs_PauseScreen_lambda$init$1(var$1);
-},
-nmcgs_TitleScreen$init$lambda$_1_3 = $rt_classWithoutFields(),
-nmcgs_TitleScreen$init$lambda$_1_3__init_ = var$0 => {
+};
+function nmcgs_TitleScreen$init$lambda$_1_3() {
+    jl_Object.call(this);
+    this.$_051 = null;
+}
+let nmcgs_TitleScreen$init$lambda$_1_3__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
+    var$0.$_051 = var$1;
 },
-nmcgs_TitleScreen$init$lambda$_1_3__init_0 = () => {
-    let var_0 = new nmcgs_TitleScreen$init$lambda$_1_3();
-    nmcgs_TitleScreen$init$lambda$_1_3__init_(var_0);
-    return var_0;
+nmcgs_TitleScreen$init$lambda$_1_3__init_0 = var_0 => {
+    let var_1 = new nmcgs_TitleScreen$init$lambda$_1_3();
+    nmcgs_TitleScreen$init$lambda$_1_3__init_(var_1, var_0);
+    return var_1;
 },
-nmcgs_TitleScreen$init$lambda$_1_3_onPress = (var$0, var$1) => {
-    nmcgs_TitleScreen_lambda$init$3(var$1);
+nmcgs_TitleScreen$init$lambda$_1_3_run = var$0 => {
+    nmcgs_TitleScreen_lambda$init$3(var$0.$_051);
 },
 nmcgs_PauseScreen$init$lambda$_1_2 = $rt_classWithoutFields(),
 nmcgs_PauseScreen$init$lambda$_1_2__init_ = var$0 => {
@@ -12397,42 +12785,46 @@ nmcgs_PauseScreen$init$lambda$_1_2__init_0 = () => {
 },
 nmcgs_PauseScreen$init$lambda$_1_2_onPress = (var$0, var$1) => {
     nmcgs_PauseScreen_lambda$init$2(var$1);
-},
-nmcgs_TitleScreen$init$lambda$_1_2 = $rt_classWithoutFields(),
-nmcgs_TitleScreen$init$lambda$_1_2__init_ = var$0 => {
+};
+function nmcgs_TitleScreen$init$lambda$_1_2() {
+    jl_Object.call(this);
+    this.$_066 = null;
+}
+let nmcgs_TitleScreen$init$lambda$_1_2__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
+    var$0.$_066 = var$1;
 },
-nmcgs_TitleScreen$init$lambda$_1_2__init_0 = () => {
-    let var_0 = new nmcgs_TitleScreen$init$lambda$_1_2();
-    nmcgs_TitleScreen$init$lambda$_1_2__init_(var_0);
-    return var_0;
+nmcgs_TitleScreen$init$lambda$_1_2__init_0 = var_0 => {
+    let var_1 = new nmcgs_TitleScreen$init$lambda$_1_2();
+    nmcgs_TitleScreen$init$lambda$_1_2__init_(var_1, var_0);
+    return var_1;
 },
-nmcgs_TitleScreen$init$lambda$_1_2_onPress = (var$0, var$1) => {
-    nmcgs_TitleScreen_lambda$init$2(var$1);
+nmcgs_TitleScreen$init$lambda$_1_2_run = var$0 => {
+    nmcgs_TitleScreen_lambda$init$2(var$0.$_066);
 };
 function nmcgs_TitleScreen$init$lambda$_1_1() {
     jl_Object.call(this);
-    this.$_062 = null;
+    this.$_085 = null;
 }
 let nmcgs_TitleScreen$init$lambda$_1_1__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_062 = var$1;
+    var$0.$_085 = var$1;
 },
 nmcgs_TitleScreen$init$lambda$_1_1__init_0 = var_0 => {
     let var_1 = new nmcgs_TitleScreen$init$lambda$_1_1();
     nmcgs_TitleScreen$init$lambda$_1_1__init_(var_1, var_0);
     return var_1;
 },
-nmcgs_TitleScreen$init$lambda$_1_1_onPress = (var$0, var$1) => {
-    nmcgs_TitleScreen_lambda$init$1(var$0.$_062, var$1);
+nmcgs_TitleScreen$init$lambda$_1_1_run = var$0 => {
+    nmcgs_TitleScreen_lambda$init$1(var$0.$_085);
 };
 function nmcgs_PauseScreen$init$lambda$_1_0() {
     jl_Object.call(this);
-    this.$_014 = null;
+    this.$_020 = null;
 }
 let nmcgs_PauseScreen$init$lambda$_1_0__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_014 = var$1;
+    var$0.$_020 = var$1;
 },
 nmcgs_PauseScreen$init$lambda$_1_0__init_0 = var_0 => {
     let var_1 = new nmcgs_PauseScreen$init$lambda$_1_0();
@@ -12440,7 +12832,7 @@ nmcgs_PauseScreen$init$lambda$_1_0__init_0 = var_0 => {
     return var_1;
 },
 nmcgs_PauseScreen$init$lambda$_1_0_onPress = (var$0, var$1) => {
-    nmcgs_PauseScreen_lambda$init$0(var$0.$_014, var$1);
+    nmcgs_PauseScreen_lambda$init$0(var$0.$_020, var$1);
 },
 nlevi_PlatformRuntime$SimpleCallback = $rt_classWithoutFields(0),
 jur_UnifiedQuantifierSet = $rt_classWithoutFields(jur_LeafQuantifierSet),
@@ -12478,26 +12870,26 @@ jur_UnifiedQuantifierSet_find = ($this, $stringIndex, $testString, $matchResult)
 };
 function nmcgs_TitleScreen$init$lambda$_1_0() {
     jl_Object.call(this);
-    this.$_07 = null;
+    this.$_012 = null;
 }
 let nmcgs_TitleScreen$init$lambda$_1_0__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_07 = var$1;
+    var$0.$_012 = var$1;
 },
 nmcgs_TitleScreen$init$lambda$_1_0__init_0 = var_0 => {
     let var_1 = new nmcgs_TitleScreen$init$lambda$_1_0();
     nmcgs_TitleScreen$init$lambda$_1_0__init_(var_1, var_0);
     return var_1;
 },
-nmcgs_TitleScreen$init$lambda$_1_0_onPress = (var$0, var$1) => {
-    nmcgs_TitleScreen_lambda$init$0(var$0.$_07, var$1);
+nmcgs_TitleScreen$init$lambda$_1_0_run = var$0 => {
+    nmcgs_TitleScreen_lambda$init$0(var$0.$_012);
 },
 jlr_Type = $rt_classWithoutFields(0);
 function jl_Class() {
     let a = this; jl_Object.call(a);
     a.$flags2 = 0;
     a.$classInfo = null;
-    a.$name4 = null;
+    a.$name5 = null;
     a.$simpleName = null;
 }
 let jl_Class__init_0 = ($this, $classInfo) => {
@@ -12514,7 +12906,7 @@ jl_Class_createClass = $classInfo => {
 },
 jl_Class_toString = $this => {
     let var$1, var$2, var$3;
-    var$1 = jl_Class_isInterface($this) ? $rt_s(425) : !jl_Class_isPrimitive($this) ? $rt_s(426) : $rt_s(74);
+    var$1 = jl_Class_isInterface($this) ? $rt_s(444) : !jl_Class_isPrimitive($this) ? $rt_s(445) : $rt_s(74);
     var$2 = jl_Class_getName($this);
     var$3 = jl_StringBuilder__init_();
     jl_StringBuilder_append(jl_StringBuilder_append(var$3, var$1), var$2);
@@ -12546,15 +12938,15 @@ jl_Class_getName = $this => {
                         $result = jl_StringBuilder_toString(var$5);
                     } else {
                         var$5 = jl_StringBuilder__init_();
-                        jl_StringBuilder_append1(jl_StringBuilder_append(jl_StringBuilder_append(var$5, $rt_s(427)), $itemName), 59);
+                        jl_StringBuilder_append1(jl_StringBuilder_append(jl_StringBuilder_append(var$5, $rt_s(446)), $itemName), 59);
                         $result = jl_StringBuilder_toString(var$5);
                     }
                 }
             }
         }
-        $this.$name4 = $result;
+        $this.$name5 = $result;
     }
-    return $this.$name4;
+    return $this.$name5;
 },
 jl_Class_getSimpleName = $this => {
     let $metadataName, $result, var$3, var$4, $lastDollar, $lastDot;
@@ -12566,7 +12958,7 @@ jl_Class_getSimpleName = $this => {
             if ($this.$classInfo[$rt_meta].itemType !== null) {
                 var$3 = jl_Class_getSimpleName($rt_cls($this.$classInfo[$rt_meta].itemType));
                 var$4 = jl_StringBuilder__init_();
-                jl_StringBuilder_append(jl_StringBuilder_append(var$4, var$3), $rt_s(428));
+                jl_StringBuilder_append(jl_StringBuilder_append(var$4, var$3), $rt_s(447));
                 $result = jl_StringBuilder_toString(var$4);
             } else if (jl_Class_getEnclosingClass($this) === null) {
                 $result = jl_Class_getName($this);
@@ -12914,10 +13306,10 @@ nmcm_GameConfig$QuickPlayVariant_$values = () => {
 nmcm_GameConfig$QuickPlayVariant__clinit_ = () => {
 try {
 
-    nmcm_GameConfig$QuickPlayVariant_DISABLED = nmcm_GameConfig$QuickPlayVariant__init_($rt_s(429), 0);
-    nmcm_GameConfig$QuickPlayVariant_SINGLEPLAYER = nmcm_GameConfig$QuickPlayVariant__init_($rt_s(430), 1);
-    nmcm_GameConfig$QuickPlayVariant_MULTIPLAYER = nmcm_GameConfig$QuickPlayVariant__init_($rt_s(354), 2);
-    nmcm_GameConfig$QuickPlayVariant_REALMS = nmcm_GameConfig$QuickPlayVariant__init_($rt_s(431), 3);
+    nmcm_GameConfig$QuickPlayVariant_DISABLED = nmcm_GameConfig$QuickPlayVariant__init_($rt_s(448), 0);
+    nmcm_GameConfig$QuickPlayVariant_SINGLEPLAYER = nmcm_GameConfig$QuickPlayVariant__init_($rt_s(449), 1);
+    nmcm_GameConfig$QuickPlayVariant_MULTIPLAYER = nmcm_GameConfig$QuickPlayVariant__init_($rt_s(368), 2);
+    nmcm_GameConfig$QuickPlayVariant_REALMS = nmcm_GameConfig$QuickPlayVariant__init_($rt_s(450), 3);
     nmcm_GameConfig$QuickPlayVariant_$VALUES = nmcm_GameConfig$QuickPlayVariant_$values();
 
 } catch(__e) { if(typeof window!=="undefined"){if(!window.__eaglerClinitErrors)window.__eaglerClinitErrors=0;if(window.__eaglerClinitErrors<10)console.warn("[ClinitWrap] "+(__e&&__e.message?__e.message:String(__e)));window.__eaglerClinitErrors++;} }},
@@ -12985,9 +13377,9 @@ jl_Float_parseFloat = $string => {
                             $start = $start + 1 | 0;
                         }
                     } else {
-                        if ($c == 73 && ($end - $start | 0) == 8 && jl_String_regionMatches($string, 0, $start, $rt_s(432), 0, 8))
+                        if ($c == 73 && ($end - $start | 0) == 8 && jl_String_regionMatches($string, 0, $start, $rt_s(451), 0, 8))
                             return !$negative ? Infinity : (-Infinity);
-                        if ($c == 78 && ($end - $start | 0) == 3 && jl_String_regionMatches($string, 0, $start, $rt_s(433), 0, 3))
+                        if ($c == 78 && ($end - $start | 0) == 3 && jl_String_regionMatches($string, 0, $start, $rt_s(452), 0, 3))
                             return NaN;
                         $rt_throw(jl_NumberFormatException__init_());
                     }
@@ -13385,7 +13777,7 @@ nmn_Connection_sendClientInformation = $this => {
     let $buf;
     $buf = nmn_PacketBuffer__init_(32);
     $buf.$writeVarInt(0);
-    $buf.$writeUtf($rt_s(434));
+    $buf.$writeUtf($rt_s(453));
     $buf.$writeByte(8);
     $buf.$writeVarInt(0);
     $buf.$writeBoolean(1);
@@ -13412,7 +13804,7 @@ nmn_Connection_sendBrand = ($this, $brand) => {
     let $data;
     $data = nmn_PacketBuffer__init_(32);
     $data.$writeUtf($brand);
-    $this.$sendPluginMessage($rt_s(435), $data.$toArray0());
+    $this.$sendPluginMessage($rt_s(454), $data.$toArray0());
 },
 nmn_Connection_sendPluginMessage = ($this, $channel, $data) => {
     let var$3, $buf;
@@ -13539,10 +13931,10 @@ nmn_Connection_tick = $this => {
                 $e = $$je;
                 var$1 = $e.$getMessage();
                 var$3 = jl_StringBuilder__init_();
-                jl_StringBuilder_append(jl_StringBuilder_append(var$3, $rt_s(436)), var$1);
+                jl_StringBuilder_append(jl_StringBuilder_append(var$3, $rt_s(455)), var$1);
                 var$1 = jl_StringBuilder_toString(var$3);
                 console.warn($rt_ustr(var$1));
-                $this.$disconnect($rt_s(437));
+                $this.$disconnect($rt_s(456));
                 return;
             } else {
                 throw $$e;
@@ -13559,10 +13951,10 @@ nmn_Connection_handleFrame = ($this, $frame) => {
             case 0:
                 var$4 = jl_Integer_toHexString($packetId);
                 var$5 = jl_StringBuilder__init_();
-                jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$5, $rt_s(438)), var$4), $rt_s(439));
+                jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$5, $rt_s(457)), var$4), $rt_s(458));
                 var$4 = jl_StringBuilder_toString(var$5);
                 console.warn($rt_ustr(var$4));
-                $this.$disconnect($rt_s(440));
+                $this.$disconnect($rt_s(459));
                 break a;
             case 1:
                 if (!$packetId) {
@@ -13596,7 +13988,7 @@ nmn_Connection_handleFrame = ($this, $frame) => {
                     $reply.$writeBoolean(0);
                     nmn_Connection_sendRaw($this, $reply);
                     var$4 = jl_StringBuilder__init_();
-                    jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$4, $rt_s(441)), $channel), $rt_s(442));
+                    jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$4, $rt_s(460)), $channel), $rt_s(461));
                     console.warn($rt_ustr(jl_StringBuilder_toString(var$4)));
                     break a;
                 }
@@ -13614,7 +14006,7 @@ nmn_Connection_handleFrame = ($this, $frame) => {
                 }
                 $this.$state = 3;
                 var$4 = jl_StringBuilder__init_();
-                jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$4, $rt_s(443)), $name), $rt_s(444));
+                jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$4, $rt_s(462)), $name), $rt_s(463));
                 console.log($rt_ustr(jl_StringBuilder_toString(var$4)));
                 nmn_Connection_forward0($this, 2, $packetId, nmn_PacketBuffer__init_3());
                 break a;
@@ -13676,10 +14068,10 @@ nmn_Connection_unknownPacket = ($this, $packetId) => {
     var$2 = jl_Integer_toHexString($packetId);
     var$3 = $this.$state;
     var$4 = jl_StringBuilder__init_();
-    jl_StringBuilder_append0(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$4, $rt_s(445)), var$2), $rt_s(446)), var$3);
+    jl_StringBuilder_append0(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$4, $rt_s(464)), var$2), $rt_s(465)), var$3);
     var$2 = jl_StringBuilder_toString(var$4);
     console.warn($rt_ustr(var$2));
-    $this.$disconnect($rt_s(447));
+    $this.$disconnect($rt_s(466));
 },
 nmn_Connection_sendRaw = ($this, $buf) => {
     if ($this.$disconnected)
@@ -13698,7 +14090,7 @@ nmn_Connection_disconnect = ($this, $reason) => {
         return;
     $this.$disconnected = 1;
     if ($reason === null)
-        $reason = $rt_s(448);
+        $reason = $rt_s(467);
     $this.$disconnectReason = $reason;
     if ($this.$socketOwned) {
         nlevi_PlatformNetworking_setMessageListener(null);
@@ -13706,7 +14098,7 @@ nmn_Connection_disconnect = ($this, $reason) => {
     }
     var$2 = $this.$disconnectReason;
     var$3 = jl_StringBuilder__init_();
-    jl_StringBuilder_append(jl_StringBuilder_append(var$3, $rt_s(449)), var$2);
+    jl_StringBuilder_append(jl_StringBuilder_append(var$3, $rt_s(468)), var$2);
     console.log($rt_ustr(jl_StringBuilder_toString(var$3)));
 },
 nmn_Connection_pollDisconnect = $this => {
@@ -13715,11 +14107,11 @@ nmn_Connection_pollDisconnect = $this => {
         $transport = nlevi_PlatformNetworking_getConnectionState();
         if ($transport == 3) {
             $this.$disconnected = 1;
-            $this.$disconnectReason = $rt_s(450);
+            $this.$disconnectReason = $rt_s(469);
         } else if ($this.$socketOwned && !$transport) {
             $this.$disconnected = 1;
             if ($this.$disconnectReason === null)
-                $this.$disconnectReason = $rt_s(451);
+                $this.$disconnectReason = $rt_s(470);
         }
     }
     $reason = $this.$disconnectReason;
@@ -13731,11 +14123,11 @@ nmn_Connection_pollDisconnect = $this => {
 nmn_Connection_extractText = $json => {
     let $text, $translate;
     if ($json === null)
-        return $rt_s(448);
-    $text = nmn_Connection_extractJsonString($json, $rt_s(452));
+        return $rt_s(467);
+    $text = nmn_Connection_extractJsonString($json, $rt_s(471));
     if ($text !== null)
         return $text;
-    $translate = nmn_Connection_extractJsonString($json, $rt_s(453));
+    $translate = nmn_Connection_extractJsonString($json, $rt_s(472));
     if ($translate === null)
         return $json;
     return $translate;
@@ -14110,10 +14502,10 @@ jm_BigDecimal_aproxPrecision = $this => {
 jm_BigDecimal_toIntScale = $longScale => {
     jm_BigDecimal_$callClinit();
     if (Long_lt($longScale, Long_fromInt(-2147483648)))
-        $rt_throw(jl_ArithmeticException__init_($rt_s(454)));
+        $rt_throw(jl_ArithmeticException__init_($rt_s(473)));
     if (Long_le($longScale, Long_fromInt(2147483647)))
         return Long_lo($longScale);
-    $rt_throw(jl_ArithmeticException__init_($rt_s(455)));
+    $rt_throw(jl_ArithmeticException__init_($rt_s(474)));
 },
 jm_BigDecimal_zeroScaledBy = $longScale => {
     let var$2;
@@ -14223,7 +14615,7 @@ jur_DotSet_matches = ($this, $stringIndex, $testString, $matchResult) => {
     return $this.$lt0.$isLineTerminator($high) ? (-1) : $this.$next3.$matches(var$5, $testString, $matchResult);
 },
 jur_DotSet_getName = $this => {
-    return $rt_s(456);
+    return $rt_s(475);
 },
 jur_DotSet_setNext = ($this, $next) => {
     $this.$next3 = $next;
@@ -14953,7 +15345,7 @@ nlevi_PlatformApplication__init = () => {
     nlevi_PlatformApplication_registerErrorListener();
     nlevi_PlatformApplication_registerFullscreenChangeListener();
     nlevi_PlatformApplication_registerResizeListener();
-    nlevi_PlatformApplication_setPageTitle($rt_s(457));
+    nlevi_PlatformApplication_setPageTitle($rt_s(476));
     nlevi_PlatformApplication_initialized = 1;
     console.log("[PlatformApplication] Application lifecycle initialized (v26.1.2)");
 },
@@ -15005,7 +15397,7 @@ nlevi_PlatformApplication_lambda$registerErrorListener$1 = $event => {
     nlevi_PlatformApplication_$callClinit();
     $reason = $rt_str(String($event.reason || 'Unknown'));
     var$3 = jl_StringBuilder__init_();
-    jl_StringBuilder_append(jl_StringBuilder_append(var$3, $rt_s(458)), $reason);
+    jl_StringBuilder_append(jl_StringBuilder_append(var$3, $rt_s(477)), $reason);
     console.error($rt_ustr(jl_StringBuilder_toString(var$3)));
 },
 nlevi_PlatformApplication_lambda$registerErrorListener$0 = $event => {
@@ -15017,11 +15409,11 @@ nlevi_PlatformApplication_lambda$registerErrorListener$0 = $event => {
     $colno = $event.colno || 0;
     $stack = $rt_str(nlevi_PlatformApplication_getErrorStack$js_body$_35($event));
     var$7 = jl_StringBuilder__init_();
-    jl_StringBuilder_append0(jl_StringBuilder_append1(jl_StringBuilder_append0(jl_StringBuilder_append1(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$7, $rt_s(459)), $message), $rt_s(460)), $source), 58), $lineno), 58), $colno);
+    jl_StringBuilder_append0(jl_StringBuilder_append1(jl_StringBuilder_append0(jl_StringBuilder_append1(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$7, $rt_s(478)), $message), $rt_s(479)), $source), 58), $lineno), 58), $colno);
     console.error($rt_ustr(jl_StringBuilder_toString(var$7)));
     if ($stack !== null && !jl_String_isEmpty($stack)) {
         var$8 = jl_StringBuilder__init_();
-        jl_StringBuilder_append(jl_StringBuilder_append(var$8, $rt_s(461)), $stack);
+        jl_StringBuilder_append(jl_StringBuilder_append(var$8, $rt_s(480)), $stack);
         console.error($rt_ustr(jl_StringBuilder_toString(var$8)));
     }
     if (nlevi_PlatformApplication_errorHandler !== null)
@@ -15089,7 +15481,7 @@ jur_CICharSet_getName = $this => {
     let var$1, var$2;
     var$1 = $this.$ch3;
     var$2 = jl_StringBuilder__init_();
-    jl_StringBuilder_append1(jl_StringBuilder_append(var$2, $rt_s(462)), var$1);
+    jl_StringBuilder_append1(jl_StringBuilder_append(var$2, $rt_s(481)), var$1);
     return jl_StringBuilder_toString(var$2);
 },
 ju_TemplateCollections$AbstractImmutableMap = $rt_classWithoutFields(ju_AbstractMap),
@@ -15243,7 +15635,7 @@ nlevi_PlatformRuntime__init = () => {
     nlevi_PlatformRuntime_initialized = 1;
     var$1 = nlevi_PlatformRuntime_namespace;
     var$2 = jl_StringBuilder__init_();
-    jl_StringBuilder_append1(jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(463)), var$1), 41);
+    jl_StringBuilder_append1(jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(482)), var$1), 41);
     console.log($rt_ustr(jl_StringBuilder_toString(var$2)));
 },
 nlevi_PlatformRuntime_update = $deltaMs => {
@@ -15413,7 +15805,7 @@ nlevi_PlatformRuntime__clinit_ = () => {
 try {
 
     nlevi_PlatformRuntime_window = window;
-    nlevi_PlatformRuntime_namespace = $rt_s(464);
+    nlevi_PlatformRuntime_namespace = $rt_s(483);
     nlevi_PlatformRuntime_pageVisible = 1;
     nlevi_PlatformRuntime_initialized = 0;
     nlevi_PlatformRuntime_canvasWidth = 0;
@@ -15643,7 +16035,7 @@ jur_UEOLSet_hasConsumed = ($this, $matchResult) => {
     return $res;
 },
 jur_UEOLSet_getName = $this => {
-    return $rt_s(465);
+    return $rt_s(484);
 };
 function jur_UCICharSet() {
     jur_LeafSet.call(this);
@@ -15665,7 +16057,7 @@ jur_UCICharSet_getName = $this => {
     let var$1, var$2;
     var$1 = $this.$ch4;
     var$2 = jl_StringBuilder__init_();
-    jl_StringBuilder_append1(jl_StringBuilder_append(var$2, $rt_s(466)), var$1);
+    jl_StringBuilder_append1(jl_StringBuilder_append(var$2, $rt_s(485)), var$1);
     return jl_StringBuilder_toString(var$2);
 };
 function jur_AtomicFSet() {
@@ -15691,7 +16083,7 @@ jur_AtomicFSet_getIndex = $this => {
     return $this.$index6;
 },
 jur_AtomicFSet_getName = $this => {
-    return $rt_s(467);
+    return $rt_s(486);
 },
 jur_AtomicFSet_hasConsumed = ($this, $mr) => {
     return 0;
@@ -16030,10 +16422,10 @@ nmcm_ClientLevel__init_ = ($this, $levelName, $dimensionId, $remote) => {
     $this.$columnHeights = ju_HashMap__init_();
     $this.$treeAnchors = ju_HashMap__init_();
     if ($levelName === null)
-        $levelName = $rt_s(468);
+        $levelName = $rt_s(487);
     $this.$levelName = $levelName;
     if ($dimensionId === null)
-        $dimensionId = $rt_s(469);
+        $dimensionId = $rt_s(488);
     $this.$dimensionId = $dimensionId;
     $this.$remote = $remote;
     $this.$gameTime = Long_ZERO;
@@ -16046,7 +16438,7 @@ nmcm_ClientLevel__init_ = ($this, $levelName, $dimensionId, $remote) => {
     else {
         var$5 = nmcm_ClientLevel_sanitize($this.$levelName);
         var$4 = jl_StringBuilder__init_();
-        jl_StringBuilder_append(jl_StringBuilder_append(var$4, $rt_s(470)), var$5);
+        jl_StringBuilder_append(jl_StringBuilder_append(var$4, $rt_s(489)), var$5);
         var$4 = jl_StringBuilder_toString(var$4);
     }
     $this.$storageKey = var$4;
@@ -16067,8 +16459,8 @@ nmcm_ClientLevel_createRemote = $host => {
     let var$2, var$3;
     var$2 = new nmcm_ClientLevel;
     var$3 = jl_StringBuilder__init_();
-    jl_StringBuilder_append(jl_StringBuilder_append(var$3, $rt_s(471)), $host);
-    nmcm_ClientLevel__init_(var$2, jl_StringBuilder_toString(var$3), $rt_s(469), 1);
+    jl_StringBuilder_append(jl_StringBuilder_append(var$3, $rt_s(490)), $host);
+    nmcm_ClientLevel__init_(var$2, jl_StringBuilder_toString(var$3), $rt_s(488), 1);
     return var$2;
 },
 nmcm_ClientLevel_isRemote = $this => {
@@ -16408,7 +16800,7 @@ nmcm_ClientLevel_loadEdits = $this => {
                         var$8 = $this.$edits.$size();
                         var$6 = $this.$levelName;
                         var$7 = jl_StringBuilder__init_();
-                        jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$7, $rt_s(472)), var$8), $rt_s(473)), var$6);
+                        jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$7, $rt_s(491)), var$8), $rt_s(492)), var$6);
                         console.log($rt_ustr(jl_StringBuilder_toString(var$7)));
                         $restored = ju_ArrayList__init_2($this.$edits.$size());
                         var$6 = ($this.$edits.$entrySet()).$iterator();
@@ -16434,7 +16826,7 @@ nmcm_ClientLevel_loadEdits = $this => {
                     $t = $$je;
                     var$6 = $t.$getMessage();
                     var$7 = jl_StringBuilder__init_();
-                    jl_StringBuilder_append(jl_StringBuilder_append(var$7, $rt_s(474)), var$6);
+                    jl_StringBuilder_append(jl_StringBuilder_append(var$7, $rt_s(493)), var$6);
                     console.warn($rt_ustr(jl_StringBuilder_toString(var$7)));
                     break a;
                 } else {
@@ -16507,7 +16899,7 @@ nmcm_ClientLevel_saveEdits = $this => {
         nlevi_PlatformRuntime_localStorageSet($this.$storageKey, $data);
         var$6 = $this.$edits.$size();
         var$2 = jl_StringBuilder__init_();
-        jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$2, $rt_s(475)), var$6), $rt_s(476));
+        jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$2, $rt_s(494)), var$6), $rt_s(495));
         console.log($rt_ustr(jl_StringBuilder_toString(var$2)));
         return;
     }
@@ -16519,7 +16911,7 @@ nmcm_ClientLevel_timeKey = $this => {
     let var$1, var$2;
     var$1 = nmcm_ClientLevel_sanitize($this.$levelName);
     var$2 = jl_StringBuilder__init_();
-    jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(477)), var$1);
+    jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(496)), var$1);
     return jl_StringBuilder_toString(var$2);
 },
 nmcm_ClientLevel_loadDayTime = $this => {
@@ -16532,14 +16924,14 @@ nmcm_ClientLevel_loadDayTime = $this => {
                 $this.$dayTime = jl_Math_max2(Long_ZERO, $t);
                 var$3 = $this.$dayTime;
                 var$4 = jl_StringBuilder__init_();
-                jl_StringBuilder_append2(jl_StringBuilder_append(var$4, $rt_s(478)), var$3);
+                jl_StringBuilder_append2(jl_StringBuilder_append(var$4, $rt_s(497)), var$3);
                 console.log($rt_ustr(jl_StringBuilder_toString(var$4)));
                 break a;
             } catch ($$e) {
                 $$je = $rt_wrapException($$e);
                 if ($$je instanceof jl_NumberFormatException) {
                     var$4 = jl_StringBuilder__init_();
-                    jl_StringBuilder_append1(jl_StringBuilder_append(jl_StringBuilder_append(var$4, $rt_s(479)), $raw), 39);
+                    jl_StringBuilder_append1(jl_StringBuilder_append(jl_StringBuilder_append(var$4, $rt_s(498)), $raw), 39);
                     console.warn($rt_ustr(jl_StringBuilder_toString(var$4)));
                     break a;
                 } else {
@@ -16945,7 +17337,7 @@ nmcm_ClientLevel_toString = $this => {
     var$4 = $this.$edits;
     var$5 = var$4.$size();
     var$4 = jl_StringBuilder__init_();
-    jl_StringBuilder_append1(jl_StringBuilder_append0(jl_StringBuilder_append(jl_StringBuilder_append2(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$4, $rt_s(480)), var$1), $rt_s(481)), var$2), $rt_s(482)), var$3), $rt_s(483)), var$5), 93);
+    jl_StringBuilder_append1(jl_StringBuilder_append0(jl_StringBuilder_append(jl_StringBuilder_append2(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$4, $rt_s(499)), var$1), $rt_s(500)), var$2), $rt_s(501)), var$3), $rt_s(502)), var$5), 93);
     var$1 = jl_StringBuilder_toString(var$4);
     return var$1;
 };
@@ -16957,7 +17349,7 @@ function ju_FormatFlagsConversionMismatchException() {
 let ju_FormatFlagsConversionMismatchException__init_ = ($this, $flags, $conversion) => {
     let var$3;
     var$3 = jl_StringBuilder__init_();
-    jl_StringBuilder_append1(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$3, $rt_s(484)), $flags), $rt_s(485)), $conversion);
+    jl_StringBuilder_append1(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$3, $rt_s(503)), $flags), $rt_s(504)), $conversion);
     ju_IllegalFormatException__init_($this, jl_StringBuilder_toString(var$3));
     $this.$flags3 = $flags;
     $this.$conversion0 = $conversion;
@@ -17201,16 +17593,16 @@ ju_ArrayList_checkIndexForAdd = ($this, $index) => {
 ju_ArrayList_toString = $this => {
     let $length, $buffer, $i;
     if (!$this.$size0)
-        return $rt_s(428);
+        return $rt_s(447);
     $length = $this.$size0 - 1 | 0;
     $buffer = jl_StringBuilder__init_0($this.$size0 * 16 | 0);
     $buffer.$append0(91);
     $i = 0;
     while ($i < $length) {
-        ($buffer.$append($this.$array.data[$i] === $this ? $rt_s(356) : $this.$array.data[$i])).$append3($rt_s(357));
+        ($buffer.$append($this.$array.data[$i] === $this ? $rt_s(370) : $this.$array.data[$i])).$append3($rt_s(371));
         $i = $i + 1 | 0;
     }
-    $buffer.$append($this.$array.data[$length] === $this ? $rt_s(356) : $this.$array.data[$length]);
+    $buffer.$append($this.$array.data[$length] === $this ? $rt_s(370) : $this.$array.data[$length]);
     return ($buffer.$append0(93)).$toString();
 },
 otrf_VirtualFileSystem = $rt_classWithoutFields(0),
@@ -17222,6 +17614,22 @@ jl_IllegalMonitorStateException__init_ = () => {
     let var_0 = new jl_IllegalMonitorStateException();
     jl_IllegalMonitorStateException__init_0(var_0);
     return var_0;
+};
+function cmc_MabvexModsScreen$init$lambda$_2_10() {
+    jl_Object.call(this);
+    this.$_07 = null;
+}
+let cmc_MabvexModsScreen$init$lambda$_2_10__init_ = (var$0, var$1) => {
+    jl_Object__init_(var$0);
+    var$0.$_07 = var$1;
+},
+cmc_MabvexModsScreen$init$lambda$_2_10__init_0 = var_0 => {
+    let var_1 = new cmc_MabvexModsScreen$init$lambda$_2_10();
+    cmc_MabvexModsScreen$init$lambda$_2_10__init_(var_1, var_0);
+    return var_1;
+},
+cmc_MabvexModsScreen$init$lambda$_2_10_run = var$0 => {
+    var$0.$_07.$onClose();
 };
 function jur_CompositeQuantifierSet() {
     jur_LeafQuantifierSet.call(this);
@@ -18166,11 +18574,15 @@ function nmcgs_TitleScreen() {
     a.$fadingIn = 0;
     a.$fadeInStart = Long_ZERO;
     a.$fadeInAlpha = 0.0;
+    a.$statusMsg = null;
+    a.$statusUntil = Long_ZERO;
 }
 let nmcgs_TitleScreen__init_0 = $this => {
     nmcgs_Screen__init_($this);
     $this.$fadingIn = 1;
-    $this.$fadeInAlpha = 0.0;
+    $this.$fadeInAlpha = 1.0;
+    $this.$statusMsg = null;
+    $this.$statusUntil = Long_ZERO;
 },
 nmcgs_TitleScreen__init_ = () => {
     let var_0 = new nmcgs_TitleScreen();
@@ -18178,36 +18590,80 @@ nmcgs_TitleScreen__init_ = () => {
     return var_0;
 },
 nmcgs_TitleScreen_init0 = $this => {
-    let $topPos, $centerX, var$3, var$4, var$5, $realms, var$7, $language, $accessibility;
-    $topPos = ($this.$height / 4 | 0) + 48 | 0;
-    $centerX = $this.$width / 2 | 0;
-    var$3 = $this.$addRenderableWidget(nmcgc_Button_builder($rt_s(486), nmcgs_TitleScreen$init$lambda$_1_0__init_0($this)));
-    var$4 = $centerX - 100 | 0;
-    var$3.$setPosition(var$4, $topPos);
-    var$3 = $this.$addRenderableWidget(nmcgc_Button_builder($rt_s(487), nmcgs_TitleScreen$init$lambda$_1_1__init_0($this)));
-    var$5 = $topPos + 24 | 0;
-    var$3.$setPosition(var$4, var$5);
-    $realms = nmcgc_Button__init_(var$4, $topPos + 48 | 0, 200, 20, $rt_s(488), nmcgs_TitleScreen$init$lambda$_1_2__init_0());
-    $realms.$setActive(0);
-    $this.$addRenderableWidget($realms);
-    var$7 = $topPos + 84 | 0;
-    $language = nmcgc_Button__init_($centerX - 124 | 0, var$7, 20, 20, $rt_s(74), nmcgs_TitleScreen$init$lambda$_1_3__init_0());
-    $language.$setIcon($rt_s(21));
-    $language.$setActive(0);
-    $this.$addRenderableWidget($language);
-    $this.$addRenderableWidget(nmcgc_Button__init_(var$4, var$7, 98, 20, $rt_s(489), nmcgs_TitleScreen$init$lambda$_1_4__init_0($this)));
-    $this.$addRenderableWidget(nmcgc_Button__init_($centerX + 2 | 0, var$7, 98, 20, $rt_s(490), nmcgs_TitleScreen$init$lambda$_1_5__init_0()));
-    $accessibility = nmcgc_Button__init_($centerX + 104 | 0, var$7, 20, 20, $rt_s(74), nmcgs_TitleScreen$init$lambda$_1_6__init_0());
-    $accessibility.$setIcon($rt_s(22));
-    $accessibility.$setActive(0);
-    $this.$addRenderableWidget($accessibility);
+    let $cx, $cy, $btnW, var$4, var$5, $chipW, $dx, $dy, $user, var$10, $profLabel, $profW;
+    $this.$clearWidgets();
+    cmc_MabvexCleanModules_loadState();
+    $cx = $this.$width / 2 | 0;
+    $cy = $this.$height / 2 | 0;
+    $btnW = 196;
+    var$4 = new cmc_MabvexButton;
+    var$5 = $cx - 98 | 0;
+    cmc_MabvexButton__init_(var$4, var$5, $cy - 4 | 0, $btnW, 24, $rt_s(505), 1, 0, nmcgs_TitleScreen$init$lambda$_1_0__init_0($this));
+    $this.$addRenderableWidget(var$4);
+    $this.$addRenderableWidget(cmc_MabvexButton__init_0(var$5, $cy + 25 | 0, $btnW, 22, $rt_s(506), 0, 0, nmcgs_TitleScreen$init$lambda$_1_1__init_0($this)));
+    $chipW = 52;
+    $dx = $cx - 110 | 0;
+    $dy = $cy + 54 | 0;
+    $this.$addRenderableWidget(cmc_MabvexButton__init_0($dx, $dy, $chipW, 20, $rt_s(507), 0, 0, nmcgs_TitleScreen$init$lambda$_1_2__init_0($this)));
+    $this.$addRenderableWidget(cmc_MabvexButton__init_0($dx + 56 | 0, $dy, $chipW, 20, $rt_s(508), 0, 0, nmcgs_TitleScreen$init$lambda$_1_3__init_0($this)));
+    $this.$addRenderableWidget(cmc_MabvexButton__init_0($dx + 112 | 0, $dy, $chipW, 20, $rt_s(509), 0, 0, nmcgs_TitleScreen$init$lambda$_1_4__init_0($this)));
+    $this.$addRenderableWidget(cmc_MabvexButton__init_0($dx + 168 | 0, $dy, $chipW, 20, $rt_s(510), 0, 1, nmcgs_TitleScreen$init$lambda$_1_5__init_0()));
+    $user = cmc_MabvexCleanModules_getDisplayName($this.$minecraft);
+    var$10 = jl_StringBuilder__init_();
+    jl_StringBuilder_append(jl_StringBuilder_append(var$10, $rt_s(511)), $user);
+    $profLabel = jl_StringBuilder_toString(var$10);
+    $profW = jl_Math_max(72, nleva_EaglerGuiImpl_widthOf($profLabel) + 18 | 0);
+    $this.$addRenderableWidget(cmc_MabvexButton__init_0(12, 10, $profW, 20, $profLabel, 0, 0, nmcgs_TitleScreen$init$lambda$_1_6__init_0($this)));
 },
 nmcgs_TitleScreen_init = ($this, $minecraft, $width, $height) => {
-    nmcgs_Screen_init($this, $minecraft, $width, $height);
+    nmcgs_Screen_init0($this, $minecraft, $width, $height);
     $this.$fadeInStart = jl_System_currentTimeMillis();
     $this.$fadingIn = 1;
+    $this.$fadeInAlpha = 0.0;
 },
 nmcgs_TitleScreen_render = ($this, $poseStack, $mouseX, $mouseY, $partialTick) => {
+    let $cx, $cy, $now, var$8, var$9, var$10, $floatY, $logoAlpha, $p1, $p2, $p1W, $totalW, $tx, $ty, var$19, var$20, $user, var$22, $greeting, var$24, $themeLabel;
+    $cx = $this.$width / 2 | 0;
+    $cy = $this.$height / 2 | 0;
+    $now = jl_System_currentTimeMillis();
+    var$8 = $this.$width;
+    var$9 = $this.$height;
+    cmc_MabvexCleanModules_$callClinit();
+    var$10 = !cmc_MabvexCleanModules_overdriveUnlocked ? 1644562450 : 2048001289;
+    nleva_EaglerGuiImpl_fillRect(0.0, 0.0, var$8, var$9, var$10);
+    cmc_MabvexTheme_drawStarfield($this.$width, $this.$height, 0.800000011920929);
+    $floatY = Long_lo((jl_Math_round0(jl_Math_sin(Long_toNumber($now) / 480.0) * 2.0)));
+    $logoAlpha = !$this.$fadingIn ? 1.0 : jl_Math_min0(1.0, 0.25 + $this.$fadeInAlpha * 0.75);
+    cmc_MabvexTheme_drawMabvexLogo($cx, ($cy - 64 | 0) + $floatY | 0, 22, $logoAlpha);
+    $p1 = $rt_s(512);
+    $p2 = $rt_s(513);
+    $p1W = nleva_EaglerGuiImpl_widthOf($p1);
+    $totalW = $p1W + nleva_EaglerGuiImpl_widthOf($p2) | 0;
+    $tx = $cx - ($totalW / 2 | 0) | 0;
+    $ty = $cy - 34 | 0;
+    var$19 = $tx;
+    var$20 = $ty;
+    nleva_EaglerGuiImpl_drawText($p1, var$19, var$20, cmc_MabvexTheme_accent(), 1);
+    nleva_EaglerGuiImpl_drawText($p2, $tx + $p1W | 0, var$20, (-1), 1);
+    $user = cmc_MabvexCleanModules_getDisplayName($this.$minecraft);
+    if (!cmc_MabvexCleanModules_isFirstLaunch) {
+        var$22 = jl_StringBuilder__init_();
+        jl_StringBuilder_append(jl_StringBuilder_append(var$22, $rt_s(514)), $user);
+        $greeting = jl_StringBuilder_toString(var$22);
+    } else {
+        var$22 = jl_StringBuilder__init_();
+        jl_StringBuilder_append1(jl_StringBuilder_append(jl_StringBuilder_append(var$22, $rt_s(515)), $user), 33);
+        $greeting = jl_StringBuilder_toString(var$22);
+    }
+    nleva_EaglerGuiImpl_drawText($greeting, $cx - (nleva_EaglerGuiImpl_widthOf($greeting) / 2 | 0) | 0, $cy - 20 | 0, (-7629396), 1);
+    if ($this.$statusMsg !== null && Long_lt($now, $this.$statusUntil))
+        nleva_EaglerGuiImpl_drawText($this.$statusMsg, $cx - (nleva_EaglerGuiImpl_widthOf($this.$statusMsg) / 2 | 0) | 0, $cy + 82 | 0, (-7629396), 1);
+    nleva_EaglerGuiImpl_drawText($rt_s(516), 12.0, $this.$height - 15 | 0, (-7629396), 1);
+    var$24 = cmc_MabvexCleanModules_getThemeName();
+    var$22 = jl_StringBuilder__init_();
+    jl_StringBuilder_append(jl_StringBuilder_append(var$22, $rt_s(348)), var$24);
+    $themeLabel = jl_StringBuilder_toString(var$22);
+    nleva_EaglerGuiImpl_drawText($themeLabel, ($this.$width - nleva_EaglerGuiImpl_widthOf($themeLabel) | 0) - 12 | 0, $this.$height - 15 | 0, (-7629396), 1);
     nmcgs_Screen_render($this, $poseStack, $mouseX, $mouseY, $partialTick);
 },
 nmcgs_TitleScreen_isPauseScreen = $this => {
@@ -18220,7 +18676,7 @@ nmcgs_TitleScreen_tick = $this => {
     let $elapsed;
     if ($this.$fadingIn) {
         $elapsed = Long_sub(jl_System_currentTimeMillis(), $this.$fadeInStart);
-        $this.$fadeInAlpha = jl_Math_min0(1.0, Long_toNumber($elapsed) / 2000.0);
+        $this.$fadeInAlpha = jl_Math_min0(1.0, Long_toNumber($elapsed) / 450.0);
         if ($this.$fadeInAlpha >= 1.0)
             $this.$fadingIn = 0;
     }
@@ -18228,49 +18684,45 @@ nmcgs_TitleScreen_tick = $this => {
 nmcgs_TitleScreen_removed = $this => {
     nmcgs_Screen_removed($this);
 },
-nmcgs_TitleScreen_lambda$init$6 = $button => {
-    return;
+nmcgs_TitleScreen_lambda$init$6 = $this => {
+    if ($this.$minecraft !== null)
+        $this.$minecraft.$setScreen(cmc_MabvexProfileScreen__init_0($this));
 },
-nmcgs_TitleScreen_lambda$init$5 = $button => {
+nmcgs_TitleScreen_lambda$init$5 = () => {
     console.log("[TitleScreen] Quit pressed -> reloading page");
     window.location.reload();
 },
-nmcgs_TitleScreen_lambda$init$4 = ($this, $button) => {
-    let var$2, var$3, var$4;
-    if ($this.$minecraft !== null) {
-        console.log("[TitleScreen] Options pressed -> OptionsScreen");
-        var$2 = $this.$minecraft;
-        var$3 = new nmcgso_OptionsScreen;
-        var$4 = $this.$minecraft;
-        nmcgso_OptionsScreen__init_(var$3, $this, var$4.$getOptions(), 0);
-        var$2.$setScreen(var$3);
-    }
+nmcgs_TitleScreen_lambda$init$4 = $this => {
+    $this.$statusMsg = $rt_s(517);
+    $this.$statusUntil = Long_add(jl_System_currentTimeMillis(), Long_fromInt(3000));
 },
-nmcgs_TitleScreen_lambda$init$3 = $button => {
-    return;
+nmcgs_TitleScreen_lambda$init$3 = $this => {
+    if ($this.$minecraft !== null)
+        $this.$minecraft.$setScreen(cmc_MabvexOptionsScreen__init_0($this));
 },
-nmcgs_TitleScreen_lambda$init$2 = $button => {
-    return;
+nmcgs_TitleScreen_lambda$init$2 = $this => {
+    if ($this.$minecraft !== null)
+        $this.$minecraft.$setScreen(cmc_MabvexModsScreen__init_($this));
 },
-nmcgs_TitleScreen_lambda$init$1 = ($this, $button) => {
-    if ($this.$minecraft !== null) {
-        console.log("[TitleScreen] Multiplayer pressed -> JoinMultiplayerScreen");
-        $this.$minecraft.$setScreen(nmcgsm_JoinMultiplayerScreen__init_0($this));
-    }
-},
-nmcgs_TitleScreen_lambda$init$0 = ($this, $button) => {
+nmcgs_TitleScreen_lambda$init$1 = $this => {
     if ($this.$minecraft !== null) {
         console.log("[TitleScreen] Singleplayer pressed -> SelectWorldScreen");
         $this.$minecraft.$setScreen(nmcgs_SelectWorldScreen__init_0($this));
     }
+},
+nmcgs_TitleScreen_lambda$init$0 = $this => {
+    if ($this.$minecraft !== null) {
+        console.log("[TitleScreen] Multiplayer pressed -> JoinMultiplayerScreen");
+        $this.$minecraft.$setScreen(nmcgsm_JoinMultiplayerScreen__init_0($this));
+    }
 };
 function nmcgsm_EditServerScreen$init$lambda$_1_0() {
     jl_Object.call(this);
-    this.$_024 = null;
+    this.$_035 = null;
 }
 let nmcgsm_EditServerScreen$init$lambda$_1_0__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_024 = var$1;
+    var$0.$_035 = var$1;
 },
 nmcgsm_EditServerScreen$init$lambda$_1_0__init_0 = var_0 => {
     let var_1 = new nmcgsm_EditServerScreen$init$lambda$_1_0();
@@ -18278,15 +18730,15 @@ nmcgsm_EditServerScreen$init$lambda$_1_0__init_0 = var_0 => {
     return var_1;
 },
 nmcgsm_EditServerScreen$init$lambda$_1_0_onPress = (var$0, var$1) => {
-    nmcgsm_EditServerScreen_lambda$init$0(var$0.$_024, var$1);
+    nmcgsm_EditServerScreen_lambda$init$0(var$0.$_035, var$1);
 };
 function nmcgsm_EditServerScreen$init$lambda$_1_1() {
     jl_Object.call(this);
-    this.$_010 = null;
+    this.$_016 = null;
 }
 let nmcgsm_EditServerScreen$init$lambda$_1_1__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_010 = var$1;
+    var$0.$_016 = var$1;
 },
 nmcgsm_EditServerScreen$init$lambda$_1_1__init_0 = var_0 => {
     let var_1 = new nmcgsm_EditServerScreen$init$lambda$_1_1();
@@ -18294,7 +18746,7 @@ nmcgsm_EditServerScreen$init$lambda$_1_1__init_0 = var_0 => {
     return var_1;
 },
 nmcgsm_EditServerScreen$init$lambda$_1_1_onPress = (var$0, var$1) => {
-    nmcgsm_EditServerScreen_lambda$init$1(var$0.$_010, var$1);
+    nmcgsm_EditServerScreen_lambda$init$1(var$0.$_016, var$1);
 },
 jur_FSet$PossessiveFSet = $rt_classWithoutFields(jur_AbstractSet),
 jur_FSet$PossessiveFSet__init_ = $this => {
@@ -18309,7 +18761,7 @@ jur_FSet$PossessiveFSet_matches = ($this, $stringIndex, $testString, $matchResul
     return $stringIndex;
 },
 jur_FSet$PossessiveFSet_getName = $this => {
-    return $rt_s(491);
+    return $rt_s(518);
 },
 jur_FSet$PossessiveFSet_hasConsumed = ($this, $mr) => {
     return 0;
@@ -18347,7 +18799,7 @@ jur_PosCompositeGroupQuantifierSet_matches = ($this, $stringIndex, $testString, 
 function nmwlb_Blocks$Block() {
     let a = this; jl_Object.call(a);
     a.$id = 0;
-    a.$name5 = null;
+    a.$name6 = null;
     a.$displayName = null;
     a.$destroySpeed = 0.0;
     a.$friction = 0.0;
@@ -18364,7 +18816,7 @@ let nmwlb_Blocks$Block__init_0 = ($this, $id, $name, $displayName, $destroySpeed
     jl_Object__init_($this);
     $this.$opaque = 1;
     $this.$id = $id;
-    $this.$name5 = $name;
+    $this.$name6 = $name;
     $this.$displayName = $displayName;
     $this.$destroySpeed = $destroySpeed;
     $this.$friction = 0.6000000238418579;
@@ -18483,11 +18935,11 @@ nmcgso_OptionsScreen_init = $this => {
         nmcgso_OptionsScreen_addGridButton($this, ($gridX + 150 | 0) + 8 | 0, $y, (__safe(nmcgso_OptionsScreen_GRID_RIGHT).data||[])[$i]);
         $i = $i + 1 | 0;
     }
-    $this.$addRenderableWidget(nmcgc_Button__init_($centerX - 100 | 0, ($this.$height - 33 | 0) + 6 | 0, 200, 20, $rt_s(492), nmcgso_OptionsScreen$init$lambda$_1_0__init_0($this)));
+    $this.$addRenderableWidget(nmcgc_Button__init_($centerX - 100 | 0, ($this.$height - 33 | 0) + 6 | 0, 200, 20, $rt_s(354), nmcgso_OptionsScreen$init$lambda$_1_0__init_0($this)));
 },
 nmcgso_OptionsScreen_addGridButton = ($this, $x, $y, $label) => {
     let $live, $button;
-    $live = !jl_String_equals($rt_s(493), $label) && !jl_String_equals($rt_s(494), $label) && !jl_String_equals($rt_s(495), $label) ? 0 : 1;
+    $live = !jl_String_equals($rt_s(519), $label) && !jl_String_equals($rt_s(520), $label) && !jl_String_equals($rt_s(521), $label) ? 0 : 1;
     $button = nmcgc_Button__init_($x, $y, 150, 20, $label, nmcgso_OptionsScreen$addGridButton$lambda$_2_0__init_0($this, $label));
     $button.$setActive($live);
     $this.$addRenderableWidget($button);
@@ -18495,8 +18947,8 @@ nmcgso_OptionsScreen_addGridButton = ($this, $x, $y, $label) => {
 nmcgso_OptionsScreen_render = ($this, $poseStack, $mouseX, $mouseY, $partialTick) => {
     let $titleWidth;
     nleva_EaglerGuiImpl_drawSpriteTiled($rt_s(33), 0.0, 0.0, $this.$width, $this.$height, 0.0, 0.0, 32);
-    $titleWidth = nleva_EaglerGuiImpl_widthOf($rt_s(496));
-    nleva_EaglerGuiImpl_drawText($rt_s(496), ($this.$width / 2 | 0) - $titleWidth / 2.0, 8.0, (-1), 1);
+    $titleWidth = nleva_EaglerGuiImpl_widthOf($rt_s(508));
+    nleva_EaglerGuiImpl_drawText($rt_s(508), ($this.$width / 2 | 0) - $titleWidth / 2.0, 8.0, (-1), 1);
     nmcgs_Screen_render($this, $poseStack, $mouseX, $mouseY, $partialTick);
 },
 nmcgso_OptionsScreen_keyPressed = ($this, $keyCode, $scanCode, $modifiers) => {
@@ -18516,11 +18968,11 @@ nmcgso_OptionsScreen_isPauseScreen = $this => {
 nmcgso_OptionsScreen_lambda$addGridButton$0 = ($this, $label, $b) => {
     if ($this.$minecraft === null)
         return;
-    if (jl_String_equals($rt_s(493), $label))
+    if (jl_String_equals($rt_s(519), $label))
         $this.$minecraft.$setScreen(nmcgso_AccessibilityOptionsScreen__init_0($this, $this.$options5));
-    else if (jl_String_equals($rt_s(494), $label))
+    else if (jl_String_equals($rt_s(520), $label))
         $this.$minecraft.$setScreen(nmcgso_ControlsScreen__init_0($this, $this.$options5));
-    else if (jl_String_equals($rt_s(495), $label))
+    else if (jl_String_equals($rt_s(521), $label))
         $this.$minecraft.$setScreen(nmcgso_SoundOptionsScreen__init_0($this, $this.$options5));
 },
 nmcgso_OptionsScreen_lambda$init$0 = ($this, $button) => {
@@ -18529,8 +18981,8 @@ nmcgso_OptionsScreen_lambda$init$0 = ($this, $button) => {
 nmcgso_OptionsScreen__clinit_ = () => {
 try {
 
-    nmcgso_OptionsScreen_GRID_LEFT = $rt_wrapArray(jl_String, [$rt_s(497), $rt_s(498), $rt_s(499), $rt_s(500), $rt_s(501)]);
-    nmcgso_OptionsScreen_GRID_RIGHT = $rt_wrapArray(jl_String, [$rt_s(495), $rt_s(494), $rt_s(502), $rt_s(493), $rt_s(503)]);
+    nmcgso_OptionsScreen_GRID_LEFT = $rt_wrapArray(jl_String, [$rt_s(522), $rt_s(523), $rt_s(524), $rt_s(525), $rt_s(526)]);
+    nmcgso_OptionsScreen_GRID_RIGHT = $rt_wrapArray(jl_String, [$rt_s(521), $rt_s(520), $rt_s(527), $rt_s(519), $rt_s(528)]);
 
 } catch(__e) { if(typeof window!=="undefined"){if(!window.__eaglerClinitErrors)window.__eaglerClinitErrors=0;if(window.__eaglerClinitErrors<10)console.warn("[ClinitWrap] "+(__e&&__e.message?__e.message:String(__e)));window.__eaglerClinitErrors++;} }};
 function nmcm_ServerList() {
@@ -18550,7 +19002,7 @@ nmcm_ServerList__init_0 = () => {
 nmcm_ServerList_load = $this => {
     let $raw, var$2, var$3, var$4, $line, $split, var$7, var$8, var$9, var$10;
     $this.$entries.$clear();
-    $raw = nlevi_PlatformRuntime_localStorageGet($rt_s(504));
+    $raw = nlevi_PlatformRuntime_localStorageGet($rt_s(529));
     if ($raw !== null && !jl_String_isEmpty($raw)) {
         var$2 = (jl_String_split($raw, $rt_s(92))).data;
         var$3 = var$2.length;
@@ -18579,15 +19031,15 @@ nmcm_ServerList_save = $this => {
         $data = $this.$entries.$get($i);
         if ($i > 0)
             $sb.$append0(10);
-        var$4 = ($sb.$append3(nmcm_ServerList_sanitize($data.$name1))).$append0(1);
+        var$4 = ($sb.$append3(nmcm_ServerList_sanitize($data.$name2))).$append0(1);
         var$5 = $data.$ip;
         var$4.$append3(nmcm_ServerList_sanitize(var$5));
         $i = $i + 1 | 0;
     }
-    nlevi_PlatformRuntime_localStorageSet($rt_s(504), $sb.$toString());
+    nlevi_PlatformRuntime_localStorageSet($rt_s(529), $sb.$toString());
 },
 nmcm_ServerList_sanitize = $value => {
-    return jl_String_trim(jl_String_replace(jl_String_replace($value, $rt_s(92), $rt_s(137)), $rt_s(505), $rt_s(137)));
+    return jl_String_trim(jl_String_replace(jl_String_replace($value, $rt_s(92), $rt_s(137)), $rt_s(530), $rt_s(137)));
 },
 nmcm_ServerList_size = $this => {
     return $this.$entries.$size();
@@ -18687,7 +19139,7 @@ jur_MultiLineEOLSet_hasConsumed = ($this, $matchResult) => {
     return $res;
 },
 jur_MultiLineEOLSet_getName = $this => {
-    return $rt_s(506);
+    return $rt_s(531);
 },
 cmbs_RenderSystem = $rt_classWithoutFields(),
 cmbs_RenderSystem_isOnRenderThread = 0,
@@ -18782,7 +19234,7 @@ try {
     cmbs_RenderSystem_maxSupportTextureSize = (-1);
     cmbs_RenderSystem_shader = null;
     cmbs_RenderSystem_samplerCache = cmbs_SamplerCache__init_0();
-    cmbs_RenderSystem_backendDescription = $rt_s(507);
+    cmbs_RenderSystem_backendDescription = $rt_s(532);
     cmbs_RenderSystem_outputColorTextureOverride = null;
     cmbs_RenderSystem_outputDepthTextureOverride = null;
 
@@ -19032,7 +19484,7 @@ nmcgsm_DirectConnectScreen$1__init_0 = (var_0, var_1, var_2, var_3, var_4, var_5
     return var_6;
 },
 nmcgsm_DirectConnectScreen$1_getTelemetryId = $this => {
-    return $rt_s(508);
+    return $rt_s(533);
 };
 function nmcgsi_InventoryScreen() {
     let a = this; nmcgs_Screen.call(a);
@@ -19111,8 +19563,8 @@ nmcgsi_InventoryScreen_render = ($this, $poseStack, $mouseX, $mouseY, $partialTi
     let $inventory, $hx, $hy, $i, var$9, var$10, var$11, var$12, var$13, $inv, var$15;
     nleva_EaglerGuiImpl_fillRect(0.0, 0.0, $this.$width, $this.$height, (-1341124592));
     nleva_EaglerGuiImpl_drawSprite($rt_s(23), $this.$leftPos, $this.$topPos, 176.0, 166.0);
-    nleva_EaglerGuiImpl_drawText($rt_s(509), $this.$leftPos + 97 | 0, ($this.$topPos + 17 | 0) - 4 | 0, (-12632257), 0);
-    nleva_EaglerGuiImpl_drawText($rt_s(510), $this.$leftPos + 7 | 0, ($this.$topPos + 83 | 0) - 10 | 0, (-12632257), 0);
+    nleva_EaglerGuiImpl_drawText($rt_s(534), $this.$leftPos + 97 | 0, ($this.$topPos + 17 | 0) - 4 | 0, (-12632257), 0);
+    nleva_EaglerGuiImpl_drawText($rt_s(535), $this.$leftPos + 7 | 0, ($this.$topPos + 83 | 0) - 10 | 0, (-12632257), 0);
     $inventory = $this.$minecraft.$getInventory();
     if ($this.$hoveredSlot0 >= 0) {
         if ($this.$hoveredSlot0 < 27) {
@@ -19175,9 +19627,9 @@ nmcgsi_InventoryScreen_mouseClicked = ($this, $mouseX, $mouseY, $button) => {
         if ($slot == 50) {
             $shift = nlevi_PlatformInput_isKeyDown(42);
             $this.$craft0.$clickResult($shift, $inventory);
-            var$7 = !$shift ? $rt_s(511) : $rt_s(512);
+            var$7 = !$shift ? $rt_s(536) : $rt_s(537);
             var$8 = jl_StringBuilder__init_();
-            jl_StringBuilder_append(jl_StringBuilder_append(var$8, $rt_s(513)), var$7);
+            jl_StringBuilder_append(jl_StringBuilder_append(var$8, $rt_s(538)), var$7);
             var$7 = jl_StringBuilder_toString(var$8);
             console.log($rt_ustr(var$7));
         } else if ($slot < 40) {
@@ -19190,7 +19642,7 @@ nmcgsi_InventoryScreen_mouseClicked = ($this, $mouseX, $mouseY, $button) => {
             var$9 = $slot - 40 | 0;
             var$7.$clickCell(var$9, $button, $inventory);
             var$7 = jl_StringBuilder__init_();
-            jl_StringBuilder_append0(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$7, $rt_s(514)), var$9), $rt_s(515)), $button);
+            jl_StringBuilder_append0(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$7, $rt_s(539)), var$9), $rt_s(540)), $button);
             console.log($rt_ustr(jl_StringBuilder_toString(var$7)));
         }
         return 1;
@@ -19207,7 +19659,7 @@ nmcgsi_InventoryScreen_keyPressed = ($this, $keyCode, $scanCode, $modifiers) => 
     if ($keyCode != nmc_KeyMapping_INVENTORY.$getKey0() && !($keyCode == 1 && $this.$shouldCloseOnEsc()))
         return nmcgs_Screen_keyPressed($this, $keyCode, $scanCode, $modifiers);
     var$4 = jl_StringBuilder__init_();
-    jl_StringBuilder_append0(jl_StringBuilder_append(var$4, $rt_s(516)), $keyCode);
+    jl_StringBuilder_append0(jl_StringBuilder_append(var$4, $rt_s(541)), $keyCode);
     console.log($rt_ustr(jl_StringBuilder_toString(var$4)));
     $this.$onClose();
     return 1;
@@ -19414,17 +19866,17 @@ nmc_Direction_getName = $this => {
         case 0:
             break;
         case 1:
-            return $rt_s(517);
+            return $rt_s(542);
         case 2:
-            return $rt_s(518);
+            return $rt_s(543);
         case 3:
-            return $rt_s(519);
+            return $rt_s(544);
         case 4:
-            return $rt_s(520);
+            return $rt_s(545);
         default:
-            return $rt_s(521);
+            return $rt_s(546);
     }
-    return $rt_s(522);
+    return $rt_s(547);
 },
 nmc_Direction__clinit_ = () => {
 try {
@@ -19552,7 +20004,7 @@ jt_DecimalFormatSymbols_clone = $this => {
         }
         return var$1;
     }
-    $rt_throw(jl_AssertionError__init_0($rt_s(523), $e));
+    $rt_throw(jl_AssertionError__init_0($rt_s(548), $e));
 };
 function ju_HashMap$AbstractMapIterator() {
     let a = this; jl_Object.call(a);
@@ -19933,7 +20385,7 @@ function ju_IllegalFormatPrecisionException() {
 let ju_IllegalFormatPrecisionException__init_ = ($this, $precision) => {
     let var$2;
     var$2 = jl_StringBuilder__init_();
-    jl_StringBuilder_append0(jl_StringBuilder_append(var$2, $rt_s(524)), $precision);
+    jl_StringBuilder_append0(jl_StringBuilder_append(var$2, $rt_s(549)), $precision);
     ju_IllegalFormatException__init_($this, jl_StringBuilder_toString(var$2));
     $this.$precision2 = $precision;
 },
@@ -20040,17 +20492,17 @@ nleva_PanoramaRenderer_render = ($gl, $fbWidth, $fbHeight) => {
 nleva_PanoramaRenderer_init = $gl => {
     let $vsh, $fsh, $tri, var$5, var$6, $vboData, $i, var$9, $posAttrib;
     nleva_PanoramaRenderer_$callClinit();
-    $vsh = $rt_s(525);
-    $fsh = $rt_s(526);
-    nleva_PanoramaRenderer_panoramaProgram = nleva_EaglerShaderImpl_createProgramFromSource($vsh, $fsh, $rt_s(527));
+    $vsh = $rt_s(550);
+    $fsh = $rt_s(551);
+    nleva_PanoramaRenderer_panoramaProgram = nleva_EaglerShaderImpl_createProgramFromSource($vsh, $fsh, $rt_s(552));
     if (nleva_PanoramaRenderer_panoramaProgram === null) {
         console.error("[PanoramaRenderer] failed to create the panorama program");
         return;
     }
-    nleva_PanoramaRenderer_uYaw = nleva_EaglerShaderImpl_getUniformLocation(nleva_PanoramaRenderer_panoramaProgram, $rt_s(528));
-    nleva_PanoramaRenderer_uPitch = nleva_EaglerShaderImpl_getUniformLocation(nleva_PanoramaRenderer_panoramaProgram, $rt_s(529));
-    nleva_PanoramaRenderer_uTanHalfFov = nleva_EaglerShaderImpl_getUniformLocation(nleva_PanoramaRenderer_panoramaProgram, $rt_s(530));
-    nleva_PanoramaRenderer_uAspect = nleva_EaglerShaderImpl_getUniformLocation(nleva_PanoramaRenderer_panoramaProgram, $rt_s(531));
+    nleva_PanoramaRenderer_uYaw = nleva_EaglerShaderImpl_getUniformLocation(nleva_PanoramaRenderer_panoramaProgram, $rt_s(553));
+    nleva_PanoramaRenderer_uPitch = nleva_EaglerShaderImpl_getUniformLocation(nleva_PanoramaRenderer_panoramaProgram, $rt_s(554));
+    nleva_PanoramaRenderer_uTanHalfFov = nleva_EaglerShaderImpl_getUniformLocation(nleva_PanoramaRenderer_panoramaProgram, $rt_s(555));
+    nleva_PanoramaRenderer_uAspect = nleva_EaglerShaderImpl_getUniformLocation(nleva_PanoramaRenderer_panoramaProgram, $rt_s(556));
     $tri = $rt_createFloatArray(6);
     var$5 = (__safe($tri).data||[]);
     var$5[0] = (-1.0);
@@ -20118,7 +20570,7 @@ nleva_PanoramaRenderer_pollFaces = $gl => {
                     nlevi_PlatformOpenGL__wglBindTexture(35866, null);
                     nleva_PanoramaRenderer_faceTexture = $tex;
                     var$6 = jl_StringBuilder__init_();
-                    jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append1(jl_StringBuilder_append0(jl_StringBuilder_append(var$6, $rt_s(532)), $faceW), 120), $faceH), $rt_s(533));
+                    jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append1(jl_StringBuilder_append0(jl_StringBuilder_append(var$6, $rt_s(557)), $faceW), 120), $faceH), $rt_s(558));
                     console.log($rt_ustr(jl_StringBuilder_toString(var$6)));
                     return;
                 }
@@ -20141,7 +20593,7 @@ nleva_PanoramaRenderer_pollFaces = $gl => {
             var$9 = $data.w;
             var$10 = $data.h;
             var$6 = jl_StringBuilder__init_();
-            jl_StringBuilder_append1(jl_StringBuilder_append0(jl_StringBuilder_append1(jl_StringBuilder_append0(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append1(jl_StringBuilder_append0(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$6, $rt_s(534)), $f), $rt_s(535)), var$9), 120), var$10), $rt_s(536)), $faceW), 120), $faceH), 41);
+            jl_StringBuilder_append1(jl_StringBuilder_append0(jl_StringBuilder_append1(jl_StringBuilder_append0(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append1(jl_StringBuilder_append0(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$6, $rt_s(559)), $f), $rt_s(560)), var$9), 120), var$10), $rt_s(561)), $faceW), 120), $faceH), 41);
             var$6 = jl_StringBuilder_toString(var$6);
             console.warn($rt_ustr(var$6));
             return;
@@ -20153,7 +20605,7 @@ nleva_PanoramaRenderer_pollFaces = $gl => {
         if (nleva_GuiSprites_isFailed($name)) {
             nleva_PanoramaRenderer_facesFailed = 1;
             var$6 = jl_StringBuilder__init_();
-            jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$6, $rt_s(537)), $name), $rt_s(538));
+            jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$6, $rt_s(562)), $name), $rt_s(563));
             console.warn($rt_ustr(jl_StringBuilder_toString(var$6)));
             return;
         }
@@ -20175,7 +20627,7 @@ nleva_PanoramaRenderer_wrapDegrees = $v => {
 nleva_PanoramaRenderer__clinit_ = () => {
 try {
 
-    nleva_PanoramaRenderer_FACE_SUFFIXES = $rt_wrapArray(jl_String, [$rt_s(358), $rt_s(539), $rt_s(540), $rt_s(541), $rt_s(542), $rt_s(543)]);
+    nleva_PanoramaRenderer_FACE_SUFFIXES = $rt_wrapArray(jl_String, [$rt_s(372), $rt_s(564), $rt_s(565), $rt_s(566), $rt_s(567), $rt_s(568)]);
     nleva_PanoramaRenderer_FACE_YAW = $rt_createFloatArrayFromData([0.0, (-90.0), 180.0, 90.0]);
     nleva_PanoramaRenderer_initialized = 0;
     nleva_PanoramaRenderer_panoramaProgram = null;
@@ -20339,7 +20791,7 @@ otji_JSWrapper$Helper$FinalizationRegistryConsumer = $rt_classWithoutFields(0),
 nlevi_PlatformInput$WheelCallback = $rt_classWithoutFields(0);
 function nmc_User() {
     let a = this; jl_Object.call(a);
-    a.$name8 = null;
+    a.$name9 = null;
     a.$uuid = null;
     a.$accessToken = null;
     a.$xuid = null;
@@ -20347,7 +20799,7 @@ function nmc_User() {
 }
 let nmc_User__init_ = ($this, $name, $uuid, $accessToken, $xuid, $clientId) => {
     jl_Object__init_($this);
-    $this.$name8 = $name;
+    $this.$name9 = $name;
     $this.$uuid = $uuid;
     $this.$accessToken = $accessToken;
     $this.$xuid = $xuid;
@@ -20359,7 +20811,7 @@ nmc_User__init_0 = (var_0, var_1, var_2, var_3, var_4) => {
     return var_5;
 },
 nmc_User_getName = $this => {
-    return $this.$name8;
+    return $this.$name9;
 },
 jur_AbstractCharClass$LazyJavaUnicodeIdentifierPart = $rt_classWithoutFields(jur_AbstractCharClass$LazyCharClass),
 jur_AbstractCharClass$LazyJavaUnicodeIdentifierPart__init_ = $this => {
@@ -20407,7 +20859,7 @@ jur_PatternSyntaxException_getMessage = $this => {
         var$4 = $this.$index3;
         var$5 = $this.$pattern1;
         var$6 = jl_StringBuilder__init_();
-        jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append0(var$6, var$4), $rt_s(357)), var$5), $rt_s(357)), $filler);
+        jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append0(var$6, var$4), $rt_s(371)), var$5), $rt_s(371)), $filler);
         var$5 = jl_StringBuilder_toString(var$6);
     } else
         var$5 = $rt_s(74);
@@ -20551,166 +21003,166 @@ try {
     nmwlb_Blocks_CREATIVE_NATURAL = ju_ArrayList__init_();
     nmwlb_Blocks_TEXTURE_NAMES = ju_ArrayList__init_();
     nmwlb_Blocks_byId0 = $rt_createArray(nmwlb_Blocks$Block, 512);
-    var$1 = nmwlb_Blocks$Block__init_(0, $rt_s(544), $rt_s(545), 0.0, 0, null, null, null, 0, 0, 0);
+    var$1 = nmwlb_Blocks$Block__init_(0, $rt_s(569), $rt_s(570), 0.0, 0, null, null, null, 0, 0, 0);
     nmwlb_Blocks_AIR_BLOCK = nmwlb_Blocks_register0(var$1);
-    nmwlb_Blocks_STONE_BLOCK = nmwlb_Blocks_register0(nmwlb_Blocks$Block__init_(1, $rt_s(546), $rt_s(547), 1.5, 1, $rt_s(546), $rt_s(546), $rt_s(546), 1, 0, 0));
-    nmwlb_Blocks_COBBLESTONE_BLOCK = nmwlb_Blocks_register0(nmwlb_Blocks$Block__init_(4, $rt_s(548), $rt_s(549), 2.0, 1, $rt_s(548), $rt_s(548), $rt_s(548), 1, 0, 0));
-    nmwlb_Blocks_GRASS_BLOCK_BLOCK = nmwlb_Blocks_register0(nmwlb_Blocks$Block__init_(9, $rt_s(550), $rt_s(551), 0.6000000238418579, 0, $rt_s(552), $rt_s(553), $rt_s(554), 3, (-7226023), 0));
-    nmwlb_Blocks_DIRT_BLOCK = nmwlb_Blocks_register0(nmwlb_Blocks$Block__init_(10, $rt_s(554), $rt_s(555), 0.5, 0, $rt_s(554), $rt_s(554), $rt_s(554), 3, 0, 0));
-    nmwlb_Blocks_OAK_PLANKS_BLOCK = nmwlb_Blocks_register0(nmwlb_Blocks$Block__init_(15, $rt_s(556), $rt_s(557), 2.0, 0, $rt_s(556), $rt_s(556), $rt_s(556), 1, 0, 0));
-    nmwlb_Blocks_BEDROCK_BLOCK = nmwlb_Blocks_register0(nmwlb_Blocks$Block__init_(33, $rt_s(558), $rt_s(559), (-1.0), 1, $rt_s(558), $rt_s(558), $rt_s(558), 0, 0, 0));
-    nmwlb_Blocks_register(5, $rt_s(560), $rt_s(561), 2.0, 1, $rt_s(560), $rt_s(560), $rt_s(560), 1, 0, 0);
-    nmwlb_Blocks_register(6, $rt_s(562), $rt_s(563), 1.5, 1, $rt_s(562), $rt_s(562), $rt_s(562), 1, 0, 0);
-    nmwlb_Blocks_register(7, $rt_s(564), $rt_s(565), 1.5, 1, $rt_s(564), $rt_s(564), $rt_s(564), 1, 0, 0);
-    nmwlb_Blocks_register(8, $rt_s(566), $rt_s(567), 1.5, 1, $rt_s(566), $rt_s(566), $rt_s(566), 1, 0, 0);
-    nmwlb_Blocks_register(11, $rt_s(568), $rt_s(569), 0.5, 0, $rt_s(568), $rt_s(568), $rt_s(568), 3, 0, 0);
-    nmwlb_Blocks_register(12, $rt_s(570), $rt_s(571), 0.5, 0, $rt_s(572), $rt_s(573), $rt_s(554), 3, 0, 0);
-    nmwlb_Blocks_register(13, $rt_s(574), $rt_s(575), 0.5, 0, $rt_s(574), $rt_s(574), $rt_s(574), 3, 0, 0);
-    nmwlb_Blocks_register(14, $rt_s(576), $rt_s(577), 0.5, 0, $rt_s(576), $rt_s(576), $rt_s(576), 3, 0, 0);
-    nmwlb_Blocks_register(16, $rt_s(578), $rt_s(579), 2.0, 0, $rt_s(578), $rt_s(578), $rt_s(578), 1, 0, 0);
-    nmwlb_Blocks_register(17, $rt_s(580), $rt_s(581), 2.0, 0, $rt_s(580), $rt_s(580), $rt_s(580), 1, 0, 0);
-    nmwlb_Blocks_register(18, $rt_s(582), $rt_s(583), 2.0, 0, $rt_s(582), $rt_s(582), $rt_s(582), 1, 0, 0);
-    nmwlb_Blocks_register(19, $rt_s(584), $rt_s(585), 2.0, 0, $rt_s(584), $rt_s(584), $rt_s(584), 1, 0, 0);
-    nmwlb_Blocks_register(20, $rt_s(586), $rt_s(587), 2.0, 0, $rt_s(586), $rt_s(586), $rt_s(586), 1, 0, 0);
-    nmwlb_Blocks_register(21, $rt_s(588), $rt_s(589), 2.0, 0, $rt_s(588), $rt_s(588), $rt_s(588), 1, 0, 0);
-    nmwlb_Blocks_register(22, $rt_s(590), $rt_s(591), 2.0, 0, $rt_s(590), $rt_s(590), $rt_s(590), 1, 0, 0);
-    nmwlb_Blocks_register(23, $rt_s(592), $rt_s(593), 2.0, 0, $rt_s(592), $rt_s(592), $rt_s(592), 1, 0, 0);
-    nmwlb_Blocks_register(34, $rt_s(594), $rt_s(595), 3.0, 1, $rt_s(594), $rt_s(594), $rt_s(594), 3, 0, 0);
-    nmwlb_Blocks_register(35, $rt_s(596), $rt_s(597), 4.5, 1, $rt_s(596), $rt_s(596), $rt_s(596), 3, 0, 0);
-    nmwlb_Blocks_register(36, $rt_s(598), $rt_s(599), 3.0, 1, $rt_s(598), $rt_s(598), $rt_s(598), 3, 0, 0);
-    nmwlb_Blocks_register(37, $rt_s(600), $rt_s(601), 4.5, 1, $rt_s(600), $rt_s(600), $rt_s(600), 3, 0, 0);
-    nmwlb_Blocks_register(38, $rt_s(602), $rt_s(603), 3.0, 1, $rt_s(602), $rt_s(602), $rt_s(602), 3, 0, 0);
-    nmwlb_Blocks_register(39, $rt_s(604), $rt_s(605), 4.5, 1, $rt_s(604), $rt_s(604), $rt_s(604), 3, 0, 0);
-    nmwlb_Blocks_register(40, $rt_s(606), $rt_s(607), 3.0, 1, $rt_s(606), $rt_s(606), $rt_s(606), 3, 0, 0);
-    nmwlb_Blocks_register(41, $rt_s(608), $rt_s(609), 4.5, 1, $rt_s(608), $rt_s(608), $rt_s(608), 3, 0, 0);
-    nmwlb_Blocks_register(42, $rt_s(610), $rt_s(611), 3.0, 1, $rt_s(610), $rt_s(610), $rt_s(610), 3, 0, 0);
-    nmwlb_Blocks_register(43, $rt_s(612), $rt_s(613), 4.5, 1, $rt_s(612), $rt_s(612), $rt_s(612), 3, 0, 0);
-    nmwlb_Blocks_register(44, $rt_s(614), $rt_s(615), 3.0, 1, $rt_s(614), $rt_s(614), $rt_s(614), 3, 0, 0);
-    nmwlb_Blocks_register(45, $rt_s(616), $rt_s(617), 4.5, 1, $rt_s(616), $rt_s(616), $rt_s(616), 3, 0, 0);
-    nmwlb_Blocks_register(46, $rt_s(618), $rt_s(619), 3.0, 1, $rt_s(618), $rt_s(618), $rt_s(618), 3, 0, 0);
-    nmwlb_Blocks_register(47, $rt_s(620), $rt_s(621), 4.5, 1, $rt_s(620), $rt_s(620), $rt_s(620), 3, 0, 0);
-    nmwlb_Blocks_register(48, $rt_s(622), $rt_s(623), 3.0, 1, $rt_s(622), $rt_s(622), $rt_s(622), 3, 0, 0);
-    nmwlb_Blocks_register(49, $rt_s(624), $rt_s(625), 4.5, 1, $rt_s(624), $rt_s(624), $rt_s(624), 3, 0, 0);
-    nmwlb_Blocks_register(256, $rt_s(626), $rt_s(627), 1.5, 1, $rt_s(626), $rt_s(626), $rt_s(626), 1, 0, 0);
-    nmwlb_Blocks_register(257, $rt_s(628), $rt_s(629), 2.0, 1, $rt_s(628), $rt_s(628), $rt_s(628), 1, 0, 0);
-    nmwlb_Blocks_register(258, $rt_s(630), $rt_s(631), 1.5, 1, $rt_s(630), $rt_s(630), $rt_s(630), 1, 0, 0);
-    nmwlb_Blocks_register(259, $rt_s(632), $rt_s(633), 2.0, 1, $rt_s(632), $rt_s(632), $rt_s(632), 1, 0, 0);
-    nmwlb_Blocks_register(260, $rt_s(634), $rt_s(635), 1.5, 1, $rt_s(634), $rt_s(634), $rt_s(634), 1, 0, 0);
-    nmwlb_Blocks_register(261, $rt_s(636), $rt_s(637), 2.0, 1, $rt_s(636), $rt_s(636), $rt_s(636), 1, 0, 0);
-    nmwlb_Blocks_register(262, $rt_s(638), $rt_s(639), 3.0, 1, $rt_s(640), $rt_s(638), $rt_s(640), 1, 0, 0);
-    nmwlb_Blocks_register(263, $rt_s(641), $rt_s(642), 3.5, 1, $rt_s(641), $rt_s(641), $rt_s(641), 1, 0, 0);
-    nmwlb_Blocks_register(264, $rt_s(643), $rt_s(644), 3.5, 1, $rt_s(643), $rt_s(643), $rt_s(643), 1, 0, 0);
-    nmwlb_Blocks_register(265, $rt_s(645), $rt_s(646), 3.5, 1, $rt_s(645), $rt_s(645), $rt_s(645), 1, 0, 0);
-    nmwlb_Blocks_register(266, $rt_s(647), $rt_s(648), 3.5, 1, $rt_s(647), $rt_s(647), $rt_s(647), 1, 0, 0);
-    nmwlb_Blocks_register(267, $rt_s(649), $rt_s(650), 1.5, 1, $rt_s(651), $rt_s(649), $rt_s(651), 1, 0, 0);
-    nmwlb_Blocks_register(268, $rt_s(652), $rt_s(653), 2.0, 1, $rt_s(652), $rt_s(652), $rt_s(652), 1, 0, 0);
-    nmwlb_Blocks_register(269, $rt_s(654), $rt_s(655), 2.0, 1, $rt_s(654), $rt_s(654), $rt_s(654), 1, 0, 0);
-    nmwlb_Blocks_register(270, $rt_s(656), $rt_s(657), 0.800000011920929, 1, $rt_s(658), $rt_s(656), $rt_s(659), 1, 0, 0);
-    nmwlb_Blocks_register(271, $rt_s(660), $rt_s(661), 2.0, 1, $rt_s(658), $rt_s(658), $rt_s(658), 1, 0, 0);
-    nmwlb_Blocks_register(272, $rt_s(662), $rt_s(663), 0.800000011920929, 1, $rt_s(664), $rt_s(662), $rt_s(665), 1, 0, 0);
-    nmwlb_Blocks_register(273, $rt_s(666), $rt_s(667), 2.0, 1, $rt_s(664), $rt_s(664), $rt_s(664), 1, 0, 0);
-    nmwlb_Blocks_register(274, $rt_s(668), $rt_s(669), 2.0, 1, $rt_s(668), $rt_s(668), $rt_s(668), 1, 0, 0);
-    nmwlb_Blocks$Block_nonOpaque(nmwlb_Blocks_register(275, $rt_s(670), $rt_s(671), 0.30000001192092896, 0, $rt_s(670), $rt_s(670), $rt_s(670), 1, 0, 0));
-    nmwlb_Blocks$Block_nonOpaque(nmwlb_Blocks_register(276, $rt_s(672), $rt_s(673), 0.30000001192092896, 0, $rt_s(672), $rt_s(672), $rt_s(672), 1, 0, 0));
-    nmwlb_Blocks_register(277, $rt_s(674), $rt_s(675), 50.0, 1, $rt_s(674), $rt_s(674), $rt_s(674), 1, 0, 0);
-    nmwlb_Blocks_register(278, $rt_s(676), $rt_s(677), 50.0, 1, $rt_s(676), $rt_s(676), $rt_s(676), 1, 0, 0);
-    nmwlb_Blocks_register(279, $rt_s(678), $rt_s(679), 1.5, 1, $rt_s(678), $rt_s(678), $rt_s(678), 1, 0, 0);
-    nmwlb_Blocks_register(280, $rt_s(680), $rt_s(681), 3.0, 1, $rt_s(680), $rt_s(680), $rt_s(680), 1, 0, 0);
-    nmwlb_Blocks_register(281, $rt_s(682), $rt_s(683), 3.0, 1, $rt_s(682), $rt_s(682), $rt_s(682), 1, 0, 0);
-    nmwlb_Blocks_register(282, $rt_s(684), $rt_s(685), 0.4000000059604645, 1, $rt_s(684), $rt_s(684), $rt_s(684), 1, 0, 0);
-    nmwlb_Blocks_register(283, $rt_s(686), $rt_s(687), 2.0, 1, $rt_s(686), $rt_s(686), $rt_s(686), 1, 0, 0);
-    nmwlb_Blocks_register(284, $rt_s(688), $rt_s(689), 2.0, 1, $rt_s(688), $rt_s(688), $rt_s(688), 1, 0, 0);
-    nmwlb_Blocks_register(285, $rt_s(690), $rt_s(691), 0.800000011920929, 1, $rt_s(692), $rt_s(693), $rt_s(692), 1, 0, 0);
-    nmwlb_Blocks_register(286, $rt_s(694), $rt_s(695), 2.0, 1, $rt_s(696), $rt_s(696), $rt_s(696), 1, 0, 0);
-    nmwlb_Blocks_register(287, $rt_s(697), $rt_s(698), 1.5, 1, $rt_s(697), $rt_s(697), $rt_s(697), 1, 0, 0);
-    nmwlb_Blocks_register(288, $rt_s(699), $rt_s(700), 1.5, 1, $rt_s(699), $rt_s(699), $rt_s(699), 1, 0, 0);
-    nmwlb_Blocks_register(289, $rt_s(701), $rt_s(702), 1.5, 0, $rt_s(556), $rt_s(701), $rt_s(556), 1, 0, 0);
-    nmwlb_Blocks_register(290, $rt_s(703), $rt_s(704), 5.0, 1, $rt_s(703), $rt_s(703), $rt_s(703), 1, 0, 0);
-    nmwlb_Blocks_register(291, $rt_s(705), $rt_s(706), 3.0, 1, $rt_s(705), $rt_s(705), $rt_s(705), 1, 0, 0);
-    nmwlb_Blocks_register(292, $rt_s(707), $rt_s(708), 5.0, 1, $rt_s(707), $rt_s(707), $rt_s(707), 1, 0, 0);
-    nmwlb_Blocks_register(293, $rt_s(709), $rt_s(710), 5.0, 1, $rt_s(709), $rt_s(709), $rt_s(709), 1, 0, 0);
-    nmwlb_Blocks_register(294, $rt_s(711), $rt_s(712), 3.0, 1, $rt_s(711), $rt_s(711), $rt_s(711), 1, 0, 0);
-    nmwlb_Blocks_register(295, $rt_s(713), $rt_s(714), 5.0, 1, $rt_s(713), $rt_s(713), $rt_s(713), 1, 0, 0);
-    nmwlb_Blocks_register(296, $rt_s(715), $rt_s(716), 3.0, 1, $rt_s(715), $rt_s(715), $rt_s(715), 1, 0, 0);
-    nmwlb_Blocks_register(297, $rt_s(717), $rt_s(718), 0.800000011920929, 0, $rt_s(717), $rt_s(717), $rt_s(717), 2, 0, 0);
-    nmwlb_Blocks_register(298, $rt_s(719), $rt_s(720), 0.800000011920929, 0, $rt_s(719), $rt_s(719), $rt_s(719), 2, 0, 0);
-    nmwlb_Blocks_register(299, $rt_s(721), $rt_s(722), 0.800000011920929, 0, $rt_s(721), $rt_s(721), $rt_s(721), 2, 0, 0);
-    nmwlb_Blocks_register(300, $rt_s(723), $rt_s(724), 0.800000011920929, 0, $rt_s(723), $rt_s(723), $rt_s(723), 2, 0, 0);
-    nmwlb_Blocks_register(301, $rt_s(725), $rt_s(726), 0.800000011920929, 0, $rt_s(725), $rt_s(725), $rt_s(725), 2, 0, 0);
-    nmwlb_Blocks_register(302, $rt_s(727), $rt_s(728), 0.800000011920929, 0, $rt_s(727), $rt_s(727), $rt_s(727), 2, 0, 0);
-    nmwlb_Blocks_register(303, $rt_s(729), $rt_s(730), 0.800000011920929, 0, $rt_s(729), $rt_s(729), $rt_s(729), 2, 0, 0);
-    nmwlb_Blocks_register(304, $rt_s(731), $rt_s(732), 0.800000011920929, 0, $rt_s(731), $rt_s(731), $rt_s(731), 2, 0, 0);
-    nmwlb_Blocks_register(305, $rt_s(733), $rt_s(734), 0.800000011920929, 0, $rt_s(733), $rt_s(733), $rt_s(733), 2, 0, 0);
-    nmwlb_Blocks_register(306, $rt_s(735), $rt_s(736), 0.800000011920929, 0, $rt_s(735), $rt_s(735), $rt_s(735), 2, 0, 0);
-    nmwlb_Blocks_register(307, $rt_s(737), $rt_s(738), 0.800000011920929, 0, $rt_s(737), $rt_s(737), $rt_s(737), 2, 0, 0);
-    nmwlb_Blocks_register(308, $rt_s(739), $rt_s(740), 0.800000011920929, 0, $rt_s(739), $rt_s(739), $rt_s(739), 2, 0, 0);
-    nmwlb_Blocks_register(309, $rt_s(741), $rt_s(742), 0.800000011920929, 0, $rt_s(741), $rt_s(741), $rt_s(741), 2, 0, 0);
-    nmwlb_Blocks_register(310, $rt_s(743), $rt_s(744), 0.800000011920929, 0, $rt_s(743), $rt_s(743), $rt_s(743), 2, 0, 0);
-    nmwlb_Blocks_register(311, $rt_s(745), $rt_s(746), 0.800000011920929, 0, $rt_s(745), $rt_s(745), $rt_s(745), 2, 0, 0);
-    nmwlb_Blocks_register(312, $rt_s(747), $rt_s(748), 0.800000011920929, 0, $rt_s(747), $rt_s(747), $rt_s(747), 2, 0, 0);
-    nmwlb_Blocks_register(313, $rt_s(749), $rt_s(750), 1.7999999523162842, 1, $rt_s(749), $rt_s(749), $rt_s(749), 2, 0, 0);
-    nmwlb_Blocks_register(314, $rt_s(751), $rt_s(752), 1.7999999523162842, 1, $rt_s(751), $rt_s(751), $rt_s(751), 2, 0, 0);
-    nmwlb_Blocks_register(315, $rt_s(753), $rt_s(754), 1.7999999523162842, 1, $rt_s(753), $rt_s(753), $rt_s(753), 2, 0, 0);
-    nmwlb_Blocks_register(316, $rt_s(755), $rt_s(756), 1.7999999523162842, 1, $rt_s(755), $rt_s(755), $rt_s(755), 2, 0, 0);
-    nmwlb_Blocks_register(317, $rt_s(757), $rt_s(758), 1.7999999523162842, 1, $rt_s(757), $rt_s(757), $rt_s(757), 2, 0, 0);
-    nmwlb_Blocks_register(318, $rt_s(759), $rt_s(760), 1.7999999523162842, 1, $rt_s(759), $rt_s(759), $rt_s(759), 2, 0, 0);
-    nmwlb_Blocks_register(319, $rt_s(761), $rt_s(762), 1.7999999523162842, 1, $rt_s(761), $rt_s(761), $rt_s(761), 2, 0, 0);
-    nmwlb_Blocks_register(320, $rt_s(763), $rt_s(764), 1.7999999523162842, 1, $rt_s(763), $rt_s(763), $rt_s(763), 2, 0, 0);
-    nmwlb_Blocks_register(321, $rt_s(765), $rt_s(766), 1.7999999523162842, 1, $rt_s(765), $rt_s(765), $rt_s(765), 2, 0, 0);
-    nmwlb_Blocks_register(322, $rt_s(767), $rt_s(768), 1.7999999523162842, 1, $rt_s(767), $rt_s(767), $rt_s(767), 2, 0, 0);
-    nmwlb_Blocks_register(323, $rt_s(769), $rt_s(770), 1.7999999523162842, 1, $rt_s(769), $rt_s(769), $rt_s(769), 2, 0, 0);
-    nmwlb_Blocks_register(324, $rt_s(771), $rt_s(772), 1.7999999523162842, 1, $rt_s(771), $rt_s(771), $rt_s(771), 2, 0, 0);
-    nmwlb_Blocks_register(325, $rt_s(773), $rt_s(774), 1.7999999523162842, 1, $rt_s(773), $rt_s(773), $rt_s(773), 2, 0, 0);
-    nmwlb_Blocks_register(326, $rt_s(775), $rt_s(776), 1.7999999523162842, 1, $rt_s(775), $rt_s(775), $rt_s(775), 2, 0, 0);
-    nmwlb_Blocks_register(327, $rt_s(777), $rt_s(778), 1.7999999523162842, 1, $rt_s(777), $rt_s(777), $rt_s(777), 2, 0, 0);
-    nmwlb_Blocks_register(328, $rt_s(779), $rt_s(780), 1.7999999523162842, 1, $rt_s(779), $rt_s(779), $rt_s(779), 2, 0, 0);
-    nmwlb_Blocks_register(329, $rt_s(781), $rt_s(782), 1.25, 1, $rt_s(781), $rt_s(781), $rt_s(781), 2, 0, 0);
-    nmwlb_Blocks_register(330, $rt_s(783), $rt_s(784), 1.25, 1, $rt_s(783), $rt_s(783), $rt_s(783), 2, 0, 0);
-    nmwlb_Blocks_register(331, $rt_s(785), $rt_s(786), 1.25, 1, $rt_s(785), $rt_s(785), $rt_s(785), 2, 0, 0);
-    nmwlb_Blocks_register(332, $rt_s(787), $rt_s(788), 1.25, 1, $rt_s(787), $rt_s(787), $rt_s(787), 2, 0, 0);
-    nmwlb_Blocks_register(333, $rt_s(789), $rt_s(790), 1.25, 1, $rt_s(789), $rt_s(789), $rt_s(789), 2, 0, 0);
-    nmwlb_Blocks_register(334, $rt_s(791), $rt_s(792), 1.25, 1, $rt_s(791), $rt_s(791), $rt_s(791), 2, 0, 0);
-    nmwlb_Blocks_register(335, $rt_s(793), $rt_s(794), 1.25, 1, $rt_s(793), $rt_s(793), $rt_s(793), 2, 0, 0);
-    nmwlb_Blocks_register(336, $rt_s(795), $rt_s(796), 1.25, 1, $rt_s(795), $rt_s(795), $rt_s(795), 2, 0, 0);
-    nmwlb_Blocks_register(337, $rt_s(797), $rt_s(798), 1.25, 1, $rt_s(797), $rt_s(797), $rt_s(797), 2, 0, 0);
-    nmwlb_Blocks_register(338, $rt_s(799), $rt_s(800), 1.25, 1, $rt_s(799), $rt_s(799), $rt_s(799), 2, 0, 0);
-    nmwlb_Blocks_register(339, $rt_s(801), $rt_s(802), 1.25, 1, $rt_s(801), $rt_s(801), $rt_s(801), 2, 0, 0);
-    nmwlb_Blocks_register(340, $rt_s(803), $rt_s(804), 1.25, 1, $rt_s(803), $rt_s(803), $rt_s(803), 2, 0, 0);
-    nmwlb_Blocks_register(341, $rt_s(805), $rt_s(806), 1.25, 1, $rt_s(805), $rt_s(805), $rt_s(805), 2, 0, 0);
-    nmwlb_Blocks_register(342, $rt_s(807), $rt_s(808), 1.25, 1, $rt_s(807), $rt_s(807), $rt_s(807), 2, 0, 0);
-    nmwlb_Blocks_register(343, $rt_s(809), $rt_s(810), 1.25, 1, $rt_s(809), $rt_s(809), $rt_s(809), 2, 0, 0);
-    nmwlb_Blocks_register(344, $rt_s(811), $rt_s(812), 1.25, 1, $rt_s(811), $rt_s(811), $rt_s(811), 2, 0, 0);
-    nmwlb_Blocks_register(345, $rt_s(813), $rt_s(814), 0.5, 0, $rt_s(813), $rt_s(813), $rt_s(813), 3, 0, 0);
-    nmwlb_Blocks_register(346, $rt_s(815), $rt_s(816), 0.5, 0, $rt_s(815), $rt_s(815), $rt_s(815), 3, 0, 0);
-    nmwlb_Blocks_register(347, $rt_s(817), $rt_s(818), 0.6000000238418579, 0, $rt_s(817), $rt_s(817), $rt_s(817), 3, 0, 0);
-    nmwlb_Blocks_register(348, $rt_s(819), $rt_s(820), 0.6000000238418579, 0, $rt_s(819), $rt_s(819), $rt_s(819), 3, 0, 0);
-    nmwlb_Blocks_register(349, $rt_s(821), $rt_s(822), 0.20000000298023224, 1, $rt_s(823), $rt_s(823), $rt_s(823), 3, 0, 0);
-    nmwlb_Blocks_register(350, $rt_s(824), $rt_s(825), 0.10000000149011612, 0, $rt_s(824), $rt_s(824), $rt_s(824), 3, 0, 0);
-    nmwlb_Blocks_register(351, $rt_s(826), $rt_s(827), 2.0, 0, $rt_s(828), $rt_s(826), $rt_s(828), 3, 0, 0);
-    nmwlb_Blocks_register(352, $rt_s(829), $rt_s(830), 2.0, 0, $rt_s(831), $rt_s(829), $rt_s(831), 3, 0, 0);
-    nmwlb_Blocks_register(353, $rt_s(832), $rt_s(833), 2.0, 0, $rt_s(834), $rt_s(832), $rt_s(834), 3, 0, 0);
-    nmwlb_Blocks_register(354, $rt_s(835), $rt_s(836), 2.0, 0, $rt_s(837), $rt_s(835), $rt_s(837), 3, 0, 0);
-    nmwlb_Blocks_register(355, $rt_s(838), $rt_s(839), 2.0, 0, $rt_s(840), $rt_s(838), $rt_s(840), 3, 0, 0);
-    nmwlb_Blocks_register(356, $rt_s(841), $rt_s(842), 2.0, 0, $rt_s(843), $rt_s(841), $rt_s(843), 3, 0, 0);
-    nmwlb_Blocks_register(357, $rt_s(844), $rt_s(845), 2.0, 0, $rt_s(846), $rt_s(844), $rt_s(846), 3, 0, 0);
-    nmwlb_Blocks_register(358, $rt_s(847), $rt_s(848), 2.0, 0, $rt_s(849), $rt_s(847), $rt_s(849), 3, 0, 0);
-    nmwlb_Blocks$Block_nonOpaque(nmwlb_Blocks_register(359, $rt_s(850), $rt_s(851), 0.20000000298023224, 0, $rt_s(850), $rt_s(850), $rt_s(850), 3, 0, 7842607));
-    nmwlb_Blocks$Block_nonOpaque(nmwlb_Blocks_register(360, $rt_s(852), $rt_s(853), 0.20000000298023224, 0, $rt_s(852), $rt_s(852), $rt_s(852), 3, 0, 6396257));
-    nmwlb_Blocks$Block_nonOpaque(nmwlb_Blocks_register(361, $rt_s(854), $rt_s(855), 0.20000000298023224, 0, $rt_s(854), $rt_s(854), $rt_s(854), 3, 0, 8431445));
-    nmwlb_Blocks$Block_nonOpaque(nmwlb_Blocks_register(362, $rt_s(856), $rt_s(857), 0.20000000298023224, 0, $rt_s(856), $rt_s(856), $rt_s(856), 3, 0, 7842607));
-    nmwlb_Blocks$Block_nonOpaque(nmwlb_Blocks_register(363, $rt_s(858), $rt_s(859), 0.20000000298023224, 0, $rt_s(858), $rt_s(858), $rt_s(858), 3, 0, 7842607));
-    nmwlb_Blocks$Block_nonOpaque(nmwlb_Blocks_register(364, $rt_s(860), $rt_s(861), 0.20000000298023224, 0, $rt_s(860), $rt_s(860), $rt_s(860), 3, 0, 7842607));
-    nmwlb_Blocks$Block_nonOpaque(nmwlb_Blocks_register(365, $rt_s(862), $rt_s(863), 0.20000000298023224, 0, $rt_s(862), $rt_s(862), $rt_s(862), 3, 0, 7842607));
-    nmwlb_Blocks$Block_nonOpaque(nmwlb_Blocks_register(366, $rt_s(864), $rt_s(865), 0.20000000298023224, 0, $rt_s(864), $rt_s(864), $rt_s(864), 3, 0, 0));
-    nmwlb_Blocks$Block_nonOpaque(nmwlb_Blocks_register(367, $rt_s(866), $rt_s(867), 0.20000000298023224, 0, $rt_s(866), $rt_s(866), $rt_s(866), 3, 0, 7842607));
-    nmwlb_Blocks_register(368, $rt_s(868), $rt_s(869), 30.0, 1, $rt_s(870), $rt_s(871), $rt_s(870), 3, 0, 0);
-    nmwlb_Blocks_register(369, $rt_s(872), $rt_s(873), 0.5, 0, $rt_s(874), $rt_s(875), $rt_s(874), 3, 0, 0);
-    nmwlb_Blocks_register(370, $rt_s(876), $rt_s(877), 0.5, 0, $rt_s(878), $rt_s(879), $rt_s(878), 3, 0, 0);
-    nmwlb_Blocks_register(371, $rt_s(880), $rt_s(881), 1.0, 0, $rt_s(882), $rt_s(883), $rt_s(882), 3, 0, 0);
-    nmwlb_Blocks_register(372, $rt_s(884), $rt_s(885), 1.0, 0, $rt_s(886), $rt_s(887), $rt_s(886), 3, 0, 0);
-    nmwlb_Blocks_register(373, $rt_s(888), $rt_s(889), 0.4000000059604645, 0, $rt_s(890), $rt_s(891), $rt_s(892), 3, 0, 0);
-    nmwlb_Blocks_register(374, $rt_s(893), $rt_s(894), 0.20000000298023224, 0, $rt_s(893), $rt_s(893), $rt_s(893), 3, 0, 0);
-    nmwlb_Blocks_register(375, $rt_s(895), $rt_s(896), 2.5, 0, $rt_s(897), $rt_s(898), $rt_s(897), 0, 0, 0);
+    nmwlb_Blocks_STONE_BLOCK = nmwlb_Blocks_register0(nmwlb_Blocks$Block__init_(1, $rt_s(571), $rt_s(572), 1.5, 1, $rt_s(571), $rt_s(571), $rt_s(571), 1, 0, 0));
+    nmwlb_Blocks_COBBLESTONE_BLOCK = nmwlb_Blocks_register0(nmwlb_Blocks$Block__init_(4, $rt_s(573), $rt_s(574), 2.0, 1, $rt_s(573), $rt_s(573), $rt_s(573), 1, 0, 0));
+    nmwlb_Blocks_GRASS_BLOCK_BLOCK = nmwlb_Blocks_register0(nmwlb_Blocks$Block__init_(9, $rt_s(575), $rt_s(576), 0.6000000238418579, 0, $rt_s(577), $rt_s(578), $rt_s(579), 3, (-7226023), 0));
+    nmwlb_Blocks_DIRT_BLOCK = nmwlb_Blocks_register0(nmwlb_Blocks$Block__init_(10, $rt_s(579), $rt_s(580), 0.5, 0, $rt_s(579), $rt_s(579), $rt_s(579), 3, 0, 0));
+    nmwlb_Blocks_OAK_PLANKS_BLOCK = nmwlb_Blocks_register0(nmwlb_Blocks$Block__init_(15, $rt_s(581), $rt_s(582), 2.0, 0, $rt_s(581), $rt_s(581), $rt_s(581), 1, 0, 0));
+    nmwlb_Blocks_BEDROCK_BLOCK = nmwlb_Blocks_register0(nmwlb_Blocks$Block__init_(33, $rt_s(583), $rt_s(584), (-1.0), 1, $rt_s(583), $rt_s(583), $rt_s(583), 0, 0, 0));
+    nmwlb_Blocks_register(5, $rt_s(585), $rt_s(586), 2.0, 1, $rt_s(585), $rt_s(585), $rt_s(585), 1, 0, 0);
+    nmwlb_Blocks_register(6, $rt_s(587), $rt_s(588), 1.5, 1, $rt_s(587), $rt_s(587), $rt_s(587), 1, 0, 0);
+    nmwlb_Blocks_register(7, $rt_s(589), $rt_s(590), 1.5, 1, $rt_s(589), $rt_s(589), $rt_s(589), 1, 0, 0);
+    nmwlb_Blocks_register(8, $rt_s(591), $rt_s(592), 1.5, 1, $rt_s(591), $rt_s(591), $rt_s(591), 1, 0, 0);
+    nmwlb_Blocks_register(11, $rt_s(593), $rt_s(594), 0.5, 0, $rt_s(593), $rt_s(593), $rt_s(593), 3, 0, 0);
+    nmwlb_Blocks_register(12, $rt_s(595), $rt_s(596), 0.5, 0, $rt_s(597), $rt_s(598), $rt_s(579), 3, 0, 0);
+    nmwlb_Blocks_register(13, $rt_s(599), $rt_s(600), 0.5, 0, $rt_s(599), $rt_s(599), $rt_s(599), 3, 0, 0);
+    nmwlb_Blocks_register(14, $rt_s(601), $rt_s(602), 0.5, 0, $rt_s(601), $rt_s(601), $rt_s(601), 3, 0, 0);
+    nmwlb_Blocks_register(16, $rt_s(603), $rt_s(604), 2.0, 0, $rt_s(603), $rt_s(603), $rt_s(603), 1, 0, 0);
+    nmwlb_Blocks_register(17, $rt_s(605), $rt_s(606), 2.0, 0, $rt_s(605), $rt_s(605), $rt_s(605), 1, 0, 0);
+    nmwlb_Blocks_register(18, $rt_s(607), $rt_s(608), 2.0, 0, $rt_s(607), $rt_s(607), $rt_s(607), 1, 0, 0);
+    nmwlb_Blocks_register(19, $rt_s(609), $rt_s(610), 2.0, 0, $rt_s(609), $rt_s(609), $rt_s(609), 1, 0, 0);
+    nmwlb_Blocks_register(20, $rt_s(611), $rt_s(612), 2.0, 0, $rt_s(611), $rt_s(611), $rt_s(611), 1, 0, 0);
+    nmwlb_Blocks_register(21, $rt_s(613), $rt_s(614), 2.0, 0, $rt_s(613), $rt_s(613), $rt_s(613), 1, 0, 0);
+    nmwlb_Blocks_register(22, $rt_s(615), $rt_s(616), 2.0, 0, $rt_s(615), $rt_s(615), $rt_s(615), 1, 0, 0);
+    nmwlb_Blocks_register(23, $rt_s(617), $rt_s(618), 2.0, 0, $rt_s(617), $rt_s(617), $rt_s(617), 1, 0, 0);
+    nmwlb_Blocks_register(34, $rt_s(619), $rt_s(620), 3.0, 1, $rt_s(619), $rt_s(619), $rt_s(619), 3, 0, 0);
+    nmwlb_Blocks_register(35, $rt_s(621), $rt_s(622), 4.5, 1, $rt_s(621), $rt_s(621), $rt_s(621), 3, 0, 0);
+    nmwlb_Blocks_register(36, $rt_s(623), $rt_s(624), 3.0, 1, $rt_s(623), $rt_s(623), $rt_s(623), 3, 0, 0);
+    nmwlb_Blocks_register(37, $rt_s(625), $rt_s(626), 4.5, 1, $rt_s(625), $rt_s(625), $rt_s(625), 3, 0, 0);
+    nmwlb_Blocks_register(38, $rt_s(627), $rt_s(628), 3.0, 1, $rt_s(627), $rt_s(627), $rt_s(627), 3, 0, 0);
+    nmwlb_Blocks_register(39, $rt_s(629), $rt_s(630), 4.5, 1, $rt_s(629), $rt_s(629), $rt_s(629), 3, 0, 0);
+    nmwlb_Blocks_register(40, $rt_s(631), $rt_s(632), 3.0, 1, $rt_s(631), $rt_s(631), $rt_s(631), 3, 0, 0);
+    nmwlb_Blocks_register(41, $rt_s(633), $rt_s(634), 4.5, 1, $rt_s(633), $rt_s(633), $rt_s(633), 3, 0, 0);
+    nmwlb_Blocks_register(42, $rt_s(635), $rt_s(636), 3.0, 1, $rt_s(635), $rt_s(635), $rt_s(635), 3, 0, 0);
+    nmwlb_Blocks_register(43, $rt_s(637), $rt_s(638), 4.5, 1, $rt_s(637), $rt_s(637), $rt_s(637), 3, 0, 0);
+    nmwlb_Blocks_register(44, $rt_s(639), $rt_s(640), 3.0, 1, $rt_s(639), $rt_s(639), $rt_s(639), 3, 0, 0);
+    nmwlb_Blocks_register(45, $rt_s(641), $rt_s(642), 4.5, 1, $rt_s(641), $rt_s(641), $rt_s(641), 3, 0, 0);
+    nmwlb_Blocks_register(46, $rt_s(643), $rt_s(644), 3.0, 1, $rt_s(643), $rt_s(643), $rt_s(643), 3, 0, 0);
+    nmwlb_Blocks_register(47, $rt_s(645), $rt_s(646), 4.5, 1, $rt_s(645), $rt_s(645), $rt_s(645), 3, 0, 0);
+    nmwlb_Blocks_register(48, $rt_s(647), $rt_s(648), 3.0, 1, $rt_s(647), $rt_s(647), $rt_s(647), 3, 0, 0);
+    nmwlb_Blocks_register(49, $rt_s(649), $rt_s(650), 4.5, 1, $rt_s(649), $rt_s(649), $rt_s(649), 3, 0, 0);
+    nmwlb_Blocks_register(256, $rt_s(651), $rt_s(652), 1.5, 1, $rt_s(651), $rt_s(651), $rt_s(651), 1, 0, 0);
+    nmwlb_Blocks_register(257, $rt_s(653), $rt_s(654), 2.0, 1, $rt_s(653), $rt_s(653), $rt_s(653), 1, 0, 0);
+    nmwlb_Blocks_register(258, $rt_s(655), $rt_s(656), 1.5, 1, $rt_s(655), $rt_s(655), $rt_s(655), 1, 0, 0);
+    nmwlb_Blocks_register(259, $rt_s(657), $rt_s(658), 2.0, 1, $rt_s(657), $rt_s(657), $rt_s(657), 1, 0, 0);
+    nmwlb_Blocks_register(260, $rt_s(659), $rt_s(660), 1.5, 1, $rt_s(659), $rt_s(659), $rt_s(659), 1, 0, 0);
+    nmwlb_Blocks_register(261, $rt_s(661), $rt_s(662), 2.0, 1, $rt_s(661), $rt_s(661), $rt_s(661), 1, 0, 0);
+    nmwlb_Blocks_register(262, $rt_s(663), $rt_s(664), 3.0, 1, $rt_s(665), $rt_s(663), $rt_s(665), 1, 0, 0);
+    nmwlb_Blocks_register(263, $rt_s(666), $rt_s(667), 3.5, 1, $rt_s(666), $rt_s(666), $rt_s(666), 1, 0, 0);
+    nmwlb_Blocks_register(264, $rt_s(668), $rt_s(669), 3.5, 1, $rt_s(668), $rt_s(668), $rt_s(668), 1, 0, 0);
+    nmwlb_Blocks_register(265, $rt_s(670), $rt_s(671), 3.5, 1, $rt_s(670), $rt_s(670), $rt_s(670), 1, 0, 0);
+    nmwlb_Blocks_register(266, $rt_s(672), $rt_s(673), 3.5, 1, $rt_s(672), $rt_s(672), $rt_s(672), 1, 0, 0);
+    nmwlb_Blocks_register(267, $rt_s(674), $rt_s(675), 1.5, 1, $rt_s(676), $rt_s(674), $rt_s(676), 1, 0, 0);
+    nmwlb_Blocks_register(268, $rt_s(677), $rt_s(678), 2.0, 1, $rt_s(677), $rt_s(677), $rt_s(677), 1, 0, 0);
+    nmwlb_Blocks_register(269, $rt_s(679), $rt_s(680), 2.0, 1, $rt_s(679), $rt_s(679), $rt_s(679), 1, 0, 0);
+    nmwlb_Blocks_register(270, $rt_s(681), $rt_s(682), 0.800000011920929, 1, $rt_s(683), $rt_s(681), $rt_s(684), 1, 0, 0);
+    nmwlb_Blocks_register(271, $rt_s(685), $rt_s(686), 2.0, 1, $rt_s(683), $rt_s(683), $rt_s(683), 1, 0, 0);
+    nmwlb_Blocks_register(272, $rt_s(687), $rt_s(688), 0.800000011920929, 1, $rt_s(689), $rt_s(687), $rt_s(690), 1, 0, 0);
+    nmwlb_Blocks_register(273, $rt_s(691), $rt_s(692), 2.0, 1, $rt_s(689), $rt_s(689), $rt_s(689), 1, 0, 0);
+    nmwlb_Blocks_register(274, $rt_s(693), $rt_s(694), 2.0, 1, $rt_s(693), $rt_s(693), $rt_s(693), 1, 0, 0);
+    nmwlb_Blocks$Block_nonOpaque(nmwlb_Blocks_register(275, $rt_s(695), $rt_s(696), 0.30000001192092896, 0, $rt_s(695), $rt_s(695), $rt_s(695), 1, 0, 0));
+    nmwlb_Blocks$Block_nonOpaque(nmwlb_Blocks_register(276, $rt_s(697), $rt_s(698), 0.30000001192092896, 0, $rt_s(697), $rt_s(697), $rt_s(697), 1, 0, 0));
+    nmwlb_Blocks_register(277, $rt_s(699), $rt_s(700), 50.0, 1, $rt_s(699), $rt_s(699), $rt_s(699), 1, 0, 0);
+    nmwlb_Blocks_register(278, $rt_s(701), $rt_s(702), 50.0, 1, $rt_s(701), $rt_s(701), $rt_s(701), 1, 0, 0);
+    nmwlb_Blocks_register(279, $rt_s(703), $rt_s(704), 1.5, 1, $rt_s(703), $rt_s(703), $rt_s(703), 1, 0, 0);
+    nmwlb_Blocks_register(280, $rt_s(705), $rt_s(706), 3.0, 1, $rt_s(705), $rt_s(705), $rt_s(705), 1, 0, 0);
+    nmwlb_Blocks_register(281, $rt_s(707), $rt_s(708), 3.0, 1, $rt_s(707), $rt_s(707), $rt_s(707), 1, 0, 0);
+    nmwlb_Blocks_register(282, $rt_s(709), $rt_s(710), 0.4000000059604645, 1, $rt_s(709), $rt_s(709), $rt_s(709), 1, 0, 0);
+    nmwlb_Blocks_register(283, $rt_s(711), $rt_s(712), 2.0, 1, $rt_s(711), $rt_s(711), $rt_s(711), 1, 0, 0);
+    nmwlb_Blocks_register(284, $rt_s(713), $rt_s(714), 2.0, 1, $rt_s(713), $rt_s(713), $rt_s(713), 1, 0, 0);
+    nmwlb_Blocks_register(285, $rt_s(715), $rt_s(716), 0.800000011920929, 1, $rt_s(717), $rt_s(718), $rt_s(717), 1, 0, 0);
+    nmwlb_Blocks_register(286, $rt_s(719), $rt_s(720), 2.0, 1, $rt_s(721), $rt_s(721), $rt_s(721), 1, 0, 0);
+    nmwlb_Blocks_register(287, $rt_s(722), $rt_s(723), 1.5, 1, $rt_s(722), $rt_s(722), $rt_s(722), 1, 0, 0);
+    nmwlb_Blocks_register(288, $rt_s(724), $rt_s(725), 1.5, 1, $rt_s(724), $rt_s(724), $rt_s(724), 1, 0, 0);
+    nmwlb_Blocks_register(289, $rt_s(726), $rt_s(727), 1.5, 0, $rt_s(581), $rt_s(726), $rt_s(581), 1, 0, 0);
+    nmwlb_Blocks_register(290, $rt_s(728), $rt_s(729), 5.0, 1, $rt_s(728), $rt_s(728), $rt_s(728), 1, 0, 0);
+    nmwlb_Blocks_register(291, $rt_s(730), $rt_s(731), 3.0, 1, $rt_s(730), $rt_s(730), $rt_s(730), 1, 0, 0);
+    nmwlb_Blocks_register(292, $rt_s(732), $rt_s(733), 5.0, 1, $rt_s(732), $rt_s(732), $rt_s(732), 1, 0, 0);
+    nmwlb_Blocks_register(293, $rt_s(734), $rt_s(735), 5.0, 1, $rt_s(734), $rt_s(734), $rt_s(734), 1, 0, 0);
+    nmwlb_Blocks_register(294, $rt_s(736), $rt_s(737), 3.0, 1, $rt_s(736), $rt_s(736), $rt_s(736), 1, 0, 0);
+    nmwlb_Blocks_register(295, $rt_s(738), $rt_s(739), 5.0, 1, $rt_s(738), $rt_s(738), $rt_s(738), 1, 0, 0);
+    nmwlb_Blocks_register(296, $rt_s(740), $rt_s(741), 3.0, 1, $rt_s(740), $rt_s(740), $rt_s(740), 1, 0, 0);
+    nmwlb_Blocks_register(297, $rt_s(742), $rt_s(743), 0.800000011920929, 0, $rt_s(742), $rt_s(742), $rt_s(742), 2, 0, 0);
+    nmwlb_Blocks_register(298, $rt_s(744), $rt_s(745), 0.800000011920929, 0, $rt_s(744), $rt_s(744), $rt_s(744), 2, 0, 0);
+    nmwlb_Blocks_register(299, $rt_s(746), $rt_s(747), 0.800000011920929, 0, $rt_s(746), $rt_s(746), $rt_s(746), 2, 0, 0);
+    nmwlb_Blocks_register(300, $rt_s(748), $rt_s(749), 0.800000011920929, 0, $rt_s(748), $rt_s(748), $rt_s(748), 2, 0, 0);
+    nmwlb_Blocks_register(301, $rt_s(750), $rt_s(751), 0.800000011920929, 0, $rt_s(750), $rt_s(750), $rt_s(750), 2, 0, 0);
+    nmwlb_Blocks_register(302, $rt_s(752), $rt_s(753), 0.800000011920929, 0, $rt_s(752), $rt_s(752), $rt_s(752), 2, 0, 0);
+    nmwlb_Blocks_register(303, $rt_s(754), $rt_s(755), 0.800000011920929, 0, $rt_s(754), $rt_s(754), $rt_s(754), 2, 0, 0);
+    nmwlb_Blocks_register(304, $rt_s(756), $rt_s(757), 0.800000011920929, 0, $rt_s(756), $rt_s(756), $rt_s(756), 2, 0, 0);
+    nmwlb_Blocks_register(305, $rt_s(758), $rt_s(759), 0.800000011920929, 0, $rt_s(758), $rt_s(758), $rt_s(758), 2, 0, 0);
+    nmwlb_Blocks_register(306, $rt_s(760), $rt_s(761), 0.800000011920929, 0, $rt_s(760), $rt_s(760), $rt_s(760), 2, 0, 0);
+    nmwlb_Blocks_register(307, $rt_s(762), $rt_s(763), 0.800000011920929, 0, $rt_s(762), $rt_s(762), $rt_s(762), 2, 0, 0);
+    nmwlb_Blocks_register(308, $rt_s(764), $rt_s(765), 0.800000011920929, 0, $rt_s(764), $rt_s(764), $rt_s(764), 2, 0, 0);
+    nmwlb_Blocks_register(309, $rt_s(766), $rt_s(767), 0.800000011920929, 0, $rt_s(766), $rt_s(766), $rt_s(766), 2, 0, 0);
+    nmwlb_Blocks_register(310, $rt_s(768), $rt_s(769), 0.800000011920929, 0, $rt_s(768), $rt_s(768), $rt_s(768), 2, 0, 0);
+    nmwlb_Blocks_register(311, $rt_s(770), $rt_s(771), 0.800000011920929, 0, $rt_s(770), $rt_s(770), $rt_s(770), 2, 0, 0);
+    nmwlb_Blocks_register(312, $rt_s(772), $rt_s(773), 0.800000011920929, 0, $rt_s(772), $rt_s(772), $rt_s(772), 2, 0, 0);
+    nmwlb_Blocks_register(313, $rt_s(774), $rt_s(775), 1.7999999523162842, 1, $rt_s(774), $rt_s(774), $rt_s(774), 2, 0, 0);
+    nmwlb_Blocks_register(314, $rt_s(776), $rt_s(777), 1.7999999523162842, 1, $rt_s(776), $rt_s(776), $rt_s(776), 2, 0, 0);
+    nmwlb_Blocks_register(315, $rt_s(778), $rt_s(779), 1.7999999523162842, 1, $rt_s(778), $rt_s(778), $rt_s(778), 2, 0, 0);
+    nmwlb_Blocks_register(316, $rt_s(780), $rt_s(781), 1.7999999523162842, 1, $rt_s(780), $rt_s(780), $rt_s(780), 2, 0, 0);
+    nmwlb_Blocks_register(317, $rt_s(782), $rt_s(783), 1.7999999523162842, 1, $rt_s(782), $rt_s(782), $rt_s(782), 2, 0, 0);
+    nmwlb_Blocks_register(318, $rt_s(784), $rt_s(785), 1.7999999523162842, 1, $rt_s(784), $rt_s(784), $rt_s(784), 2, 0, 0);
+    nmwlb_Blocks_register(319, $rt_s(786), $rt_s(787), 1.7999999523162842, 1, $rt_s(786), $rt_s(786), $rt_s(786), 2, 0, 0);
+    nmwlb_Blocks_register(320, $rt_s(788), $rt_s(789), 1.7999999523162842, 1, $rt_s(788), $rt_s(788), $rt_s(788), 2, 0, 0);
+    nmwlb_Blocks_register(321, $rt_s(790), $rt_s(791), 1.7999999523162842, 1, $rt_s(790), $rt_s(790), $rt_s(790), 2, 0, 0);
+    nmwlb_Blocks_register(322, $rt_s(792), $rt_s(793), 1.7999999523162842, 1, $rt_s(792), $rt_s(792), $rt_s(792), 2, 0, 0);
+    nmwlb_Blocks_register(323, $rt_s(794), $rt_s(795), 1.7999999523162842, 1, $rt_s(794), $rt_s(794), $rt_s(794), 2, 0, 0);
+    nmwlb_Blocks_register(324, $rt_s(796), $rt_s(797), 1.7999999523162842, 1, $rt_s(796), $rt_s(796), $rt_s(796), 2, 0, 0);
+    nmwlb_Blocks_register(325, $rt_s(798), $rt_s(799), 1.7999999523162842, 1, $rt_s(798), $rt_s(798), $rt_s(798), 2, 0, 0);
+    nmwlb_Blocks_register(326, $rt_s(800), $rt_s(801), 1.7999999523162842, 1, $rt_s(800), $rt_s(800), $rt_s(800), 2, 0, 0);
+    nmwlb_Blocks_register(327, $rt_s(802), $rt_s(803), 1.7999999523162842, 1, $rt_s(802), $rt_s(802), $rt_s(802), 2, 0, 0);
+    nmwlb_Blocks_register(328, $rt_s(804), $rt_s(805), 1.7999999523162842, 1, $rt_s(804), $rt_s(804), $rt_s(804), 2, 0, 0);
+    nmwlb_Blocks_register(329, $rt_s(806), $rt_s(807), 1.25, 1, $rt_s(806), $rt_s(806), $rt_s(806), 2, 0, 0);
+    nmwlb_Blocks_register(330, $rt_s(808), $rt_s(809), 1.25, 1, $rt_s(808), $rt_s(808), $rt_s(808), 2, 0, 0);
+    nmwlb_Blocks_register(331, $rt_s(810), $rt_s(811), 1.25, 1, $rt_s(810), $rt_s(810), $rt_s(810), 2, 0, 0);
+    nmwlb_Blocks_register(332, $rt_s(812), $rt_s(813), 1.25, 1, $rt_s(812), $rt_s(812), $rt_s(812), 2, 0, 0);
+    nmwlb_Blocks_register(333, $rt_s(814), $rt_s(815), 1.25, 1, $rt_s(814), $rt_s(814), $rt_s(814), 2, 0, 0);
+    nmwlb_Blocks_register(334, $rt_s(816), $rt_s(817), 1.25, 1, $rt_s(816), $rt_s(816), $rt_s(816), 2, 0, 0);
+    nmwlb_Blocks_register(335, $rt_s(818), $rt_s(819), 1.25, 1, $rt_s(818), $rt_s(818), $rt_s(818), 2, 0, 0);
+    nmwlb_Blocks_register(336, $rt_s(820), $rt_s(821), 1.25, 1, $rt_s(820), $rt_s(820), $rt_s(820), 2, 0, 0);
+    nmwlb_Blocks_register(337, $rt_s(822), $rt_s(823), 1.25, 1, $rt_s(822), $rt_s(822), $rt_s(822), 2, 0, 0);
+    nmwlb_Blocks_register(338, $rt_s(824), $rt_s(825), 1.25, 1, $rt_s(824), $rt_s(824), $rt_s(824), 2, 0, 0);
+    nmwlb_Blocks_register(339, $rt_s(826), $rt_s(827), 1.25, 1, $rt_s(826), $rt_s(826), $rt_s(826), 2, 0, 0);
+    nmwlb_Blocks_register(340, $rt_s(828), $rt_s(829), 1.25, 1, $rt_s(828), $rt_s(828), $rt_s(828), 2, 0, 0);
+    nmwlb_Blocks_register(341, $rt_s(830), $rt_s(831), 1.25, 1, $rt_s(830), $rt_s(830), $rt_s(830), 2, 0, 0);
+    nmwlb_Blocks_register(342, $rt_s(832), $rt_s(833), 1.25, 1, $rt_s(832), $rt_s(832), $rt_s(832), 2, 0, 0);
+    nmwlb_Blocks_register(343, $rt_s(834), $rt_s(835), 1.25, 1, $rt_s(834), $rt_s(834), $rt_s(834), 2, 0, 0);
+    nmwlb_Blocks_register(344, $rt_s(836), $rt_s(837), 1.25, 1, $rt_s(836), $rt_s(836), $rt_s(836), 2, 0, 0);
+    nmwlb_Blocks_register(345, $rt_s(838), $rt_s(839), 0.5, 0, $rt_s(838), $rt_s(838), $rt_s(838), 3, 0, 0);
+    nmwlb_Blocks_register(346, $rt_s(840), $rt_s(841), 0.5, 0, $rt_s(840), $rt_s(840), $rt_s(840), 3, 0, 0);
+    nmwlb_Blocks_register(347, $rt_s(842), $rt_s(843), 0.6000000238418579, 0, $rt_s(842), $rt_s(842), $rt_s(842), 3, 0, 0);
+    nmwlb_Blocks_register(348, $rt_s(844), $rt_s(845), 0.6000000238418579, 0, $rt_s(844), $rt_s(844), $rt_s(844), 3, 0, 0);
+    nmwlb_Blocks_register(349, $rt_s(846), $rt_s(847), 0.20000000298023224, 1, $rt_s(848), $rt_s(848), $rt_s(848), 3, 0, 0);
+    nmwlb_Blocks_register(350, $rt_s(849), $rt_s(850), 0.10000000149011612, 0, $rt_s(849), $rt_s(849), $rt_s(849), 3, 0, 0);
+    nmwlb_Blocks_register(351, $rt_s(851), $rt_s(852), 2.0, 0, $rt_s(853), $rt_s(851), $rt_s(853), 3, 0, 0);
+    nmwlb_Blocks_register(352, $rt_s(854), $rt_s(855), 2.0, 0, $rt_s(856), $rt_s(854), $rt_s(856), 3, 0, 0);
+    nmwlb_Blocks_register(353, $rt_s(857), $rt_s(858), 2.0, 0, $rt_s(859), $rt_s(857), $rt_s(859), 3, 0, 0);
+    nmwlb_Blocks_register(354, $rt_s(860), $rt_s(861), 2.0, 0, $rt_s(862), $rt_s(860), $rt_s(862), 3, 0, 0);
+    nmwlb_Blocks_register(355, $rt_s(863), $rt_s(864), 2.0, 0, $rt_s(865), $rt_s(863), $rt_s(865), 3, 0, 0);
+    nmwlb_Blocks_register(356, $rt_s(866), $rt_s(867), 2.0, 0, $rt_s(868), $rt_s(866), $rt_s(868), 3, 0, 0);
+    nmwlb_Blocks_register(357, $rt_s(869), $rt_s(870), 2.0, 0, $rt_s(871), $rt_s(869), $rt_s(871), 3, 0, 0);
+    nmwlb_Blocks_register(358, $rt_s(872), $rt_s(873), 2.0, 0, $rt_s(874), $rt_s(872), $rt_s(874), 3, 0, 0);
+    nmwlb_Blocks$Block_nonOpaque(nmwlb_Blocks_register(359, $rt_s(875), $rt_s(876), 0.20000000298023224, 0, $rt_s(875), $rt_s(875), $rt_s(875), 3, 0, 7842607));
+    nmwlb_Blocks$Block_nonOpaque(nmwlb_Blocks_register(360, $rt_s(877), $rt_s(878), 0.20000000298023224, 0, $rt_s(877), $rt_s(877), $rt_s(877), 3, 0, 6396257));
+    nmwlb_Blocks$Block_nonOpaque(nmwlb_Blocks_register(361, $rt_s(879), $rt_s(880), 0.20000000298023224, 0, $rt_s(879), $rt_s(879), $rt_s(879), 3, 0, 8431445));
+    nmwlb_Blocks$Block_nonOpaque(nmwlb_Blocks_register(362, $rt_s(881), $rt_s(882), 0.20000000298023224, 0, $rt_s(881), $rt_s(881), $rt_s(881), 3, 0, 7842607));
+    nmwlb_Blocks$Block_nonOpaque(nmwlb_Blocks_register(363, $rt_s(883), $rt_s(884), 0.20000000298023224, 0, $rt_s(883), $rt_s(883), $rt_s(883), 3, 0, 7842607));
+    nmwlb_Blocks$Block_nonOpaque(nmwlb_Blocks_register(364, $rt_s(885), $rt_s(886), 0.20000000298023224, 0, $rt_s(885), $rt_s(885), $rt_s(885), 3, 0, 7842607));
+    nmwlb_Blocks$Block_nonOpaque(nmwlb_Blocks_register(365, $rt_s(887), $rt_s(888), 0.20000000298023224, 0, $rt_s(887), $rt_s(887), $rt_s(887), 3, 0, 7842607));
+    nmwlb_Blocks$Block_nonOpaque(nmwlb_Blocks_register(366, $rt_s(889), $rt_s(890), 0.20000000298023224, 0, $rt_s(889), $rt_s(889), $rt_s(889), 3, 0, 0));
+    nmwlb_Blocks$Block_nonOpaque(nmwlb_Blocks_register(367, $rt_s(891), $rt_s(892), 0.20000000298023224, 0, $rt_s(891), $rt_s(891), $rt_s(891), 3, 0, 7842607));
+    nmwlb_Blocks_register(368, $rt_s(893), $rt_s(894), 30.0, 1, $rt_s(895), $rt_s(896), $rt_s(895), 3, 0, 0);
+    nmwlb_Blocks_register(369, $rt_s(897), $rt_s(898), 0.5, 0, $rt_s(899), $rt_s(900), $rt_s(899), 3, 0, 0);
+    nmwlb_Blocks_register(370, $rt_s(901), $rt_s(902), 0.5, 0, $rt_s(903), $rt_s(904), $rt_s(903), 3, 0, 0);
+    nmwlb_Blocks_register(371, $rt_s(905), $rt_s(906), 1.0, 0, $rt_s(907), $rt_s(908), $rt_s(907), 3, 0, 0);
+    nmwlb_Blocks_register(372, $rt_s(909), $rt_s(910), 1.0, 0, $rt_s(911), $rt_s(912), $rt_s(911), 3, 0, 0);
+    nmwlb_Blocks_register(373, $rt_s(913), $rt_s(914), 0.4000000059604645, 0, $rt_s(915), $rt_s(916), $rt_s(917), 3, 0, 0);
+    nmwlb_Blocks_register(374, $rt_s(918), $rt_s(919), 0.20000000298023224, 0, $rt_s(918), $rt_s(918), $rt_s(918), 3, 0, 0);
+    nmwlb_Blocks_register(375, $rt_s(920), $rt_s(921), 2.5, 0, $rt_s(922), $rt_s(923), $rt_s(922), 0, 0, 0);
 
 } catch(__e) { if(typeof window!=="undefined"){if(!window.__eaglerClinitErrors)window.__eaglerClinitErrors=0;if(window.__eaglerClinitErrors<10)console.warn("[ClinitWrap] "+(__e&&__e.message?__e.message:String(__e)));window.__eaglerClinitErrors++;} }};
 function jt_DecimalFormatParser() {
@@ -20752,7 +21204,7 @@ jt_DecimalFormatParser_parse = ($this, $string) => {
     if ($this.$index == jl_String_length($string)) {
         var$2 = new jl_IllegalArgumentException;
         var$3 = jl_StringBuilder__init_();
-        jl_StringBuilder_append(jl_StringBuilder_append(var$3, $rt_s(899)), $string);
+        jl_StringBuilder_append(jl_StringBuilder_append(var$3, $rt_s(924)), $string);
         jl_IllegalArgumentException__init_(var$2, jl_StringBuilder_toString(var$3));
         $rt_throw(var$2);
     }
@@ -20768,7 +21220,7 @@ jt_DecimalFormatParser_parse = ($this, $string) => {
             var$2 = new jl_IllegalArgumentException;
             var$5 = $this.$index;
             var$3 = jl_StringBuilder__init_();
-            jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$3, $rt_s(900)), var$5), $rt_s(481)), $string);
+            jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$3, $rt_s(925)), var$5), $rt_s(500)), $string);
             jl_IllegalArgumentException__init_(var$2, jl_StringBuilder_toString(var$3));
             $rt_throw(var$2);
         }
@@ -20818,7 +21270,7 @@ jt_DecimalFormatParser_parseText = ($this, $suffix, $end) => {
                             var$7 = $this.$index;
                             var$8 = $this.$string;
                             var$9 = jl_StringBuilder__init_();
-                            jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$9, $rt_s(901)), var$7), $rt_s(481)), var$8);
+                            jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$9, $rt_s(926)), var$7), $rt_s(500)), var$8);
                             jl_IllegalArgumentException__init_(var$6, jl_StringBuilder_toString(var$9));
                             $rt_throw(var$6);
                         case 37:
@@ -20838,7 +21290,7 @@ jt_DecimalFormatParser_parseText = ($this, $suffix, $end) => {
                                 var$7 = $this.$index;
                                 var$8 = $this.$string;
                                 var$9 = jl_StringBuilder__init_();
-                                jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$9, $rt_s(902)), var$7), $rt_s(903)), var$8);
+                                jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$9, $rt_s(927)), var$7), $rt_s(928)), var$8);
                                 jl_IllegalArgumentException__init_(var$6, jl_StringBuilder_toString(var$9));
                                 $rt_throw(var$6);
                             }
@@ -20888,7 +21340,7 @@ jt_DecimalFormatParser_parseText = ($this, $suffix, $end) => {
             var$7 = $this.$index;
             var$8 = $this.$string;
             var$9 = jl_StringBuilder__init_();
-            jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$9, $rt_s(901)), var$7), $rt_s(481)), var$8);
+            jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$9, $rt_s(926)), var$7), $rt_s(500)), var$8);
             jl_IllegalArgumentException__init_(var$6, jl_StringBuilder_toString(var$9));
             $rt_throw(var$6);
         }
@@ -20897,7 +21349,7 @@ jt_DecimalFormatParser_parseText = ($this, $suffix, $end) => {
             var$7 = $this.$index;
             var$8 = $this.$string;
             var$9 = jl_StringBuilder__init_();
-            jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$9, $rt_s(901)), var$7), $rt_s(481)), var$8);
+            jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$9, $rt_s(926)), var$7), $rt_s(500)), var$8);
             jl_IllegalArgumentException__init_(var$6, jl_StringBuilder_toString(var$9));
             $rt_throw(var$6);
         }
@@ -20953,7 +21405,7 @@ jt_DecimalFormatParser_parseIntegerPart = ($this, $apply) => {
                     var$8 = $this.$index;
                     var$9 = $this.$string;
                     var$10 = jl_StringBuilder__init_();
-                    jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$10, $rt_s(904)), var$8), $rt_s(481)), var$9);
+                    jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$10, $rt_s(929)), var$8), $rt_s(500)), var$9);
                     jl_IllegalArgumentException__init_(var$7, jl_StringBuilder_toString(var$10));
                     $rt_throw(var$7);
                 }
@@ -20967,7 +21419,7 @@ jt_DecimalFormatParser_parseIntegerPart = ($this, $apply) => {
         var$8 = $this.$index;
         var$9 = $this.$string;
         var$10 = jl_StringBuilder__init_();
-        jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$10, $rt_s(905)), var$8), $rt_s(481)), var$9);
+        jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$10, $rt_s(930)), var$8), $rt_s(500)), var$9);
         jl_IllegalArgumentException__init_(var$7, jl_StringBuilder_toString(var$10));
         $rt_throw(var$7);
     }
@@ -20976,7 +21428,7 @@ jt_DecimalFormatParser_parseIntegerPart = ($this, $apply) => {
         var$8 = $this.$index;
         var$9 = $this.$string;
         var$10 = jl_StringBuilder__init_();
-        jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$10, $rt_s(906)), var$8), $rt_s(481)), var$9);
+        jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$10, $rt_s(931)), var$8), $rt_s(500)), var$9);
         jl_IllegalArgumentException__init_(var$7, jl_StringBuilder_toString(var$10));
         $rt_throw(var$7);
     }
@@ -20985,7 +21437,7 @@ jt_DecimalFormatParser_parseIntegerPart = ($this, $apply) => {
         var$8 = $this.$index;
         var$9 = $this.$string;
         var$10 = jl_StringBuilder__init_();
-        jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$10, $rt_s(907)), var$8), $rt_s(481)), var$9);
+        jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$10, $rt_s(932)), var$8), $rt_s(500)), var$9);
         jl_IllegalArgumentException__init_(var$7, jl_StringBuilder_toString(var$10));
         $rt_throw(var$7);
     }
@@ -21014,7 +21466,7 @@ jt_DecimalFormatParser_parseFractionalPart = ($this, $apply) => {
                         var$6 = $this.$index;
                         var$7 = $this.$string;
                         var$8 = jl_StringBuilder__init_();
-                        jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$8, $rt_s(908)), var$6), $rt_s(481)), var$7);
+                        jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$8, $rt_s(933)), var$6), $rt_s(500)), var$7);
                         jl_IllegalArgumentException__init_(var$5, jl_StringBuilder_toString(var$8));
                         $rt_throw(var$5);
                     case 46:
@@ -21022,7 +21474,7 @@ jt_DecimalFormatParser_parseFractionalPart = ($this, $apply) => {
                         var$6 = $this.$index;
                         var$7 = $this.$string;
                         var$8 = jl_StringBuilder__init_();
-                        jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$8, $rt_s(909)), var$6), $rt_s(481)), var$7);
+                        jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$8, $rt_s(934)), var$6), $rt_s(500)), var$7);
                         jl_IllegalArgumentException__init_(var$5, jl_StringBuilder_toString(var$8));
                         $rt_throw(var$5);
                     case 48:
@@ -21043,7 +21495,7 @@ jt_DecimalFormatParser_parseFractionalPart = ($this, $apply) => {
         var$6 = $this.$index;
         var$7 = $this.$string;
         var$8 = jl_StringBuilder__init_();
-        jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$8, $rt_s(910)), var$6), $rt_s(481)), var$7);
+        jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$8, $rt_s(935)), var$6), $rt_s(500)), var$7);
         jl_IllegalArgumentException__init_(var$5, jl_StringBuilder_toString(var$8));
         $rt_throw(var$5);
     }
@@ -21078,7 +21530,7 @@ jt_DecimalFormatParser_parseExponent = ($this, $apply) => {
         var$4 = $this.$index;
         var$5 = $this.$string;
         var$6 = jl_StringBuilder__init_();
-        jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$6, $rt_s(911)), var$4), $rt_s(481)), var$5);
+        jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$6, $rt_s(936)), var$4), $rt_s(500)), var$5);
         jl_IllegalArgumentException__init_(var$3, jl_StringBuilder_toString(var$6));
         $rt_throw(var$3);
     }
@@ -21091,7 +21543,7 @@ jt_DecimalFormatParser_parseExponent = ($this, $apply) => {
     var$4 = $this.$index;
     var$5 = $this.$string;
     var$6 = jl_StringBuilder__init_();
-    jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$6, $rt_s(912)), var$4), $rt_s(481)), var$5);
+    jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$6, $rt_s(937)), var$4), $rt_s(500)), var$5);
     jl_IllegalArgumentException__init_(var$3, jl_StringBuilder_toString(var$6));
     $rt_throw(var$3);
 };
@@ -21154,7 +21606,7 @@ jur_Pattern_pattern = $this => {
 },
 jur_Pattern_compile0 = ($pattern, $flags) => {
     if ($pattern === null)
-        $rt_throw(jl_NullPointerException__init_0($rt_s(913)));
+        $rt_throw(jl_NullPointerException__init_0($rt_s(938)));
     if ($flags && ($flags | 255) != 255)
         $rt_throw(jl_IllegalArgumentException__init_2($rt_s(74)));
     jur_AbstractSet_$callClinit();
@@ -21942,17 +22394,17 @@ jur_Pattern_finalizeCompile = $this => {
 },
 jur_Pattern_quote = $s => {
     let $sb, $apos, var$4, $apos_0;
-    $sb = (jl_StringBuilder__init_()).$append3($rt_s(914));
+    $sb = (jl_StringBuilder__init_()).$append3($rt_s(939));
     $apos = 0;
     while (true) {
-        var$4 = jl_String_indexOf1($s, $rt_s(915), $apos);
+        var$4 = jl_String_indexOf1($s, $rt_s(940), $apos);
         if (var$4 < 0)
             break;
         $apos_0 = var$4 + 2 | 0;
-        ($sb.$append3(jl_String_substring($s, $apos, $apos_0))).$append3($rt_s(916));
+        ($sb.$append3(jl_String_substring($s, $apos, $apos_0))).$append3($rt_s(941));
         $apos = $apos_0;
     }
-    return (($sb.$append3(jl_String_substring0($s, $apos))).$append3($rt_s(915))).$toString();
+    return (($sb.$append3(jl_String_substring0($s, $apos))).$append3($rt_s(940))).$toString();
 },
 jur_Pattern_namedGroups = $this => {
     return $this.$namedGroups0;
@@ -22140,12 +22592,12 @@ nleva_MenuBlurRenderer_ensureTargets = ($gl, $width, $height) => {
         if ($statusA == 36053 && $statusB == 36053) {
             nleva_MenuBlurRenderer_targetsOk = 1;
             var$6 = jl_StringBuilder__init_();
-            jl_StringBuilder_append1(jl_StringBuilder_append0(jl_StringBuilder_append1(jl_StringBuilder_append0(jl_StringBuilder_append(var$6, $rt_s(917)), $width), 120), $height), 41);
+            jl_StringBuilder_append1(jl_StringBuilder_append0(jl_StringBuilder_append1(jl_StringBuilder_append0(jl_StringBuilder_append(var$6, $rt_s(942)), $width), 120), $height), 41);
             console.log($rt_ustr(jl_StringBuilder_toString(var$6)));
             return 1;
         }
         var$6 = jl_StringBuilder__init_();
-        jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$6, $rt_s(918)), $statusA), $rt_s(919)), $statusB), $rt_s(920));
+        jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$6, $rt_s(943)), $statusA), $rt_s(944)), $statusB), $rt_s(945));
         console.warn($rt_ustr(jl_StringBuilder_toString(var$6)));
         nleva_MenuBlurRenderer_targetsOk = 0;
         return 0;
@@ -22191,17 +22643,17 @@ nleva_MenuBlurRenderer_createTargetTexture = ($gl, $width, $height) => {
 nleva_MenuBlurRenderer_initPrograms = $gl => {
     let $quadVsh, $blurFsh, $blitFsh, $quad, var$6, var$7, $vboData, $i, $posAttrib, $uvAttrib;
     nleva_MenuBlurRenderer_$callClinit();
-    $quadVsh = $rt_s(921);
-    $blurFsh = $rt_s(922);
-    $blitFsh = $rt_s(923);
-    nleva_MenuBlurRenderer_blurProgram = nleva_EaglerShaderImpl_createProgramFromSource($quadVsh, $blurFsh, $rt_s(924));
-    nleva_MenuBlurRenderer_blitProgram = nleva_EaglerShaderImpl_createProgramFromSource($quadVsh, $blitFsh, $rt_s(925));
+    $quadVsh = $rt_s(946);
+    $blurFsh = $rt_s(947);
+    $blitFsh = $rt_s(948);
+    nleva_MenuBlurRenderer_blurProgram = nleva_EaglerShaderImpl_createProgramFromSource($quadVsh, $blurFsh, $rt_s(949));
+    nleva_MenuBlurRenderer_blitProgram = nleva_EaglerShaderImpl_createProgramFromSource($quadVsh, $blitFsh, $rt_s(950));
     if (nleva_MenuBlurRenderer_blurProgram !== null && nleva_MenuBlurRenderer_blitProgram !== null) {
-        nleva_MenuBlurRenderer_uInSampler = nleva_EaglerShaderImpl_getUniformLocation(nleva_MenuBlurRenderer_blurProgram, $rt_s(926));
-        nleva_MenuBlurRenderer_uBlurDir = nleva_EaglerShaderImpl_getUniformLocation(nleva_MenuBlurRenderer_blurProgram, $rt_s(927));
-        nleva_MenuBlurRenderer_uRadius = nleva_EaglerShaderImpl_getUniformLocation(nleva_MenuBlurRenderer_blurProgram, $rt_s(928));
-        nleva_MenuBlurRenderer_uInSize = nleva_EaglerShaderImpl_getUniformLocation(nleva_MenuBlurRenderer_blurProgram, $rt_s(929));
-        nleva_MenuBlurRenderer_blitUInSampler = nleva_EaglerShaderImpl_getUniformLocation(nleva_MenuBlurRenderer_blitProgram, $rt_s(926));
+        nleva_MenuBlurRenderer_uInSampler = nleva_EaglerShaderImpl_getUniformLocation(nleva_MenuBlurRenderer_blurProgram, $rt_s(951));
+        nleva_MenuBlurRenderer_uBlurDir = nleva_EaglerShaderImpl_getUniformLocation(nleva_MenuBlurRenderer_blurProgram, $rt_s(952));
+        nleva_MenuBlurRenderer_uRadius = nleva_EaglerShaderImpl_getUniformLocation(nleva_MenuBlurRenderer_blurProgram, $rt_s(953));
+        nleva_MenuBlurRenderer_uInSize = nleva_EaglerShaderImpl_getUniformLocation(nleva_MenuBlurRenderer_blurProgram, $rt_s(954));
+        nleva_MenuBlurRenderer_blitUInSampler = nleva_EaglerShaderImpl_getUniformLocation(nleva_MenuBlurRenderer_blitProgram, $rt_s(951));
         $quad = $rt_createFloatArray(24);
         var$6 = (__safe($quad).data||[]);
         var$6[0] = (-1.0);
@@ -22241,7 +22693,7 @@ nleva_MenuBlurRenderer_initPrograms = $gl => {
         }
         nlevi_PlatformOpenGL__wglBufferData(34962, $vboData, 35044);
         $posAttrib = nleva_EaglerShaderImpl_getAttribLocation(nleva_MenuBlurRenderer_blurProgram, $rt_s(130));
-        $uvAttrib = nleva_EaglerShaderImpl_getAttribLocation(nleva_MenuBlurRenderer_blurProgram, $rt_s(930));
+        $uvAttrib = nleva_EaglerShaderImpl_getAttribLocation(nleva_MenuBlurRenderer_blurProgram, $rt_s(955));
         nlevi_PlatformOpenGL__wglEnableVertexAttribArray($posAttrib);
         nlevi_PlatformOpenGL__wglVertexAttribPointer($posAttrib, 2, 5126, 0, 16, 0);
         nlevi_PlatformOpenGL__wglEnableVertexAttribArray($uvAttrib);
@@ -22292,11 +22744,11 @@ nmcgso_KeyBindsScreen$init$lambda$_1_0_onPress = (var$0, var$1) => {
 nlevi_PlatformRuntime$VisibilityChangeCallback = $rt_classWithoutFields(0);
 function nmcgso_KeyBindsScreen$init$lambda$_1_1() {
     jl_Object.call(this);
-    this.$_044 = null;
+    this.$_060 = null;
 }
 let nmcgso_KeyBindsScreen$init$lambda$_1_1__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_044 = var$1;
+    var$0.$_060 = var$1;
 },
 nmcgso_KeyBindsScreen$init$lambda$_1_1__init_0 = var_0 => {
     let var_1 = new nmcgso_KeyBindsScreen$init$lambda$_1_1();
@@ -22304,7 +22756,7 @@ nmcgso_KeyBindsScreen$init$lambda$_1_1__init_0 = var_0 => {
     return var_1;
 },
 nmcgso_KeyBindsScreen$init$lambda$_1_1_onPress = (var$0, var$1) => {
-    nmcgso_KeyBindsScreen_lambda$init$1(var$0.$_044, var$1);
+    nmcgso_KeyBindsScreen_lambda$init$1(var$0.$_060, var$1);
 },
 ju_Formattable = $rt_classWithoutFields(0),
 jur_PosAltGroupQuantifierSet = $rt_classWithoutFields(jur_AltGroupQuantifierSet),
@@ -22366,7 +22818,7 @@ function nmcm_ClientPacketListener() {
 }
 let nmcm_ClientPacketListener__init_ = ($this, $minecraft, $serverAddress) => {
     jl_Object__init_($this);
-    $this.$stageText = $rt_s(931);
+    $this.$stageText = $rt_s(956);
     $this.$minecraft5 = $minecraft;
     $this.$serverAddress = $serverAddress;
 },
@@ -22392,12 +22844,12 @@ nmcm_ClientPacketListener_handleConfigurationPacket = ($this, $packetId, $buf) =
                 case 0:
                     $channel = $buf.$readUtf();
                     $data = $buf.$readRemaining();
-                    if (!jl_String_equals($rt_s(435), $channel))
+                    if (!jl_String_equals($rt_s(454), $channel))
                         break a;
                     $brand = nmn_PacketBuffer__init_1($data);
                     var$6 = $brand.$readUtf();
                     var$7 = jl_StringBuilder__init_();
-                    jl_StringBuilder_append(jl_StringBuilder_append(var$7, $rt_s(932)), var$6);
+                    jl_StringBuilder_append(jl_StringBuilder_append(var$7, $rt_s(957)), var$6);
                     var$6 = jl_StringBuilder_toString(var$7);
                     console.log($rt_ustr(var$6));
                     break a;
@@ -22432,9 +22884,9 @@ nmcm_ClientPacketListener_handleConfigurationPacket = ($this, $packetId, $buf) =
                 default:
                     break a;
             }
-            $this.$stageText = $rt_s(933);
+            $this.$stageText = $rt_s(958);
             $this.$connection.$sendClientInformation();
-            $this.$connection.$sendBrand($rt_s(934));
+            $this.$connection.$sendBrand($rt_s(959));
             $this.$connection.$sendAcknowledgeFinishConfiguration();
             break a;
         }
@@ -22449,7 +22901,7 @@ nmcm_ClientPacketListener_handleConfigurationPacket = ($this, $packetId, $buf) =
                 $e = $e + 1 | 0;
             }
             var$6 = jl_StringBuilder__init_();
-            jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$6, $rt_s(935)), $registryId), $rt_s(535)), $entries), $rt_s(936));
+            jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$6, $rt_s(960)), $registryId), $rt_s(560)), $entries), $rt_s(961));
             console.log($rt_ustr(jl_StringBuilder_toString(var$6)));
             $r = $r + 1 | 0;
         }
@@ -22480,14 +22932,14 @@ nmcm_ClientPacketListener_handlePlayPacket = ($this, $packetId, $buf) => {
                 $json = $buf.$readUtf();
                 var$4 = nmn_Connection_extractText($json);
                 var$5 = jl_StringBuilder__init_();
-                jl_StringBuilder_append(jl_StringBuilder_append(var$5, $rt_s(937)), var$4);
+                jl_StringBuilder_append(jl_StringBuilder_append(var$5, $rt_s(962)), var$4);
                 var$4 = jl_StringBuilder_toString(var$5);
                 console.log($rt_ustr(var$4));
                 break a;
             default:
                 var$4 = jl_Integer_toHexString($packetId);
                 var$5 = jl_StringBuilder__init_();
-                jl_StringBuilder_append(jl_StringBuilder_append(var$5, $rt_s(938)), var$4);
+                jl_StringBuilder_append(jl_StringBuilder_append(var$5, $rt_s(963)), var$4);
                 var$4 = jl_StringBuilder_toString(var$5);
                 console.warn($rt_ustr(var$4));
                 break a;
@@ -22511,7 +22963,7 @@ nmcm_ClientPacketListener_handlePlayLogin = ($this, $buf) => {
     $spawnY = $buf.$readDouble();
     $spawnZ = $buf.$readDouble();
     var$14 = jl_StringBuilder__init_();
-    jl_StringBuilder_append0(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$14, $rt_s(939)), $entityId), $rt_s(940)), $gameMode), $rt_s(941)), $dimension), $rt_s(942)), $levelType), $rt_s(943)), $viewDistance);
+    jl_StringBuilder_append0(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$14, $rt_s(964)), $entityId), $rt_s(965)), $gameMode), $rt_s(966)), $dimension), $rt_s(967)), $levelType), $rt_s(968)), $viewDistance);
     console.log($rt_ustr(jl_StringBuilder_toString(var$14)));
     $this.$minecraft5.$doMultiplayerJoin($this, $this.$serverAddress, $entityId, $gameMode, $dimension, $difficulty, $hardcore, $dayTime, $gameTime, $spawnX, $spawnY, $spawnZ);
 },
@@ -22604,7 +23056,7 @@ nmcm_ClientPacketListener_clientLevel = $this => {
 },
 nmcm_ClientPacketListener_packetReceived = ($this, $state, $packetId, $payload) => {
     if ($state == 2 && $packetId == 2) {
-        $this.$stageText = $rt_s(933);
+        $this.$stageText = $rt_s(958);
         return;
     }
     if ($state == 3)
@@ -22663,7 +23115,7 @@ nmcm_ClientPacketListener_disconnect = ($this, $reason) => {
     if ($this.$connection !== null) {
         var$2 = $this.$connection;
         if ($reason === null)
-            $reason = $rt_s(944);
+            $reason = $rt_s(969);
         var$2.$disconnect($reason);
     }
 };
@@ -22683,13 +23135,13 @@ cmbv_PoseStack__init_ = () => {
 };
 function nmcgso_SoundOptionsScreen$VolumeSlider() {
     let a = this; nmcgc_AbstractSliderButton.call(a);
-    a.$name7 = null;
+    a.$name8 = null;
     a.$sink = null;
     a.$telemetryId = null;
 }
 let nmcgso_SoundOptionsScreen$VolumeSlider__init_ = ($this, $x, $y, $width, $height, $name, $initial, $sink, $telemetryId) => {
     nmcgc_AbstractSliderButton__init_($this, $x, $y, $width, $height, $initial);
-    $this.$name7 = $name;
+    $this.$name8 = $name;
     $this.$sink = $sink;
     $this.$telemetryId = $telemetryId;
 },
@@ -22702,7 +23154,7 @@ nmcgso_SoundOptionsScreen$VolumeSlider_label = ($name, $value) => {
     let var$3, var$4;
     if ($value <= 0.0) {
         var$3 = jl_StringBuilder__init_();
-        jl_StringBuilder_append(jl_StringBuilder_append(var$3, $name), $rt_s(945));
+        jl_StringBuilder_append(jl_StringBuilder_append(var$3, $name), $rt_s(970));
         return jl_StringBuilder_toString(var$3);
     }
     var$4 = Long_lo((jl_Math_round0($value * 100.0)));
@@ -22711,7 +23163,7 @@ nmcgso_SoundOptionsScreen$VolumeSlider_label = ($name, $value) => {
     return jl_StringBuilder_toString(var$3);
 },
 nmcgso_SoundOptionsScreen$VolumeSlider_displayString = $this => {
-    return nmcgso_SoundOptionsScreen$VolumeSlider_label($this.$name7, $this.$value1);
+    return nmcgso_SoundOptionsScreen$VolumeSlider_label($this.$name8, $this.$value1);
 },
 nmcgso_SoundOptionsScreen$VolumeSlider_applyValue = $this => {
     $this.$sink.$accept($this.$value1);
@@ -22859,7 +23311,7 @@ nmcgsm_EditServerScreen_init = $this => {
     let $centerX, $boxX, $name, $address, $footerY, var$6, var$7;
     $centerX = $this.$width / 2 | 0;
     $boxX = $centerX - 120 | 0;
-    $name = $this.$editing === null ? $rt_s(74) : $this.$editing.$name1;
+    $name = $this.$editing === null ? $rt_s(74) : $this.$editing.$name2;
     $address = $this.$editing === null ? $rt_s(74) : $this.$editing.$ip;
     $this.$nameBox = nmcgsm_EditServerScreen$1__init_0($this, $boxX, 64, 240, 18, $name);
     $this.$nameBox.$setValue0($name);
@@ -22870,10 +23322,10 @@ nmcgsm_EditServerScreen_init = $this => {
     $footerY = $this.$height - 60 | 0;
     var$6 = new nmcgc_Button;
     var$7 = $centerX - 102 | 0;
-    nmcgc_Button__init_0(var$6, var$7, $footerY, 100, 20, $this.$editing === null ? $rt_s(492) : $rt_s(492), nmcgsm_EditServerScreen$init$lambda$_1_0__init_0($this));
+    nmcgc_Button__init_0(var$6, var$7, $footerY, 100, 20, $this.$editing === null ? $rt_s(354) : $rt_s(354), nmcgsm_EditServerScreen$init$lambda$_1_0__init_0($this));
     $this.$doneButton = var$6;
     $this.$addRenderableWidget($this.$doneButton);
-    $this.$addRenderableWidget(nmcgc_Button__init_($centerX + 2 | 0, $footerY, 100, 20, $rt_s(946), nmcgsm_EditServerScreen$init$lambda$_1_1__init_0($this)));
+    $this.$addRenderableWidget(nmcgc_Button__init_($centerX + 2 | 0, $footerY, 100, 20, $rt_s(414), nmcgsm_EditServerScreen$init$lambda$_1_1__init_0($this)));
     nmcgsm_EditServerScreen_syncDoneEnabled($this);
 },
 nmcgsm_EditServerScreen_syncDoneEnabled = $this => {
@@ -22884,7 +23336,7 @@ nmcgsm_EditServerScreen_apply = $this => {
     let $name, $address, $list;
     $name = jl_String_trim($this.$nameBox.$getValue1());
     if (jl_String_isEmpty($name))
-        $name = $rt_s(947);
+        $name = $rt_s(971);
     $address = jl_String_trim($this.$addressBox.$getValue1());
     $list = nmcm_ServerList_getOrLoad();
     if ($this.$editIndex < 0)
@@ -22896,13 +23348,13 @@ nmcgsm_EditServerScreen_apply = $this => {
 nmcgsm_EditServerScreen_render = ($this, $poseStack, $mouseX, $mouseY, $partialTick) => {
     let $title, $titleWidth, $boxX, var$8;
     nleva_EaglerGuiImpl_drawSpriteTiled($rt_s(33), 0.0, 0.0, $this.$width, $this.$height, 0.0, 0.0, 32);
-    $title = $this.$editing === null ? $rt_s(948) : $rt_s(949);
+    $title = $this.$editing === null ? $rt_s(972) : $rt_s(973);
     $titleWidth = nleva_EaglerGuiImpl_widthOf($title);
     nleva_EaglerGuiImpl_drawText($title, ($this.$width / 2 | 0) - $titleWidth / 2.0, 30.0, (-1), 1);
     $boxX = ($this.$width / 2 | 0) - 120 | 0;
     var$8 = $boxX;
-    nleva_EaglerGuiImpl_drawText($rt_s(950), var$8, 52.0, (-6250336), 1);
-    nleva_EaglerGuiImpl_drawText($rt_s(951), var$8, 92.0, (-6250336), 1);
+    nleva_EaglerGuiImpl_drawText($rt_s(974), var$8, 52.0, (-6250336), 1);
+    nleva_EaglerGuiImpl_drawText($rt_s(975), var$8, 92.0, (-6250336), 1);
     nmcgs_Screen_render($this, $poseStack, $mouseX, $mouseY, $partialTick);
 },
 nmcgsm_EditServerScreen_mouseClicked = ($this, $mouseX, $mouseY, $button) => {
@@ -22926,12 +23378,12 @@ nmcgsm_EditServerScreen_charTyped = ($this, $codePoint, $modifiers) => {
     $handled = 0;
     if ($this.$nameBox !== null && $this.$nameBox.$isFocused()) {
         var$4 = $this.$nameBox;
-        if (var$4.$charTyped($codePoint))
+        if (var$4.$charTyped0($codePoint))
             $handled = 1;
     }
     if ($this.$addressBox !== null && $this.$addressBox.$isFocused()) {
         var$4 = $this.$addressBox;
-        if (var$4.$charTyped($codePoint))
+        if (var$4.$charTyped0($codePoint))
             $handled = 1;
     }
     nmcgsm_EditServerScreen_syncDoneEnabled($this);
@@ -22992,9 +23444,9 @@ nmcgsm_DirectConnectScreen_init = $this => {
     $this.$addressBox0.$setFocused(1);
     $this.$addRenderableWidget($this.$addressBox0);
     $footerY = $this.$height - 60 | 0;
-    $this.$joinButton = nmcgc_Button__init_($centerX - 102 | 0, $footerY, 100, 20, $rt_s(952), nmcgsm_DirectConnectScreen$init$lambda$_1_0__init_0($this));
+    $this.$joinButton = nmcgc_Button__init_($centerX - 102 | 0, $footerY, 100, 20, $rt_s(976), nmcgsm_DirectConnectScreen$init$lambda$_1_0__init_0($this));
     $this.$addRenderableWidget($this.$joinButton);
-    $this.$addRenderableWidget(nmcgc_Button__init_($centerX + 2 | 0, $footerY, 100, 20, $rt_s(946), nmcgsm_DirectConnectScreen$init$lambda$_1_1__init_0($this)));
+    $this.$addRenderableWidget(nmcgc_Button__init_($centerX + 2 | 0, $footerY, 100, 20, $rt_s(414), nmcgsm_DirectConnectScreen$init$lambda$_1_1__init_0($this)));
     nmcgsm_DirectConnectScreen_syncJoinEnabled($this);
 },
 nmcgsm_DirectConnectScreen_syncJoinEnabled = $this => {
@@ -23005,17 +23457,17 @@ nmcgsm_DirectConnectScreen_join = $this => {
     let $address;
     $address = jl_String_trim($this.$addressBox0.$getValue1());
     if (!jl_String_isEmpty($address) && $this.$minecraft !== null) {
-        $this.$minecraft.$setScreen(nmcgsm_ConnectScreen__init_($this.$lastScreen0, nmcm_ServerList$ServerData__init_($rt_s(947), $address)));
+        $this.$minecraft.$setScreen(nmcgsm_ConnectScreen__init_($this.$lastScreen0, nmcm_ServerList$ServerData__init_($rt_s(971), $address)));
         return;
     }
 },
 nmcgsm_DirectConnectScreen_render = ($this, $poseStack, $mouseX, $mouseY, $partialTick) => {
     let $titleWidth, $boxX;
     nleva_EaglerGuiImpl_drawSpriteTiled($rt_s(33), 0.0, 0.0, $this.$width, $this.$height, 0.0, 0.0, 32);
-    $titleWidth = nleva_EaglerGuiImpl_widthOf($rt_s(953));
-    nleva_EaglerGuiImpl_drawText($rt_s(953), ($this.$width / 2 | 0) - $titleWidth / 2.0, 30.0, (-1), 1);
+    $titleWidth = nleva_EaglerGuiImpl_widthOf($rt_s(977));
+    nleva_EaglerGuiImpl_drawText($rt_s(977), ($this.$width / 2 | 0) - $titleWidth / 2.0, 30.0, (-1), 1);
     $boxX = ($this.$width / 2 | 0) - 155 | 0;
-    nleva_EaglerGuiImpl_drawText($rt_s(951), $boxX, 52.0, (-6250336), 1);
+    nleva_EaglerGuiImpl_drawText($rt_s(975), $boxX, 52.0, (-6250336), 1);
     nmcgs_Screen_render($this, $poseStack, $mouseX, $mouseY, $partialTick);
 },
 nmcgsm_DirectConnectScreen_mouseClicked = ($this, $mouseX, $mouseY, $button) => {
@@ -23028,7 +23480,7 @@ nmcgsm_DirectConnectScreen_charTyped = ($this, $codePoint, $modifiers) => {
     a: {
         if ($this.$addressBox0 !== null && $this.$addressBox0.$isFocused()) {
             var$3 = $this.$addressBox0;
-            if (var$3.$charTyped($codePoint)) {
+            if (var$3.$charTyped0($codePoint)) {
                 $handled = 1;
                 break a;
             }
@@ -23076,7 +23528,7 @@ nmcgsm_DirectConnectScreen_lambda$init$0 = ($this, $b) => {
 nlev_WorldStorage = $rt_classWithoutFields(),
 nlev_WorldStorage_listWorlds = () => {
     let $raw, $records, $count, $i, var$5, var$6, $out, $outi, $s, var$10, var$11;
-    $raw = nlevi_PlatformRuntime_localStorageGet($rt_s(954));
+    $raw = nlevi_PlatformRuntime_localStorageGet($rt_s(978));
     if ($raw !== null && !jl_String_isEmpty($raw)) {
         $records = nlev_WorldStorage_splitRecords($raw);
         $count = 0;
@@ -23124,7 +23576,7 @@ nlev_WorldStorage_saveWorld = $summary => {
             $i = $i + 1 | 0;
         }
         $sb.$append3(nlev_WorldStorage_serialize($summary));
-        nlevi_PlatformRuntime_localStorageSet($rt_s(954), $sb.$toString());
+        nlevi_PlatformRuntime_localStorageSet($rt_s(978), $sb.$toString());
         return;
     }
 },
@@ -23156,7 +23608,7 @@ nlev_WorldStorage_deleteWorld = $name => {
         $i = $i + 1 | 0;
     }
     if ($found)
-        nlevi_PlatformRuntime_localStorageSet($rt_s(954), $sb.$toString());
+        nlevi_PlatformRuntime_localStorageSet($rt_s(978), $sb.$toString());
     return $found;
 },
 nlev_WorldStorage_findWorld = $name => {
@@ -23175,13 +23627,13 @@ nlev_WorldStorage_findWorld = $name => {
 },
 nlev_WorldStorage_ensureSeeded = () => {
     let $milestone;
-    if (nlevi_PlatformRuntime_localStorageGet($rt_s(955)) !== null)
+    if (nlevi_PlatformRuntime_localStorageGet($rt_s(979)) !== null)
         return;
     if (!(nlev_WorldStorage_listWorlds()).data.length) {
         $milestone = nlev_WorldStorage$WorldSummary__init_();
-        $milestone.$name0 = $rt_s(468);
+        $milestone.$name0 = $rt_s(487);
         $milestone.$seed = $rt_s(74);
-        $milestone.$gameMode0 = $rt_s(956);
+        $milestone.$gameMode0 = $rt_s(980);
         $milestone.$allowCommands0 = 0;
         $milestone.$generateStructures = 1;
         $milestone.$bonusChest = 0;
@@ -23189,25 +23641,25 @@ nlev_WorldStorage_ensureSeeded = () => {
         nlev_WorldStorage_saveWorld($milestone);
         console.log("[WorldStorage] seeded milestone world");
     }
-    nlevi_PlatformRuntime_localStorageSet($rt_s(955), $rt_s(539));
+    nlevi_PlatformRuntime_localStorageSet($rt_s(979), $rt_s(564));
 },
 nlev_WorldStorage_serialize = $s => {
     let $sb;
     $sb = jl_StringBuilder__init_();
     $sb.$append3($s.$name0);
-    $sb.$append3($rt_s(505));
+    $sb.$append3($rt_s(530));
     $sb.$append3($s.$seed !== null ? $s.$seed : $rt_s(74));
-    $sb.$append3($rt_s(505));
+    $sb.$append3($rt_s(530));
     $sb.$append3($s.$gameMode0);
-    $sb.$append3($rt_s(505));
-    $sb.$append3(!$s.$allowCommands0 ? $rt_s(358) : $rt_s(539));
-    $sb.$append3($rt_s(505));
-    $sb.$append3(!$s.$generateStructures ? $rt_s(358) : $rt_s(539));
-    $sb.$append3($rt_s(505));
-    $sb.$append3(!$s.$bonusChest ? $rt_s(358) : $rt_s(539));
-    $sb.$append3($rt_s(505));
+    $sb.$append3($rt_s(530));
+    $sb.$append3(!$s.$allowCommands0 ? $rt_s(372) : $rt_s(564));
+    $sb.$append3($rt_s(530));
+    $sb.$append3(!$s.$generateStructures ? $rt_s(372) : $rt_s(564));
+    $sb.$append3($rt_s(530));
+    $sb.$append3(!$s.$bonusChest ? $rt_s(372) : $rt_s(564));
+    $sb.$append3($rt_s(530));
     $sb.$append3(jl_String_valueOf5($s.$lastPlayed));
-    $sb.$append3($rt_s(505));
+    $sb.$append3($rt_s(530));
     $sb.$append3($s.$version0);
     return $sb.$toString();
 },
@@ -23220,9 +23672,9 @@ nlev_WorldStorage_parse = $record => {
         $s.$name0 = var$3[0];
         $s.$seed = var$3[1];
         $s.$gameMode0 = var$3[2];
-        $s.$allowCommands0 = jl_String_equals($rt_s(539), var$3[3]);
-        $s.$generateStructures = jl_String_equals($rt_s(539), var$3[4]);
-        $s.$bonusChest = jl_String_equals($rt_s(539), var$3[5]);
+        $s.$allowCommands0 = jl_String_equals($rt_s(564), var$3[3]);
+        $s.$generateStructures = jl_String_equals($rt_s(564), var$3[4]);
+        $s.$bonusChest = jl_String_equals($rt_s(564), var$3[5]);
         a: {
             try {
                 $s.$lastPlayed = jl_Long_parseLong(var$3[6]);
@@ -23380,7 +23832,7 @@ jur_UnicodeCategoryScope_contains = ($this, $ch) => {
 function nmcgc_Button() {
     let a = this; nmcgc_AbstractWidget.call(a);
     a.$message = null;
-    a.$onPress0 = null;
+    a.$onPress1 = null;
     a.$iconSprite = null;
 }
 let nmcgc_Button__init_0 = ($this, $x, $y, $width, $height, $message, $onPress) => {
@@ -23389,19 +23841,12 @@ let nmcgc_Button__init_0 = ($this, $x, $y, $width, $height, $message, $onPress) 
     if ($message === null)
         $message = $rt_s(74);
     $this.$message = $message;
-    $this.$onPress0 = $onPress;
+    $this.$onPress1 = $onPress;
 },
 nmcgc_Button__init_ = (var_0, var_1, var_2, var_3, var_4, var_5) => {
     let var_6 = new nmcgc_Button();
     nmcgc_Button__init_0(var_6, var_0, var_1, var_2, var_3, var_4, var_5);
     return var_6;
-},
-nmcgc_Button_builder = ($message, $onPress) => {
-    return nmcgc_Button__init_(0, 0, 200, 20, $message, $onPress);
-},
-nmcgc_Button_setIcon = ($this, $spriteName) => {
-    $this.$iconSprite = $spriteName;
-    return $this;
 },
 nmcgc_Button_render = ($this, $poseStack, $mouseX, $mouseY, $partialTick) => {
     let $sprite, $spriteDrawn, $iw, $ih, $textWidth, $tx, $ty, var$12, var$13;
@@ -23458,11 +23903,11 @@ nmcgc_Button_renderProceduralPanel = $this => {
     }
 },
 nmcgc_Button_onClick = $this => {
-    if ($this.$onPress0 !== null)
-        $this.$onPress0.$onPress($this);
+    if ($this.$onPress1 !== null)
+        $this.$onPress1.$onPress($this);
 },
 nmcgc_Button_getTelemetryId = $this => {
-    return $this.$message === null ? null : jl_String_replaceAll(jl_String_toLowerCase($this.$message), $rt_s(957), $rt_s(74));
+    return $this.$message === null ? null : jl_String_replaceAll(jl_String_toLowerCase($this.$message), $rt_s(981), $rt_s(74));
 };
 function nmcgc_CycleButton() {
     let a = this; nmcgc_Button.call(a);
@@ -23528,9 +23973,9 @@ nmcgc_CycleButton_onClick = $this => {
 nmcgc_CycleButton_getTelemetryId = $this => {
     let var$1, $base, $value, $vs, var$5;
     var$1 = $this.$prefix !== null ? $this.$prefix : $rt_s(74);
-    $base = jl_String_replaceAll(jl_String_toLowerCase(var$1), $rt_s(957), $rt_s(74));
+    $base = jl_String_replaceAll(jl_String_toLowerCase(var$1), $rt_s(981), $rt_s(74));
     $value = $this.$getValue1() !== null ? $this.$getValue1() : $rt_s(74);
-    $vs = jl_String_replaceAll(jl_String_toLowerCase($value), $rt_s(957), $rt_s(74));
+    $vs = jl_String_replaceAll(jl_String_toLowerCase($value), $rt_s(981), $rt_s(74));
     if (jl_String_isEmpty($vs))
         var$1 = $rt_s(74);
     else {
@@ -23664,7 +24109,7 @@ nlevi_PlatformNetworking_connect = $uri => {
         nlevi_PlatformNetworking_connectionState = 3;
         var$3 = $e.$getMessage();
         var$4 = jl_StringBuilder__init_();
-        jl_StringBuilder_append(jl_StringBuilder_append(var$4, $rt_s(958)), var$3);
+        jl_StringBuilder_append(jl_StringBuilder_append(var$4, $rt_s(982)), var$3);
         console.error($rt_ustr(jl_StringBuilder_toString(var$4)));
         return 0;
     }
@@ -23694,7 +24139,7 @@ nlevi_PlatformNetworking_send = $data => {
         $len = $data.byteLength;
         if ($len > 1048576) {
             var$3 = jl_StringBuilder__init_();
-            jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$3, $rt_s(959)), $len), $rt_s(960));
+            jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$3, $rt_s(983)), $len), $rt_s(984));
             console.warn($rt_ustr(jl_StringBuilder_toString(var$3)));
             return 0;
         }
@@ -23720,7 +24165,7 @@ nlevi_PlatformNetworking_send = $data => {
         }
         var$3 = $e.$getMessage();
         var$5 = jl_StringBuilder__init_();
-        jl_StringBuilder_append(jl_StringBuilder_append(var$5, $rt_s(961)), var$3);
+        jl_StringBuilder_append(jl_StringBuilder_append(var$5, $rt_s(985)), var$3);
         console.error($rt_ustr(jl_StringBuilder_toString(var$5)));
         return 0;
     }
@@ -23745,7 +24190,7 @@ nlevi_PlatformNetworking_scheduleReconnect = () => {
     $delay = jl_Math_min2(Long_mul(Long_fromInt(1000), Long_shl(Long_fromInt(1), nlevi_PlatformNetworking_reconnectAttempts - 1 | 0)), Long_fromInt(30000));
     var$2 = nlevi_PlatformNetworking_reconnectAttempts;
     var$3 = jl_StringBuilder__init_();
-    jl_StringBuilder_append1(jl_StringBuilder_append0(jl_StringBuilder_append(jl_StringBuilder_append2(jl_StringBuilder_append(var$3, $rt_s(962)), $delay), $rt_s(963)), var$2), 41);
+    jl_StringBuilder_append1(jl_StringBuilder_append0(jl_StringBuilder_append(jl_StringBuilder_append2(jl_StringBuilder_append(var$3, $rt_s(986)), $delay), $rt_s(987)), var$2), 41);
     console.log($rt_ustr(jl_StringBuilder_toString(var$3)));
     setTimeout(nlevi_PlatformNetworking$scheduleReconnect$lambda$_12_0__init_0(), $delay);
 },
@@ -23775,7 +24220,7 @@ nlevi_PlatformNetworking_lambda$connect$3 = $message => {
     if (nlevi_PlatformNetworking_connectionState == 1) {
         nlevi_PlatformNetworking_connectionState = 3;
         var$2 = jl_StringBuilder__init_();
-        jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(964)), $message);
+        jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(988)), $message);
         console.error($rt_ustr(jl_StringBuilder_toString(var$2)));
         if (nlevi_PlatformNetworking_autoReconnect && nlevi_PlatformNetworking_reconnectAttempts < 5)
             nlevi_PlatformNetworking_scheduleReconnect();
@@ -23786,7 +24231,7 @@ nlevi_PlatformNetworking_lambda$connect$2 = ($code, $reason) => {
     nlevi_PlatformNetworking_$callClinit();
     nlevi_PlatformNetworking_connectionState = 0;
     var$3 = jl_StringBuilder__init_();
-    jl_StringBuilder_append1(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$3, $rt_s(965)), $code), $rt_s(966)), $reason), 41);
+    jl_StringBuilder_append1(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$3, $rt_s(989)), $code), $rt_s(990)), $reason), 41);
     console.log($rt_ustr(jl_StringBuilder_toString(var$3)));
     if (nlevi_PlatformNetworking_autoReconnect && nlevi_PlatformNetworking_reconnectAttempts < 5)
         nlevi_PlatformNetworking_scheduleReconnect();
@@ -23806,7 +24251,7 @@ nlevi_PlatformNetworking_lambda$connect$0 = () => {
     var$1 = nlevi_PlatformNetworking_currentURI;
     var$2 = nlevi_PlatformNetworking_compressionEnabled;
     var$3 = jl_StringBuilder__init_();
-    jl_StringBuilder_append1(jl_StringBuilder_append3(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$3, $rt_s(967)), var$1), $rt_s(968)), var$2), 41);
+    jl_StringBuilder_append1(jl_StringBuilder_append3(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$3, $rt_s(991)), var$1), $rt_s(992)), var$2), 41);
     console.log($rt_ustr(jl_StringBuilder_toString(var$3)));
 },
 nlevi_PlatformNetworking__clinit_ = () => {
@@ -24154,11 +24599,11 @@ jur_CharClass_hasUCI = $this => {
 };
 function nmcgs_CreateWorldScreen$layoutWorldTab$lambda$_4_2() {
     jl_Object.call(this);
-    this.$_026 = null;
+    this.$_037 = null;
 }
 let nmcgs_CreateWorldScreen$layoutWorldTab$lambda$_4_2__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_026 = var$1;
+    var$0.$_037 = var$1;
 },
 nmcgs_CreateWorldScreen$layoutWorldTab$lambda$_4_2__init_0 = var_0 => {
     let var_1 = new nmcgs_CreateWorldScreen$layoutWorldTab$lambda$_4_2();
@@ -24166,7 +24611,7 @@ nmcgs_CreateWorldScreen$layoutWorldTab$lambda$_4_2__init_0 = var_0 => {
     return var_1;
 },
 nmcgs_CreateWorldScreen$layoutWorldTab$lambda$_4_2_onChange = (var$0, var$1, var$2) => {
-    nmcgs_CreateWorldScreen_lambda$layoutWorldTab$2(var$0.$_026, var$1, var$2);
+    nmcgs_CreateWorldScreen_lambda$layoutWorldTab$2(var$0.$_037, var$1, var$2);
 },
 cgcc_Maps = $rt_classWithoutFields(),
 cgcc_Maps_newHashMapWithExpectedSize = $expectedSize => {
@@ -24174,7 +24619,7 @@ cgcc_Maps_newHashMapWithExpectedSize = $expectedSize => {
 },
 cgcc_Maps_capacity = $expectedSize => {
     if ($expectedSize < 3) {
-        cgcc_CollectPreconditions_checkNonnegative($expectedSize, $rt_s(969));
+        cgcc_CollectPreconditions_checkNonnegative($expectedSize, $rt_s(993));
         return $expectedSize + 1 | 0;
     }
     if ($expectedSize >= 1073741824)
@@ -24183,11 +24628,11 @@ cgcc_Maps_capacity = $expectedSize => {
 };
 function nmcgs_CreateWorldScreen$layoutWorldTab$lambda$_4_1() {
     jl_Object.call(this);
-    this.$_038 = null;
+    this.$_054 = null;
 }
 let nmcgs_CreateWorldScreen$layoutWorldTab$lambda$_4_1__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_038 = var$1;
+    var$0.$_054 = var$1;
 },
 nmcgs_CreateWorldScreen$layoutWorldTab$lambda$_4_1__init_0 = var_0 => {
     let var_1 = new nmcgs_CreateWorldScreen$layoutWorldTab$lambda$_4_1();
@@ -24195,7 +24640,7 @@ nmcgs_CreateWorldScreen$layoutWorldTab$lambda$_4_1__init_0 = var_0 => {
     return var_1;
 },
 nmcgs_CreateWorldScreen$layoutWorldTab$lambda$_4_1_onChange = (var$0, var$1, var$2) => {
-    nmcgs_CreateWorldScreen_lambda$layoutWorldTab$1(var$0.$_038, var$1, var$2);
+    nmcgs_CreateWorldScreen_lambda$layoutWorldTab$1(var$0.$_054, var$1, var$2);
 },
 otcit_DoubleSynthesizer = $rt_classWithoutFields(),
 otcit_DoubleSynthesizer_mantissa10Table = null,
@@ -24376,7 +24821,7 @@ function otrfm_InMemoryVirtualFileSystem() {
 let otrfm_InMemoryVirtualFileSystem__init_ = var$0 => {
     jl_Object__init_(var$0);
     var$0.$root = otrfm_InMemoryVirtualDirectory__init_0($rt_s(74));
-    var$0.$userDir = $rt_s(970);
+    var$0.$userDir = $rt_s(994);
 },
 otrfm_InMemoryVirtualFileSystem__init_0 = () => {
     let var_0 = new otrfm_InMemoryVirtualFileSystem();
@@ -24411,7 +24856,7 @@ function nmc_KeyMapping() {
     a.$key0 = 0;
     a.$down = 0;
     a.$defaultKey = 0;
-    a.$name2 = null;
+    a.$name3 = null;
     a.$category3 = null;
 }
 let nmc_KeyMapping_ALL = null,
@@ -24445,7 +24890,7 @@ nmc_KeyMapping_$callClinit = () => {
 nmc_KeyMapping__init_0 = ($this, $name, $category, $defaultKey) => {
     nmc_KeyMapping_$callClinit();
     jl_Object__init_($this);
-    $this.$name2 = $name;
+    $this.$name3 = $name;
     $this.$category3 = $category;
     $this.$defaultKey = $defaultKey;
     $this.$key0 = $defaultKey;
@@ -24509,7 +24954,7 @@ nmc_KeyMapping_byName = $name => {
     nmc_KeyMapping_$callClinit();
     $i = 0;
     while ($i < nmc_KeyMapping_ALL.$size()) {
-        if (jl_String_equals((nmc_KeyMapping_ALL.$get($i)).$name2, $name))
+        if (jl_String_equals((nmc_KeyMapping_ALL.$get($i)).$name3, $name))
             return nmc_KeyMapping_ALL.$get($i);
         $i = $i + 1 | 0;
     }
@@ -24529,22 +24974,22 @@ nmc_KeyMapping_saveBinds = () => {
         $mapping = nmc_KeyMapping_ALL.$get($i);
         if ($sb.$length() > 0)
             $sb.$append0(59);
-        (($sb.$append3($mapping.$name2)).$append0(61)).$append1($mapping.$key0);
+        (($sb.$append3($mapping.$name3)).$append0(61)).$append1($mapping.$key0);
         $i = $i + 1 | 0;
     }
-    nlevi_PlatformRuntime_localStorageSet($rt_s(971), $sb.$toString());
+    nlevi_PlatformRuntime_localStorageSet($rt_s(995), $sb.$toString());
     var$4 = nmc_KeyMapping_ALL.$size();
     var$5 = jl_StringBuilder__init_();
-    jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$5, $rt_s(972)), var$4), $rt_s(973));
+    jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$5, $rt_s(996)), var$4), $rt_s(997));
     console.log($rt_ustr(jl_StringBuilder_toString(var$5)));
 },
 nmc_KeyMapping_loadBinds = () => {
     let $raw, $loaded, var$3, var$4, var$5, $entry, $eq, $mapping, var$9, $key, var$11, $$je;
     nmc_KeyMapping_$callClinit();
-    $raw = nlevi_PlatformRuntime_localStorageGet($rt_s(971));
+    $raw = nlevi_PlatformRuntime_localStorageGet($rt_s(995));
     if ($raw !== null && !jl_String_isEmpty($raw)) {
         $loaded = 0;
-        var$3 = (jl_String_split($raw, $rt_s(974))).data;
+        var$3 = (jl_String_split($raw, $rt_s(998))).data;
         var$4 = var$3.length;
         var$5 = 0;
         while (var$5 < var$4) {
@@ -24578,7 +25023,7 @@ nmc_KeyMapping_loadBinds = () => {
             var$5 = var$5 + 1 | 0;
         }
         var$11 = jl_StringBuilder__init_();
-        jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$11, $rt_s(975)), $loaded), $rt_s(973));
+        jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$11, $rt_s(999)), $loaded), $rt_s(997));
         console.log($rt_ustr(jl_StringBuilder_toString(var$11)));
         return;
     }
@@ -24587,48 +25032,48 @@ nmc_KeyMapping_keyName = $key => {
     let var$2;
     nmc_KeyMapping_$callClinit();
     if (!$key)
-        return $rt_s(976);
+        return $rt_s(1000);
     switch ($key) {
         case 1:
             break;
         case 15:
-            return $rt_s(977);
+            return $rt_s(1001);
         case 16:
-            return $rt_s(978);
+            return $rt_s(1002);
         case 17:
             return $rt_s(179);
         case 18:
-            return $rt_s(979);
+            return $rt_s(1003);
         case 20:
-            return $rt_s(980);
+            return $rt_s(1004);
         case 29:
-            return $rt_s(981);
+            return $rt_s(1005);
         case 30:
-            return $rt_s(982);
+            return $rt_s(1006);
         case 31:
             return $rt_s(181);
         case 32:
             return $rt_s(183);
         case 42:
-            return $rt_s(983);
+            return $rt_s(1007);
         case 43:
-            return $rt_s(984);
+            return $rt_s(1008);
         case 57:
             return $rt_s(177);
         case 60:
-            return $rt_s(985);
+            return $rt_s(1009);
         case 63:
-            return $rt_s(986);
+            return $rt_s(1010);
         case 87:
-            return $rt_s(987);
+            return $rt_s(1011);
         default:
             if ($key >= 2 && $key <= 10)
                 return jl_String_valueOf(($key - 2 | 0) + 1 | 0);
             var$2 = jl_StringBuilder__init_();
-            jl_StringBuilder_append0(jl_StringBuilder_append(var$2, $rt_s(988)), $key);
+            jl_StringBuilder_append0(jl_StringBuilder_append(var$2, $rt_s(1012)), $key);
             return jl_StringBuilder_toString(var$2);
     }
-    return $rt_s(989);
+    return $rt_s(1013);
 },
 nmc_KeyMapping_keyName0 = $this => {
     return nmc_KeyMapping_keyName($this.$key0);
@@ -24639,39 +25084,39 @@ try {
     let var$1;
     nmc_KeyMapping_ALL = ju_ArrayList__init_();
     nmc_KeyMapping$Category_$callClinit();
-    nmc_KeyMapping_FORWARD = nmc_KeyMapping_register($rt_s(990), nmc_KeyMapping$Category_MOVEMENT, 17);
-    nmc_KeyMapping_LEFT = nmc_KeyMapping_register($rt_s(991), nmc_KeyMapping$Category_MOVEMENT, 30);
-    nmc_KeyMapping_BACK = nmc_KeyMapping_register($rt_s(992), nmc_KeyMapping$Category_MOVEMENT, 31);
-    nmc_KeyMapping_RIGHT = nmc_KeyMapping_register($rt_s(993), nmc_KeyMapping$Category_MOVEMENT, 32);
-    nmc_KeyMapping_JUMP = nmc_KeyMapping_register($rt_s(994), nmc_KeyMapping$Category_MOVEMENT, 57);
-    nmc_KeyMapping_SNEAK = nmc_KeyMapping_register($rt_s(995), nmc_KeyMapping$Category_MOVEMENT, 42);
-    nmc_KeyMapping_SPRINT = nmc_KeyMapping_register($rt_s(996), nmc_KeyMapping$Category_MOVEMENT, 29);
-    nmc_KeyMapping_INVENTORY = nmc_KeyMapping_register($rt_s(997), nmc_KeyMapping$Category_INVENTORY, 18);
-    nmc_KeyMapping_DROP = nmc_KeyMapping_register($rt_s(998), nmc_KeyMapping$Category_INVENTORY, 16);
-    nmc_KeyMapping_HOTBAR_1 = nmc_KeyMapping_register($rt_s(999), nmc_KeyMapping$Category_INVENTORY, 2);
-    nmc_KeyMapping_HOTBAR_2 = nmc_KeyMapping_register($rt_s(1000), nmc_KeyMapping$Category_INVENTORY, 3);
-    nmc_KeyMapping_HOTBAR_3 = nmc_KeyMapping_register($rt_s(1001), nmc_KeyMapping$Category_INVENTORY, 4);
-    nmc_KeyMapping_HOTBAR_4 = nmc_KeyMapping_register($rt_s(1002), nmc_KeyMapping$Category_INVENTORY, 5);
-    nmc_KeyMapping_HOTBAR_5 = nmc_KeyMapping_register($rt_s(1003), nmc_KeyMapping$Category_INVENTORY, 6);
-    nmc_KeyMapping_HOTBAR_6 = nmc_KeyMapping_register($rt_s(1004), nmc_KeyMapping$Category_INVENTORY, 7);
-    nmc_KeyMapping_HOTBAR_7 = nmc_KeyMapping_register($rt_s(1005), nmc_KeyMapping$Category_INVENTORY, 8);
-    nmc_KeyMapping_HOTBAR_8 = nmc_KeyMapping_register($rt_s(1006), nmc_KeyMapping$Category_INVENTORY, 9);
-    nmc_KeyMapping_HOTBAR_9 = nmc_KeyMapping_register($rt_s(1007), nmc_KeyMapping$Category_INVENTORY, 10);
-    nmc_KeyMapping_CHAT = nmc_KeyMapping_register($rt_s(1008), nmc_KeyMapping$Category_INTERFACE, 20);
-    nmc_KeyMapping_PLAYERLIST = nmc_KeyMapping_register($rt_s(1009), nmc_KeyMapping$Category_INTERFACE, 15);
-    nmc_KeyMapping_SCREENSHOT = nmc_KeyMapping_register($rt_s(1010), nmc_KeyMapping$Category_INTERFACE, 60);
+    nmc_KeyMapping_FORWARD = nmc_KeyMapping_register($rt_s(1014), nmc_KeyMapping$Category_MOVEMENT, 17);
+    nmc_KeyMapping_LEFT = nmc_KeyMapping_register($rt_s(1015), nmc_KeyMapping$Category_MOVEMENT, 30);
+    nmc_KeyMapping_BACK = nmc_KeyMapping_register($rt_s(1016), nmc_KeyMapping$Category_MOVEMENT, 31);
+    nmc_KeyMapping_RIGHT = nmc_KeyMapping_register($rt_s(1017), nmc_KeyMapping$Category_MOVEMENT, 32);
+    nmc_KeyMapping_JUMP = nmc_KeyMapping_register($rt_s(1018), nmc_KeyMapping$Category_MOVEMENT, 57);
+    nmc_KeyMapping_SNEAK = nmc_KeyMapping_register($rt_s(1019), nmc_KeyMapping$Category_MOVEMENT, 42);
+    nmc_KeyMapping_SPRINT = nmc_KeyMapping_register($rt_s(1020), nmc_KeyMapping$Category_MOVEMENT, 29);
+    nmc_KeyMapping_INVENTORY = nmc_KeyMapping_register($rt_s(1021), nmc_KeyMapping$Category_INVENTORY, 18);
+    nmc_KeyMapping_DROP = nmc_KeyMapping_register($rt_s(1022), nmc_KeyMapping$Category_INVENTORY, 16);
+    nmc_KeyMapping_HOTBAR_1 = nmc_KeyMapping_register($rt_s(1023), nmc_KeyMapping$Category_INVENTORY, 2);
+    nmc_KeyMapping_HOTBAR_2 = nmc_KeyMapping_register($rt_s(1024), nmc_KeyMapping$Category_INVENTORY, 3);
+    nmc_KeyMapping_HOTBAR_3 = nmc_KeyMapping_register($rt_s(1025), nmc_KeyMapping$Category_INVENTORY, 4);
+    nmc_KeyMapping_HOTBAR_4 = nmc_KeyMapping_register($rt_s(1026), nmc_KeyMapping$Category_INVENTORY, 5);
+    nmc_KeyMapping_HOTBAR_5 = nmc_KeyMapping_register($rt_s(1027), nmc_KeyMapping$Category_INVENTORY, 6);
+    nmc_KeyMapping_HOTBAR_6 = nmc_KeyMapping_register($rt_s(1028), nmc_KeyMapping$Category_INVENTORY, 7);
+    nmc_KeyMapping_HOTBAR_7 = nmc_KeyMapping_register($rt_s(1029), nmc_KeyMapping$Category_INVENTORY, 8);
+    nmc_KeyMapping_HOTBAR_8 = nmc_KeyMapping_register($rt_s(1030), nmc_KeyMapping$Category_INVENTORY, 9);
+    nmc_KeyMapping_HOTBAR_9 = nmc_KeyMapping_register($rt_s(1031), nmc_KeyMapping$Category_INVENTORY, 10);
+    nmc_KeyMapping_CHAT = nmc_KeyMapping_register($rt_s(1032), nmc_KeyMapping$Category_INTERFACE, 20);
+    nmc_KeyMapping_PLAYERLIST = nmc_KeyMapping_register($rt_s(1033), nmc_KeyMapping$Category_INTERFACE, 15);
+    nmc_KeyMapping_SCREENSHOT = nmc_KeyMapping_register($rt_s(1034), nmc_KeyMapping$Category_INTERFACE, 60);
     var$1 = nmc_KeyMapping$Category_INTERFACE;
-    nmc_KeyMapping_TOGGLE_PERSPECTIVE = nmc_KeyMapping_register($rt_s(1011), var$1, 63);
-    nmc_KeyMapping_FULLSCREEN = nmc_KeyMapping_register($rt_s(1012), nmc_KeyMapping$Category_INTERFACE, 87);
+    nmc_KeyMapping_TOGGLE_PERSPECTIVE = nmc_KeyMapping_register($rt_s(1035), var$1, 63);
+    nmc_KeyMapping_FULLSCREEN = nmc_KeyMapping_register($rt_s(1036), nmc_KeyMapping$Category_INTERFACE, 87);
 
 } catch(__e) { if(typeof window!=="undefined"){if(!window.__eaglerClinitErrors)window.__eaglerClinitErrors=0;if(window.__eaglerClinitErrors<10)console.warn("[ClinitWrap] "+(__e&&__e.message?__e.message:String(__e)));window.__eaglerClinitErrors++;} }};
 function nmcgso_OptionsScreen$init$lambda$_1_0() {
     jl_Object.call(this);
-    this.$_040 = null;
+    this.$_056 = null;
 }
 let nmcgso_OptionsScreen$init$lambda$_1_0__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_040 = var$1;
+    var$0.$_056 = var$1;
 },
 nmcgso_OptionsScreen$init$lambda$_1_0__init_0 = var_0 => {
     let var_1 = new nmcgso_OptionsScreen$init$lambda$_1_0();
@@ -24679,7 +25124,7 @@ nmcgso_OptionsScreen$init$lambda$_1_0__init_0 = var_0 => {
     return var_1;
 },
 nmcgso_OptionsScreen$init$lambda$_1_0_onPress = (var$0, var$1) => {
-    nmcgso_OptionsScreen_lambda$init$0(var$0.$_040, var$1);
+    nmcgso_OptionsScreen_lambda$init$0(var$0.$_056, var$1);
 },
 nlevi_PlatformNetworking$WebSocketOpenCallback = $rt_classWithoutFields(0),
 nlevi_PlatformNetworking$connect$lambda$_2_0 = $rt_classWithoutFields(),
@@ -24780,11 +25225,11 @@ jur_AbstractCharClass$LazyJavaJavaIdentifierStart_computeValue = $this => {
 };
 function nmcgs_CreateWorldScreen$init$lambda$_1_0() {
     jl_Object.call(this);
-    this.$_050 = null;
+    this.$_067 = null;
 }
 let nmcgs_CreateWorldScreen$init$lambda$_1_0__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_050 = var$1;
+    var$0.$_067 = var$1;
 },
 nmcgs_CreateWorldScreen$init$lambda$_1_0__init_0 = var_0 => {
     let var_1 = new nmcgs_CreateWorldScreen$init$lambda$_1_0();
@@ -24792,7 +25237,7 @@ nmcgs_CreateWorldScreen$init$lambda$_1_0__init_0 = var_0 => {
     return var_1;
 },
 nmcgs_CreateWorldScreen$init$lambda$_1_0_onPress = (var$0, var$1) => {
-    nmcgs_CreateWorldScreen_lambda$init$0(var$0.$_050, var$1);
+    nmcgs_CreateWorldScreen_lambda$init$0(var$0.$_067, var$1);
 },
 cmbs_SamplerCache = $rt_classWithoutFields(),
 cmbs_SamplerCache_STUB_SAMPLER = null,
@@ -24817,11 +25262,11 @@ try {
 } catch(__e) { if(typeof window!=="undefined"){if(!window.__eaglerClinitErrors)window.__eaglerClinitErrors=0;if(window.__eaglerClinitErrors<10)console.warn("[ClinitWrap] "+(__e&&__e.message?__e.message:String(__e)));window.__eaglerClinitErrors++;} }};
 function nmcgs_CreateWorldScreen$init$lambda$_1_1() {
     jl_Object.call(this);
-    this.$_057 = null;
+    this.$_077 = null;
 }
 let nmcgs_CreateWorldScreen$init$lambda$_1_1__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_057 = var$1;
+    var$0.$_077 = var$1;
 },
 nmcgs_CreateWorldScreen$init$lambda$_1_1__init_0 = var_0 => {
     let var_1 = new nmcgs_CreateWorldScreen$init$lambda$_1_1();
@@ -24829,7 +25274,7 @@ nmcgs_CreateWorldScreen$init$lambda$_1_1__init_0 = var_0 => {
     return var_1;
 },
 nmcgs_CreateWorldScreen$init$lambda$_1_1_onPress = (var$0, var$1) => {
-    nmcgs_CreateWorldScreen_lambda$init$1(var$0.$_057, var$1);
+    nmcgs_CreateWorldScreen_lambda$init$1(var$0.$_077, var$1);
 },
 nmcgc_CycleButton$_init_$lambda$_0_0 = $rt_classWithoutFields(),
 nmcgc_CycleButton$_init_$lambda$_0_0__init_ = var$0 => {
@@ -24854,18 +25299,128 @@ cmc_MabvexCleanModules_fullbright = 0,
 cmc_MabvexCleanModules_entityCullDistance = 0,
 cmc_MabvexCleanModules_watermarkTheme = 0,
 cmc_MabvexCleanModules_overdriveUnlocked = 0,
+cmc_MabvexCleanModules_customUsername = null,
+cmc_MabvexCleanModules_isFirstLaunch = 0,
+cmc_MabvexCleanModules_loadedOnce = 0,
+cmc_MabvexCleanModules_THEME_NAMES = null,
 cmc_MabvexCleanModules_$callClinit = () => {
     cmc_MabvexCleanModules_$callClinit = $rt_eraseClinit(cmc_MabvexCleanModules);
     cmc_MabvexCleanModules__clinit_();
 },
-cmc_MabvexCleanModules_loadState = () => {
-    let $raw, $p, var$3, var$4, $$je;
+cmc_MabvexCleanModules_getThemeName = () => {
+    let $idx;
+    cmc_MabvexCleanModules_$callClinit();
+    if (cmc_MabvexCleanModules_overdriveUnlocked)
+        return $rt_s(1037);
+    $idx = jl_Math_max(0, jl_Math_min((__safe(cmc_MabvexCleanModules_THEME_NAMES).data||[]).length - 1 | 0, cmc_MabvexCleanModules_watermarkTheme));
+    return (__safe(cmc_MabvexCleanModules_THEME_NAMES).data||[])[$idx];
+},
+cmc_MabvexCleanModules_getDisplayName = $mc => {
+    let $n;
+    cmc_MabvexCleanModules_$callClinit();
+    if (cmc_MabvexCleanModules_customUsername !== null && !jl_String_isEmpty(jl_String_trim(cmc_MabvexCleanModules_customUsername)))
+        return jl_String_trim(cmc_MabvexCleanModules_customUsername);
+    if ($mc !== null && $mc.$getUser() !== null) {
+        $n = ($mc.$getUser()).$getName();
+        if ($n !== null && !jl_String_isEmpty(jl_String_trim($n)))
+            return jl_String_trim($n);
+    }
+    return $rt_s(76);
+},
+cmc_MabvexCleanModules_setCustomUsername = $name => {
+    let $clean, $$je;
+    cmc_MabvexCleanModules_$callClinit();
+    $clean = $name !== null ? jl_String_trim($name) : $rt_s(74);
+    if (jl_String_length($clean) > 16)
+        $clean = jl_String_substring($clean, 0, 16);
+    cmc_MabvexCleanModules_customUsername = $clean;
+    a: {
+        try {
+            nlevi_PlatformRuntime_localStorageSet($rt_s(1038), cmc_MabvexCleanModules_customUsername);
+            break a;
+        } catch ($$e) {
+            $$je = $rt_wrapException($$e);
+            if ($$je instanceof jl_Throwable) {
+                break a;
+            } else {
+                throw $$e;
+            }
+        }
+    }
+},
+cmc_MabvexCleanModules_resetDefaults = () => {
+    cmc_MabvexCleanModules_$callClinit();
+    cmc_MabvexCleanModules_watermark = 1;
+    cmc_MabvexCleanModules_fpsCounter = 1;
+    cmc_MabvexCleanModules_coordinates = 1;
+    cmc_MabvexCleanModules_keystrokes = 1;
+    cmc_MabvexCleanModules_toggleSprint = 1;
+    cmc_MabvexCleanModules_toggleSneak = 0;
+    cmc_MabvexCleanModules_fullbright = 1;
+    cmc_MabvexCleanModules_entityCullDistance = 48;
+    cmc_MabvexCleanModules_watermarkTheme = 0;
+    cmc_MabvexCleanModules_overdriveUnlocked = 0;
+    cmc_MabvexCleanModules_saveState();
+},
+cmc_MabvexCleanModules_saveState = () => {
+    let var$1, var$2, var$3, var$4, var$5, var$6, var$7, var$8, var$9, var$10, var$11, $data, $$je;
     cmc_MabvexCleanModules_$callClinit();
     a: {
+        try {
+            var$1 = !cmc_MabvexCleanModules_watermark ? $rt_s(372) : $rt_s(564);
+            var$2 = !cmc_MabvexCleanModules_fpsCounter ? $rt_s(372) : $rt_s(564);
+            var$3 = !cmc_MabvexCleanModules_coordinates ? $rt_s(372) : $rt_s(564);
+            var$4 = !cmc_MabvexCleanModules_keystrokes ? $rt_s(372) : $rt_s(564);
+            var$5 = !cmc_MabvexCleanModules_toggleSprint ? $rt_s(372) : $rt_s(564);
+            var$6 = !cmc_MabvexCleanModules_toggleSneak ? $rt_s(372) : $rt_s(564);
+            var$7 = !cmc_MabvexCleanModules_fullbright ? $rt_s(372) : $rt_s(564);
+            var$8 = cmc_MabvexCleanModules_entityCullDistance;
+            var$9 = cmc_MabvexCleanModules_watermarkTheme;
+            var$10 = !cmc_MabvexCleanModules_overdriveUnlocked ? $rt_s(372) : $rt_s(564);
+            var$11 = jl_StringBuilder__init_();
+            jl_StringBuilder_append(jl_StringBuilder_append1(jl_StringBuilder_append0(jl_StringBuilder_append1(jl_StringBuilder_append0(jl_StringBuilder_append1(jl_StringBuilder_append(jl_StringBuilder_append1(jl_StringBuilder_append(jl_StringBuilder_append1(jl_StringBuilder_append(jl_StringBuilder_append1(jl_StringBuilder_append(jl_StringBuilder_append1(jl_StringBuilder_append(jl_StringBuilder_append1(jl_StringBuilder_append(jl_StringBuilder_append1(jl_StringBuilder_append(var$11, var$1), 44), var$2), 44),
+            var$3), 44), var$4), 44), var$5), 44), var$6), 44), var$7), 44), var$8), 44), var$9), 44), var$10);
+            $data = jl_StringBuilder_toString(var$11);
+            nlevi_PlatformRuntime_localStorageSet($rt_s(1039), $data);
+            break a;
+        } catch ($$e) {
+            $$je = $rt_wrapException($$e);
+            if ($$je instanceof jl_Throwable) {
+                break a;
+            } else {
+                throw $$e;
+            }
+        }
+    }
+},
+cmc_MabvexCleanModules_loadState = () => {
+    let $welcomed, $storedUser, $raw, $p, var$5, var$6, $$je;
+    cmc_MabvexCleanModules_$callClinit();
+    if (cmc_MabvexCleanModules_loadedOnce)
+        return;
+    cmc_MabvexCleanModules_loadedOnce = 1;
+    a: {
         b: {
+            try {
+                $welcomed = nlevi_PlatformRuntime_localStorageGet($rt_s(1040));
+                if (!($welcomed !== null && !jl_String_isEmpty($welcomed))) {
+                    cmc_MabvexCleanModules_isFirstLaunch = 1;
+                    nlevi_PlatformRuntime_localStorageSet($rt_s(1040), $rt_s(564));
+                }
+                $storedUser = nlevi_PlatformRuntime_localStorageGet($rt_s(1038));
+                if ($storedUser !== null)
+                    cmc_MabvexCleanModules_customUsername = jl_String_trim($storedUser);
+            } catch ($$e) {
+                $$je = $rt_wrapException($$e);
+                if ($$je instanceof jl_Throwable) {
+                    break b;
+                } else {
+                    throw $$e;
+                }
+            }
             c: {
                 try {
-                    $raw = nlevi_PlatformRuntime_localStorageGet($rt_s(1013));
+                    $raw = nlevi_PlatformRuntime_localStorageGet($rt_s(1039));
                     if ($raw !== null && !jl_String_isEmpty($raw))
                         break c;
                 } catch ($$e) {
@@ -24880,19 +25435,19 @@ cmc_MabvexCleanModules_loadState = () => {
             }
             d: {
                 try {
-                    $p = jl_String_split($raw, $rt_s(1014));
-                    var$3 = (__safe($p).data||[]);
-                    var$4 = var$3.length;
-                    if (var$4 < 8)
+                    $p = jl_String_split($raw, $rt_s(1041));
+                    var$5 = (__safe($p).data||[]);
+                    var$6 = var$5.length;
+                    if (var$6 < 8)
                         break d;
-                    cmc_MabvexCleanModules_watermark = jl_String_equals($rt_s(539), var$3[0]);
-                    cmc_MabvexCleanModules_fpsCounter = jl_String_equals($rt_s(539), var$3[1]);
-                    cmc_MabvexCleanModules_coordinates = jl_String_equals($rt_s(539), var$3[2]);
-                    cmc_MabvexCleanModules_keystrokes = jl_String_equals($rt_s(539), var$3[3]);
-                    cmc_MabvexCleanModules_toggleSprint = jl_String_equals($rt_s(539), var$3[4]);
-                    cmc_MabvexCleanModules_toggleSneak = jl_String_equals($rt_s(539), var$3[5]);
-                    cmc_MabvexCleanModules_fullbright = jl_String_equals($rt_s(539), var$3[6]);
-                    cmc_MabvexCleanModules_entityCullDistance = jl_Integer_parseInt(var$3[7]);
+                    cmc_MabvexCleanModules_watermark = jl_String_equals($rt_s(564), var$5[0]);
+                    cmc_MabvexCleanModules_fpsCounter = jl_String_equals($rt_s(564), var$5[1]);
+                    cmc_MabvexCleanModules_coordinates = jl_String_equals($rt_s(564), var$5[2]);
+                    cmc_MabvexCleanModules_keystrokes = jl_String_equals($rt_s(564), var$5[3]);
+                    cmc_MabvexCleanModules_toggleSprint = jl_String_equals($rt_s(564), var$5[4]);
+                    cmc_MabvexCleanModules_toggleSneak = jl_String_equals($rt_s(564), var$5[5]);
+                    cmc_MabvexCleanModules_fullbright = jl_String_equals($rt_s(564), var$5[6]);
+                    cmc_MabvexCleanModules_entityCullDistance = jl_Integer_parseInt(var$5[7]);
                     break d;
                 } catch ($$e) {
                     $$je = $rt_wrapException($$e);
@@ -24905,9 +25460,9 @@ cmc_MabvexCleanModules_loadState = () => {
             }
             e: {
                 try {
-                    if (var$4 < 9)
+                    if (var$6 < 9)
                         break e;
-                    cmc_MabvexCleanModules_watermarkTheme = jl_Math_max(0, jl_Math_min(4, jl_Integer_parseInt(var$3[8])));
+                    cmc_MabvexCleanModules_watermarkTheme = jl_Math_max(0, jl_Math_min(4, jl_Integer_parseInt(var$5[8])));
                     break e;
                 } catch ($$e) {
                     $$je = $rt_wrapException($$e);
@@ -24920,9 +25475,9 @@ cmc_MabvexCleanModules_loadState = () => {
             }
             f: {
                 try {
-                    if (var$4 < 10)
+                    if (var$6 < 10)
                         break f;
-                    cmc_MabvexCleanModules_overdriveUnlocked = jl_String_equals($rt_s(539), var$3[9]);
+                    cmc_MabvexCleanModules_overdriveUnlocked = jl_String_equals($rt_s(564), var$5[9]);
                     break f;
                 } catch ($$e) {
                     $$je = $rt_wrapException($$e);
@@ -24950,11 +25505,15 @@ try {
     cmc_MabvexCleanModules_entityCullDistance = 48;
     cmc_MabvexCleanModules_watermarkTheme = 0;
     cmc_MabvexCleanModules_overdriveUnlocked = 0;
+    cmc_MabvexCleanModules_customUsername = $rt_s(74);
+    cmc_MabvexCleanModules_isFirstLaunch = 0;
+    cmc_MabvexCleanModules_loadedOnce = 0;
+    cmc_MabvexCleanModules_THEME_NAMES = $rt_wrapArray(jl_String, [$rt_s(1042), $rt_s(1043), $rt_s(1044), $rt_s(1045), $rt_s(1046)]);
 
 } catch(__e) { if(typeof window!=="undefined"){if(!window.__eaglerClinitErrors)window.__eaglerClinitErrors=0;if(window.__eaglerClinitErrors<10)console.warn("[ClinitWrap] "+(__e&&__e.message?__e.message:String(__e)));window.__eaglerClinitErrors++;} }};
 function nmcm_GameConfig() {
     let a = this; jl_Object.call(a);
-    a.$user = null;
+    a.$user0 = null;
     a.$display = null;
     a.$folder = null;
     a.$game = null;
@@ -24962,7 +25521,7 @@ function nmcm_GameConfig() {
 }
 let nmcm_GameConfig__init_ = ($this, $user, $display, $folder, $game, $quickPlay) => {
     jl_Object__init_($this);
-    $this.$user = $user;
+    $this.$user0 = $user;
     $this.$display = $display;
     $this.$folder = $folder;
     $this.$game = $game;
@@ -25074,13 +25633,13 @@ jl_Long_parseLongImpl = ($s, $beginIndex, $endIndex, $radix) => {
                 var$12 = new jl_NumberFormatException;
                 var$13 = jl_String_valueOf1($s.$subSequence($beginIndex, $endIndex));
                 var$14 = jl_StringBuilder__init_();
-                jl_StringBuilder_append(jl_StringBuilder_append(var$14, $rt_s(1015)), var$13);
+                jl_StringBuilder_append(jl_StringBuilder_append(var$14, $rt_s(1047)), var$13);
                 jl_NumberFormatException__init_0(var$12, jl_StringBuilder_toString(var$14));
                 $rt_throw(var$12);
             }
             var$6 = var$10;
         }
-        $rt_throw(jl_NumberFormatException__init_1($rt_s(1016)));
+        $rt_throw(jl_NumberFormatException__init_1($rt_s(1048)));
     }
     var$13 = new jl_NumberFormatException;
     var$14 = jl_StringBuilder__init_();
@@ -25653,7 +26212,7 @@ jm_BigInteger_testBit = ($this, $n) => {
     if (!$n)
         return !($this.$digits.data[0] & 1) ? 0 : 1;
     if ($n < 0)
-        $rt_throw(jl_ArithmeticException__init_($rt_s(1017)));
+        $rt_throw(jl_ArithmeticException__init_($rt_s(1049)));
     $intCount = $n >> 5;
     if ($intCount >= $this.$numberLength)
         return $this.$sign2 >= 0 ? 0 : 1;
@@ -25722,7 +26281,7 @@ jm_BigInteger_multiply = ($this, $val) => {
 jm_BigInteger_pow = ($this, $exp) => {
     let $x;
     if ($exp < 0)
-        $rt_throw(jl_ArithmeticException__init_($rt_s(1018)));
+        $rt_throw(jl_ArithmeticException__init_($rt_s(1050)));
     if (!$exp) {
         jm_BigInteger_$callClinit();
         return jm_BigInteger_ONE;
@@ -25745,7 +26304,7 @@ jm_BigInteger_divideAndRemainder = ($this, $divisor) => {
     let $divisorSign, $divisorLen, $divisorDigits, $thisDigits, $thisLen, var$7, $cmp, var$9, var$10, $thisSign, $quotientLength, $quotientSign, $quotientDigits, $remainderDigits, $result0, $result1;
     $divisorSign = $divisor.$sign2;
     if (!$divisorSign)
-        $rt_throw(jl_ArithmeticException__init_($rt_s(1019)));
+        $rt_throw(jl_ArithmeticException__init_($rt_s(1051)));
     $divisorLen = $divisor.$numberLength;
     $divisorDigits = $divisor.$digits;
     if ($divisorLen == 1)
@@ -25776,7 +26335,7 @@ jm_BigInteger_divideAndRemainder = ($this, $divisor) => {
 jm_BigInteger_divide = ($this, $divisor) => {
     let $divisorSign, $thisSign, $thisLen, $divisorLen, $val, var$7, $cmp, $resLength, $resDigits, $resSign, $result;
     if (!$divisor.$sign2)
-        $rt_throw(jl_ArithmeticException__init_($rt_s(1019)));
+        $rt_throw(jl_ArithmeticException__init_($rt_s(1051)));
     $divisorSign = $divisor.$sign2;
     if ($divisor.$isOne()) {
         if ($divisor.$sign2 <= 0)
@@ -25812,7 +26371,7 @@ jm_BigInteger_divide = ($this, $divisor) => {
 jm_BigInteger_remainder = ($this, $divisor) => {
     let $thisLen, $divisorLen, var$4, $resDigits, $qLen, $result;
     if (!$divisor.$sign2)
-        $rt_throw(jl_ArithmeticException__init_($rt_s(1019)));
+        $rt_throw(jl_ArithmeticException__init_($rt_s(1051)));
     $thisLen = $this.$numberLength;
     $divisorLen = $divisor.$numberLength;
     var$4 = $rt_compare($thisLen, $divisorLen);
@@ -25967,24 +26526,24 @@ nlevit_EPKLoader___onLoadComplete = $data => {
     if ($fileCount < 0) {
         var$3 = $data.byteLength;
         var$4 = jl_StringBuilder__init_();
-        jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$4, $rt_s(1020)), var$3), $rt_s(1021));
+        jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$4, $rt_s(1052)), var$3), $rt_s(1053));
         console.warn($rt_ustr(jl_StringBuilder_toString(var$4)));
     } else {
         var$3 = $data.byteLength;
         var$4 = jl_StringBuilder__init_();
-        jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$4, $rt_s(1022)), var$3), $rt_s(1023)), $fileCount), $rt_s(1024));
+        jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$4, $rt_s(1054)), var$3), $rt_s(1055)), $fileCount), $rt_s(1056));
         console.log($rt_ustr(jl_StringBuilder_toString(var$4)));
         $lang = nlevit_EPKLoader_extractFile$js_body$_15($data, "lang/en_US.json");
         if ($lang === null)
-            var$4 = $rt_s(1025);
+            var$4 = $rt_s(1057);
         else {
             var$3 = $lang.byteLength;
             var$4 = jl_StringBuilder__init_();
-            jl_StringBuilder_append(jl_StringBuilder_append0(var$4, var$3), $rt_s(960));
+            jl_StringBuilder_append(jl_StringBuilder_append0(var$4, var$3), $rt_s(984));
             var$4 = jl_StringBuilder_toString(var$4);
         }
         var$6 = jl_StringBuilder__init_();
-        jl_StringBuilder_append(jl_StringBuilder_append(var$6, $rt_s(1026)), var$4);
+        jl_StringBuilder_append(jl_StringBuilder_append(var$6, $rt_s(1058)), var$4);
         var$4 = jl_StringBuilder_toString(var$6);
         console.log($rt_ustr(var$4));
     }
@@ -26001,7 +26560,7 @@ nlevit_EPKLoader___onLoadError = $error => {
     nlevit_EPKLoader_$callClinit();
     nlevit_EPKLoader_loadState = 3;
     var$2 = jl_StringBuilder__init_();
-    jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(1027)), $error);
+    jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(1059)), $error);
     console.error($rt_ustr(jl_StringBuilder_toString(var$2)));
 },
 nlevit_EPKLoader_lambda$loadEPK$2 = $error => {
@@ -26159,6 +26718,183 @@ jur_AbstractCharClass$LazyJavaLowerCase_computeValue = $this => {
     $chCl = jur_AbstractCharClass$LazyJavaLowerCase$1__init_0($this);
     $chCl.$mayContainSupplCodepoints0 = 1;
     return $chCl;
+};
+function cmc_MabvexModsScreen() {
+    nmcgs_Screen.call(this);
+    this.$parent0 = null;
+}
+let cmc_MabvexModsScreen__init_0 = ($this, $parent) => {
+    nmcgs_Screen__init_($this);
+    $this.$parent0 = $parent;
+},
+cmc_MabvexModsScreen__init_ = var_0 => {
+    let var_1 = new cmc_MabvexModsScreen();
+    cmc_MabvexModsScreen__init_0(var_1, var_0);
+    return var_1;
+},
+cmc_MabvexModsScreen_refresh = $this => {
+    cmc_MabvexCleanModules_saveState();
+    $this.$clearWidgets();
+    $this.$init();
+},
+cmc_MabvexModsScreen_init = $this => {
+    let $colW, $gap, $totalW, $leftX, $rightX, $startY, var$7, var$8, var$9, var$10, var$11, var$12, var$13, var$14, $doneW;
+    nmcgs_Screen_init($this);
+    $this.$clearWidgets();
+    cmc_MabvexCleanModules_loadState();
+    $colW = jl_Math_min(156, ($this.$width - 52 | 0) / 2 | 0);
+    $gap = 10;
+    $totalW = ($colW * 2 | 0) + $gap | 0;
+    $leftX = ($this.$width - $totalW | 0) / 2 | 0;
+    $rightX = ($leftX + $colW | 0) + $gap | 0;
+    $startY = jl_Math_max(46, ($this.$height / 2 | 0) - 64 | 0);
+    var$7 = new cmc_MabvexButton;
+    var$8 = !cmc_MabvexCleanModules_watermark ? $rt_s(344) : $rt_s(345);
+    var$9 = jl_StringBuilder__init_();
+    jl_StringBuilder_append(jl_StringBuilder_append(var$9, $rt_s(347)), var$8);
+    cmc_MabvexButton__init_(var$7, $leftX, $startY, $colW, 20, jl_StringBuilder_toString(var$9), cmc_MabvexCleanModules_watermark, 0, cmc_MabvexModsScreen$init$lambda$_2_0__init_0($this));
+    $this.$addRenderableWidget(var$7);
+    var$7 = new cmc_MabvexButton;
+    var$10 = $startY + 25 | 0;
+    var$8 = !cmc_MabvexCleanModules_fpsCounter ? $rt_s(344) : $rt_s(345);
+    var$9 = jl_StringBuilder__init_();
+    jl_StringBuilder_append(jl_StringBuilder_append(var$9, $rt_s(1060)), var$8);
+    cmc_MabvexButton__init_(var$7, $leftX, var$10, $colW, 20, jl_StringBuilder_toString(var$9), cmc_MabvexCleanModules_fpsCounter, 0, cmc_MabvexModsScreen$init$lambda$_2_1__init_0($this));
+    $this.$addRenderableWidget(var$7);
+    var$8 = new cmc_MabvexButton;
+    var$11 = $startY + 50 | 0;
+    var$7 = !cmc_MabvexCleanModules_coordinates ? $rt_s(344) : $rt_s(345);
+    var$9 = jl_StringBuilder__init_();
+    jl_StringBuilder_append(jl_StringBuilder_append(var$9, $rt_s(1061)), var$7);
+    cmc_MabvexButton__init_(var$8, $leftX, var$11, $colW, 20, jl_StringBuilder_toString(var$9), cmc_MabvexCleanModules_coordinates, 0, cmc_MabvexModsScreen$init$lambda$_2_2__init_0($this));
+    $this.$addRenderableWidget(var$8);
+    var$7 = new cmc_MabvexButton;
+    var$12 = $startY + 75 | 0;
+    var$8 = !cmc_MabvexCleanModules_keystrokes ? $rt_s(344) : $rt_s(345);
+    var$9 = jl_StringBuilder__init_();
+    jl_StringBuilder_append(jl_StringBuilder_append(var$9, $rt_s(1062)), var$8);
+    cmc_MabvexButton__init_(var$7, $leftX, var$12, $colW, 20, jl_StringBuilder_toString(var$9), cmc_MabvexCleanModules_keystrokes, 0, cmc_MabvexModsScreen$init$lambda$_2_3__init_0($this));
+    $this.$addRenderableWidget(var$7);
+    var$7 = new cmc_MabvexButton;
+    var$13 = $startY + 100 | 0;
+    var$9 = !cmc_MabvexCleanModules_toggleSprint ? $rt_s(344) : $rt_s(345);
+    var$14 = jl_StringBuilder__init_();
+    jl_StringBuilder_append(jl_StringBuilder_append(var$14, $rt_s(1063)), var$9);
+    cmc_MabvexButton__init_(var$7, $leftX, var$13, $colW, 20, jl_StringBuilder_toString(var$14), cmc_MabvexCleanModules_toggleSprint, 0, cmc_MabvexModsScreen$init$lambda$_2_4__init_0($this));
+    $this.$addRenderableWidget(var$7);
+    var$7 = new cmc_MabvexButton;
+    var$8 = !cmc_MabvexCleanModules_toggleSneak ? $rt_s(344) : $rt_s(345);
+    var$9 = jl_StringBuilder__init_();
+    jl_StringBuilder_append(jl_StringBuilder_append(var$9, $rt_s(1064)), var$8);
+    cmc_MabvexButton__init_(var$7, $rightX, $startY, $colW, 20, jl_StringBuilder_toString(var$9), cmc_MabvexCleanModules_toggleSneak, 0, cmc_MabvexModsScreen$init$lambda$_2_5__init_0($this));
+    $this.$addRenderableWidget(var$7);
+    var$7 = new cmc_MabvexButton;
+    var$8 = !cmc_MabvexCleanModules_fullbright ? $rt_s(344) : $rt_s(345);
+    var$9 = jl_StringBuilder__init_();
+    jl_StringBuilder_append(jl_StringBuilder_append(var$9, $rt_s(346)), var$8);
+    cmc_MabvexButton__init_(var$7, $rightX, var$10, $colW, 20, jl_StringBuilder_toString(var$9), cmc_MabvexCleanModules_fullbright, 0, cmc_MabvexModsScreen$init$lambda$_2_6__init_0($this));
+    $this.$addRenderableWidget(var$7);
+    var$8 = new cmc_MabvexButton;
+    var$7 = cmc_MabvexCleanModules_getThemeName();
+    var$9 = jl_StringBuilder__init_();
+    jl_StringBuilder_append(jl_StringBuilder_append(var$9, $rt_s(348)), var$7);
+    cmc_MabvexButton__init_(var$8, $rightX, var$11, $colW, 20, jl_StringBuilder_toString(var$9), 0, 0, cmc_MabvexModsScreen$init$lambda$_2_7__init_0($this));
+    $this.$addRenderableWidget(var$8);
+    var$9 = new cmc_MabvexButton;
+    var$14 = !cmc_MabvexCleanModules_overdriveUnlocked ? $rt_s(344) : $rt_s(345);
+    var$7 = jl_StringBuilder__init_();
+    jl_StringBuilder_append(jl_StringBuilder_append(var$7, $rt_s(353)), var$14);
+    cmc_MabvexButton__init_(var$9, $rightX, var$12, $colW, 20, jl_StringBuilder_toString(var$7), cmc_MabvexCleanModules_overdriveUnlocked, cmc_MabvexCleanModules_overdriveUnlocked, cmc_MabvexModsScreen$init$lambda$_2_8__init_0($this));
+    $this.$addRenderableWidget(var$9);
+    $this.$addRenderableWidget(cmc_MabvexButton__init_0($rightX, var$13, $colW, 20, $rt_s(1065), 0, 1, cmc_MabvexModsScreen$init$lambda$_2_9__init_0($this)));
+    $doneW = jl_Math_min(160, $totalW);
+    $this.$addRenderableWidget(cmc_MabvexButton__init_0(($this.$width - $doneW | 0) / 2 | 0, $startY + 130 | 0, $doneW, 22, $rt_s(354), 1, 0, cmc_MabvexModsScreen$init$lambda$_2_10__init_0($this)));
+},
+cmc_MabvexModsScreen_render = ($this, $poseStack, $mouseX, $mouseY, $partialTick) => {
+    let $colW, $totalW, $startY, $px, $py, $pw, $ph, var$12, var$13, var$14, $heading, $foot;
+    $colW = jl_Math_min(156, ($this.$width - 52 | 0) / 2 | 0);
+    $totalW = ($colW * 2 | 0) + 10 | 0;
+    $startY = jl_Math_max(46, ($this.$height / 2 | 0) - 64 | 0);
+    $px = (($this.$width - $totalW | 0) / 2 | 0) - 14 | 0;
+    $py = $startY - 34 | 0;
+    $pw = $totalW + 28 | 0;
+    $ph = 198;
+    var$12 = $this.$width;
+    var$13 = $this.$height;
+    cmc_MabvexCleanModules_$callClinit();
+    var$14 = !cmc_MabvexCleanModules_overdriveUnlocked ? (-1207563757) : (-1122892278);
+    nleva_EaglerGuiImpl_fillRect(0.0, 0.0, var$12, var$13, var$14);
+    cmc_MabvexTheme_drawStarfield($this.$width, $this.$height, 0.5);
+    cmc_MabvexTheme_drawRoundedOutline($px, $py, $pw, $ph, cmc_MabvexTheme_panelBg(), cmc_MabvexTheme_accentBorder());
+    cmc_MabvexTheme_drawMabvexLogo($px + 20 | 0, $py + 15 | 0, 6, 1.0);
+    $heading = $rt_s(1066);
+    nleva_EaglerGuiImpl_drawText($heading, ($this.$width / 2 | 0) - (nleva_EaglerGuiImpl_widthOf($heading) / 2 | 0) | 0, $py + 11 | 0, (-460036), 1);
+    nmcgs_Screen_render($this, $poseStack, $mouseX, $mouseY, $partialTick);
+    $foot = $rt_s(1067);
+    nleva_EaglerGuiImpl_drawText($foot, ($this.$width / 2 | 0) - (nleva_EaglerGuiImpl_widthOf($foot) / 2 | 0) | 0, ($py + $ph | 0) + 6 | 0, (-7629396), 1);
+},
+cmc_MabvexModsScreen_keyPressed = ($this, $keyCode, $scanCode, $modifiers) => {
+    if ($keyCode != 1)
+        return nmcgs_Screen_keyPressed($this, $keyCode, $scanCode, $modifiers);
+    $this.$onClose();
+    return 1;
+},
+cmc_MabvexModsScreen_shouldBlurBackground = $this => {
+    return 0;
+},
+cmc_MabvexModsScreen_onClose = $this => {
+    if ($this.$minecraft !== null)
+        $this.$minecraft.$setScreen($this.$parent0);
+},
+cmc_MabvexModsScreen_lambda$init$9 = $this => {
+    cmc_MabvexCleanModules_resetDefaults();
+    cmc_MabvexModsScreen_refresh($this);
+},
+cmc_MabvexModsScreen_lambda$init$8 = $this => {
+    cmc_MabvexCleanModules_$callClinit();
+    cmc_MabvexCleanModules_overdriveUnlocked = cmc_MabvexCleanModules_overdriveUnlocked ? 0 : 1;
+    cmc_MabvexModsScreen_refresh($this);
+},
+cmc_MabvexModsScreen_lambda$init$7 = $this => {
+    cmc_MabvexCleanModules_$callClinit();
+    cmc_MabvexCleanModules_overdriveUnlocked = 0;
+    cmc_MabvexCleanModules_watermarkTheme = (cmc_MabvexCleanModules_watermarkTheme + 1 | 0) % 5 | 0;
+    cmc_MabvexModsScreen_refresh($this);
+},
+cmc_MabvexModsScreen_lambda$init$6 = $this => {
+    cmc_MabvexCleanModules_$callClinit();
+    cmc_MabvexCleanModules_fullbright = cmc_MabvexCleanModules_fullbright ? 0 : 1;
+    cmc_MabvexModsScreen_refresh($this);
+},
+cmc_MabvexModsScreen_lambda$init$5 = $this => {
+    cmc_MabvexCleanModules_$callClinit();
+    cmc_MabvexCleanModules_toggleSneak = cmc_MabvexCleanModules_toggleSneak ? 0 : 1;
+    cmc_MabvexModsScreen_refresh($this);
+},
+cmc_MabvexModsScreen_lambda$init$4 = $this => {
+    cmc_MabvexCleanModules_$callClinit();
+    cmc_MabvexCleanModules_toggleSprint = cmc_MabvexCleanModules_toggleSprint ? 0 : 1;
+    cmc_MabvexModsScreen_refresh($this);
+},
+cmc_MabvexModsScreen_lambda$init$3 = $this => {
+    cmc_MabvexCleanModules_$callClinit();
+    cmc_MabvexCleanModules_keystrokes = cmc_MabvexCleanModules_keystrokes ? 0 : 1;
+    cmc_MabvexModsScreen_refresh($this);
+},
+cmc_MabvexModsScreen_lambda$init$2 = $this => {
+    cmc_MabvexCleanModules_$callClinit();
+    cmc_MabvexCleanModules_coordinates = cmc_MabvexCleanModules_coordinates ? 0 : 1;
+    cmc_MabvexModsScreen_refresh($this);
+},
+cmc_MabvexModsScreen_lambda$init$1 = $this => {
+    cmc_MabvexCleanModules_$callClinit();
+    cmc_MabvexCleanModules_fpsCounter = cmc_MabvexCleanModules_fpsCounter ? 0 : 1;
+    cmc_MabvexModsScreen_refresh($this);
+},
+cmc_MabvexModsScreen_lambda$init$0 = $this => {
+    cmc_MabvexCleanModules_$callClinit();
+    cmc_MabvexCleanModules_watermark = cmc_MabvexCleanModules_watermark ? 0 : 1;
+    cmc_MabvexModsScreen_refresh($this);
 },
 nlevit_EPKLoader$LoadCompleteNativeCallback = $rt_classWithoutFields(0),
 nlevit_EPKLoader$loadEPK$lambda$_1_0 = $rt_classWithoutFields(),
@@ -26203,18 +26939,18 @@ nleva_EaglerGuiImpl_init = $gl => {
     nleva_EaglerGuiImpl_$callClinit();
     if (nleva_EaglerGuiImpl_initialized)
         return;
-    $vsh = $rt_s(1028);
-    $fsh = $rt_s(1029);
-    nleva_EaglerGuiImpl_guiProgram = nleva_EaglerShaderImpl_createProgramFromSource($vsh, $fsh, $rt_s(1030));
+    $vsh = $rt_s(1068);
+    $fsh = $rt_s(1069);
+    nleva_EaglerGuiImpl_guiProgram = nleva_EaglerShaderImpl_createProgramFromSource($vsh, $fsh, $rt_s(1070));
     if (nleva_EaglerGuiImpl_guiProgram === null) {
         console.error("[EaglerGuiImpl] Failed to create the 2D GUI shader program");
         return;
     }
     nleva_EaglerGuiImpl_uResolution = nleva_EaglerShaderImpl_getUniformLocation(nleva_EaglerGuiImpl_guiProgram, $rt_s(128));
-    nleva_EaglerGuiImpl_uSampler = nleva_EaglerShaderImpl_getUniformLocation(nleva_EaglerGuiImpl_guiProgram, $rt_s(370));
+    nleva_EaglerGuiImpl_uSampler = nleva_EaglerShaderImpl_getUniformLocation(nleva_EaglerGuiImpl_guiProgram, $rt_s(384));
     nleva_EaglerGuiImpl_aPos = nleva_EaglerShaderImpl_getAttribLocation(nleva_EaglerGuiImpl_guiProgram, $rt_s(130));
-    nleva_EaglerGuiImpl_aColor = nleva_EaglerShaderImpl_getAttribLocation(nleva_EaglerGuiImpl_guiProgram, $rt_s(1031));
-    nleva_EaglerGuiImpl_aUv = nleva_EaglerShaderImpl_getAttribLocation(nleva_EaglerGuiImpl_guiProgram, $rt_s(930));
+    nleva_EaglerGuiImpl_aColor = nleva_EaglerShaderImpl_getAttribLocation(nleva_EaglerGuiImpl_guiProgram, $rt_s(1071));
+    nleva_EaglerGuiImpl_aUv = nleva_EaglerShaderImpl_getAttribLocation(nleva_EaglerGuiImpl_guiProgram, $rt_s(955));
     nlevi_PlatformOpenGL__wglUseProgram(nleva_EaglerGuiImpl_guiProgram);
     nlevi_PlatformOpenGL__wglActiveTexture(33984);
     nlevi_PlatformOpenGL__wglUniform1i(nleva_EaglerGuiImpl_uSampler, 0);
@@ -26313,8 +27049,8 @@ nleva_EaglerGuiImpl_drawSprite = ($name, $x, $y, $w, $h) => {
 nleva_EaglerGuiImpl_drawSprite9 = ($name, $x, $y, $w, $h, $border) => {
     nleva_EaglerGuiImpl_$callClinit();
     return nleva_EaglerGuiImpl_drawSprite9Slices($name, $x, $y, $w, $h, $border, $border, $border, $border);
-},
-nleva_EaglerGuiImpl_drawSprite9Slices = ($name, $x, $y, $w, $h, $borderLeft, $borderTop, $borderRight, $borderBottom) => {
+};
+let nleva_EaglerGuiImpl_drawSprite9Slices = ($name, $x, $y, $w, $h, $borderLeft, $borderTop, $borderRight, $borderBottom) => {
     let $tex, var$11, var$12, $bl, var$14, $bt, $br, $bb, $dx, var$19, $dy, var$21, $blU, $btV, $brU, $bbV, $su, var$27, $sv, var$29, $row, $col, $px0, $col_0, $px1, $py0, var$36, $py1;
     nleva_EaglerGuiImpl_$callClinit();
     if (!nleva_GuiSprites_isReady($name))
@@ -26650,8 +27386,8 @@ try {
     nleva_EaglerGuiImpl_guiHeight = 1;
     nleva_EaglerGuiImpl_queuedVertices = 0;
 
-} catch(__e) { if(typeof window!=="undefined"){if(!window.__eaglerClinitErrors)window.__eaglerClinitErrors=0;if(window.__eaglerClinitErrors<10)console.warn("[ClinitWrap] "+(__e&&__e.message?__e.message:String(__e)));window.__eaglerClinitErrors++;} }};
-let jur_PossessiveCompositeQuantifierSet = $rt_classWithoutFields(jur_CompositeQuantifierSet),
+} catch(__e) { if(typeof window!=="undefined"){if(!window.__eaglerClinitErrors)window.__eaglerClinitErrors=0;if(window.__eaglerClinitErrors<10)console.warn("[ClinitWrap] "+(__e&&__e.message?__e.message:String(__e)));window.__eaglerClinitErrors++;} }},
+jur_PossessiveCompositeQuantifierSet = $rt_classWithoutFields(jur_CompositeQuantifierSet),
 jur_PossessiveCompositeQuantifierSet__init_ = ($this, $quant, $innerSet, $next, $type) => {
     jur_CompositeQuantifierSet__init_($this, $quant, $innerSet, $next, $type);
 },
@@ -26871,7 +27607,7 @@ function nmcgsm_ConnectScreen() {
 }
 let nmcgsm_ConnectScreen__init_0 = ($this, $lastScreen, $serverData) => {
     nmcgs_Screen__init_($this);
-    $this.$status = $rt_s(931);
+    $this.$status = $rt_s(956);
     $this.$lastScreen11 = $lastScreen;
     $this.$serverData = $serverData;
 },
@@ -26886,12 +27622,12 @@ nmcgsm_ConnectScreen_init = $this => {
     $uri = nmcgsm_ConnectScreen_normalizeUri($this.$serverData.$ip);
     var$2 = $this.$serverData.$ip;
     var$3 = jl_StringBuilder__init_();
-    jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$3, $rt_s(1032)), var$2), $rt_s(1033));
+    jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$3, $rt_s(1072)), var$2), $rt_s(1073));
     $this.$status = jl_StringBuilder_toString(var$3);
     if (jl_String_isEmpty($uri)) {
         var$2 = $this.$serverData.$ip;
         var$3 = jl_StringBuilder__init_();
-        jl_StringBuilder_append1(jl_StringBuilder_append(jl_StringBuilder_append(var$3, $rt_s(1034)), var$2), 34);
+        jl_StringBuilder_append1(jl_StringBuilder_append(jl_StringBuilder_append(var$3, $rt_s(1074)), var$2), 34);
         $this.$status = jl_StringBuilder_toString(var$3);
     } else if (!$this.$joinStarted) {
         $this.$joinStarted = 1;
@@ -26916,9 +27652,9 @@ nmcgsm_ConnectScreen_join = ($this, $uri) => {
 nmcgsm_ConnectScreen_normalizeUri = $address => {
     let $trimmed, var$3, var$4;
     $trimmed = $address !== null ? jl_String_trim($address) : $rt_s(74);
-    if (!jl_String_startsWith($trimmed, $rt_s(1035)) && !jl_String_startsWith($trimmed, $rt_s(1036))) {
-        if (!jl_String_isEmpty($trimmed) && !jl_String_contains($trimmed, $rt_s(1037)) && !jl_String_contains($trimmed, $rt_s(970))) {
-            var$3 = !jl_String_equals($rt_s(1038), $rt_str(typeof window !== 'undefined' ? window.location.protocol : 'https:')) ? $rt_s(1035) : $rt_s(1036);
+    if (!jl_String_startsWith($trimmed, $rt_s(1075)) && !jl_String_startsWith($trimmed, $rt_s(1076))) {
+        if (!jl_String_isEmpty($trimmed) && !jl_String_contains($trimmed, $rt_s(1077)) && !jl_String_contains($trimmed, $rt_s(994))) {
+            var$3 = !jl_String_equals($rt_s(1078), $rt_str(typeof window !== 'undefined' ? window.location.protocol : 'https:')) ? $rt_s(1075) : $rt_s(1076);
             var$4 = jl_StringBuilder__init_();
             jl_StringBuilder_append(jl_StringBuilder_append(var$4, var$3), $trimmed);
             return jl_StringBuilder_toString(var$4);
@@ -26930,7 +27666,7 @@ nmcgsm_ConnectScreen_normalizeUri = $address => {
 nmcgsm_ConnectScreen_hostOf = $address => {
     let $s, $scheme, $slash, $colon;
     $s = jl_String_trim($address);
-    $scheme = jl_String_indexOf2($s, $rt_s(1037));
+    $scheme = jl_String_indexOf2($s, $rt_s(1077));
     if ($scheme >= 0)
         $s = jl_String_substring0($s, $scheme + 3 | 0);
     $slash = jl_String_indexOf0($s, 47);
@@ -26944,7 +27680,7 @@ nmcgsm_ConnectScreen_hostOf = $address => {
 nmcgsm_ConnectScreen_portOf = $address => {
     let $s, $scheme, $slash, $colon, var$6, $$je;
     $s = jl_String_trim($address);
-    $scheme = jl_String_indexOf2($s, $rt_s(1037));
+    $scheme = jl_String_indexOf2($s, $rt_s(1077));
     if ($scheme >= 0)
         $s = jl_String_substring0($s, $scheme + 3 | 0);
     $slash = jl_String_indexOf0($s, 47);
@@ -26969,7 +27705,7 @@ nmcgsm_ConnectScreen_portOf = $address => {
     return nmcgsm_ConnectScreen_defaultPort();
 },
 nmcgsm_ConnectScreen_defaultPort = () => {
-    return !jl_String_equals($rt_s(1038), $rt_str(typeof window !== 'undefined' ? window.location.protocol : 'https:')) ? 80 : 443;
+    return !jl_String_equals($rt_s(1078), $rt_str(typeof window !== 'undefined' ? window.location.protocol : 'https:')) ? 80 : 443;
 },
 nmcgsm_ConnectScreen_tick = $this => {
     let $mc, $dead, $elapsed;
@@ -26980,7 +27716,7 @@ nmcgsm_ConnectScreen_tick = $this => {
         if ($this.$packetListener === null) {
             if (nlevi_PlatformNetworking_getConnectionState() != 3)
                 break a;
-            nmcgsm_ConnectScreen_fail($this, $rt_s(450));
+            nmcgsm_ConnectScreen_fail($this, $rt_s(469));
             return;
         }
         $this.$connection1.$tick();
@@ -26997,7 +27733,7 @@ nmcgsm_ConnectScreen_tick = $this => {
     }
     $elapsed = Long_sub(nlevi_PlatformRuntime_getCurrentTimeMillis(), $this.$startTime);
     if (Long_gt($elapsed, Long_fromInt(10000)))
-        nmcgsm_ConnectScreen_fail($this, $rt_s(1039));
+        nmcgsm_ConnectScreen_fail($this, $rt_s(1079));
 },
 nmcgsm_ConnectScreen_fail = ($this, $reason) => {
     $this.$joined = 1;
@@ -27006,13 +27742,13 @@ nmcgsm_ConnectScreen_fail = ($this, $reason) => {
         $this.$connection1 = null;
     }
     if ($this.$minecraft !== null)
-        $this.$minecraft.$setScreen(nmcgsm_DisconnectedScreen__init_($rt_s(1040), $reason, $this.$lastScreen11));
+        $this.$minecraft.$setScreen(nmcgsm_DisconnectedScreen__init_($rt_s(1080), $reason, $this.$lastScreen11));
 },
 nmcgsm_ConnectScreen_render = ($this, $poseStack, $mouseX, $mouseY, $partialTick) => {
     let $titleWidth, $statusWidth;
     nleva_EaglerGuiImpl_drawSpriteTiled($rt_s(33), 0.0, 0.0, $this.$width, $this.$height, 0.0, 0.0, 32);
-    $titleWidth = nleva_EaglerGuiImpl_widthOf($rt_s(1041));
-    nleva_EaglerGuiImpl_drawText($rt_s(1041), ($this.$width / 2 | 0) - $titleWidth / 2.0, 20.0, (-1), 1);
+    $titleWidth = nleva_EaglerGuiImpl_widthOf($rt_s(1081));
+    nleva_EaglerGuiImpl_drawText($rt_s(1081), ($this.$width / 2 | 0) - $titleWidth / 2.0, 20.0, (-1), 1);
     $statusWidth = nleva_EaglerGuiImpl_widthOf($this.$status);
     nleva_EaglerGuiImpl_drawText($this.$status, ($this.$width / 2 | 0) - $statusWidth / 2.0, ($this.$height / 2 | 0) + (-50) | 0, (-3092272), 1);
 },
@@ -27032,7 +27768,7 @@ nmcgsm_ConnectScreen_removed = $this => {
         return;
     }
     if ($this.$connection1 !== null) {
-        $this.$connection1.$disconnect($rt_s(1042));
+        $this.$connection1.$disconnect($rt_s(1082));
         $this.$connection1 = null;
     } else {
         $state = nlevi_PlatformNetworking_getConnectionState();
@@ -27215,7 +27951,7 @@ jur_UCISequenceSet_getName = $this => {
     let var$1, var$2;
     var$1 = $this.$string3;
     var$2 = jl_StringBuilder__init_();
-    jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(1043)), var$1);
+    jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(1083)), var$1);
     return jl_StringBuilder_toString(var$2);
 };
 function jur_CharClass$16() {
@@ -27359,7 +28095,7 @@ cmbp_RenderTarget_create = ($this, $width, $height, $useDepth, $useStencil) => {
     $status = $gl.checkFramebufferStatus(36160);
     if ($status != 36053) {
         var$7 = jl_StringBuilder__init_();
-        jl_StringBuilder_append0(jl_StringBuilder_append(var$7, $rt_s(1044)), $status);
+        jl_StringBuilder_append0(jl_StringBuilder_append(var$7, $rt_s(1084)), $status);
         console.error($rt_ustr(jl_StringBuilder_toString(var$7)));
     }
     var$8 = null;
@@ -27429,12 +28165,12 @@ jur_AbstractCharClass$LazyJavaDefined$1_contains = ($this, $ch) => {
 };
 function nmcgso_OptionsScreen$addGridButton$lambda$_2_0() {
     let a = this; jl_Object.call(a);
-    a.$_037 = null;
+    a.$_053 = null;
     a.$_10 = null;
 }
 let nmcgso_OptionsScreen$addGridButton$lambda$_2_0__init_ = (var$0, var$1, var$2) => {
     jl_Object__init_(var$0);
-    var$0.$_037 = var$1;
+    var$0.$_053 = var$1;
     var$0.$_10 = var$2;
 },
 nmcgso_OptionsScreen$addGridButton$lambda$_2_0__init_0 = (var_0, var_1) => {
@@ -27443,7 +28179,7 @@ nmcgso_OptionsScreen$addGridButton$lambda$_2_0__init_0 = (var_0, var_1) => {
     return var_2;
 },
 nmcgso_OptionsScreen$addGridButton$lambda$_2_0_onPress = (var$0, var$1) => {
-    nmcgso_OptionsScreen_lambda$addGridButton$0(var$0.$_037, var$0.$_10, var$1);
+    nmcgso_OptionsScreen_lambda$addGridButton$0(var$0.$_053, var$0.$_10, var$1);
 },
 nlevi_PlatformInput$GamepadButtonCallback = $rt_classWithoutFields(0),
 nlevi_PlatformInput$pollGamepad$lambda$_14_1 = $rt_classWithoutFields(),
@@ -27740,7 +28476,7 @@ jur_CompositeRangeSet_getName = $this => {
     var$1 = jl_String_valueOf1($this.$withoutSurrogates);
     var$2 = jl_String_valueOf1($this.$withSurrogates);
     var$3 = jl_StringBuilder__init_();
-    jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$3, $rt_s(1045)), var$1), $rt_s(1046)), var$2);
+    jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$3, $rt_s(1085)), var$1), $rt_s(1086)), var$2);
     return jl_StringBuilder_toString(var$3);
 },
 jur_CompositeRangeSet_hasConsumed = ($this, $matchResult) => {
@@ -27779,37 +28515,37 @@ nmcgso_SoundOptionsScreen_init = $this => {
     $gridX = ($centerX - 150 | 0) - 4 | 0;
     $rightX = $centerX + 4 | 0;
     $rowY = 34;
-    $this.$addRenderableWidget(nmcgso_SoundOptionsScreen$VolumeSlider__init_0($gridX, $rowY, 308, 20, $rt_s(1047), $this.$options.$masterVolume, nmcgso_SoundOptionsScreen$init$lambda$_1_0__init_0($this), $rt_s(1048)));
+    $this.$addRenderableWidget(nmcgso_SoundOptionsScreen$VolumeSlider__init_0($gridX, $rowY, 308, 20, $rt_s(1087), $this.$options.$masterVolume, nmcgso_SoundOptionsScreen$init$lambda$_1_0__init_0($this), $rt_s(1088)));
     $row1Y = 62;
-    $this.$addRenderableWidget(nmcgso_SoundOptionsScreen_volumeSlider($this, $gridX, $row1Y, $rt_s(1049), $this.$options.$musicVolume, nmcgso_SoundOptionsScreen$init$lambda$_1_1__init_0($this), $rt_s(1050)));
-    $this.$addRenderableWidget(nmcgso_SoundOptionsScreen_volumeSlider($this, $rightX, $row1Y, $rt_s(1051), $this.$options.$recordVolume, nmcgso_SoundOptionsScreen$init$lambda$_1_2__init_0($this), $rt_s(1052)));
+    $this.$addRenderableWidget(nmcgso_SoundOptionsScreen_volumeSlider($this, $gridX, $row1Y, $rt_s(1089), $this.$options.$musicVolume, nmcgso_SoundOptionsScreen$init$lambda$_1_1__init_0($this), $rt_s(1090)));
+    $this.$addRenderableWidget(nmcgso_SoundOptionsScreen_volumeSlider($this, $rightX, $row1Y, $rt_s(1091), $this.$options.$recordVolume, nmcgso_SoundOptionsScreen$init$lambda$_1_2__init_0($this), $rt_s(1092)));
     $row2Y = 86;
-    $this.$addRenderableWidget(nmcgso_SoundOptionsScreen_volumeSlider($this, $gridX, $row2Y, $rt_s(1053), $this.$options.$weatherVolume, nmcgso_SoundOptionsScreen$init$lambda$_1_3__init_0($this), $rt_s(1054)));
-    $this.$addRenderableWidget(nmcgso_SoundOptionsScreen_volumeSlider($this, $rightX, $row2Y, $rt_s(1055), $this.$options.$blockVolume, nmcgso_SoundOptionsScreen$init$lambda$_1_4__init_0($this), $rt_s(1056)));
+    $this.$addRenderableWidget(nmcgso_SoundOptionsScreen_volumeSlider($this, $gridX, $row2Y, $rt_s(1093), $this.$options.$weatherVolume, nmcgso_SoundOptionsScreen$init$lambda$_1_3__init_0($this), $rt_s(1094)));
+    $this.$addRenderableWidget(nmcgso_SoundOptionsScreen_volumeSlider($this, $rightX, $row2Y, $rt_s(1095), $this.$options.$blockVolume, nmcgso_SoundOptionsScreen$init$lambda$_1_4__init_0($this), $rt_s(1096)));
     $row3Y = 110;
-    $this.$addRenderableWidget(nmcgso_SoundOptionsScreen_volumeSlider($this, $gridX, $row3Y, $rt_s(1057), $this.$options.$hostileVolume, nmcgso_SoundOptionsScreen$init$lambda$_1_5__init_0($this), $rt_s(1058)));
-    $this.$addRenderableWidget(nmcgso_SoundOptionsScreen_volumeSlider($this, $rightX, $row3Y, $rt_s(1059), $this.$options.$neutralVolume, nmcgso_SoundOptionsScreen$init$lambda$_1_6__init_0($this), $rt_s(1060)));
+    $this.$addRenderableWidget(nmcgso_SoundOptionsScreen_volumeSlider($this, $gridX, $row3Y, $rt_s(1097), $this.$options.$hostileVolume, nmcgso_SoundOptionsScreen$init$lambda$_1_5__init_0($this), $rt_s(1098)));
+    $this.$addRenderableWidget(nmcgso_SoundOptionsScreen_volumeSlider($this, $rightX, $row3Y, $rt_s(1099), $this.$options.$neutralVolume, nmcgso_SoundOptionsScreen$init$lambda$_1_6__init_0($this), $rt_s(1100)));
     $row4Y = 134;
-    $this.$addRenderableWidget(nmcgso_SoundOptionsScreen_volumeSlider($this, $gridX, $row4Y, $rt_s(1061), $this.$options.$playerVolume, nmcgso_SoundOptionsScreen$init$lambda$_1_7__init_0($this), $rt_s(1062)));
-    $this.$addRenderableWidget(nmcgso_SoundOptionsScreen_volumeSlider($this, $rightX, $row4Y, $rt_s(1063), $this.$options.$ambientVolume, nmcgso_SoundOptionsScreen$init$lambda$_1_8__init_0($this), $rt_s(1064)));
+    $this.$addRenderableWidget(nmcgso_SoundOptionsScreen_volumeSlider($this, $gridX, $row4Y, $rt_s(1101), $this.$options.$playerVolume, nmcgso_SoundOptionsScreen$init$lambda$_1_7__init_0($this), $rt_s(1102)));
+    $this.$addRenderableWidget(nmcgso_SoundOptionsScreen_volumeSlider($this, $rightX, $row4Y, $rt_s(1103), $this.$options.$ambientVolume, nmcgso_SoundOptionsScreen$init$lambda$_1_8__init_0($this), $rt_s(1104)));
     $row5Y = 158;
-    $this.$addRenderableWidget(nmcgso_SoundOptionsScreen_volumeSlider($this, $gridX, $row5Y, $rt_s(1065), $this.$options.$voiceVolume, nmcgso_SoundOptionsScreen$init$lambda$_1_9__init_0($this), $rt_s(1066)));
-    $device = nmcgc_Button__init_($rightX, $row5Y, 150, 20, $rt_s(1067), nmcgso_SoundOptionsScreen$init$lambda$_1_10__init_0());
+    $this.$addRenderableWidget(nmcgso_SoundOptionsScreen_volumeSlider($this, $gridX, $row5Y, $rt_s(1105), $this.$options.$voiceVolume, nmcgso_SoundOptionsScreen$init$lambda$_1_9__init_0($this), $rt_s(1106)));
+    $device = nmcgc_Button__init_($rightX, $row5Y, 150, 20, $rt_s(1107), nmcgso_SoundOptionsScreen$init$lambda$_1_10__init_0());
     $device.$setActive(0);
     $this.$addRenderableWidget($device);
     $row6Y = 182;
     var$12 = new nmcgc_CycleButton;
-    var$13 = $rt_wrapArray(jl_String, [$rt_s(1068), $rt_s(1069)]);
-    nmcgc_CycleButton__init_(var$12, $gridX, $row6Y, 150, 20, $rt_s(1070), var$13, !$this.$options.$showSubtitles ? 0 : 1, nmcgso_SoundOptionsScreen$init$lambda$_1_11__init_0($this));
+    var$13 = $rt_wrapArray(jl_String, [$rt_s(344), $rt_s(345)]);
+    nmcgc_CycleButton__init_(var$12, $gridX, $row6Y, 150, 20, $rt_s(1108), var$13, !$this.$options.$showSubtitles ? 0 : 1, nmcgso_SoundOptionsScreen$init$lambda$_1_11__init_0($this));
     $this.$addRenderableWidget(var$12);
     var$12 = new nmcgc_CycleButton;
-    var$14 = $rt_wrapArray(jl_String, [$rt_s(1068), $rt_s(1069)]);
-    nmcgc_CycleButton__init_(var$12, $rightX, $row6Y, 150, 20, $rt_s(1071), var$14, !$this.$options.$directionalAudio ? 0 : 1, nmcgso_SoundOptionsScreen$init$lambda$_1_12__init_0($this));
+    var$14 = $rt_wrapArray(jl_String, [$rt_s(344), $rt_s(345)]);
+    nmcgc_CycleButton__init_(var$12, $rightX, $row6Y, 150, 20, $rt_s(1109), var$14, !$this.$options.$directionalAudio ? 0 : 1, nmcgso_SoundOptionsScreen$init$lambda$_1_12__init_0($this));
     $this.$addRenderableWidget(var$12);
     $row7Y = 206;
-    $this.$addRenderableWidget(nmcgso_SoundOptionsScreen_disabledButton($this, $gridX, $row7Y, $rt_s(1072)));
-    $this.$addRenderableWidget(nmcgso_SoundOptionsScreen_disabledButton($this, $rightX, $row7Y, $rt_s(1073)));
-    $this.$addRenderableWidget(nmcgc_Button__init_($centerX - 100 | 0, ($this.$height - 33 | 0) + 6 | 0, 200, 20, $rt_s(492), nmcgso_SoundOptionsScreen$init$lambda$_1_13__init_0($this)));
+    $this.$addRenderableWidget(nmcgso_SoundOptionsScreen_disabledButton($this, $gridX, $row7Y, $rt_s(1110)));
+    $this.$addRenderableWidget(nmcgso_SoundOptionsScreen_disabledButton($this, $rightX, $row7Y, $rt_s(1111)));
+    $this.$addRenderableWidget(nmcgc_Button__init_($centerX - 100 | 0, ($this.$height - 33 | 0) + 6 | 0, 200, 20, $rt_s(354), nmcgso_SoundOptionsScreen$init$lambda$_1_13__init_0($this)));
 },
 nmcgso_SoundOptionsScreen_volumeSlider = ($this, $x, $y, $name, $initial, $sink, $telemetryId) => {
     return nmcgso_SoundOptionsScreen$VolumeSlider__init_0($x, $y, 150, 20, $name, $initial, $sink, $telemetryId);
@@ -27823,8 +28559,8 @@ nmcgso_SoundOptionsScreen_disabledButton = ($this, $x, $y, $label) => {
 nmcgso_SoundOptionsScreen_render = ($this, $poseStack, $mouseX, $mouseY, $partialTick) => {
     let $titleWidth;
     nleva_EaglerGuiImpl_drawSpriteTiled($rt_s(33), 0.0, 0.0, $this.$width, $this.$height, 0.0, 0.0, 32);
-    $titleWidth = nleva_EaglerGuiImpl_widthOf($rt_s(1074));
-    nleva_EaglerGuiImpl_drawText($rt_s(1074), ($this.$width / 2 | 0) - $titleWidth / 2.0, 8.0, (-1), 1);
+    $titleWidth = nleva_EaglerGuiImpl_widthOf($rt_s(1112));
+    nleva_EaglerGuiImpl_drawText($rt_s(1112), ($this.$width / 2 | 0) - $titleWidth / 2.0, 8.0, (-1), 1);
     nmcgs_Screen_render($this, $poseStack, $mouseX, $mouseY, $partialTick);
 },
 nmcgso_SoundOptionsScreen_keyPressed = ($this, $keyCode, $scanCode, $modifiers) => {
@@ -27900,11 +28636,11 @@ nmcgso_SoundOptionsScreen_lambda$init$0 = ($this, $v) => {
 };
 function nmcgso_ControlsScreen$init$lambda$_1_7() {
     jl_Object.call(this);
-    this.$_025 = null;
+    this.$_036 = null;
 }
 let nmcgso_ControlsScreen$init$lambda$_1_7__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_025 = var$1;
+    var$0.$_036 = var$1;
 },
 nmcgso_ControlsScreen$init$lambda$_1_7__init_0 = var_0 => {
     let var_1 = new nmcgso_ControlsScreen$init$lambda$_1_7();
@@ -27912,15 +28648,15 @@ nmcgso_ControlsScreen$init$lambda$_1_7__init_0 = var_0 => {
     return var_1;
 },
 nmcgso_ControlsScreen$init$lambda$_1_7_onChange = (var$0, var$1, var$2) => {
-    nmcgso_ControlsScreen_lambda$init$7(var$0.$_025, var$1, var$2);
+    nmcgso_ControlsScreen_lambda$init$7(var$0.$_036, var$1, var$2);
 };
 function nmcgso_ControlsScreen$init$lambda$_1_8() {
     jl_Object.call(this);
-    this.$_015 = null;
+    this.$_021 = null;
 }
 let nmcgso_ControlsScreen$init$lambda$_1_8__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_015 = var$1;
+    var$0.$_021 = var$1;
 },
 nmcgso_ControlsScreen$init$lambda$_1_8__init_0 = var_0 => {
     let var_1 = new nmcgso_ControlsScreen$init$lambda$_1_8();
@@ -27928,15 +28664,15 @@ nmcgso_ControlsScreen$init$lambda$_1_8__init_0 = var_0 => {
     return var_1;
 },
 nmcgso_ControlsScreen$init$lambda$_1_8_onPress = (var$0, var$1) => {
-    nmcgso_ControlsScreen_lambda$init$8(var$0.$_015, var$1);
+    nmcgso_ControlsScreen_lambda$init$8(var$0.$_021, var$1);
 };
 function nmcgso_ControlsScreen$init$lambda$_1_5() {
     jl_Object.call(this);
-    this.$_051 = null;
+    this.$_068 = null;
 }
 let nmcgso_ControlsScreen$init$lambda$_1_5__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_051 = var$1;
+    var$0.$_068 = var$1;
 },
 nmcgso_ControlsScreen$init$lambda$_1_5__init_0 = var_0 => {
     let var_1 = new nmcgso_ControlsScreen$init$lambda$_1_5();
@@ -27944,15 +28680,15 @@ nmcgso_ControlsScreen$init$lambda$_1_5__init_0 = var_0 => {
     return var_1;
 },
 nmcgso_ControlsScreen$init$lambda$_1_5_onChange = (var$0, var$1, var$2) => {
-    nmcgso_ControlsScreen_lambda$init$5(var$0.$_051, var$1, var$2);
+    nmcgso_ControlsScreen_lambda$init$5(var$0.$_068, var$1, var$2);
 };
 function nmcgso_ControlsScreen$init$lambda$_1_6() {
     jl_Object.call(this);
-    this.$_039 = null;
+    this.$_055 = null;
 }
 let nmcgso_ControlsScreen$init$lambda$_1_6__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_039 = var$1;
+    var$0.$_055 = var$1;
 },
 nmcgso_ControlsScreen$init$lambda$_1_6__init_0 = var_0 => {
     let var_1 = new nmcgso_ControlsScreen$init$lambda$_1_6();
@@ -27960,15 +28696,15 @@ nmcgso_ControlsScreen$init$lambda$_1_6__init_0 = var_0 => {
     return var_1;
 },
 nmcgso_ControlsScreen$init$lambda$_1_6_onChange = (var$0, var$1, var$2) => {
-    nmcgso_ControlsScreen_lambda$init$6(var$0.$_039, var$1, var$2);
+    nmcgso_ControlsScreen_lambda$init$6(var$0.$_055, var$1, var$2);
 };
 function nmcgso_ControlsScreen$init$lambda$_1_3() {
     jl_Object.call(this);
-    this.$_04 = null;
+    this.$_08 = null;
 }
 let nmcgso_ControlsScreen$init$lambda$_1_3__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_04 = var$1;
+    var$0.$_08 = var$1;
 },
 nmcgso_ControlsScreen$init$lambda$_1_3__init_0 = var_0 => {
     let var_1 = new nmcgso_ControlsScreen$init$lambda$_1_3();
@@ -27976,7 +28712,7 @@ nmcgso_ControlsScreen$init$lambda$_1_3__init_0 = var_0 => {
     return var_1;
 },
 nmcgso_ControlsScreen$init$lambda$_1_3_onChange = (var$0, var$1, var$2) => {
-    nmcgso_ControlsScreen_lambda$init$3(var$0.$_04, var$1, var$2);
+    nmcgso_ControlsScreen_lambda$init$3(var$0.$_08, var$1, var$2);
 },
 jur_FinalSet = $rt_classWithoutFields(jur_FSet),
 jur_FinalSet__init_ = $this => {
@@ -27995,7 +28731,7 @@ jur_FinalSet_matches = ($this, $stringIndex, $testString, $matchResult) => {
     return $stringIndex;
 },
 jur_FinalSet_getName = $this => {
-    return $rt_s(1075);
+    return $rt_s(1113);
 };
 function nmcgso_AccessibilityOptionsScreen() {
     let a = this; nmcgs_Screen.call(a);
@@ -28018,13 +28754,13 @@ nmcgso_AccessibilityOptionsScreen_init = $this => {
     $gridX = ($centerX - 150 | 0) - 4 | 0;
     $rowY = 34;
     $this.$addRenderableWidget(nmcgso_AccessibilityOptionsScreen$MenuBackgroundBlurrinessSlider__init_0($gridX, $rowY, 150, 20, $this.$options8));
-    $this.$addRenderableWidget(nmcgc_Button__init_($centerX - 100 | 0, ($this.$height - 33 | 0) + 6 | 0, 200, 20, $rt_s(492), nmcgso_AccessibilityOptionsScreen$init$lambda$_1_0__init_0($this)));
+    $this.$addRenderableWidget(nmcgc_Button__init_($centerX - 100 | 0, ($this.$height - 33 | 0) + 6 | 0, 200, 20, $rt_s(354), nmcgso_AccessibilityOptionsScreen$init$lambda$_1_0__init_0($this)));
 },
 nmcgso_AccessibilityOptionsScreen_render = ($this, $poseStack, $mouseX, $mouseY, $partialTick) => {
     let $titleWidth;
     nleva_EaglerGuiImpl_drawSpriteTiled($rt_s(33), 0.0, 0.0, $this.$width, $this.$height, 0.0, 0.0, 32);
-    $titleWidth = nleva_EaglerGuiImpl_widthOf($rt_s(1076));
-    nleva_EaglerGuiImpl_drawText($rt_s(1076), ($this.$width / 2 | 0) - $titleWidth / 2.0, 8.0, (-1), 1);
+    $titleWidth = nleva_EaglerGuiImpl_widthOf($rt_s(1114));
+    nleva_EaglerGuiImpl_drawText($rt_s(1114), ($this.$width / 2 | 0) - $titleWidth / 2.0, 8.0, (-1), 1);
     nmcgs_Screen_render($this, $poseStack, $mouseX, $mouseY, $partialTick);
 },
 nmcgso_AccessibilityOptionsScreen_keyPressed = ($this, $keyCode, $scanCode, $modifiers) => {
@@ -28046,11 +28782,11 @@ nmcgso_AccessibilityOptionsScreen_lambda$init$0 = ($this, $button) => {
 };
 function nmcgso_ControlsScreen$init$lambda$_1_4() {
     jl_Object.call(this);
-    this.$_061 = null;
+    this.$_083 = null;
 }
 let nmcgso_ControlsScreen$init$lambda$_1_4__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_061 = var$1;
+    var$0.$_083 = var$1;
 },
 nmcgso_ControlsScreen$init$lambda$_1_4__init_0 = var_0 => {
     let var_1 = new nmcgso_ControlsScreen$init$lambda$_1_4();
@@ -28058,15 +28794,15 @@ nmcgso_ControlsScreen$init$lambda$_1_4__init_0 = var_0 => {
     return var_1;
 },
 nmcgso_ControlsScreen$init$lambda$_1_4_onChange = (var$0, var$1, var$2) => {
-    nmcgso_ControlsScreen_lambda$init$4(var$0.$_061, var$1, var$2);
+    nmcgso_ControlsScreen_lambda$init$4(var$0.$_083, var$1, var$2);
 };
 function nmcgso_ControlsScreen$init$lambda$_1_1() {
     jl_Object.call(this);
-    this.$_031 = null;
+    this.$_044 = null;
 }
 let nmcgso_ControlsScreen$init$lambda$_1_1__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_031 = var$1;
+    var$0.$_044 = var$1;
 },
 nmcgso_ControlsScreen$init$lambda$_1_1__init_0 = var_0 => {
     let var_1 = new nmcgso_ControlsScreen$init$lambda$_1_1();
@@ -28074,16 +28810,16 @@ nmcgso_ControlsScreen$init$lambda$_1_1__init_0 = var_0 => {
     return var_1;
 },
 nmcgso_ControlsScreen$init$lambda$_1_1_onPress = (var$0, var$1) => {
-    nmcgso_ControlsScreen_lambda$init$1(var$0.$_031, var$1);
+    nmcgso_ControlsScreen_lambda$init$1(var$0.$_044, var$1);
 },
 nlevit_EPKLoader$LoadCallback = $rt_classWithoutFields(0);
 function nmcgso_ControlsScreen$init$lambda$_1_2() {
     jl_Object.call(this);
-    this.$_021 = null;
+    this.$_031 = null;
 }
 let nmcgso_ControlsScreen$init$lambda$_1_2__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_021 = var$1;
+    var$0.$_031 = var$1;
 },
 nmcgso_ControlsScreen$init$lambda$_1_2__init_0 = var_0 => {
     let var_1 = new nmcgso_ControlsScreen$init$lambda$_1_2();
@@ -28091,15 +28827,15 @@ nmcgso_ControlsScreen$init$lambda$_1_2__init_0 = var_0 => {
     return var_1;
 },
 nmcgso_ControlsScreen$init$lambda$_1_2_onChange = (var$0, var$1, var$2) => {
-    nmcgso_ControlsScreen_lambda$init$2(var$0.$_021, var$1, var$2);
+    nmcgso_ControlsScreen_lambda$init$2(var$0.$_031, var$1, var$2);
 };
 function nmcgso_ControlsScreen$init$lambda$_1_0() {
     jl_Object.call(this);
-    this.$_047 = null;
+    this.$_063 = null;
 }
 let nmcgso_ControlsScreen$init$lambda$_1_0__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_047 = var$1;
+    var$0.$_063 = var$1;
 },
 nmcgso_ControlsScreen$init$lambda$_1_0__init_0 = var_0 => {
     let var_1 = new nmcgso_ControlsScreen$init$lambda$_1_0();
@@ -28107,7 +28843,7 @@ nmcgso_ControlsScreen$init$lambda$_1_0__init_0 = var_0 => {
     return var_1;
 },
 nmcgso_ControlsScreen$init$lambda$_1_0_onPress = (var$0, var$1) => {
-    nmcgso_ControlsScreen_lambda$init$0(var$0.$_047, var$1);
+    nmcgso_ControlsScreen_lambda$init$0(var$0.$_063, var$1);
 },
 nleva_EaglerFont = $rt_classWithoutFields(),
 nleva_EaglerFont_GLYPHS = null,
@@ -28212,7 +28948,7 @@ jur_EmptySet_findBack = ($this, $stringIndex, $startSearch, $testString, $matchR
     return $startSearch;
 },
 jur_EmptySet_getName = $this => {
-    return $rt_s(1077);
+    return $rt_s(1115);
 },
 jur_EmptySet_hasConsumed = ($this, $mr) => {
     return 0;
@@ -28408,10 +29144,10 @@ let jl_StackTraceElement_toString = $this => {
     $sb = jl_StringBuilder__init_();
     ((($sb.$append3($this.$declaringClass)).$append0(46)).$append3($this.$methodName)).$append0(40);
     if ($this.$fileName === null)
-        $sb.$append3($rt_s(1078));
+        $sb.$append3($rt_s(1116));
     else
         (($sb.$append3($this.$fileName)).$append0(58)).$append1($this.$lineNumber);
-    $sb.$append3($rt_s(1079));
+    $sb.$append3($rt_s(1117));
     return $sb.$toString();
 },
 nlevi_PlatformInput$suppressDragDrop$lambda$_13_1 = $rt_classWithoutFields(),
@@ -28650,7 +29386,7 @@ nmcr_GameRenderer_render = ($this, $partialTick, $realtimeDeltaTicks, $currentTi
                         $t = $$je;
                         var$10 = $t.$getMessage();
                         var$33 = jl_StringBuilder__init_();
-                        jl_StringBuilder_append(jl_StringBuilder_append(var$33, $rt_s(1080)), var$10);
+                        jl_StringBuilder_append(jl_StringBuilder_append(var$33, $rt_s(1118)), var$10);
                         console.warn($rt_ustr(jl_StringBuilder_toString(var$33)));
                         break a;
                     } else {
@@ -28855,53 +29591,53 @@ nmc_Options_load = $this => {
             $this.$enableVsync = nlev_EaglerProfile_isVsync();
             $this.$heldItemTooltips = nlev_EaglerProfile_isHeldItemTooltips();
             $this.$showFPS = nlev_EaglerProfile_isShowFPS();
-            $val = nlevi_PlatformRuntime_localStorageGet($rt_s(1081));
+            $val = nlevi_PlatformRuntime_localStorageGet($rt_s(1119));
             if ($val !== null)
                 $this.$gamma = jl_Double_parseDouble($val);
-            var$2 = nlevi_PlatformRuntime_localStorageGet($rt_s(1082));
+            var$2 = nlevi_PlatformRuntime_localStorageGet($rt_s(1120));
             if (var$2 !== null)
                 $this.$cloudsOption = jl_Integer_parseInt(var$2);
-            var$2 = nlevi_PlatformRuntime_localStorageGet($rt_s(1083));
+            var$2 = nlevi_PlatformRuntime_localStorageGet($rt_s(1121));
             if (var$2 !== null)
                 $this.$chatScale = jl_Float_parseFloat(var$2);
-            var$2 = nlevi_PlatformRuntime_localStorageGet($rt_s(1084));
+            var$2 = nlevi_PlatformRuntime_localStorageGet($rt_s(1122));
             if (var$2 !== null)
                 $this.$chatWidth = jl_Float_parseFloat(var$2);
-            var$2 = nlevi_PlatformRuntime_localStorageGet($rt_s(1085));
+            var$2 = nlevi_PlatformRuntime_localStorageGet($rt_s(1123));
             if (var$2 !== null)
                 $this.$mainHand = jl_Integer_parseInt(var$2);
             console.log("[Options] Loaded from localStorage");
-            var$2 = nlevi_PlatformRuntime_localStorageGet($rt_s(1086));
+            var$2 = nlevi_PlatformRuntime_localStorageGet($rt_s(1124));
             if (var$2 !== null)
                 $this.$menuBackgroundBlurriness = jl_Math_max(0, jl_Math_min(10, jl_Integer_parseInt(var$2)));
-            var$2 = nlevi_PlatformRuntime_localStorageGet($rt_s(1087));
+            var$2 = nlevi_PlatformRuntime_localStorageGet($rt_s(1125));
             if (var$2 !== null)
                 $this.$sensitivity = jl_Math_max0(0.0, jl_Math_min0(1.0, jl_Float_parseFloat(var$2)));
-            var$2 = nlevi_PlatformRuntime_localStorageGet($rt_s(1088));
+            var$2 = nlevi_PlatformRuntime_localStorageGet($rt_s(1126));
             if (var$2 !== null)
                 $this.$invertMouseY = jl_Boolean_parseBoolean(var$2);
-            var$2 = nlevi_PlatformRuntime_localStorageGet($rt_s(1089));
+            var$2 = nlevi_PlatformRuntime_localStorageGet($rt_s(1127));
             if (var$2 !== null)
                 $this.$toggleCrouch = jl_Boolean_parseBoolean(var$2);
-            var$2 = nlevi_PlatformRuntime_localStorageGet($rt_s(1090));
+            var$2 = nlevi_PlatformRuntime_localStorageGet($rt_s(1128));
             if (var$2 !== null)
                 $this.$toggleSprint = jl_Boolean_parseBoolean(var$2);
-            var$2 = nlevi_PlatformRuntime_localStorageGet($rt_s(1091));
+            var$2 = nlevi_PlatformRuntime_localStorageGet($rt_s(1129));
             if (var$2 !== null)
                 $this.$toggleAttack = jl_Boolean_parseBoolean(var$2);
-            var$2 = nlevi_PlatformRuntime_localStorageGet($rt_s(1092));
+            var$2 = nlevi_PlatformRuntime_localStorageGet($rt_s(1130));
             if (var$2 !== null)
                 $this.$toggleUse = jl_Boolean_parseBoolean(var$2);
-            var$2 = nlevi_PlatformRuntime_localStorageGet($rt_s(1093));
+            var$2 = nlevi_PlatformRuntime_localStorageGet($rt_s(1131));
             if (var$2 !== null)
                 $this.$autoJump = jl_Boolean_parseBoolean(var$2);
-            var$2 = nlevi_PlatformRuntime_localStorageGet($rt_s(1094));
+            var$2 = nlevi_PlatformRuntime_localStorageGet($rt_s(1132));
             if (var$2 !== null)
                 $this.$sprintWindow = jl_Math_max(0, jl_Math_min(10, jl_Integer_parseInt(var$2)));
-            var$2 = nlevi_PlatformRuntime_localStorageGet($rt_s(1095));
+            var$2 = nlevi_PlatformRuntime_localStorageGet($rt_s(1133));
             if (var$2 !== null)
                 $this.$showSubtitles = jl_Boolean_parseBoolean(var$2);
-            var$2 = nlevi_PlatformRuntime_localStorageGet($rt_s(1096));
+            var$2 = nlevi_PlatformRuntime_localStorageGet($rt_s(1134));
             if (var$2 !== null)
                 $this.$directionalAudio = jl_Boolean_parseBoolean(var$2);
             nmc_KeyMapping_loadBinds();
@@ -28912,7 +29648,7 @@ nmc_Options_load = $this => {
                 $e = $$je;
                 var$2 = $e.$getMessage();
                 var$4 = jl_StringBuilder__init_();
-                jl_StringBuilder_append(jl_StringBuilder_append(var$4, $rt_s(1097)), var$2);
+                jl_StringBuilder_append(jl_StringBuilder_append(var$4, $rt_s(1135)), var$2);
                 console.warn($rt_ustr(jl_StringBuilder_toString(var$4)));
                 break a;
             } else {
@@ -28938,65 +29674,65 @@ nmc_Options_save = $this => {
             nlev_EaglerProfile_setVsync($this.$enableVsync);
             nlev_EaglerProfile_setHeldItemTooltips($this.$heldItemTooltips);
             nlev_EaglerProfile_setShowFPS($this.$showFPS);
-            nlevi_PlatformRuntime_localStorageSet($rt_s(1081), jl_String_valueOf4($this.$gamma));
-            nlevi_PlatformRuntime_localStorageSet($rt_s(1082), jl_String_valueOf($this.$cloudsOption));
-            nlevi_PlatformRuntime_localStorageSet($rt_s(1083), jl_String_valueOf2($this.$chatScale));
-            nlevi_PlatformRuntime_localStorageSet($rt_s(1084), jl_String_valueOf2($this.$chatWidth));
-            nlevi_PlatformRuntime_localStorageSet($rt_s(1085), jl_String_valueOf($this.$mainHand));
+            nlevi_PlatformRuntime_localStorageSet($rt_s(1119), jl_String_valueOf4($this.$gamma));
+            nlevi_PlatformRuntime_localStorageSet($rt_s(1120), jl_String_valueOf($this.$cloudsOption));
+            nlevi_PlatformRuntime_localStorageSet($rt_s(1121), jl_String_valueOf2($this.$chatScale));
+            nlevi_PlatformRuntime_localStorageSet($rt_s(1122), jl_String_valueOf2($this.$chatWidth));
+            nlevi_PlatformRuntime_localStorageSet($rt_s(1123), jl_String_valueOf($this.$mainHand));
             var$1 = $this.$menuBackgroundBlurriness;
             var$2 = jl_String_valueOf(var$1);
-            nlevi_PlatformRuntime_localStorageSet($rt_s(1086), var$2);
+            nlevi_PlatformRuntime_localStorageSet($rt_s(1124), var$2);
             var$3 = $this.$sensitivity;
             var$2 = jl_String_valueOf2(var$3);
-            nlevi_PlatformRuntime_localStorageSet($rt_s(1087), var$2);
+            nlevi_PlatformRuntime_localStorageSet($rt_s(1125), var$2);
             var$1 = $this.$invertMouseY;
             var$2 = jl_String_valueOf0(var$1);
-            nlevi_PlatformRuntime_localStorageSet($rt_s(1088), var$2);
+            nlevi_PlatformRuntime_localStorageSet($rt_s(1126), var$2);
             var$1 = $this.$toggleCrouch;
             var$2 = jl_String_valueOf0(var$1);
-            nlevi_PlatformRuntime_localStorageSet($rt_s(1089), var$2);
+            nlevi_PlatformRuntime_localStorageSet($rt_s(1127), var$2);
             var$1 = $this.$toggleSprint;
             var$2 = jl_String_valueOf0(var$1);
-            nlevi_PlatformRuntime_localStorageSet($rt_s(1090), var$2);
+            nlevi_PlatformRuntime_localStorageSet($rt_s(1128), var$2);
             var$1 = $this.$toggleAttack;
             var$2 = jl_String_valueOf0(var$1);
-            nlevi_PlatformRuntime_localStorageSet($rt_s(1091), var$2);
+            nlevi_PlatformRuntime_localStorageSet($rt_s(1129), var$2);
             var$1 = $this.$toggleUse;
             var$2 = jl_String_valueOf0(var$1);
-            nlevi_PlatformRuntime_localStorageSet($rt_s(1092), var$2);
+            nlevi_PlatformRuntime_localStorageSet($rt_s(1130), var$2);
             var$1 = $this.$autoJump;
             var$2 = jl_String_valueOf0(var$1);
-            nlevi_PlatformRuntime_localStorageSet($rt_s(1093), var$2);
+            nlevi_PlatformRuntime_localStorageSet($rt_s(1131), var$2);
             var$1 = $this.$sprintWindow;
             var$2 = jl_String_valueOf(var$1);
-            nlevi_PlatformRuntime_localStorageSet($rt_s(1094), var$2);
+            nlevi_PlatformRuntime_localStorageSet($rt_s(1132), var$2);
             var$1 = $this.$showSubtitles;
             var$2 = jl_String_valueOf0(var$1);
-            nlevi_PlatformRuntime_localStorageSet($rt_s(1095), var$2);
+            nlevi_PlatformRuntime_localStorageSet($rt_s(1133), var$2);
             var$1 = $this.$directionalAudio;
             var$2 = jl_String_valueOf0(var$1);
-            nlevi_PlatformRuntime_localStorageSet($rt_s(1096), var$2);
+            nlevi_PlatformRuntime_localStorageSet($rt_s(1134), var$2);
             var$3 = $this.$recordVolume;
             var$2 = jl_String_valueOf2(var$3);
-            nlevi_PlatformRuntime_localStorageSet($rt_s(1098), var$2);
+            nlevi_PlatformRuntime_localStorageSet($rt_s(1136), var$2);
             var$3 = $this.$weatherVolume;
             var$2 = jl_String_valueOf2(var$3);
-            nlevi_PlatformRuntime_localStorageSet($rt_s(1099), var$2);
+            nlevi_PlatformRuntime_localStorageSet($rt_s(1137), var$2);
             var$3 = $this.$blockVolume;
             var$2 = jl_String_valueOf2(var$3);
-            nlevi_PlatformRuntime_localStorageSet($rt_s(1100), var$2);
+            nlevi_PlatformRuntime_localStorageSet($rt_s(1138), var$2);
             var$3 = $this.$hostileVolume;
             var$2 = jl_String_valueOf2(var$3);
-            nlevi_PlatformRuntime_localStorageSet($rt_s(1101), var$2);
+            nlevi_PlatformRuntime_localStorageSet($rt_s(1139), var$2);
             var$3 = $this.$neutralVolume;
             var$2 = jl_String_valueOf2(var$3);
-            nlevi_PlatformRuntime_localStorageSet($rt_s(1102), var$2);
+            nlevi_PlatformRuntime_localStorageSet($rt_s(1140), var$2);
             var$3 = $this.$playerVolume;
             var$2 = jl_String_valueOf2(var$3);
-            nlevi_PlatformRuntime_localStorageSet($rt_s(1103), var$2);
+            nlevi_PlatformRuntime_localStorageSet($rt_s(1141), var$2);
             var$3 = $this.$voiceVolume;
             var$2 = jl_String_valueOf2(var$3);
-            nlevi_PlatformRuntime_localStorageSet($rt_s(1104), var$2);
+            nlevi_PlatformRuntime_localStorageSet($rt_s(1142), var$2);
             nmc_KeyMapping_saveBinds();
             nlev_EaglerProfile_save();
             $this.$dirty = 0;
@@ -29008,7 +29744,7 @@ nmc_Options_save = $this => {
                 $e = $$je;
                 var$4 = $e.$getMessage();
                 var$2 = jl_StringBuilder__init_();
-                jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(1105)), var$4);
+                jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(1143)), var$4);
                 console.warn($rt_ustr(jl_StringBuilder_toString(var$2)));
                 break a;
             } else {
@@ -29092,7 +29828,7 @@ nlev_EaglerCraft_makeOfflineUUID = $username => {
     var$4 = var$3.data;
     var$4[0] = jl_Integer_valueOf($hash);
     var$4[1] = jl_Long_valueOf(Long_and(Long_mul(Long_fromInt($hash), Long_fromInt(31)), Long_create(4294967295, 65535)));
-    var$5 = jl_String_format($rt_s(1106), var$3);
+    var$5 = jl_String_format($rt_s(1144), var$3);
     return ju_UUID_fromString(var$5);
 },
 nlev_EaglerCraft_initialize = () => {
@@ -29101,7 +29837,7 @@ nlev_EaglerCraft_initialize = () => {
     if (nlev_EaglerCraft_gameState) {
         var$1 = nlev_EaglerCraft_gameState;
         var$2 = jl_StringBuilder__init_();
-        jl_StringBuilder_append1(jl_StringBuilder_append0(jl_StringBuilder_append(var$2, $rt_s(1107)), var$1), 41);
+        jl_StringBuilder_append1(jl_StringBuilder_append0(jl_StringBuilder_append(var$2, $rt_s(1145)), var$1), 41);
         console.warn($rt_ustr(jl_StringBuilder_toString(var$2)));
         return;
     }
@@ -29127,7 +29863,7 @@ nlev_EaglerCraft_initialize = () => {
             console.log("[EaglerCraft] === Initialization complete ===");
             var$2 = nleva_EaglerShaderImpl_getShaderStats();
             var$3 = jl_StringBuilder__init_();
-            jl_StringBuilder_append(jl_StringBuilder_append(var$3, $rt_s(1108)), var$2);
+            jl_StringBuilder_append(jl_StringBuilder_append(var$3, $rt_s(1146)), var$2);
             console.log($rt_ustr(jl_StringBuilder_toString(var$3)));
             nlevit_ClientMain___eaglercraftReady();
             nlev_EaglerCraft_pushGameTelemetry();
@@ -29140,10 +29876,10 @@ nlev_EaglerCraft_initialize = () => {
                 var$2 = jl_Class_getName(jl_Object_getClass($t));
                 var$3 = $t.$getMessage();
                 var$5 = jl_StringBuilder__init_();
-                jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$5, $rt_s(1109)), var$2), $rt_s(82)), var$3);
+                jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$5, $rt_s(1147)), var$2), $rt_s(82)), var$3);
                 $message = jl_StringBuilder_toString(var$5);
                 var$2 = jl_StringBuilder__init_();
-                jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(1108)), $message);
+                jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(1146)), $message);
                 console.error($rt_ustr(jl_StringBuilder_toString(var$2)));
                 $stack = $t.$getStackTrace();
                 var$8 = (__safe($stack).data||[]);
@@ -29153,7 +29889,7 @@ nlev_EaglerCraft_initialize = () => {
                     $element = var$8[var$9];
                     var$2 = jl_StackTraceElement_toString($element);
                     var$3 = jl_StringBuilder__init_();
-                    jl_StringBuilder_append(jl_StringBuilder_append(var$3, $rt_s(1110)), var$2);
+                    jl_StringBuilder_append(jl_StringBuilder_append(var$3, $rt_s(1148)), var$2);
                     console.error($rt_ustr(jl_StringBuilder_toString(var$3)));
                     var$9 = var$9 + 1 | 0;
                 }
@@ -29184,19 +29920,19 @@ nlev_EaglerCraft_setupRenderingPipeline = () => {
     nlevi_PlatformOpenGL__wglDisable(3089);
     nleva_EaglerShaderImpl_resetStats();
     var$3 = jl_StringBuilder__init_();
-    jl_StringBuilder_append1(jl_StringBuilder_append0(jl_StringBuilder_append1(jl_StringBuilder_append0(jl_StringBuilder_append(var$3, $rt_s(1111)), $width), 120), $height), 41);
+    jl_StringBuilder_append1(jl_StringBuilder_append0(jl_StringBuilder_append1(jl_StringBuilder_append0(jl_StringBuilder_append(var$3, $rt_s(1149)), $width), 120), $height), 41);
     console.log($rt_ustr(jl_StringBuilder_toString(var$3)));
     var$3 = nlevi_PlatformOpenGL_getGLVersion();
     var$4 = jl_StringBuilder__init_();
-    jl_StringBuilder_append(jl_StringBuilder_append(var$4, $rt_s(1112)), var$3);
+    jl_StringBuilder_append(jl_StringBuilder_append(var$4, $rt_s(1150)), var$3);
     console.log($rt_ustr(jl_StringBuilder_toString(var$4)));
     var$3 = nlevi_PlatformOpenGL_getGLVendor();
     var$4 = jl_StringBuilder__init_();
-    jl_StringBuilder_append(jl_StringBuilder_append(var$4, $rt_s(1113)), var$3);
+    jl_StringBuilder_append(jl_StringBuilder_append(var$4, $rt_s(1151)), var$3);
     console.log($rt_ustr(jl_StringBuilder_toString(var$4)));
     var$3 = nlevi_PlatformOpenGL_getGLRenderer();
     var$4 = jl_StringBuilder__init_();
-    jl_StringBuilder_append(jl_StringBuilder_append(var$4, $rt_s(1114)), var$3);
+    jl_StringBuilder_append(jl_StringBuilder_append(var$4, $rt_s(1152)), var$3);
     console.log($rt_ustr(jl_StringBuilder_toString(var$4)));
 },
 nlev_EaglerCraft_applyAudioSettings = () => {
@@ -29206,7 +29942,7 @@ nlev_EaglerCraft_applyAudioSettings = () => {
     var$2 = nlev_EaglerProfile_getMusicVolume();
     var$3 = nlev_EaglerProfile_getSFXVolume();
     var$4 = jl_StringBuilder__init_();
-    jl_StringBuilder_append4(jl_StringBuilder_append(jl_StringBuilder_append4(jl_StringBuilder_append(jl_StringBuilder_append4(jl_StringBuilder_append(var$4, $rt_s(1115)), var$1), $rt_s(1116)), var$2), $rt_s(1117)), var$3);
+    jl_StringBuilder_append4(jl_StringBuilder_append(jl_StringBuilder_append4(jl_StringBuilder_append(jl_StringBuilder_append4(jl_StringBuilder_append(var$4, $rt_s(1153)), var$1), $rt_s(1154)), var$2), $rt_s(1155)), var$3);
     var$4 = jl_StringBuilder_toString(var$4);
     console.log($rt_ustr(var$4));
     nlevi_PlatformAudio_setMasterVolume(nlev_EaglerProfile_getMasterVolume());
@@ -29220,10 +29956,10 @@ nlev_EaglerCraft_createMinecraftInstance = () => {
     a: {
         try {
             console.log("[EaglerCraft] Attempting to construct Minecraft...");
-            $gameDir = ji_File__init_($rt_s(1118));
-            $resourceDir = ji_File__init_($rt_s(1119));
-            $assetDir = ji_File__init_($rt_s(1120));
-            $folderData = nmcm_GameConfig$FolderData__init_0($gameDir, $resourceDir, $assetDir, $rt_s(1121));
+            $gameDir = ji_File__init_($rt_s(1156));
+            $resourceDir = ji_File__init_($rt_s(1157));
+            $assetDir = ji_File__init_($rt_s(1158));
+            $folderData = nmcm_GameConfig$FolderData__init_0($gameDir, $resourceDir, $assetDir, $rt_s(1159));
             $canvasWidth = nlevi_PlatformRuntime_getCanvasDrawableWidth();
             $canvasHeight = nlevi_PlatformRuntime_getCanvasDrawableHeight();
             $displayData = new cmbp_DisplayData;
@@ -29233,17 +29969,17 @@ nlev_EaglerCraft_createMinecraftInstance = () => {
             var$8 = nlev_EaglerProfile_getUsername();
             var$10 = nlev_EaglerCraft_makeOfflineUUID(nlev_EaglerProfile_getUsername());
             var$11 = ju_Optional_empty();
-            nmc_User__init_($user, var$8, var$10, $rt_s(358), var$11, ju_Optional_empty());
+            nmc_User__init_($user, var$8, var$10, $rt_s(372), var$11, ju_Optional_empty());
             $userData = new nmcm_GameConfig$UserData;
             cmap_PropertyMap_$callClinit();
             nmcm_GameConfig$UserData__init_($userData, $user, cmap_PropertyMap_EMPTY);
-            $gameData = nmcm_GameConfig$GameData__init_0(0, $rt_s(1121), $rt_s(1122), 0, 0, 0, 0, 0);
+            $gameData = nmcm_GameConfig$GameData__init_0(0, $rt_s(1159), $rt_s(1160), 0, 0, 0, 0, 0);
             $quickPlayData = new nmcm_GameConfig$QuickPlayData;
             nmcm_GameConfig$QuickPlayVariant_$callClinit();
             nmcm_GameConfig$QuickPlayData__init_($quickPlayData, $rt_s(74), nmcm_GameConfig$QuickPlayVariant_DISABLED);
             $gameConfig = nmcm_GameConfig__init_0($userData, $displayData, $folderData, $gameData, $quickPlayData);
             var$8 = jl_StringBuilder__init_();
-            jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append1(jl_StringBuilder_append0(jl_StringBuilder_append(var$8, $rt_s(1123)), $canvasWidth), 120), $canvasHeight), $rt_s(1124));
+            jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append1(jl_StringBuilder_append0(jl_StringBuilder_append(var$8, $rt_s(1161)), $canvasWidth), 120), $canvasHeight), $rt_s(1162));
             console.log($rt_ustr(jl_StringBuilder_toString(var$8)));
             console.log("[EaglerCraft] This will initialize DataFixers, resource packs, rendering, etc.");
             console.log("[EaglerCraft] May take several minutes on slow devices...");
@@ -29258,7 +29994,7 @@ nlev_EaglerCraft_createMinecraftInstance = () => {
                         $t2 = $$je;
                         var$8 = $t2.$getMessage();
                         var$10 = jl_StringBuilder__init_();
-                        jl_StringBuilder_append(jl_StringBuilder_append(var$10, $rt_s(1125)), var$8);
+                        jl_StringBuilder_append(jl_StringBuilder_append(var$10, $rt_s(1163)), var$8);
                         console.warn($rt_ustr(jl_StringBuilder_toString(var$10)));
                         break b;
                     } else {
@@ -29274,12 +30010,12 @@ nlev_EaglerCraft_createMinecraftInstance = () => {
                 var$8 = jl_Class_getName(jl_Object_getClass($t));
                 var$10 = $t.$getMessage();
                 var$18 = jl_StringBuilder__init_();
-                jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$18, $rt_s(1126)), var$8), $rt_s(82)), var$10);
+                jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$18, $rt_s(1164)), var$8), $rt_s(82)), var$10);
                 console.warn($rt_ustr(jl_StringBuilder_toString(var$18)));
                 $jsStack = $rt_str(nlev_EaglerCraft_getJsErrorStack$js_body$_62());
                 if ($jsStack !== null && !jl_String_isEmpty($jsStack)) {
                     var$8 = jl_StringBuilder__init_();
-                    jl_StringBuilder_append(jl_StringBuilder_append(var$8, $rt_s(1127)), $jsStack);
+                    jl_StringBuilder_append(jl_StringBuilder_append(var$8, $rt_s(1165)), $jsStack);
                     console.warn($rt_ustr(jl_StringBuilder_toString(var$8)));
                 }
                 $stack = $t.$getStackTrace();
@@ -29290,7 +30026,7 @@ nlev_EaglerCraft_createMinecraftInstance = () => {
                         break;
                     var$8 = jl_StackTraceElement_toString(var$22[$i]);
                     var$10 = jl_StringBuilder__init_();
-                    jl_StringBuilder_append(jl_StringBuilder_append(var$10, $rt_s(1110)), var$8);
+                    jl_StringBuilder_append(jl_StringBuilder_append(var$10, $rt_s(1148)), var$8);
                     console.warn($rt_ustr(jl_StringBuilder_toString(var$10)));
                     $i = $i + 1 | 0;
                 }
@@ -29299,7 +30035,7 @@ nlev_EaglerCraft_createMinecraftInstance = () => {
                         var$8 = jl_Class_getName(jl_Object_getClass($t.$getCause()));
                         var$10 = ($t.$getCause()).$getMessage();
                         var$18 = jl_StringBuilder__init_();
-                        jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$18, $rt_s(1128)), var$8), $rt_s(82)), var$10);
+                        jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$18, $rt_s(1166)), var$8), $rt_s(82)), var$10);
                         console.warn($rt_ustr(jl_StringBuilder_toString(var$18)));
                         $causeStack = ($t.$getCause()).$getStackTrace();
                         $i = 0;
@@ -29309,7 +30045,7 @@ nlev_EaglerCraft_createMinecraftInstance = () => {
                                 break c;
                             var$8 = jl_StackTraceElement_toString(var$22[$i]);
                             var$10 = jl_StringBuilder__init_();
-                            jl_StringBuilder_append(jl_StringBuilder_append(var$10, $rt_s(1110)), var$8);
+                            jl_StringBuilder_append(jl_StringBuilder_append(var$10, $rt_s(1148)), var$8);
                             console.warn($rt_ustr(jl_StringBuilder_toString(var$10)));
                             $i = $i + 1 | 0;
                         }
@@ -29410,7 +30146,7 @@ nlev_EaglerCraft_gameLogicTick = () => {
         $mc = nlev_EaglerCraft_minecraftInstance;
         if (!$mc.$isLevelLoaded()) {
             console.log("[EaglerCraft] enterWorld() requested via telemetry bridge");
-            $mc.$doWorldLoad($rt_s(468));
+            $mc.$doWorldLoad($rt_s(487));
         }
     }
     a: {
@@ -29428,7 +30164,7 @@ nlev_EaglerCraft_gameLogicTick = () => {
                         break a;
                     var$2 = $t.$getMessage();
                     var$4 = jl_StringBuilder__init_();
-                    jl_StringBuilder_append(jl_StringBuilder_append(var$4, $rt_s(1129)), var$2);
+                    jl_StringBuilder_append(jl_StringBuilder_append(var$4, $rt_s(1167)), var$2);
                     console.warn($rt_ustr(jl_StringBuilder_toString(var$4)));
                     break a;
                 } else {
@@ -29447,7 +30183,7 @@ nlev_EaglerCraft_gameLogicTick = () => {
                 $t = $$je;
                 var$2 = jl_String_valueOf1($t);
                 var$4 = jl_StringBuilder__init_();
-                jl_StringBuilder_append(jl_StringBuilder_append(var$4, $rt_s(1130)), var$2);
+                jl_StringBuilder_append(jl_StringBuilder_append(var$4, $rt_s(1168)), var$2);
                 console.warn($rt_ustr(jl_StringBuilder_toString(var$4)));
                 break b;
             } else {
@@ -29482,7 +30218,7 @@ nlev_EaglerCraft_renderTitleScreen = ($width, $height) => {
     var$4 = nlev_EaglerProfile_getUsername();
     var$5 = Long_lo(Long_div(nlev_EaglerCraft_totalTicks, Long_fromInt(20)));
     var$6 = Long_lo(nlev_EaglerCraft_totalFrames);
-    nleva_EaglerShaderImpl_renderTitleScreen($gl, $width, $height, $rt_s(1131), $rt_s(1132), var$4, var$5, var$6);
+    nleva_EaglerShaderImpl_renderTitleScreen($gl, $width, $height, $rt_s(1169), $rt_s(1170), var$4, var$5, var$6);
 },
 nlev_EaglerCraft_canEnterWorld = () => {
     nlev_EaglerCraft_$callClinit();
@@ -29491,13 +30227,13 @@ nlev_EaglerCraft_canEnterWorld = () => {
 nlev_EaglerCraft_pushGameTelemetry = () => {
     let $screen, $inWorld, $guiScale, $buttonsJson, $mc, $gameplayJson, var$7, var$8, var$9, var$10, var$11, var$12, var$13, var$14, var$15, var$16, $$je;
     nlev_EaglerCraft_$callClinit();
-    $screen = $rt_s(1133);
+    $screen = $rt_s(1171);
     $inWorld = 0;
     $guiScale = 1;
-    $buttonsJson = $rt_s(428);
+    $buttonsJson = $rt_s(447);
     if (nlev_EaglerCraft_minecraftInstance instanceof nmc_Minecraft) {
         $mc = nlev_EaglerCraft_minecraftInstance;
-        $screen = $mc.$getScreen() === null ? $rt_s(1134) : jl_Class_getName(jl_Object_getClass($mc.$getScreen()));
+        $screen = $mc.$getScreen() === null ? $rt_s(1172) : jl_Class_getName(jl_Object_getClass($mc.$getScreen()));
         $inWorld = $mc.$isLevelLoaded();
         $guiScale = $mc.$getWindow() === null ? 1 : ($mc.$getWindow()).$getGuiScale();
         $buttonsJson = nlev_EaglerCraft_buildButtonsJson($mc);
@@ -29543,26 +30279,26 @@ nlev_EaglerCraft_buildGameplayJson = $mc => {
         $level = var$2;
         if ($mc.$isLevelLoaded()) {
             $sb = jl_StringBuilder__init_0(512);
-            ($sb.$append3($rt_s(1135))).$append19($level.$isCreative());
-            ($sb.$append3($rt_s(1136))).$append1($level.$editCount());
-            var$2 = ($sb.$append3($rt_s(1137))).$append17(nlev_EaglerCraft_fmt($level.$getSpawnX()));
+            ($sb.$append3($rt_s(1173))).$append19($level.$isCreative());
+            ($sb.$append3($rt_s(1174))).$append1($level.$editCount());
+            var$2 = ($sb.$append3($rt_s(1175))).$append17(nlev_EaglerCraft_fmt($level.$getSpawnX()));
             var$2 = (var$2.$append0(44)).$append17(nlev_EaglerCraft_fmt($level.$getSpawnY()));
             ((var$2.$append0(44)).$append17(nlev_EaglerCraft_fmt($level.$getSpawnZ()))).$append0(93);
             $p = $mc.$getPlayer();
             if ($p !== null) {
-                var$2 = ($sb.$append3($rt_s(1138))).$append17(nlev_EaglerCraft_fmt($p.$x0));
-                var$2 = (var$2.$append3($rt_s(1139))).$append17(nlev_EaglerCraft_fmt($p.$y0));
-                var$2 = (var$2.$append3($rt_s(1140))).$append17(nlev_EaglerCraft_fmt($p.$z));
-                var$2 = (var$2.$append3($rt_s(1141))).$append17(nlev_EaglerCraft_fmt($p.$yRot));
-                var$2 = (var$2.$append3($rt_s(1142))).$append17(nlev_EaglerCraft_fmt($p.$xRot));
-                var$2 = (var$2.$append3($rt_s(1143))).$append19($p.$onGround);
-                var$2 = (var$2.$append3($rt_s(1144))).$append19($p.$flying);
-                var$2 = (var$2.$append3($rt_s(1145))).$append19($p.$crouching);
+                var$2 = ($sb.$append3($rt_s(1176))).$append17(nlev_EaglerCraft_fmt($p.$x0));
+                var$2 = (var$2.$append3($rt_s(1177))).$append17(nlev_EaglerCraft_fmt($p.$y0));
+                var$2 = (var$2.$append3($rt_s(1178))).$append17(nlev_EaglerCraft_fmt($p.$z));
+                var$2 = (var$2.$append3($rt_s(1179))).$append17(nlev_EaglerCraft_fmt($p.$yRot));
+                var$2 = (var$2.$append3($rt_s(1180))).$append17(nlev_EaglerCraft_fmt($p.$xRot));
+                var$2 = (var$2.$append3($rt_s(1181))).$append19($p.$onGround);
+                var$2 = (var$2.$append3($rt_s(1182))).$append19($p.$flying);
+                var$2 = (var$2.$append3($rt_s(1183))).$append19($p.$crouching);
                 var$2.$append0(125);
             }
             $inv = $mc.$getInventory();
-            var$2 = ($sb.$append3($rt_s(1146))).$append1($inv.$getSelected());
-            var$2.$append3($rt_s(1147));
+            var$2 = ($sb.$append3($rt_s(1184))).$append1($inv.$getSelected());
+            var$2.$append3($rt_s(1185));
             $i = 0;
             while ($i < 9) {
                 if ($i > 0)
@@ -29577,7 +30313,7 @@ nlev_EaglerCraft_buildGameplayJson = $mc => {
             }
             $sb.$append0(93);
             $sb.$append0(125);
-            $sb.$append3($rt_s(1148));
+            $sb.$append3($rt_s(1186));
             $i = 0;
             while ($i < 27) {
                 if ($i > 0)
@@ -29593,18 +30329,18 @@ nlev_EaglerCraft_buildGameplayJson = $mc => {
             }
             $sb.$append0(93);
             if ($inv.$getCarriedCount() > 0 && $inv.$getCarriedBlock()) {
-                var$2 = ($sb.$append3($rt_s(1149))).$append1($inv.$getCarriedBlock());
+                var$2 = ($sb.$append3($rt_s(1187))).$append1($inv.$getCarriedBlock());
                 ((var$2.$append0(44)).$append1($inv.$getCarriedCount())).$append0(93);
             } else
-                $sb.$append3($rt_s(1150));
+                $sb.$append3($rt_s(1188));
             $craft = null;
             if ($mc.$getScreen() instanceof nmcgsi_InventoryScreen)
                 $craft = ($mc.$getScreen()).$getCraftingContainer();
             else if ($mc.$getScreen() instanceof nmcgsi_CraftingTableScreen)
                 $craft = ($mc.$getScreen()).$getCraftingContainer();
             if ($craft !== null) {
-                var$2 = ($sb.$append3($rt_s(1151))).$append1($craft.$getWidth());
-                var$2.$append3($rt_s(1152));
+                var$2 = ($sb.$append3($rt_s(1189))).$append1($craft.$getWidth());
+                var$2.$append3($rt_s(1190));
                 $i = 0;
                 while ($i < $craft.$getSize()) {
                     if ($i > 0)
@@ -29618,7 +30354,7 @@ nlev_EaglerCraft_buildGameplayJson = $mc => {
                         $sb.$append3($rt_s(144));
                     $i = $i + 1 | 0;
                 }
-                $sb.$append3($rt_s(1153));
+                $sb.$append3($rt_s(1191));
                 if ($craft.$getResultCount() > 0 && $craft.$getResultId()) {
                     var$2 = ($sb.$append0(91)).$append1($craft.$getResultId());
                     var$2 = (var$2.$append0(44)).$append1($craft.$getResultCount());
@@ -29633,39 +30369,39 @@ nlev_EaglerCraft_buildGameplayJson = $mc => {
                     var$2 = $hit.$type;
                     nmwp_BlockHitResult$Type_$callClinit();
                     if (var$2 === nmwp_BlockHitResult$Type_BLOCK) {
-                        var$2 = ($sb.$append3($rt_s(1154))).$append1($hit.$blockX);
-                        var$2 = (var$2.$append3($rt_s(1139))).$append1($hit.$blockY);
-                        (var$2.$append3($rt_s(1140))).$append1($hit.$blockZ);
+                        var$2 = ($sb.$append3($rt_s(1192))).$append1($hit.$blockX);
+                        var$2 = (var$2.$append3($rt_s(1177))).$append1($hit.$blockY);
+                        (var$2.$append3($rt_s(1178))).$append1($hit.$blockZ);
                         if ($hit.$direction !== null)
-                            (($sb.$append3($rt_s(1155))).$append3(nmc_Direction_getName($hit.$direction))).$append0(34);
+                            (($sb.$append3($rt_s(1193))).$append3(nmc_Direction_getName($hit.$direction))).$append0(34);
                         $sb.$append0(125);
                         break a;
                     }
                 }
-                $sb.$append3($rt_s(1156));
+                $sb.$append3($rt_s(1194));
             }
             $gm = $mc.$getGameMode();
             if (!$gm.$isDestroying())
-                $sb.$append3($rt_s(1157));
+                $sb.$append3($rt_s(1195));
             else {
-                var$2 = ($sb.$append3($rt_s(1158))).$append1($gm.$getDestroyStage());
-                var$2 = (var$2.$append3($rt_s(1159))).$append1($gm.$getDestroyX());
-                var$2 = (var$2.$append3($rt_s(1139))).$append1($gm.$getDestroyY());
-                var$2 = (var$2.$append3($rt_s(1140))).$append1($gm.$getDestroyZ());
+                var$2 = ($sb.$append3($rt_s(1196))).$append1($gm.$getDestroyStage());
+                var$2 = (var$2.$append3($rt_s(1197))).$append1($gm.$getDestroyX());
+                var$2 = (var$2.$append3($rt_s(1177))).$append1($gm.$getDestroyY());
+                var$2 = (var$2.$append3($rt_s(1178))).$append1($gm.$getDestroyZ());
                 var$2.$append0(125);
             }
             $skyRefreshPlayer = $mc.$getPlayer();
             var$15 = $level.$getDayTime();
             var$16 = $skyRefreshPlayer === null ? 0.0 : $skyRefreshPlayer.$getEyeY();
             nleva_SkyRenderer_updateState(var$15, 0.0, var$16);
-            ($sb.$append3($rt_s(1160))).$append4($level.$getDayTime());
-            ($sb.$append3($rt_s(1161))).$append4($level.$getDayTime());
-            ($sb.$append3($rt_s(1162))).$append1(nleva_SkyRenderer_skyColorRgb());
-            ($sb.$append3($rt_s(1163))).$append1(nleva_SkyRenderer_fogColorRgb());
-            ($sb.$append3($rt_s(1164))).$append17(nlev_EaglerCraft_fmt(nleva_SkyRenderer_sunAngleDeg()));
-            ($sb.$append3($rt_s(1165))).$append17(nlev_EaglerCraft_fmt(nleva_SkyRenderer_starBrightness0()));
-            ($sb.$append3($rt_s(1166))).$append1(nleva_SkyRenderer_moonPhase0());
-            ($sb.$append3($rt_s(1167))).$append1(nleva_SkyRenderer_skyLightRgb());
+            ($sb.$append3($rt_s(1198))).$append4($level.$getDayTime());
+            ($sb.$append3($rt_s(1199))).$append4($level.$getDayTime());
+            ($sb.$append3($rt_s(1200))).$append1(nleva_SkyRenderer_skyColorRgb());
+            ($sb.$append3($rt_s(1201))).$append1(nleva_SkyRenderer_fogColorRgb());
+            ($sb.$append3($rt_s(1202))).$append17(nlev_EaglerCraft_fmt(nleva_SkyRenderer_sunAngleDeg()));
+            ($sb.$append3($rt_s(1203))).$append17(nlev_EaglerCraft_fmt(nleva_SkyRenderer_starBrightness0()));
+            ($sb.$append3($rt_s(1204))).$append1(nleva_SkyRenderer_moonPhase0());
+            ($sb.$append3($rt_s(1205))).$append1(nleva_SkyRenderer_skyLightRgb());
             $sb.$append0(125);
             $sb.$append0(125);
             return $sb.$toString();
@@ -29713,7 +30449,7 @@ nlev_EaglerCraft_telemetryDebugMesh = ($x, $y, $z) => {
             }
             var$4 = nlev_EaglerCraft_quote(jl_String_valueOf1($t.$getMessage()));
             var$6 = jl_StringBuilder__init_();
-            jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$6, $rt_s(1168)), var$4), $rt_s(1169));
+            jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$6, $rt_s(1206)), var$4), $rt_s(1207));
             return jl_StringBuilder_toString(var$6);
         }
     }
@@ -29721,7 +30457,7 @@ nlev_EaglerCraft_telemetryDebugMesh = ($x, $y, $z) => {
 },
 nlev_EaglerCraft_quote = $s => {
     nlev_EaglerCraft_$callClinit();
-    return $s === null ? $rt_s(74) : jl_String_replace(jl_String_replace($s, $rt_s(984), $rt_s(1170)), $rt_s(1171), $rt_s(1172));
+    return $s === null ? $rt_s(74) : jl_String_replace(jl_String_replace($s, $rt_s(1008), $rt_s(1208)), $rt_s(1209), $rt_s(1210));
 },
 nlev_EaglerCraft_consumeHotbarTelemetryRequests = $mc => {
     let $slot, $id, $count, $inv;
@@ -29766,7 +30502,7 @@ nlev_EaglerCraft_consumeTimeRequest = $mc => {
             var$5 = Long_fromNumber($t);
             $level.$setDayTime(var$5);
             var$3 = jl_StringBuilder__init_();
-            jl_StringBuilder_append(jl_StringBuilder_append2(jl_StringBuilder_append(var$3, $rt_s(1173)), var$5), $rt_s(1174));
+            jl_StringBuilder_append(jl_StringBuilder_append2(jl_StringBuilder_append(var$3, $rt_s(1211)), var$5), $rt_s(1212));
             console.log($rt_ustr(jl_StringBuilder_toString(var$3)));
         }
         return;
@@ -29798,14 +30534,14 @@ nlev_EaglerCraft_consumeSceneRequest = $mc => {
         }
         if ($n > 0) {
             var$4 = jl_StringBuilder__init_();
-            jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$4, $rt_s(1175)), $n), $rt_s(1176));
+            jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$4, $rt_s(1213)), $n), $rt_s(1214));
             console.log($rt_ustr(jl_StringBuilder_toString(var$4)));
         }
         $radius = nlev_EaglerCraft_readSceneDirtyRadius$js_body$_51();
         if ($radius > 0 && !$level.$isRemote()) {
             $level.$markViewRadiusDirty(jl_Math_min($radius, 24));
             var$4 = jl_StringBuilder__init_();
-            jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$4, $rt_s(1177)), $radius), $rt_s(1178));
+            jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$4, $rt_s(1215)), $radius), $rt_s(1216));
             console.log($rt_ustr(jl_StringBuilder_toString(var$4)));
         }
     }
@@ -29839,8 +30575,8 @@ nlev_EaglerCraft_buildButtonsJson = $mc => {
     nlev_EaglerCraft_$callClinit();
     $screen = $mc.$getScreen();
     if ($screen === null)
-        return $rt_s(428);
-    $sb = jl_StringBuilder__init_1($rt_s(1179));
+        return $rt_s(447);
+    $sb = jl_StringBuilder__init_1($rt_s(1217));
     $first = 1;
     var$5 = ($screen.$children()).$iterator();
     while (var$5.$hasNext()) {
@@ -29851,18 +30587,18 @@ nlev_EaglerCraft_buildButtonsJson = $mc => {
         if (jl_String_isEmpty($id))
             continue;
         if (!$first)
-            $sb.$append3($rt_s(1014));
+            $sb.$append3($rt_s(1041));
         $first = 0;
-        var$8 = (($sb.$append3($rt_s(1180))).$append3($id)).$append3($rt_s(1171));
-        var$8 = ((var$8.$append3($rt_s(1181))).$append3($id)).$append3($rt_s(1171));
-        var$8 = (var$8.$append3($rt_s(1182))).$append19($widget.$isActive());
-        var$8 = (var$8.$append3($rt_s(1159))).$append1($widget.$getX0());
-        var$8 = (var$8.$append3($rt_s(1139))).$append1($widget.$getY0());
-        var$8 = (var$8.$append3($rt_s(1183))).$append1($widget.$getWidth());
-        var$8 = (var$8.$append3($rt_s(1184))).$append1($widget.$getHeight());
-        var$8.$append3($rt_s(1185));
+        var$8 = (($sb.$append3($rt_s(1218))).$append3($id)).$append3($rt_s(1209));
+        var$8 = ((var$8.$append3($rt_s(1219))).$append3($id)).$append3($rt_s(1209));
+        var$8 = (var$8.$append3($rt_s(1220))).$append19($widget.$isActive());
+        var$8 = (var$8.$append3($rt_s(1197))).$append1($widget.$getX0());
+        var$8 = (var$8.$append3($rt_s(1177))).$append1($widget.$getY0());
+        var$8 = (var$8.$append3($rt_s(1221))).$append1($widget.$getWidth());
+        var$8 = (var$8.$append3($rt_s(1222))).$append1($widget.$getHeight());
+        var$8.$append3($rt_s(1223));
     }
-    $sb.$append3($rt_s(1186));
+    $sb.$append3($rt_s(1224));
     return $sb.$toString();
 },
 nlev_EaglerCraft_lambda$pushGameTelemetry$1 = ($x, $y, $z) => {
@@ -29997,11 +30733,11 @@ cgcb_Preconditions_checkArgument = var$1 => {
 };
 function nmcgs_CreateWorldScreen$layoutGameTab$lambda$_3_2() {
     jl_Object.call(this);
-    this.$_048 = null;
+    this.$_064 = null;
 }
 let nmcgs_CreateWorldScreen$layoutGameTab$lambda$_3_2__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_048 = var$1;
+    var$0.$_064 = var$1;
 },
 nmcgs_CreateWorldScreen$layoutGameTab$lambda$_3_2__init_0 = var_0 => {
     let var_1 = new nmcgs_CreateWorldScreen$layoutGameTab$lambda$_3_2();
@@ -30009,15 +30745,15 @@ nmcgs_CreateWorldScreen$layoutGameTab$lambda$_3_2__init_0 = var_0 => {
     return var_1;
 },
 nmcgs_CreateWorldScreen$layoutGameTab$lambda$_3_2_onChange = (var$0, var$1, var$2) => {
-    nmcgs_CreateWorldScreen_lambda$layoutGameTab$2(var$0.$_048, var$1, var$2);
+    nmcgs_CreateWorldScreen_lambda$layoutGameTab$2(var$0.$_064, var$1, var$2);
 };
 function nmcgs_CreateWorldScreen$layoutGameTab$lambda$_3_0() {
     jl_Object.call(this);
-    this.$_053 = null;
+    this.$_072 = null;
 }
 let nmcgs_CreateWorldScreen$layoutGameTab$lambda$_3_0__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_053 = var$1;
+    var$0.$_072 = var$1;
 },
 nmcgs_CreateWorldScreen$layoutGameTab$lambda$_3_0__init_0 = var_0 => {
     let var_1 = new nmcgs_CreateWorldScreen$layoutGameTab$lambda$_3_0();
@@ -30025,15 +30761,15 @@ nmcgs_CreateWorldScreen$layoutGameTab$lambda$_3_0__init_0 = var_0 => {
     return var_1;
 },
 nmcgs_CreateWorldScreen$layoutGameTab$lambda$_3_0_onChange = (var$0, var$1, var$2) => {
-    nmcgs_CreateWorldScreen_lambda$layoutGameTab$0(var$0.$_053, var$1, var$2);
+    nmcgs_CreateWorldScreen_lambda$layoutGameTab$0(var$0.$_072, var$1, var$2);
 };
 function nmcgs_CreateWorldScreen$layoutGameTab$lambda$_3_1() {
     jl_Object.call(this);
-    this.$_032 = null;
+    this.$_045 = null;
 }
 let nmcgs_CreateWorldScreen$layoutGameTab$lambda$_3_1__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_032 = var$1;
+    var$0.$_045 = var$1;
 },
 nmcgs_CreateWorldScreen$layoutGameTab$lambda$_3_1__init_0 = var_0 => {
     let var_1 = new nmcgs_CreateWorldScreen$layoutGameTab$lambda$_3_1();
@@ -30041,7 +30777,7 @@ nmcgs_CreateWorldScreen$layoutGameTab$lambda$_3_1__init_0 = var_0 => {
     return var_1;
 },
 nmcgs_CreateWorldScreen$layoutGameTab$lambda$_3_1_onChange = (var$0, var$1, var$2) => {
-    nmcgs_CreateWorldScreen_lambda$layoutGameTab$1(var$0.$_032, var$1, var$2);
+    nmcgs_CreateWorldScreen_lambda$layoutGameTab$1(var$0.$_045, var$1, var$2);
 };
 function jur_Quantifier() {
     let a = this; jur_SpecialToken.call(a);
@@ -30138,7 +30874,7 @@ nmwi_Items_allTextureNames = () => {
     var$2 = nmwi_Items_REGISTRY.$iterator();
     while (var$2.$hasNext()) {
         $item = var$2.$next();
-        $names.$add($item.$name3);
+        $names.$add($item.$name4);
     }
     return $names;
 },
@@ -30147,23 +30883,23 @@ try {
 
     nmwi_Items_REGISTRY = ju_ArrayList__init_();
     nmwi_Items_byId = $rt_createArray(nmwi_Items$Item, 4224);
-    nmwi_Items_STICK = nmwi_Items_register(4096, $rt_s(1187), $rt_s(1188), 64);
-    nmwi_Items_WOODEN_PICKAXE = nmwi_Items_register(4097, $rt_s(1189), $rt_s(1190), 1);
-    nmwi_Items_WOODEN_AXE = nmwi_Items_register(4098, $rt_s(1191), $rt_s(1192), 1);
-    nmwi_Items_WOODEN_SHOVEL = nmwi_Items_register(4099, $rt_s(1193), $rt_s(1194), 1);
-    nmwi_Items_WOODEN_SWORD = nmwi_Items_register(4100, $rt_s(1195), $rt_s(1196), 1);
-    nmwi_Items_WOODEN_HOE = nmwi_Items_register(4101, $rt_s(1197), $rt_s(1198), 1);
-    nmwi_Items_STONE_PICKAXE = nmwi_Items_register(4102, $rt_s(1199), $rt_s(1200), 1);
-    nmwi_Items_STONE_AXE = nmwi_Items_register(4103, $rt_s(1201), $rt_s(1202), 1);
-    nmwi_Items_STONE_SHOVEL = nmwi_Items_register(4104, $rt_s(1203), $rt_s(1204), 1);
-    nmwi_Items_STONE_SWORD = nmwi_Items_register(4105, $rt_s(1205), $rt_s(1206), 1);
-    nmwi_Items_STONE_HOE = nmwi_Items_register(4106, $rt_s(1207), $rt_s(1208), 1);
-    nmwi_Items_IRON_INGOT = nmwi_Items_register(4107, $rt_s(1209), $rt_s(1210), 64);
-    nmwi_Items_IRON_PICKAXE = nmwi_Items_register(4108, $rt_s(1211), $rt_s(1212), 1);
-    nmwi_Items_IRON_AXE = nmwi_Items_register(4109, $rt_s(1213), $rt_s(1214), 1);
-    nmwi_Items_IRON_SHOVEL = nmwi_Items_register(4110, $rt_s(1215), $rt_s(1216), 1);
-    nmwi_Items_IRON_SWORD = nmwi_Items_register(4111, $rt_s(1217), $rt_s(1218), 1);
-    nmwi_Items_IRON_HOE = nmwi_Items_register(4112, $rt_s(1219), $rt_s(1220), 1);
+    nmwi_Items_STICK = nmwi_Items_register(4096, $rt_s(1225), $rt_s(1226), 64);
+    nmwi_Items_WOODEN_PICKAXE = nmwi_Items_register(4097, $rt_s(1227), $rt_s(1228), 1);
+    nmwi_Items_WOODEN_AXE = nmwi_Items_register(4098, $rt_s(1229), $rt_s(1230), 1);
+    nmwi_Items_WOODEN_SHOVEL = nmwi_Items_register(4099, $rt_s(1231), $rt_s(1232), 1);
+    nmwi_Items_WOODEN_SWORD = nmwi_Items_register(4100, $rt_s(1233), $rt_s(1234), 1);
+    nmwi_Items_WOODEN_HOE = nmwi_Items_register(4101, $rt_s(1235), $rt_s(1236), 1);
+    nmwi_Items_STONE_PICKAXE = nmwi_Items_register(4102, $rt_s(1237), $rt_s(1238), 1);
+    nmwi_Items_STONE_AXE = nmwi_Items_register(4103, $rt_s(1239), $rt_s(1240), 1);
+    nmwi_Items_STONE_SHOVEL = nmwi_Items_register(4104, $rt_s(1241), $rt_s(1242), 1);
+    nmwi_Items_STONE_SWORD = nmwi_Items_register(4105, $rt_s(1243), $rt_s(1244), 1);
+    nmwi_Items_STONE_HOE = nmwi_Items_register(4106, $rt_s(1245), $rt_s(1246), 1);
+    nmwi_Items_IRON_INGOT = nmwi_Items_register(4107, $rt_s(1247), $rt_s(1248), 64);
+    nmwi_Items_IRON_PICKAXE = nmwi_Items_register(4108, $rt_s(1249), $rt_s(1250), 1);
+    nmwi_Items_IRON_AXE = nmwi_Items_register(4109, $rt_s(1251), $rt_s(1252), 1);
+    nmwi_Items_IRON_SHOVEL = nmwi_Items_register(4110, $rt_s(1253), $rt_s(1254), 1);
+    nmwi_Items_IRON_SWORD = nmwi_Items_register(4111, $rt_s(1255), $rt_s(1256), 1);
+    nmwi_Items_IRON_HOE = nmwi_Items_register(4112, $rt_s(1257), $rt_s(1258), 1);
 
 } catch(__e) { if(typeof window!=="undefined"){if(!window.__eaglerClinitErrors)window.__eaglerClinitErrors=0;if(window.__eaglerClinitErrors<10)console.warn("[ClinitWrap] "+(__e&&__e.message?__e.message:String(__e)));window.__eaglerClinitErrors++;} }};
 function ju_Date() {
@@ -30201,11 +30937,11 @@ try {
 } catch(__e) { if(typeof window!=="undefined"){if(!window.__eaglerClinitErrors)window.__eaglerClinitErrors=0;if(window.__eaglerClinitErrors<10)console.warn("[ClinitWrap] "+(__e&&__e.message?__e.message:String(__e)));window.__eaglerClinitErrors++;} }};
 function nmcgsm_JoinMultiplayerScreen$confirmDelete$lambda$_3_0() {
     jl_Object.call(this);
-    this.$_017 = null;
+    this.$_027 = null;
 }
 let nmcgsm_JoinMultiplayerScreen$confirmDelete$lambda$_3_0__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_017 = var$1;
+    var$0.$_027 = var$1;
 },
 nmcgsm_JoinMultiplayerScreen$confirmDelete$lambda$_3_0__init_0 = var_0 => {
     let var_1 = new nmcgsm_JoinMultiplayerScreen$confirmDelete$lambda$_3_0();
@@ -30213,7 +30949,7 @@ nmcgsm_JoinMultiplayerScreen$confirmDelete$lambda$_3_0__init_0 = var_0 => {
     return var_1;
 },
 nmcgsm_JoinMultiplayerScreen$confirmDelete$lambda$_3_0_onConfirm = (var$0, var$1) => {
-    nmcgsm_JoinMultiplayerScreen_lambda$confirmDelete$0(var$0.$_017, var$1);
+    nmcgsm_JoinMultiplayerScreen_lambda$confirmDelete$0(var$0.$_027, var$1);
 },
 nlevi_PlatformFilesystem = $rt_classWithoutFields(),
 nmcgs_CreateWorldScreen$layoutMoreTab$lambda$_5_0 = $rt_classWithoutFields(),
@@ -30402,27 +31138,27 @@ ju_Locale__clinit_ = () => {
 try {
 
     let $localeName, $countryIndex;
-    ju_Locale_CANADA = ju_Locale__init_($rt_s(1221), $rt_s(1222));
-    ju_Locale_CANADA_FRENCH = ju_Locale__init_($rt_s(1223), $rt_s(1222));
-    ju_Locale_CHINA = ju_Locale__init_($rt_s(1224), $rt_s(1225));
-    ju_Locale_CHINESE = ju_Locale__init_($rt_s(1224), $rt_s(74));
-    ju_Locale_ENGLISH = ju_Locale__init_($rt_s(1221), $rt_s(74));
-    ju_Locale_FRANCE = ju_Locale__init_($rt_s(1223), $rt_s(1226));
-    ju_Locale_FRENCH = ju_Locale__init_($rt_s(1223), $rt_s(74));
-    ju_Locale_GERMAN = ju_Locale__init_($rt_s(1227), $rt_s(74));
-    ju_Locale_GERMANY = ju_Locale__init_($rt_s(1227), $rt_s(1228));
-    ju_Locale_ITALIAN = ju_Locale__init_($rt_s(1229), $rt_s(74));
-    ju_Locale_ITALY = ju_Locale__init_($rt_s(1229), $rt_s(1230));
-    ju_Locale_JAPAN = ju_Locale__init_($rt_s(1231), $rt_s(1232));
-    ju_Locale_JAPANESE = ju_Locale__init_($rt_s(1231), $rt_s(74));
-    ju_Locale_KOREA = ju_Locale__init_($rt_s(1233), $rt_s(1234));
-    ju_Locale_KOREAN = ju_Locale__init_($rt_s(1233), $rt_s(74));
-    ju_Locale_PRC = ju_Locale__init_($rt_s(1224), $rt_s(1225));
-    ju_Locale_SIMPLIFIED_CHINESE = ju_Locale__init_($rt_s(1224), $rt_s(1225));
-    ju_Locale_TAIWAN = ju_Locale__init_($rt_s(1224), $rt_s(1235));
-    ju_Locale_TRADITIONAL_CHINESE = ju_Locale__init_($rt_s(1224), $rt_s(1235));
-    ju_Locale_UK = ju_Locale__init_($rt_s(1221), $rt_s(1236));
-    ju_Locale_US = ju_Locale__init_($rt_s(1221), $rt_s(1237));
+    ju_Locale_CANADA = ju_Locale__init_($rt_s(1259), $rt_s(1260));
+    ju_Locale_CANADA_FRENCH = ju_Locale__init_($rt_s(1261), $rt_s(1260));
+    ju_Locale_CHINA = ju_Locale__init_($rt_s(1262), $rt_s(1263));
+    ju_Locale_CHINESE = ju_Locale__init_($rt_s(1262), $rt_s(74));
+    ju_Locale_ENGLISH = ju_Locale__init_($rt_s(1259), $rt_s(74));
+    ju_Locale_FRANCE = ju_Locale__init_($rt_s(1261), $rt_s(1264));
+    ju_Locale_FRENCH = ju_Locale__init_($rt_s(1261), $rt_s(74));
+    ju_Locale_GERMAN = ju_Locale__init_($rt_s(1265), $rt_s(74));
+    ju_Locale_GERMANY = ju_Locale__init_($rt_s(1265), $rt_s(1266));
+    ju_Locale_ITALIAN = ju_Locale__init_($rt_s(1267), $rt_s(74));
+    ju_Locale_ITALY = ju_Locale__init_($rt_s(1267), $rt_s(1268));
+    ju_Locale_JAPAN = ju_Locale__init_($rt_s(1269), $rt_s(1270));
+    ju_Locale_JAPANESE = ju_Locale__init_($rt_s(1269), $rt_s(74));
+    ju_Locale_KOREA = ju_Locale__init_($rt_s(1271), $rt_s(1272));
+    ju_Locale_KOREAN = ju_Locale__init_($rt_s(1271), $rt_s(74));
+    ju_Locale_PRC = ju_Locale__init_($rt_s(1262), $rt_s(1263));
+    ju_Locale_SIMPLIFIED_CHINESE = ju_Locale__init_($rt_s(1262), $rt_s(1263));
+    ju_Locale_TAIWAN = ju_Locale__init_($rt_s(1262), $rt_s(1273));
+    ju_Locale_TRADITIONAL_CHINESE = ju_Locale__init_($rt_s(1262), $rt_s(1273));
+    ju_Locale_UK = ju_Locale__init_($rt_s(1259), $rt_s(1274));
+    ju_Locale_US = ju_Locale__init_($rt_s(1259), $rt_s(1275));
     ju_Locale_ROOT = ju_Locale__init_($rt_s(74), $rt_s(74));
     $localeName = ((otciu_CLDRHelper_getDefaultLocale()).value !== null ? $rt_str((otciu_CLDRHelper_getDefaultLocale()).value) : null);
     $countryIndex = jl_String_indexOf0($localeName, 95);
@@ -30654,12 +31390,12 @@ ju_UUID_fromString = $value => {
 };
 function nmcm_ServerList$ServerData() {
     let a = this; jl_Object.call(a);
-    a.$name1 = null;
+    a.$name2 = null;
     a.$ip = null;
 }
 let nmcm_ServerList$ServerData__init_0 = ($this, $name, $ip) => {
     jl_Object__init_($this);
-    $this.$name1 = $name;
+    $this.$name2 = $name;
     $this.$ip = $ip;
 },
 nmcm_ServerList$ServerData__init_ = (var_0, var_1) => {
@@ -30683,6 +31419,16 @@ cmc_MabvexTheme_cardBg = () => {
     cmc_MabvexTheme_$callClinit();
     cmc_MabvexCleanModules_$callClinit();
     return !cmc_MabvexCleanModules_overdriveUnlocked ? (-871164122) : (-870380269);
+},
+cmc_MabvexTheme_cardHover = () => {
+    cmc_MabvexTheme_$callClinit();
+    cmc_MabvexCleanModules_$callClinit();
+    return !cmc_MabvexCleanModules_overdriveUnlocked ? (-434495434) : (-433384933);
+},
+cmc_MabvexTheme_borderHov = () => {
+    cmc_MabvexTheme_$callClinit();
+    cmc_MabvexCleanModules_$callClinit();
+    return !cmc_MabvexCleanModules_overdriveUnlocked ? 1714994680 : 2012169284;
 },
 cmc_MabvexTheme_accent = () => {
     let $idx;
@@ -30710,6 +31456,33 @@ cmc_MabvexTheme_fill = ($x1, $y1, $x2, $y2, $color) => {
     cmc_MabvexTheme_$callClinit();
     if ($x2 > $x1 && $y2 > $y1) {
         nleva_EaglerGuiImpl_fillRect($x1, $y1, $x2 - $x1 | 0, $y2 - $y1 | 0, $color);
+        return;
+    }
+},
+cmc_MabvexTheme_drawStarfield = ($w, $h, $alphaMult) => {
+    let $t, $crimson, $i, $h1, $h2, $speed, $baseX, $baseY, $sx, $sy, var$14, $twinkle, $alpha, $rgb, $sz;
+    cmc_MabvexTheme_$callClinit();
+    if (!($alphaMult <= 0.019999999552965164) && $w > 0 && $h > 0) {
+        $t = Long_toNumber(jl_System_currentTimeMillis()) / 1000.0;
+        cmc_MabvexCleanModules_$callClinit();
+        $crimson = cmc_MabvexCleanModules_overdriveUnlocked;
+        $i = 0;
+        while ($i < 64) {
+            $h1 = $rt_imul($i, 73856093) ^ 1597463007;
+            $h2 = $rt_imul($i, 19349663) ^ 668265261;
+            $speed = 3.5 + ($i % 3 | 0) * 4.0;
+            $baseX = jl_Math_abs($h1 % 10000 | 0) / 10000.0 * $w;
+            $baseY = jl_Math_abs($h2 % 10000 | 0) / 10000.0 * $h;
+            $sx = ($baseX + $t * $speed) % $w | 0;
+            $sy = ($baseY - $t * $speed * 0.30000001192092896 + ($h * 100 | 0)) % $h | 0;
+            var$14 = $i % 4 | 0;
+            $twinkle = 0.44999998807907104 + 0.550000011920929 * jl_Math_sin($t * (1.7 + var$14 * 0.55) + $i);
+            $alpha = jl_Math_min(255, jl_Math_max(12, 175.0 * $twinkle * $alphaMult | 0));
+            $rgb = $crimson ? (!var$14 ? 15680580 : $i % 7 | 0 ? 16557477 : 16007006) : !($i % 5 | 0) ? 3718648 : $i % 7 | 0 ? 14870768 : 8490232;
+            $sz = $i % 10 | 0 ? 1 : 2;
+            cmc_MabvexTheme_fill($sx, $sy, $sx + $sz | 0, $sy + $sz | 0, $alpha << 24 | $rgb);
+            $i = $i + 1 | 0;
+        }
         return;
     }
 },
@@ -30899,7 +31672,7 @@ jur_EOISet_hasConsumed = ($this, $matchResult) => {
     return 0;
 },
 jur_EOISet_getName = $this => {
-    return $rt_s(1238);
+    return $rt_s(1276);
 },
 jur_AbstractCharClass$LazyUpper = $rt_classWithoutFields(jur_AbstractCharClass$LazyCharClass),
 jur_AbstractCharClass$LazyUpper__init_ = $this => {
@@ -30953,6 +31726,38 @@ nmcm_GameConfig$GameData__init_0 = (var_0, var_1, var_2, var_3, var_4, var_5, va
     nmcm_GameConfig$GameData__init_(var_8, var_0, var_1, var_2, var_3, var_4, var_5, var_6, var_7);
     return var_8;
 };
+function cmc_MabvexModsScreen$init$lambda$_2_0() {
+    jl_Object.call(this);
+    this.$_088 = null;
+}
+let cmc_MabvexModsScreen$init$lambda$_2_0__init_ = (var$0, var$1) => {
+    jl_Object__init_(var$0);
+    var$0.$_088 = var$1;
+},
+cmc_MabvexModsScreen$init$lambda$_2_0__init_0 = var_0 => {
+    let var_1 = new cmc_MabvexModsScreen$init$lambda$_2_0();
+    cmc_MabvexModsScreen$init$lambda$_2_0__init_(var_1, var_0);
+    return var_1;
+},
+cmc_MabvexModsScreen$init$lambda$_2_0_run = var$0 => {
+    cmc_MabvexModsScreen_lambda$init$0(var$0.$_088);
+};
+function cmc_MabvexModsScreen$init$lambda$_2_1() {
+    jl_Object.call(this);
+    this.$_070 = null;
+}
+let cmc_MabvexModsScreen$init$lambda$_2_1__init_ = (var$0, var$1) => {
+    jl_Object__init_(var$0);
+    var$0.$_070 = var$1;
+},
+cmc_MabvexModsScreen$init$lambda$_2_1__init_0 = var_0 => {
+    let var_1 = new cmc_MabvexModsScreen$init$lambda$_2_1();
+    cmc_MabvexModsScreen$init$lambda$_2_1__init_(var_1, var_0);
+    return var_1;
+},
+cmc_MabvexModsScreen$init$lambda$_2_1_run = var$0 => {
+    cmc_MabvexModsScreen_lambda$init$1(var$0.$_070);
+};
 function otji_JSWrapper() {
     jl_Object.call(this);
     this.$js = null;
@@ -30971,7 +31776,7 @@ otji_JSWrapper_wrap = $o => {
     if ($o === null)
         return null;
     $type = $rt_str(typeof $o);
-    $isObject = !jl_String_equals($type, $rt_s(1239)) && !jl_String_equals($type, $rt_s(1240)) ? 0 : 1;
+    $isObject = !jl_String_equals($type, $rt_s(1277)) && !jl_String_equals($type, $rt_s(1278)) ? 0 : 1;
     otji_JSWrapper$Helper_$callClinit();
     $wrappers = otji_JSWrapper$Helper_wrappers;
     if ($wrappers !== null) {
@@ -30984,7 +31789,7 @@ otji_JSWrapper_wrap = $o => {
             $wrappers.set($o, new WeakRef($wrapper));
             return $wrapper;
         }
-        if (jl_String_equals($type, $rt_s(1241))) {
+        if (jl_String_equals($type, $rt_s(1279))) {
             $jsString = $o;
             $stringWrappers = otji_JSWrapper$Helper_stringWrappers;
             $stringFinalizationRegistry = otji_JSWrapper$Helper_stringFinalizationRegistry;
@@ -30998,7 +31803,7 @@ otji_JSWrapper_wrap = $o => {
             $stringFinalizationRegistry.register($wrapperAsJs, $jsString);
             return $wrapper;
         }
-        if (jl_String_equals($type, $rt_s(1242))) {
+        if (jl_String_equals($type, $rt_s(1280))) {
             $jsNumber = $o;
             $numberWrappers = otji_JSWrapper$Helper_numberWrappers;
             $numberFinalizationRegistry = otji_JSWrapper$Helper_numberFinalizationRegistry;
@@ -31012,7 +31817,7 @@ otji_JSWrapper_wrap = $o => {
             $numberFinalizationRegistry.register($wrapperAsJs, $jsNumber);
             return $wrapper;
         }
-        if (jl_String_equals($type, $rt_s(1243))) {
+        if (jl_String_equals($type, $rt_s(1281))) {
             $existingRef = otji_JSWrapper$Helper_undefinedWrapper;
             $existing = $existingRef === null ? void 0 : $existingRef.deref();
             if (!(typeof $existing == 'undefined' ? 1 : 0))
@@ -31045,7 +31850,7 @@ otji_JSWrapper_equals = ($this, $obj) => {
     return $this.$js !== $obj.$js ? 0 : 1;
 },
 otji_JSWrapper_toString = $this => {
-    return (typeof $this.$js == 'undefined' ? 1 : 0) ? $rt_s(1243) : $rt_str($this.$js.toString());
+    return (typeof $this.$js == 'undefined' ? 1 : 0) ? $rt_s(1281) : $rt_str($this.$js.toString());
 };
 function ju_OptionalInt() {
     jl_Object.call(this);
@@ -31109,6 +31914,22 @@ ju_HashSet_remove = ($this, $object) => {
 },
 ju_HashSet_size = $this => {
     return $this.$backingMap.$size();
+};
+function cmc_MabvexModsScreen$init$lambda$_2_6() {
+    jl_Object.call(this);
+    this.$_079 = null;
+}
+let cmc_MabvexModsScreen$init$lambda$_2_6__init_ = (var$0, var$1) => {
+    jl_Object__init_(var$0);
+    var$0.$_079 = var$1;
+},
+cmc_MabvexModsScreen$init$lambda$_2_6__init_0 = var_0 => {
+    let var_1 = new cmc_MabvexModsScreen$init$lambda$_2_6();
+    cmc_MabvexModsScreen$init$lambda$_2_6__init_(var_1, var_0);
+    return var_1;
+},
+cmc_MabvexModsScreen$init$lambda$_2_6_run = var$0 => {
+    cmc_MabvexModsScreen_lambda$init$6(var$0.$_079);
 },
 nmcgso_SoundOptionsScreen$disabledButton$lambda$_3_0 = $rt_classWithoutFields(),
 nmcgso_SoundOptionsScreen$disabledButton$lambda$_3_0__init_ = var$0 => {
@@ -31121,6 +31942,118 @@ nmcgso_SoundOptionsScreen$disabledButton$lambda$_3_0__init_0 = () => {
 },
 nmcgso_SoundOptionsScreen$disabledButton$lambda$_3_0_onPress = (var$0, var$1) => {
     nmcgso_SoundOptionsScreen_lambda$disabledButton$0(var$1);
+};
+function cmc_MabvexModsScreen$init$lambda$_2_7() {
+    jl_Object.call(this);
+    this.$_023 = null;
+}
+let cmc_MabvexModsScreen$init$lambda$_2_7__init_ = (var$0, var$1) => {
+    jl_Object__init_(var$0);
+    var$0.$_023 = var$1;
+},
+cmc_MabvexModsScreen$init$lambda$_2_7__init_0 = var_0 => {
+    let var_1 = new cmc_MabvexModsScreen$init$lambda$_2_7();
+    cmc_MabvexModsScreen$init$lambda$_2_7__init_(var_1, var_0);
+    return var_1;
+},
+cmc_MabvexModsScreen$init$lambda$_2_7_run = var$0 => {
+    cmc_MabvexModsScreen_lambda$init$7(var$0.$_023);
+};
+function cmc_MabvexModsScreen$init$lambda$_2_8() {
+    jl_Object.call(this);
+    this.$_01 = null;
+}
+let cmc_MabvexModsScreen$init$lambda$_2_8__init_ = (var$0, var$1) => {
+    jl_Object__init_(var$0);
+    var$0.$_01 = var$1;
+},
+cmc_MabvexModsScreen$init$lambda$_2_8__init_0 = var_0 => {
+    let var_1 = new cmc_MabvexModsScreen$init$lambda$_2_8();
+    cmc_MabvexModsScreen$init$lambda$_2_8__init_(var_1, var_0);
+    return var_1;
+},
+cmc_MabvexModsScreen$init$lambda$_2_8_run = var$0 => {
+    cmc_MabvexModsScreen_lambda$init$8(var$0.$_01);
+};
+function cmc_MabvexModsScreen$init$lambda$_2_9() {
+    jl_Object.call(this);
+    this.$_032 = null;
+}
+let cmc_MabvexModsScreen$init$lambda$_2_9__init_ = (var$0, var$1) => {
+    jl_Object__init_(var$0);
+    var$0.$_032 = var$1;
+},
+cmc_MabvexModsScreen$init$lambda$_2_9__init_0 = var_0 => {
+    let var_1 = new cmc_MabvexModsScreen$init$lambda$_2_9();
+    cmc_MabvexModsScreen$init$lambda$_2_9__init_(var_1, var_0);
+    return var_1;
+},
+cmc_MabvexModsScreen$init$lambda$_2_9_run = var$0 => {
+    cmc_MabvexModsScreen_lambda$init$9(var$0.$_032);
+};
+function cmc_MabvexModsScreen$init$lambda$_2_2() {
+    jl_Object.call(this);
+    this.$_011 = null;
+}
+let cmc_MabvexModsScreen$init$lambda$_2_2__init_ = (var$0, var$1) => {
+    jl_Object__init_(var$0);
+    var$0.$_011 = var$1;
+},
+cmc_MabvexModsScreen$init$lambda$_2_2__init_0 = var_0 => {
+    let var_1 = new cmc_MabvexModsScreen$init$lambda$_2_2();
+    cmc_MabvexModsScreen$init$lambda$_2_2__init_(var_1, var_0);
+    return var_1;
+},
+cmc_MabvexModsScreen$init$lambda$_2_2_run = var$0 => {
+    cmc_MabvexModsScreen_lambda$init$2(var$0.$_011);
+};
+function cmc_MabvexModsScreen$init$lambda$_2_3() {
+    jl_Object.call(this);
+    this.$_039 = null;
+}
+let cmc_MabvexModsScreen$init$lambda$_2_3__init_ = (var$0, var$1) => {
+    jl_Object__init_(var$0);
+    var$0.$_039 = var$1;
+},
+cmc_MabvexModsScreen$init$lambda$_2_3__init_0 = var_0 => {
+    let var_1 = new cmc_MabvexModsScreen$init$lambda$_2_3();
+    cmc_MabvexModsScreen$init$lambda$_2_3__init_(var_1, var_0);
+    return var_1;
+},
+cmc_MabvexModsScreen$init$lambda$_2_3_run = var$0 => {
+    cmc_MabvexModsScreen_lambda$init$3(var$0.$_039);
+};
+function cmc_MabvexModsScreen$init$lambda$_2_4() {
+    jl_Object.call(this);
+    this.$_025 = null;
+}
+let cmc_MabvexModsScreen$init$lambda$_2_4__init_ = (var$0, var$1) => {
+    jl_Object__init_(var$0);
+    var$0.$_025 = var$1;
+},
+cmc_MabvexModsScreen$init$lambda$_2_4__init_0 = var_0 => {
+    let var_1 = new cmc_MabvexModsScreen$init$lambda$_2_4();
+    cmc_MabvexModsScreen$init$lambda$_2_4__init_(var_1, var_0);
+    return var_1;
+},
+cmc_MabvexModsScreen$init$lambda$_2_4_run = var$0 => {
+    cmc_MabvexModsScreen_lambda$init$4(var$0.$_025);
+};
+function cmc_MabvexModsScreen$init$lambda$_2_5() {
+    jl_Object.call(this);
+    this.$_049 = null;
+}
+let cmc_MabvexModsScreen$init$lambda$_2_5__init_ = (var$0, var$1) => {
+    jl_Object__init_(var$0);
+    var$0.$_049 = var$1;
+},
+cmc_MabvexModsScreen$init$lambda$_2_5__init_0 = var_0 => {
+    let var_1 = new cmc_MabvexModsScreen$init$lambda$_2_5();
+    cmc_MabvexModsScreen$init$lambda$_2_5__init_(var_1, var_0);
+    return var_1;
+},
+cmc_MabvexModsScreen$init$lambda$_2_5_run = var$0 => {
+    cmc_MabvexModsScreen_lambda$init$5(var$0.$_049);
 };
 function jur_MultiLineSOLSet() {
     jur_AbstractSet.call(this);
@@ -31156,7 +32089,7 @@ jur_MultiLineSOLSet_hasConsumed = ($this, $matchResult) => {
     return 0;
 },
 jur_MultiLineSOLSet_getName = $this => {
-    return $rt_s(1244);
+    return $rt_s(1282);
 };
 function nmcgsm_JoinMultiplayerScreen() {
     let a = this; nmcgs_Screen.call(a);
@@ -31191,18 +32124,18 @@ nmcgsm_JoinMultiplayerScreen_init = $this => {
     $centerX = $this.$width / 2 | 0;
     $footer2Y = ($this.$height - 33 | 0) + 6 | 0;
     $footer1Y = ($footer2Y - 20 | 0) - 4 | 0;
-    $this.$addRenderableWidget(nmcgc_Button__init_(($centerX - 150 | 0) - 10 | 0, $footer1Y, 100, 20, $rt_s(952), nmcgsm_JoinMultiplayerScreen$init$lambda$_1_0__init_0($this)));
-    $this.$addRenderableWidget(nmcgc_Button__init_($centerX - 50 | 0, $footer1Y, 100, 20, $rt_s(953), nmcgsm_JoinMultiplayerScreen$init$lambda$_1_1__init_0($this)));
-    $this.$addRenderableWidget(nmcgc_Button__init_(($centerX + 50 | 0) + 10 | 0, $footer1Y, 100, 20, $rt_s(948), nmcgsm_JoinMultiplayerScreen$init$lambda$_1_2__init_0($this)));
+    $this.$addRenderableWidget(nmcgc_Button__init_(($centerX - 150 | 0) - 10 | 0, $footer1Y, 100, 20, $rt_s(976), nmcgsm_JoinMultiplayerScreen$init$lambda$_1_0__init_0($this)));
+    $this.$addRenderableWidget(nmcgc_Button__init_($centerX - 50 | 0, $footer1Y, 100, 20, $rt_s(977), nmcgsm_JoinMultiplayerScreen$init$lambda$_1_1__init_0($this)));
+    $this.$addRenderableWidget(nmcgc_Button__init_(($centerX + 50 | 0) + 10 | 0, $footer1Y, 100, 20, $rt_s(972), nmcgsm_JoinMultiplayerScreen$init$lambda$_1_2__init_0($this)));
     $row2X = $centerX - 163 | 0;
-    $edit = nmcgc_Button__init_($row2X, $footer2Y, 74, 20, $rt_s(1245), nmcgsm_JoinMultiplayerScreen$init$lambda$_1_3__init_0($this));
+    $edit = nmcgc_Button__init_($row2X, $footer2Y, 74, 20, $rt_s(1283), nmcgsm_JoinMultiplayerScreen$init$lambda$_1_3__init_0($this));
     $edit.$setActive($this.$selected < 0 ? 0 : 1);
     $this.$addRenderableWidget($edit);
-    $delete = nmcgc_Button__init_(($row2X + 74 | 0) + 10 | 0, $footer2Y, 74, 20, $rt_s(1246), nmcgsm_JoinMultiplayerScreen$init$lambda$_1_4__init_0($this));
+    $delete = nmcgc_Button__init_(($row2X + 74 | 0) + 10 | 0, $footer2Y, 74, 20, $rt_s(1284), nmcgsm_JoinMultiplayerScreen$init$lambda$_1_4__init_0($this));
     $delete.$setActive($this.$selected < 0 ? 0 : 1);
     $this.$addRenderableWidget($delete);
-    $this.$addRenderableWidget(nmcgc_Button__init_($row2X + 168 | 0, $footer2Y, 74, 20, $rt_s(1247), nmcgsm_JoinMultiplayerScreen$init$lambda$_1_5__init_0($this)));
-    $this.$addRenderableWidget(nmcgc_Button__init_($row2X + 252 | 0, $footer2Y, 74, 20, $rt_s(946), nmcgsm_JoinMultiplayerScreen$init$lambda$_1_6__init_0($this)));
+    $this.$addRenderableWidget(nmcgc_Button__init_($row2X + 168 | 0, $footer2Y, 74, 20, $rt_s(1285), nmcgsm_JoinMultiplayerScreen$init$lambda$_1_5__init_0($this)));
+    $this.$addRenderableWidget(nmcgc_Button__init_($row2X + 252 | 0, $footer2Y, 74, 20, $rt_s(414), nmcgsm_JoinMultiplayerScreen$init$lambda$_1_6__init_0($this)));
 },
 nmcgsm_JoinMultiplayerScreen_joinSelected = $this => {
     let $data;
@@ -31222,10 +32155,10 @@ nmcgsm_JoinMultiplayerScreen_confirmDelete = $this => {
         $this.$pendingDelete = $this.$selected;
         var$2 = $this.$minecraft;
         var$3 = new nmcgs_ConfirmScreen;
-        var$4 = $data.$name1;
+        var$4 = $data.$name2;
         var$5 = jl_StringBuilder__init_();
-        jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append1(var$5, 34), var$4), $rt_s(1248));
-        nmcgs_ConfirmScreen__init_(var$3, $this, $rt_s(1249), jl_StringBuilder_toString(var$5), nmcgsm_JoinMultiplayerScreen$confirmDelete$lambda$_3_0__init_0($this));
+        jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append1(var$5, 34), var$4), $rt_s(1286));
+        nmcgs_ConfirmScreen__init_(var$3, $this, $rt_s(1287), jl_StringBuilder_toString(var$5), nmcgsm_JoinMultiplayerScreen$confirmDelete$lambda$_3_0__init_0($this));
         var$2.$setScreen(var$3);
         return;
     }
@@ -31239,13 +32172,13 @@ nmcgsm_JoinMultiplayerScreen_render = ($this, $poseStack, $mouseX, $mouseY, $par
     let $titleWidth, $rowX, $rowW, $hint, $hintWidth, $i, $screenY, var$12, $hovered, $isSelected, $data, var$16, var$17, var$18, var$19;
     a: {
         nleva_EaglerGuiImpl_drawSpriteTiled($rt_s(33), 0.0, 0.0, $this.$width, $this.$height, 0.0, 0.0, 32);
-        $titleWidth = nleva_EaglerGuiImpl_widthOf($rt_s(1250));
-        nleva_EaglerGuiImpl_drawText($rt_s(1250), ($this.$width / 2 | 0) - $titleWidth / 2.0, 8.0, (-1), 1);
+        $titleWidth = nleva_EaglerGuiImpl_widthOf($rt_s(1288));
+        nleva_EaglerGuiImpl_drawText($rt_s(1288), ($this.$width / 2 | 0) - $titleWidth / 2.0, 8.0, (-1), 1);
         $rowX = jl_Math_max(10, ($this.$width / 2 | 0) - 245 | 0);
         $rowW = jl_Math_min(480, $this.$width - 20 | 0);
         $this.$hoveredRow = (-1);
         if (!$this.$serverList.$size()) {
-            $hint = $rt_s(1251);
+            $hint = $rt_s(1289);
             $hintWidth = nleva_EaglerGuiImpl_widthOf($hint);
             nleva_EaglerGuiImpl_drawText($hint, ($this.$width / 2 | 0) - $hintWidth / 2.0, $this.$listTop + 14 | 0, (-6250336), 1);
         } else {
@@ -31265,7 +32198,7 @@ nmcgsm_JoinMultiplayerScreen_render = ($this, $poseStack, $mouseX, $mouseY, $par
                     else if ($hovered)
                         nleva_EaglerGuiImpl_fillRect($rowX, $screenY, $rowW, 36.0, (-2139062112));
                     $data = $this.$serverList.$get3($i);
-                    var$16 = $data.$name1;
+                    var$16 = $data.$name2;
                     var$17 = $rowX + 4 | 0;
                     var$12 = $screenY + 6 | 0;
                     var$18 = var$12;
@@ -31383,7 +32316,7 @@ let ju_IllegalFormatConversionException__init_0 = ($this, $conversion, $argument
     let var$3, var$4;
     var$3 = jl_String_valueOf1($argumentClass);
     var$4 = jl_StringBuilder__init_();
-    jl_StringBuilder_append(jl_StringBuilder_append1(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$4, $rt_s(1252)), var$3), $rt_s(1253)), $conversion), $rt_s(1254));
+    jl_StringBuilder_append(jl_StringBuilder_append1(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$4, $rt_s(1290)), var$3), $rt_s(1291)), $conversion), $rt_s(1292));
     ju_IllegalFormatException__init_($this, jl_StringBuilder_toString(var$4));
     $this.$conversion = $conversion;
     $this.$argumentClass = $argumentClass;
@@ -31438,7 +32371,7 @@ jur_PreviousMatch_hasConsumed = ($this, $matchResult) => {
     return 0;
 },
 jur_PreviousMatch_getName = $this => {
-    return $rt_s(1255);
+    return $rt_s(1293);
 },
 nlevit_MainClass = $rt_classWithoutFields(),
 nlevit_MainClass_$callClinit = () => {
@@ -31471,7 +32404,7 @@ jur_NonCapFSet_matches = ($this, $stringIndex, $testString, $matchResult) => {
     return $this.$next3.$matches($stringIndex, $testString, $matchResult);
 },
 jur_NonCapFSet_getName = $this => {
-    return $rt_s(1256);
+    return $rt_s(1294);
 },
 jur_NonCapFSet_hasConsumed = ($this, $mr) => {
     return 0;
@@ -31479,14 +32412,14 @@ jur_NonCapFSet_hasConsumed = ($this, $mr) => {
 function nmwi_Items$Item() {
     let a = this; jl_Object.call(a);
     a.$id0 = 0;
-    a.$name3 = null;
+    a.$name4 = null;
     a.$displayName0 = null;
     a.$maxStack0 = 0;
 }
 let nmwi_Items$Item__init_ = ($this, $id, $name, $displayName, $maxStack) => {
     jl_Object__init_($this);
     $this.$id0 = $id;
-    $this.$name3 = $name;
+    $this.$name4 = $name;
     $this.$displayName0 = $displayName;
     $this.$maxStack0 = $maxStack;
 },
@@ -31497,11 +32430,11 @@ nmwi_Items$Item__init_0 = (var_0, var_1, var_2, var_3) => {
 };
 function nlev_EaglerCraft$createMinecraftInstance$lambda$_5_0() {
     jl_Object.call(this);
-    this.$_054 = null;
+    this.$_073 = null;
 }
 let nlev_EaglerCraft$createMinecraftInstance$lambda$_5_0__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_054 = var$1;
+    var$0.$_073 = var$1;
 },
 nlev_EaglerCraft$createMinecraftInstance$lambda$_5_0__init_0 = var_0 => {
     let var_1 = new nlev_EaglerCraft$createMinecraftInstance$lambda$_5_0();
@@ -31509,7 +32442,7 @@ nlev_EaglerCraft$createMinecraftInstance$lambda$_5_0__init_0 = var_0 => {
     return var_1;
 },
 nlev_EaglerCraft$createMinecraftInstance$lambda$_5_0_run = var$0 => {
-    nlev_EaglerCraft_lambda$createMinecraftInstance$0(var$0.$_054);
+    nlev_EaglerCraft_lambda$createMinecraftInstance$0(var$0.$_073);
 },
 nlev_EaglerCraft$createMinecraftInstance$lambda$_5_0_run$exported$0 = var$1 => {
     var$1.$run();
@@ -31539,7 +32472,7 @@ jur_UCISupplCharSet_getName = $this => {
     let var$1, var$2;
     var$1 = jl_String__init_(jl_Character_toChars($this.$ch2));
     var$2 = jl_StringBuilder__init_();
-    jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(466)), var$1);
+    jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(485)), var$1);
     return jl_StringBuilder_toString(var$2);
 },
 jl_System = $rt_classWithoutFields(),
@@ -31593,7 +32526,7 @@ jl_System_arraycopy = ($src, $srcPos, $dest, $destPos, $length) => {
         }
         $rt_throw(jl_IndexOutOfBoundsException__init_());
     }
-    $rt_throw(jl_NullPointerException__init_0($rt_s(1257)));
+    $rt_throw(jl_NullPointerException__init_0($rt_s(1295)));
 },
 jl_System_fastArraycopy = ($src, $srcPos, $dest, $destPos, $length) => {
     let var$6;
@@ -31675,11 +32608,11 @@ try {
 } catch(__e) { if(typeof window!=="undefined"){if(!window.__eaglerClinitErrors)window.__eaglerClinitErrors=0;if(window.__eaglerClinitErrors<10)console.warn("[ClinitWrap] "+(__e&&__e.message?__e.message:String(__e)));window.__eaglerClinitErrors++;} }};
 function nmcgs_ConfirmScreen$init$lambda$_1_1() {
     jl_Object.call(this);
-    this.$_049 = null;
+    this.$_065 = null;
 }
 let nmcgs_ConfirmScreen$init$lambda$_1_1__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_049 = var$1;
+    var$0.$_065 = var$1;
 },
 nmcgs_ConfirmScreen$init$lambda$_1_1__init_0 = var_0 => {
     let var_1 = new nmcgs_ConfirmScreen$init$lambda$_1_1();
@@ -31687,7 +32620,7 @@ nmcgs_ConfirmScreen$init$lambda$_1_1__init_0 = var_0 => {
     return var_1;
 },
 nmcgs_ConfirmScreen$init$lambda$_1_1_onPress = (var$0, var$1) => {
-    nmcgs_ConfirmScreen_lambda$init$1(var$0.$_049, var$1);
+    nmcgs_ConfirmScreen_lambda$init$1(var$0.$_065, var$1);
 },
 nlevi_PlatformRuntime$registerOrientationChangeListener$lambda$_57_0 = $rt_classWithoutFields(),
 nlevi_PlatformRuntime$registerOrientationChangeListener$lambda$_57_0__init_ = var$0 => {
@@ -31990,7 +32923,7 @@ jur_DotAllSet_matches = ($this, $stringIndex, $testString, $matchResult) => {
     return $this.$next3.$matches(var$5, $testString, $matchResult);
 },
 jur_DotAllSet_getName = $this => {
-    return $rt_s(1258);
+    return $rt_s(1296);
 },
 jur_DotAllSet_setNext = ($this, $next) => {
     $this.$next3 = $next;
@@ -32032,11 +32965,11 @@ jur_AbstractCharClass$LazyJavaLowerCase$1_contains = ($this, $ch) => {
 };
 function nmcgs_ConfirmScreen$init$lambda$_1_0() {
     jl_Object.call(this);
-    this.$_033 = null;
+    this.$_047 = null;
 }
 let nmcgs_ConfirmScreen$init$lambda$_1_0__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_033 = var$1;
+    var$0.$_047 = var$1;
 },
 nmcgs_ConfirmScreen$init$lambda$_1_0__init_0 = var_0 => {
     let var_1 = new nmcgs_ConfirmScreen$init$lambda$_1_0();
@@ -32044,7 +32977,7 @@ nmcgs_ConfirmScreen$init$lambda$_1_0__init_0 = var_0 => {
     return var_1;
 },
 nmcgs_ConfirmScreen$init$lambda$_1_0_onPress = (var$0, var$1) => {
-    nmcgs_ConfirmScreen_lambda$init$0(var$0.$_033, var$1);
+    nmcgs_ConfirmScreen_lambda$init$0(var$0.$_047, var$1);
 };
 function nmcgso_KeyBindsScreen() {
     let a = this; nmcgs_Screen.call(a);
@@ -32075,8 +33008,8 @@ nmcgso_KeyBindsScreen_init = $this => {
     $this.$scrollAmount = 0.0;
     $this.$listening = null;
     $centerX = $this.$width / 2 | 0;
-    $this.$addRenderableWidget(nmcgc_Button__init_($centerX - 155 | 0, ($this.$height - 33 | 0) + 6 | 0, 150, 20, $rt_s(1259), nmcgso_KeyBindsScreen$init$lambda$_1_0__init_0()));
-    $this.$addRenderableWidget(nmcgc_Button__init_($centerX + 5 | 0, ($this.$height - 33 | 0) + 6 | 0, 150, 20, $rt_s(492), nmcgso_KeyBindsScreen$init$lambda$_1_1__init_0($this)));
+    $this.$addRenderableWidget(nmcgc_Button__init_($centerX - 155 | 0, ($this.$height - 33 | 0) + 6 | 0, 150, 20, $rt_s(1297), nmcgso_KeyBindsScreen$init$lambda$_1_0__init_0()));
+    $this.$addRenderableWidget(nmcgc_Button__init_($centerX + 5 | 0, ($this.$height - 33 | 0) + 6 | 0, 150, 20, $rt_s(354), nmcgso_KeyBindsScreen$init$lambda$_1_1__init_0($this)));
 },
 nmcgso_KeyBindsScreen_rebuildRows = $this => {
     let var$1, var$2, var$3, $category, $any, var$6, $mapping, var$8, var$9, var$10;
@@ -32098,7 +33031,7 @@ nmcgso_KeyBindsScreen_rebuildRows = $this => {
                 }
                 var$8 = $this.$rows;
                 var$9 = new nmcgso_KeyBindsScreen$Row;
-                var$10 = $mapping.$name2;
+                var$10 = $mapping.$name3;
                 nmcgso_KeyBindsScreen$Row__init_0(var$9, $mapping, nmcgso_KeyBindsScreen_bindName(var$10), 0);
                 var$8.$add(var$9);
                 if ($category === nmc_KeyMapping$Category_GAMEPLAY)
@@ -32113,9 +33046,9 @@ nmcgso_KeyBindsScreen_rebuildRows = $this => {
     }
 },
 nmcgso_KeyBindsScreen_addMouseRows = ($this, $category) => {
-    $this.$rows.$add(nmcgso_KeyBindsScreen$Row__init_(null, $rt_s(1260), 1));
-    $this.$rows.$add(nmcgso_KeyBindsScreen$Row__init_(null, $rt_s(1261), 1));
-    $this.$rows.$add(nmcgso_KeyBindsScreen$Row__init_(null, $rt_s(1262), 1));
+    $this.$rows.$add(nmcgso_KeyBindsScreen$Row__init_(null, $rt_s(1298), 1));
+    $this.$rows.$add(nmcgso_KeyBindsScreen$Row__init_(null, $rt_s(1299), 1));
+    $this.$rows.$add(nmcgso_KeyBindsScreen$Row__init_(null, $rt_s(1300), 1));
 },
 nmcgso_KeyBindsScreen_categoryName = $category => {
     nmcgso_KeyBindsScreen$1_$callClinit();
@@ -32123,21 +33056,21 @@ nmcgso_KeyBindsScreen_categoryName = $category => {
         case 1:
             break;
         case 2:
-            return $rt_s(1263);
+            return $rt_s(1301);
         case 3:
-            return $rt_s(510);
+            return $rt_s(535);
         case 4:
-            return $rt_s(1264);
+            return $rt_s(1302);
         case 5:
-            return $rt_s(1265);
+            return $rt_s(1303);
         case 6:
-            return $rt_s(487);
+            return $rt_s(505);
         case 7:
-            return $rt_s(1266);
+            return $rt_s(1304);
         default:
             return jl_Enum_name($category);
     }
-    return $rt_s(1267);
+    return $rt_s(1305);
 },
 nmcgso_KeyBindsScreen_bindName = $name => {
     let var$2;
@@ -32145,117 +33078,117 @@ nmcgso_KeyBindsScreen_bindName = $name => {
         var$2 = (-1);
         switch (jl_String_hashCode($name)) {
             case -2034966387:
-                if (!jl_String_equals($name, $rt_s(997)))
+                if (!jl_String_equals($name, $rt_s(1021)))
                     break a;
                 var$2 = 7;
                 break a;
             case -1452371847:
-                if (!jl_String_equals($name, $rt_s(1011)))
+                if (!jl_String_equals($name, $rt_s(1035)))
                     break a;
                 var$2 = 21;
                 break a;
             case -861821867:
-                if (!jl_String_equals($name, $rt_s(1010)))
+                if (!jl_String_equals($name, $rt_s(1034)))
                     break a;
                 var$2 = 20;
                 break a;
             case -335308118:
-                if (!jl_String_equals($name, $rt_s(1012)))
+                if (!jl_String_equals($name, $rt_s(1036)))
                     break a;
                 var$2 = 22;
                 break a;
             case -14946167:
-                if (!jl_String_equals($name, $rt_s(996)))
+                if (!jl_String_equals($name, $rt_s(1020)))
                     break a;
                 var$2 = 6;
                 break a;
             case -11539560:
-                if (!jl_String_equals($name, $rt_s(999)))
+                if (!jl_String_equals($name, $rt_s(1023)))
                     break a;
                 var$2 = 9;
                 break a;
             case -11539559:
-                if (!jl_String_equals($name, $rt_s(1000)))
+                if (!jl_String_equals($name, $rt_s(1024)))
                     break a;
                 var$2 = 10;
                 break a;
             case -11539558:
-                if (!jl_String_equals($name, $rt_s(1001)))
+                if (!jl_String_equals($name, $rt_s(1025)))
                     break a;
                 var$2 = 11;
                 break a;
             case -11539557:
-                if (!jl_String_equals($name, $rt_s(1002)))
+                if (!jl_String_equals($name, $rt_s(1026)))
                     break a;
                 var$2 = 12;
                 break a;
             case -11539556:
-                if (!jl_String_equals($name, $rt_s(1003)))
+                if (!jl_String_equals($name, $rt_s(1027)))
                     break a;
                 var$2 = 13;
                 break a;
             case -11539555:
-                if (!jl_String_equals($name, $rt_s(1004)))
+                if (!jl_String_equals($name, $rt_s(1028)))
                     break a;
                 var$2 = 14;
                 break a;
             case -11539554:
-                if (!jl_String_equals($name, $rt_s(1005)))
+                if (!jl_String_equals($name, $rt_s(1029)))
                     break a;
                 var$2 = 15;
                 break a;
             case -11539553:
-                if (!jl_String_equals($name, $rt_s(1006)))
+                if (!jl_String_equals($name, $rt_s(1030)))
                     break a;
                 var$2 = 16;
                 break a;
             case -11539552:
-                if (!jl_String_equals($name, $rt_s(1007)))
+                if (!jl_String_equals($name, $rt_s(1031)))
                     break a;
                 var$2 = 17;
                 break a;
             case 455328534:
-                if (!jl_String_equals($name, $rt_s(992)))
+                if (!jl_String_equals($name, $rt_s(1016)))
                     break a;
                 var$2 = 2;
                 break a;
             case 455364999:
-                if (!jl_String_equals($name, $rt_s(1008)))
+                if (!jl_String_equals($name, $rt_s(1032)))
                     break a;
                 var$2 = 18;
                 break a;
             case 455404830:
-                if (!jl_String_equals($name, $rt_s(998)))
+                if (!jl_String_equals($name, $rt_s(1022)))
                     break a;
                 var$2 = 8;
                 break a;
             case 455586397:
-                if (!jl_String_equals($name, $rt_s(994)))
+                if (!jl_String_equals($name, $rt_s(1018)))
                     break a;
                 var$2 = 4;
                 break a;
             case 455630390:
-                if (!jl_String_equals($name, $rt_s(991)))
+                if (!jl_String_equals($name, $rt_s(1015)))
                     break a;
                 var$2 = 1;
                 break a;
             case 855798326:
-                if (!jl_String_equals($name, $rt_s(990)))
+                if (!jl_String_equals($name, $rt_s(1014)))
                     break a;
                 var$2 = 0;
                 break a;
             case 1245301197:
-                if (!jl_String_equals($name, $rt_s(993)))
+                if (!jl_String_equals($name, $rt_s(1017)))
                     break a;
                 var$2 = 3;
                 break a;
             case 1246371525:
-                if (!jl_String_equals($name, $rt_s(995)))
+                if (!jl_String_equals($name, $rt_s(1019)))
                     break a;
                 var$2 = 5;
                 break a;
             case 1651184110:
-                if (!jl_String_equals($name, $rt_s(1009)))
+                if (!jl_String_equals($name, $rt_s(1033)))
                     break a;
                 var$2 = 19;
                 break a;
@@ -32264,51 +33197,51 @@ nmcgso_KeyBindsScreen_bindName = $name => {
     }
     switch (var$2) {
         case 0:
-            return $rt_s(1268);
+            return $rt_s(1306);
         case 1:
-            return $rt_s(1269);
+            return $rt_s(1307);
         case 2:
-            return $rt_s(1270);
+            return $rt_s(1308);
         case 3:
-            return $rt_s(1271);
+            return $rt_s(1309);
         case 4:
-            return $rt_s(1272);
+            return $rt_s(1310);
         case 5:
-            return $rt_s(1273);
+            return $rt_s(1311);
         case 6:
-            return $rt_s(1274);
+            return $rt_s(1312);
         case 7:
-            return $rt_s(1275);
+            return $rt_s(1313);
         case 8:
-            return $rt_s(1276);
+            return $rt_s(1314);
         case 9:
-            return $rt_s(1277);
+            return $rt_s(1315);
         case 10:
-            return $rt_s(1278);
+            return $rt_s(1316);
         case 11:
-            return $rt_s(1279);
+            return $rt_s(1317);
         case 12:
-            return $rt_s(1280);
+            return $rt_s(1318);
         case 13:
-            return $rt_s(1281);
+            return $rt_s(1319);
         case 14:
-            return $rt_s(1282);
+            return $rt_s(1320);
         case 15:
-            return $rt_s(1283);
+            return $rt_s(1321);
         case 16:
-            return $rt_s(1284);
+            return $rt_s(1322);
         case 17:
-            return $rt_s(1285);
+            return $rt_s(1323);
         case 18:
-            return $rt_s(1286);
+            return $rt_s(1324);
         case 19:
-            return $rt_s(1287);
+            return $rt_s(1325);
         case 20:
-            return $rt_s(1288);
+            return $rt_s(1326);
         case 21:
-            return $rt_s(1289);
+            return $rt_s(1327);
         case 22:
-            return $rt_s(1290);
+            return $rt_s(1328);
         default:
     }
     return $name;
@@ -32319,17 +33252,17 @@ nmcgso_KeyBindsScreen_mouseBindLabel = $label => {
         var$2 = (-1);
         switch (jl_String_hashCode($label)) {
             case -1446778930:
-                if (!jl_String_equals($label, $rt_s(1262)))
+                if (!jl_String_equals($label, $rt_s(1300)))
                     break a;
                 var$2 = 2;
                 break a;
             case 85351:
-                if (!jl_String_equals($label, $rt_s(1261)))
+                if (!jl_String_equals($label, $rt_s(1299)))
                     break a;
                 var$2 = 1;
                 break a;
             case 1971575400:
-                if (!jl_String_equals($label, $rt_s(1260)))
+                if (!jl_String_equals($label, $rt_s(1298)))
                     break a;
                 var$2 = 0;
                 break a;
@@ -32338,11 +33271,11 @@ nmcgso_KeyBindsScreen_mouseBindLabel = $label => {
     }
     switch (var$2) {
         case 0:
-            return $rt_s(1291);
+            return $rt_s(1329);
         case 1:
-            return $rt_s(1292);
+            return $rt_s(1330);
         case 2:
-            return $rt_s(1293);
+            return $rt_s(1331);
         default:
     }
     return $label;
@@ -32356,8 +33289,8 @@ nmcgso_KeyBindsScreen_maxScroll = $this => {
 nmcgso_KeyBindsScreen_render = ($this, $poseStack, $mouseX, $mouseY, $partialTick) => {
     let $titleWidth, $rowX, $rowW, $keyButtonX, $i, $screenY, var$11, $row, var$13, var$14, var$15, $key, var$17, $keyWidth, $mapping, $isListening, $hovered, var$22;
     nleva_EaglerGuiImpl_drawSpriteTiled($rt_s(33), 0.0, 0.0, $this.$width, $this.$height, 0.0, 0.0, 32);
-    $titleWidth = nleva_EaglerGuiImpl_widthOf($rt_s(1294));
-    nleva_EaglerGuiImpl_drawText($rt_s(1294), ($this.$width / 2 | 0) - $titleWidth / 2.0, 8.0, (-1), 1);
+    $titleWidth = nleva_EaglerGuiImpl_widthOf($rt_s(1332));
+    nleva_EaglerGuiImpl_drawText($rt_s(1332), ($this.$width / 2 | 0) - $titleWidth / 2.0, 8.0, (-1), 1);
     $rowX = jl_Math_max(10, ($this.$width / 2 | 0) - 245 | 0);
     $rowW = jl_Math_min(480, $this.$width - 20 | 0);
     $keyButtonX = (($rowX + $rowW | 0) - 50 | 0) - 2 | 0;
@@ -32386,7 +33319,7 @@ nmcgso_KeyBindsScreen_render = ($this, $poseStack, $mouseX, $mouseY, $partialTic
                 var$14 = $rowX;
                 var$17 = $screenY + 6 | 0;
                 nleva_EaglerGuiImpl_drawText(var$13, var$14, var$17, (-5197648), 1);
-                $key = !$isListening ? $mapping.$keyName0() : $rt_s(1295);
+                $key = !$isListening ? $mapping.$keyName0() : $rt_s(1333);
                 $keyWidth = nleva_EaglerGuiImpl_widthOf($key);
                 $hovered = $mouseX >= $keyButtonX && $mouseX < ($keyButtonX + 50 | 0) && $mouseY >= $screenY && $mouseY < (var$11 - 2 | 0) ? 1 : 0;
                 var$14 = $keyButtonX;
@@ -32465,11 +33398,11 @@ nmcgso_KeyBindsScreen_lambda$init$0 = $b => {
 };
 function jl_Object$monitorExit$lambda$_8_1() {
     jl_Object.call(this);
-    this.$_029 = null;
+    this.$_042 = null;
 }
 let jl_Object$monitorExit$lambda$_8_1__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_029 = var$1;
+    var$0.$_042 = var$1;
 },
 jl_Object$monitorExit$lambda$_8_1__init_0 = var_0 => {
     let var_1 = new jl_Object$monitorExit$lambda$_8_1();
@@ -32477,7 +33410,7 @@ jl_Object$monitorExit$lambda$_8_1__init_0 = var_0 => {
     return var_1;
 },
 jl_Object$monitorExit$lambda$_8_1_run = var$0 => {
-    jl_Object_lambda$monitorExit$2(var$0.$_029);
+    jl_Object_lambda$monitorExit$2(var$0.$_042);
 },
 jur_UCISupplRangeSet = $rt_classWithoutFields(jur_SupplRangeSet),
 jur_UCISupplRangeSet__init_ = ($this, $cc) => {
@@ -32496,7 +33429,7 @@ jur_UCISupplRangeSet_getName = $this => {
     var$1 = !$this.$alt0 ? $rt_s(137) : $rt_s(138);
     var$2 = $this.$chars.$toString();
     var$3 = jl_StringBuilder__init_();
-    jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$3, $rt_s(398)), var$1), var$2);
+    jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$3, $rt_s(412)), var$1), var$2);
     return jl_StringBuilder_toString(var$3);
 },
 jur_AbstractCharClass$LazyJavaUpperCase = $rt_classWithoutFields(jur_AbstractCharClass$LazyCharClass),
@@ -32521,7 +33454,7 @@ function ju_DuplicateFormatFlagsException() {
 let ju_DuplicateFormatFlagsException__init_ = ($this, $flags) => {
     let var$2;
     var$2 = jl_StringBuilder__init_();
-    jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(1296)), $flags);
+    jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(1334)), $flags);
     ju_IllegalFormatException__init_($this, jl_StringBuilder_toString(var$2));
     $this.$flags5 = $flags;
 },
@@ -32558,7 +33491,7 @@ jur_HangulDecomposedCharSet_getName = $this => {
     let var$1, var$2;
     var$1 = jur_HangulDecomposedCharSet_getDecomposedChar($this);
     var$2 = jl_StringBuilder__init_();
-    jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(1297)), var$1);
+    jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(1335)), var$1);
     return jl_StringBuilder_toString(var$2);
 },
 jur_HangulDecomposedCharSet_matches = ($this, $strIndex, $testString, $matchResult) => {
@@ -32709,7 +33642,7 @@ nmcgsi_CraftingTableScreen_render = ($this, $poseStack, $mouseX, $mouseY, $parti
     let $inventory, $hx, $hy, $i, var$9, var$10, var$11, var$12, var$13, var$14, var$15, $inv;
     nleva_EaglerGuiImpl_fillRect(0.0, 0.0, $this.$width, $this.$height, (-1341124592));
     nleva_EaglerGuiImpl_drawSprite($rt_s(24), $this.$leftPos0, $this.$topPos1, 176.0, 166.0);
-    nleva_EaglerGuiImpl_drawText($rt_s(509), $this.$leftPos0 + 28 | 0, $this.$topPos1 + 6 | 0, (-12632257), 0);
+    nleva_EaglerGuiImpl_drawText($rt_s(534), $this.$leftPos0 + 28 | 0, $this.$topPos1 + 6 | 0, (-12632257), 0);
     $inventory = $this.$minecraft.$getInventory();
     if ($this.$hoveredSlot >= 0) {
         if ($this.$hoveredSlot < 9) {
@@ -32784,15 +33717,15 @@ nmcgsi_CraftingTableScreen_mouseClicked = ($this, $mouseX, $mouseY, $button) => 
             } else {
                 $this.$craft.$clickCell($slot, $button, $inventory);
                 var$6 = jl_StringBuilder__init_();
-                jl_StringBuilder_append0(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$6, $rt_s(1298)), $slot), $rt_s(515)), $button);
+                jl_StringBuilder_append0(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$6, $rt_s(1336)), $slot), $rt_s(540)), $button);
                 console.log($rt_ustr(jl_StringBuilder_toString(var$6)));
             }
         } else {
             $shift = nlevi_PlatformInput_isKeyDown(42);
             $this.$craft.$clickResult($shift, $inventory);
-            var$6 = !$shift ? $rt_s(511) : $rt_s(512);
+            var$6 = !$shift ? $rt_s(536) : $rt_s(537);
             var$8 = jl_StringBuilder__init_();
-            jl_StringBuilder_append(jl_StringBuilder_append(var$8, $rt_s(1299)), var$6);
+            jl_StringBuilder_append(jl_StringBuilder_append(var$8, $rt_s(1337)), var$6);
             var$6 = jl_StringBuilder_toString(var$8);
             console.log($rt_ustr(var$6));
         }
@@ -32810,7 +33743,7 @@ nmcgsi_CraftingTableScreen_keyPressed = ($this, $keyCode, $scanCode, $modifiers)
     if ($keyCode != nmc_KeyMapping_INVENTORY.$getKey0() && !($keyCode == 1 && $this.$shouldCloseOnEsc()))
         return nmcgs_Screen_keyPressed($this, $keyCode, $scanCode, $modifiers);
     var$4 = jl_StringBuilder__init_();
-    jl_StringBuilder_append0(jl_StringBuilder_append(var$4, $rt_s(1300)), $keyCode);
+    jl_StringBuilder_append0(jl_StringBuilder_append(var$4, $rt_s(1338)), $keyCode);
     console.log($rt_ustr(jl_StringBuilder_toString(var$4)));
     $this.$onClose();
     return 1;
@@ -32820,11 +33753,11 @@ nmcgsi_CraftingTableScreen_isPauseScreen = $this => {
 };
 function nmcgso_SoundOptionsScreen$init$lambda$_1_13() {
     jl_Object.call(this);
-    this.$_011 = null;
+    this.$_017 = null;
 }
 let nmcgso_SoundOptionsScreen$init$lambda$_1_13__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_011 = var$1;
+    var$0.$_017 = var$1;
 },
 nmcgso_SoundOptionsScreen$init$lambda$_1_13__init_0 = var_0 => {
     let var_1 = new nmcgso_SoundOptionsScreen$init$lambda$_1_13();
@@ -32832,7 +33765,7 @@ nmcgso_SoundOptionsScreen$init$lambda$_1_13__init_0 = var_0 => {
     return var_1;
 },
 nmcgso_SoundOptionsScreen$init$lambda$_1_13_onPress = (var$0, var$1) => {
-    nmcgso_SoundOptionsScreen_lambda$init$13(var$0.$_011, var$1);
+    nmcgso_SoundOptionsScreen_lambda$init$13(var$0.$_017, var$1);
 },
 jur_AbstractCharClass$LazyPunct = $rt_classWithoutFields(jur_AbstractCharClass$LazyCharClass),
 jur_AbstractCharClass$LazyPunct__init_ = $this => {
@@ -32853,7 +33786,7 @@ function ju_MissingFormatWidthException() {
 let ju_MissingFormatWidthException__init_0 = ($this, $formatSpecifier) => {
     let var$2;
     var$2 = jl_StringBuilder__init_();
-    jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(1301)), $formatSpecifier);
+    jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(1339)), $formatSpecifier);
     ju_IllegalFormatException__init_($this, jl_StringBuilder_toString(var$2));
     $this.$formatSpecifier = $formatSpecifier;
 },
@@ -33025,17 +33958,17 @@ nmcr_LevelRenderer_debugMeshJson = ($this, $x, $y, $z) => {
     $sb = jl_StringBuilder__init_0(4096);
     var$5 = $this.$minecraft6.$getLevel();
     if (!(var$5 instanceof nmcm_ClientLevel))
-        return $rt_s(1302);
+        return $rt_s(1340);
     $level = var$5;
     $secKey = nmcm_ClientLevel_sectionKey($x >> 4, nmcm_ClientLevel_sectionIndex($y), $z >> 4);
     $mesh = $this.$meshes.$get0(jl_Long_valueOf($secKey));
-    ($sb.$append3($rt_s(1303))).$append4($secKey);
-    ($sb.$append3($rt_s(1304))).$append1($mesh === null ? (-1) : $mesh.$vertices);
-    ($sb.$append3($rt_s(1305))).$append1($this.$meshes.$size());
-    ($sb.$append3($rt_s(1306))).$append1($level.$dirtyCount());
+    ($sb.$append3($rt_s(1341))).$append4($secKey);
+    ($sb.$append3($rt_s(1342))).$append1($mesh === null ? (-1) : $mesh.$vertices);
+    ($sb.$append3($rt_s(1343))).$append1($this.$meshes.$size());
+    ($sb.$append3($rt_s(1344))).$append1($level.$dirtyCount());
     $id = $level.$getBlockState($x, $y, $z);
-    ($sb.$append3($rt_s(1307))).$append1($id);
-    $sb.$append3($rt_s(1308));
+    ($sb.$append3($rt_s(1345))).$append1($id);
+    $sb.$append3($rt_s(1346));
     $nb = $rt_createIntArray(6);
     var$11 = (__safe($nb).data||[]);
     var$12 = $y + 1 | 0;
@@ -33058,7 +33991,7 @@ nmcr_LevelRenderer_debugMeshJson = ($this, $x, $y, $z) => {
         $i = $i + 1 | 0;
     }
     $sb.$append0(93);
-    $sb.$append3($rt_s(1309));
+    $sb.$append3($rt_s(1347));
     $i = 0;
     while ($i < var$14) {
         if ($i > 0)
@@ -33069,10 +34002,10 @@ nmcr_LevelRenderer_debugMeshJson = ($this, $x, $y, $z) => {
     a: {
         $sb.$append0(93);
         $block = nmwlb_Blocks_byId($id);
-        var$5 = (($sb.$append3($rt_s(1310))).$append3($rt_s(1311))).$append1(nleva_WorldTextures_layerTop($block));
-        var$5 = (var$5.$append3($rt_s(1312))).$append1(nleva_WorldTextures_layerSide($block));
-        ((var$5.$append3($rt_s(1313))).$append1(nleva_WorldTextures_layerBottom($block))).$append0(125);
-        $sb.$append3($rt_s(1314));
+        var$5 = (($sb.$append3($rt_s(1348))).$append3($rt_s(1349))).$append1(nleva_WorldTextures_layerTop($block));
+        var$5 = (var$5.$append3($rt_s(1350))).$append1(nleva_WorldTextures_layerSide($block));
+        ((var$5.$append3($rt_s(1351))).$append1(nleva_WorldTextures_layerBottom($block))).$append0(125);
+        $sb.$append3($rt_s(1352));
         $kept = 0;
         if ($mesh !== null && $mesh.$vbo !== null && $mesh.$vertices > 0) {
             $gl = nlevit_ClientMain_getWebGL2();
@@ -33365,11 +34298,11 @@ nmcr_LevelRenderer_readBufferSubData$js_body$_9 = (var$1, var$2, var$3, var$4) =
 };
 function nmcgso_SoundOptionsScreen$init$lambda$_1_12() {
     jl_Object.call(this);
-    this.$_056 = null;
+    this.$_076 = null;
 }
 let nmcgso_SoundOptionsScreen$init$lambda$_1_12__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_056 = var$1;
+    var$0.$_076 = var$1;
 },
 nmcgso_SoundOptionsScreen$init$lambda$_1_12__init_0 = var_0 => {
     let var_1 = new nmcgso_SoundOptionsScreen$init$lambda$_1_12();
@@ -33377,7 +34310,7 @@ nmcgso_SoundOptionsScreen$init$lambda$_1_12__init_0 = var_0 => {
     return var_1;
 },
 nmcgso_SoundOptionsScreen$init$lambda$_1_12_onChange = (var$0, var$1, var$2) => {
-    nmcgso_SoundOptionsScreen_lambda$init$12(var$0.$_056, var$1, var$2);
+    nmcgso_SoundOptionsScreen_lambda$init$12(var$0.$_076, var$1, var$2);
 },
 nlevit_ClientMain = $rt_classWithoutFields(),
 nlevit_ClientMain_window = null,
@@ -33423,7 +34356,7 @@ nlevit_ClientMain__main = () => {
                     nlevit_ClientMain_createCanvasAndContext();
                 var$1 = nlevit_ClientMain_webgl === null ? 0 : 1;
                 var$2 = jl_StringBuilder__init_();
-                jl_StringBuilder_append3(jl_StringBuilder_append(var$2, $rt_s(1315)), var$1);
+                jl_StringBuilder_append3(jl_StringBuilder_append(var$2, $rt_s(1353)), var$1);
                 var$2 = jl_StringBuilder_toString(var$2);
             } catch ($$e) {
                 $$je = $rt_wrapException($$e);
@@ -33439,7 +34372,7 @@ nlevit_ClientMain__main = () => {
                     console.log($rt_ustr(var$2));
                     if (nlevit_ClientMain_webgl !== null)
                         break c;
-                    nlevit_ClientMain_showCrashScreen($rt_s(1316));
+                    nlevit_ClientMain_showCrashScreen($rt_s(1354));
                 } catch ($$e) {
                     $$je = $rt_wrapException($$e);
                     if ($$je instanceof jl_Throwable) {
@@ -33481,11 +34414,11 @@ nlevit_ClientMain__main = () => {
         var$2 = jl_Class_getName(jl_Object_getClass($t));
         var$4 = $t.$getMessage();
         var$5 = jl_StringBuilder__init_();
-        jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$5, $rt_s(1317)), var$2), $rt_s(82)), var$4);
+        jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$5, $rt_s(1355)), var$2), $rt_s(82)), var$4);
         console.log($rt_ustr(jl_StringBuilder_toString(var$5)));
         var$2 = $t.$getMessage();
         var$4 = jl_StringBuilder__init_();
-        jl_StringBuilder_append(jl_StringBuilder_append(var$4, $rt_s(1318)), var$2);
+        jl_StringBuilder_append(jl_StringBuilder_append(var$4, $rt_s(1356)), var$2);
         nlevit_ClientMain_showCrashScreen(jl_StringBuilder_toString(var$4));
     }
 },
@@ -33506,7 +34439,7 @@ nlevit_ClientMain_detectBrowserFeatures = () => {
 nlevit_ClientMain_createCanvasAndContext = () => {
     let $containerId, $container, $containerIsCanvas, var$4, var$5;
     nlevit_ClientMain_$callClinit();
-    $containerId = $rt_s(1319);
+    $containerId = $rt_s(1357);
     if (nlevit_ClientMain_config !== null && $rt_str(nlevit_ClientMain_config.container) !== null)
         $containerId = $rt_str(nlevit_ClientMain_config.container);
     $container = nlevit_ClientMain_document.getElementById($rt_ustr($containerId));
@@ -33562,7 +34495,7 @@ nlevit_ClientMain_beginAssetBundleLoad = () => {
             console.log("[ClientMain] Requesting asset bundle (assets.epk)...");
             var$1 = nlevit_ClientMain$beginAssetBundleLoad$lambda$_7_0__init_0();
             var$2 = nlevit_ClientMain$beginAssetBundleLoad$lambda$_7_1__init_0();
-            nlevit_EPKLoader_loadEPK($rt_s(1320), otji_JSWrapper_unwrap(var$1), otji_JSWrapper_unwrap(var$2));
+            nlevit_EPKLoader_loadEPK($rt_s(1358), otji_JSWrapper_unwrap(var$1), otji_JSWrapper_unwrap(var$2));
             break a;
         } catch ($$e) {
             $$je = $rt_wrapException($$e);
@@ -33570,7 +34503,7 @@ nlevit_ClientMain_beginAssetBundleLoad = () => {
                 $t = $$je;
                 var$3 = jl_String_valueOf1($t);
                 var$1 = jl_StringBuilder__init_();
-                jl_StringBuilder_append(jl_StringBuilder_append(var$1, $rt_s(1321)), var$3);
+                jl_StringBuilder_append(jl_StringBuilder_append(var$1, $rt_s(1359)), var$3);
                 console.warn($rt_ustr(jl_StringBuilder_toString(var$1)));
                 break a;
             } else {
@@ -33603,7 +34536,7 @@ nlevit_ClientMain_lambda$beginAssetBundleLoad$1 = ($loaded, $total) => {
         var$3 = $loaded >> 20;
         var$4 = $total >> 20;
         var$5 = jl_StringBuilder__init_();
-        jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$5, $rt_s(1322)), var$3), $rt_s(1323)), var$4), $rt_s(1324));
+        jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$5, $rt_s(1360)), var$3), $rt_s(1361)), var$4), $rt_s(1362));
         console.log($rt_ustr(jl_StringBuilder_toString(var$5)));
     }
 },
@@ -33612,7 +34545,7 @@ nlevit_ClientMain_lambda$beginAssetBundleLoad$0 = $data => {
     nlevit_ClientMain_$callClinit();
     var$2 = $data.byteLength;
     var$3 = jl_StringBuilder__init_();
-    jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$3, $rt_s(1325)), var$2), $rt_s(960));
+    jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$3, $rt_s(1363)), var$2), $rt_s(984));
     var$3 = jl_StringBuilder_toString(var$3);
     console.log($rt_ustr(var$3));
 },
@@ -33707,11 +34640,11 @@ nlevit_ClientMain___eaglercraftReady0$js_body$_38 = () => {
 };
 function nmcgso_SoundOptionsScreen$init$lambda$_1_11() {
     jl_Object.call(this);
-    this.$_052 = null;
+    this.$_069 = null;
 }
 let nmcgso_SoundOptionsScreen$init$lambda$_1_11__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_052 = var$1;
+    var$0.$_069 = var$1;
 },
 nmcgso_SoundOptionsScreen$init$lambda$_1_11__init_0 = var_0 => {
     let var_1 = new nmcgso_SoundOptionsScreen$init$lambda$_1_11();
@@ -33719,7 +34652,7 @@ nmcgso_SoundOptionsScreen$init$lambda$_1_11__init_0 = var_0 => {
     return var_1;
 },
 nmcgso_SoundOptionsScreen$init$lambda$_1_11_onChange = (var$0, var$1, var$2) => {
-    nmcgso_SoundOptionsScreen_lambda$init$11(var$0.$_052, var$1, var$2);
+    nmcgso_SoundOptionsScreen_lambda$init$11(var$0.$_069, var$1, var$2);
 },
 nmcgso_SoundOptionsScreen$init$lambda$_1_10 = $rt_classWithoutFields(),
 nmcgso_SoundOptionsScreen$init$lambda$_1_10__init_ = var$0 => {
@@ -33912,7 +34845,7 @@ jm_Multiplication_powerOf10 = $exp => {
         return ((__safe(jm_Multiplication_bigFivePows).data||[])[1].$pow0($intExp)).$shiftLeft1($intExp);
     $byteArraySize = Long_add(Long_fromInt(1), Long_fromNumber(Long_toNumber($exp) / 2.4082399653118496));
     if (Long_gt($byteArraySize, Long_fromInt(1000000)))
-        $rt_throw(jl_ArithmeticException__init_($rt_s(1326)));
+        $rt_throw(jl_ArithmeticException__init_($rt_s(1364)));
     if (Long_le($exp, Long_fromInt(2147483647)))
         return ((__safe(jm_Multiplication_bigFivePows).data||[])[1].$pow0($intExp)).$shiftLeft1($intExp);
     $powerOfFive = (__safe(jm_Multiplication_bigFivePows).data||[])[1].$pow0(2147483647);
@@ -33989,7 +34922,7 @@ jur_WordBoundary_hasConsumed = ($this, $matchResult) => {
     return 0;
 },
 jur_WordBoundary_getName = $this => {
-    return $rt_s(1327);
+    return $rt_s(1365);
 },
 jur_WordBoundary_isSpace = ($this, $ch, $index, $leftBound, $testString) => {
     let var$5;
@@ -34093,7 +35026,7 @@ nlevi_PlatformInput__init = () => {
     nlevi_PlatformInput_$callClinit();
     nlevi_PlatformInput_canvas = nlevit_ClientMain_getCanvas();
     if (nlevi_PlatformInput_canvas === null)
-        $rt_throw(jl_RuntimeException__init_1($rt_s(1328)));
+        $rt_throw(jl_RuntimeException__init_1($rt_s(1366)));
     nlevi_PlatformInput_registerKeyListeners();
     nlevi_PlatformInput_registerMouseListeners();
     nlevi_PlatformInput_registerTouchListeners();
@@ -34108,13 +35041,13 @@ nlevi_PlatformInput_isBrowserShortcut = $event => {
     let $code, $ctrlOrCmd;
     nlevi_PlatformInput_$callClinit();
     $code = $rt_str($event.code);
-    if (jl_String_equals($rt_s(1329), $code))
+    if (jl_String_equals($rt_s(1367), $code))
         return 1;
     $ctrlOrCmd = !($event.ctrlKey ? 1 : 0) && !($event.metaKey ? 1 : 0) ? 0 : 1;
-    if ($ctrlOrCmd && jl_String_equals($rt_s(1330), $code))
+    if ($ctrlOrCmd && jl_String_equals($rt_s(1368), $code))
         return 1;
     if (($event.ctrlKey ? 1 : 0) && ($event.shiftKey ? 1 : 0))
-        return !jl_String_equals($rt_s(1331), $code) && !jl_String_equals($rt_s(1332), $code) && !jl_String_equals($rt_s(1333), $code) ? 0 : 1;
+        return !jl_String_equals($rt_s(1369), $code) && !jl_String_equals($rt_s(1370), $code) && !jl_String_equals($rt_s(1371), $code) ? 0 : 1;
     return 0;
 },
 nlevi_PlatformInput_setKeyEventObserver = $observer => {
@@ -34312,7 +35245,7 @@ nlevi_PlatformInput_enqueueKeyEvent = ($keyCode, $keyStr, $code) => {
 nlevi_PlatformInput_openURL = ($url, $target) => {
     nlevi_PlatformInput_$callClinit();
     if ($target === null)
-        $target = $rt_s(1334);
+        $target = $rt_s(1372);
     window.open($rt_ustr($url), $rt_ustr($target));
 },
 nlevi_PlatformInput_updateTouchState = $event => {
@@ -34406,7 +35339,7 @@ nlevi_PlatformInput_lambda$registerGamepadListeners$1 = $event => {
         }
     }
     var$4 = jl_StringBuilder__init_();
-    jl_StringBuilder_append0(jl_StringBuilder_append(var$4, $rt_s(1335)), $index);
+    jl_StringBuilder_append0(jl_StringBuilder_append(var$4, $rt_s(1373)), $index);
     console.log($rt_ustr(jl_StringBuilder_toString(var$4)));
 },
 nlevi_PlatformInput_lambda$registerGamepadListeners$0 = $event => {
@@ -34417,7 +35350,7 @@ nlevi_PlatformInput_lambda$registerGamepadListeners$0 = $event => {
         nlevi_PlatformInput_activeGamepadIndex = $index;
     nlevi_PlatformInput_gamepadConnected = 1;
     var$3 = jl_StringBuilder__init_();
-    jl_StringBuilder_append0(jl_StringBuilder_append(var$3, $rt_s(1336)), $index);
+    jl_StringBuilder_append0(jl_StringBuilder_append(var$3, $rt_s(1374)), $index);
     console.log($rt_ustr(jl_StringBuilder_toString(var$3)));
 },
 nlevi_PlatformInput_lambda$registerPointerLockListener$0 = $event => {
@@ -34803,10 +35736,10 @@ nmcgsi_CreativeModeInventoryScreen_render = ($this, $poseStack, $mouseX, $mouseY
     $i = 0;
     while ($i < (__safe(nmcgsi_CreativeModeInventoryScreen_TAB_LABELS).data||[]).length) {
         $selected = $i != $this.$tabIndex ? 0 : 1;
-        var$9 = !$selected ? $rt_s(1337) : $rt_s(1338);
+        var$9 = !$selected ? $rt_s(1375) : $rt_s(1376);
         var$10 = (__safe($widths).data||[]);
         var$11 = jl_StringBuilder__init_();
-        jl_StringBuilder_append1(jl_StringBuilder_append(jl_StringBuilder_append(var$11, $rt_s(1339)), var$9), 50);
+        jl_StringBuilder_append1(jl_StringBuilder_append(jl_StringBuilder_append(var$11, $rt_s(1377)), var$9), 50);
         $sprite = jl_StringBuilder_toString(var$11);
         var$13 = $tx;
         nleva_EaglerGuiImpl_drawSprite9Slices($sprite, var$13, $this.$topPos0 - 28 | 0, var$10[$i], 32.0, 2, 2, 2, 0);
@@ -34878,7 +35811,7 @@ nmcgsi_CreativeModeInventoryScreen_mouseClicked = ($this, $mouseX, $mouseY, $but
     if ($tab >= 0 && $tab != $this.$tabIndex) {
         var$6 = (__safe(nmcgsi_CreativeModeInventoryScreen_TAB_LABELS).data||[])[$tab];
         var$7 = jl_StringBuilder__init_();
-        jl_StringBuilder_append(jl_StringBuilder_append(var$7, $rt_s(1340)), var$6);
+        jl_StringBuilder_append(jl_StringBuilder_append(var$7, $rt_s(1378)), var$6);
         console.log($rt_ustr(jl_StringBuilder_toString(var$7)));
         $this.$tabIndex = $tab;
         $this.$scrollRow = 0;
@@ -34930,7 +35863,7 @@ nmcgsi_CreativeModeInventoryScreen_keyPressed = ($this, $keyCode, $scanCode, $mo
     if ($keyCode != nmc_KeyMapping_INVENTORY.$getKey0() && !($keyCode == 1 && $this.$shouldCloseOnEsc()))
         return nmcgs_Screen_keyPressed($this, $keyCode, $scanCode, $modifiers);
     var$4 = jl_StringBuilder__init_();
-    jl_StringBuilder_append0(jl_StringBuilder_append(var$4, $rt_s(1341)), $keyCode);
+    jl_StringBuilder_append0(jl_StringBuilder_append(var$4, $rt_s(1379)), $keyCode);
     console.log($rt_ustr(jl_StringBuilder_toString(var$4)));
     $this.$onClose();
     return 1;
@@ -34942,7 +35875,7 @@ nmcgsi_CreativeModeInventoryScreen__clinit_ = () => {
 try {
 
     nmcgsi_CreativeModeInventoryScreen_TAB_KEYS = $rt_createIntArrayFromData([1, 2, 3]);
-    nmcgsi_CreativeModeInventoryScreen_TAB_LABELS = $rt_wrapArray(jl_String, [$rt_s(1342), $rt_s(1343), $rt_s(1344)]);
+    nmcgsi_CreativeModeInventoryScreen_TAB_LABELS = $rt_wrapArray(jl_String, [$rt_s(1380), $rt_s(1381), $rt_s(1382)]);
 
 } catch(__e) { if(typeof window!=="undefined"){if(!window.__eaglerClinitErrors)window.__eaglerClinitErrors=0;if(window.__eaglerClinitErrors<10)console.warn("[ClinitWrap] "+(__e&&__e.message?__e.message:String(__e)));window.__eaglerClinitErrors++;} }},
 jl_Double = $rt_classWithoutFields(jl_Number),
@@ -35005,9 +35938,9 @@ jl_Double_parseDouble = $string => {
                             $start = $start + 1 | 0;
                         }
                     } else {
-                        if ($c == 73 && ($end - $start | 0) == 8 && jl_String_regionMatches($string, 0, $start, $rt_s(432), 0, 8))
+                        if ($c == 73 && ($end - $start | 0) == 8 && jl_String_regionMatches($string, 0, $start, $rt_s(451), 0, 8))
                             return !$negative ? Infinity : (-Infinity);
-                        if ($c == 78 && ($end - $start | 0) == 3 && jl_String_regionMatches($string, 0, $start, $rt_s(433), 0, 3))
+                        if ($c == 78 && ($end - $start | 0) == 3 && jl_String_regionMatches($string, 0, $start, $rt_s(452), 0, 3))
                             return NaN;
                         $rt_throw(jl_NumberFormatException__init_());
                     }
@@ -35269,11 +36202,11 @@ jm_Elementary_subtract = ($a, $aSize, $b, $bSize) => {
 };
 function nmcgs_SelectWorldScreen$init$lambda$_1_0() {
     jl_Object.call(this);
-    this.$_01 = null;
+    this.$_04 = null;
 }
 let nmcgs_SelectWorldScreen$init$lambda$_1_0__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_01 = var$1;
+    var$0.$_04 = var$1;
 },
 nmcgs_SelectWorldScreen$init$lambda$_1_0__init_0 = var_0 => {
     let var_1 = new nmcgs_SelectWorldScreen$init$lambda$_1_0();
@@ -35281,15 +36214,15 @@ nmcgs_SelectWorldScreen$init$lambda$_1_0__init_0 = var_0 => {
     return var_1;
 },
 nmcgs_SelectWorldScreen$init$lambda$_1_0_onPress = (var$0, var$1) => {
-    nmcgs_SelectWorldScreen_lambda$init$0(var$0.$_01, var$1);
+    nmcgs_SelectWorldScreen_lambda$init$0(var$0.$_04, var$1);
 };
 function nmcgs_SelectWorldScreen$init$lambda$_1_1() {
     jl_Object.call(this);
-    this.$_027 = null;
+    this.$_038 = null;
 }
 let nmcgs_SelectWorldScreen$init$lambda$_1_1__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_027 = var$1;
+    var$0.$_038 = var$1;
 },
 nmcgs_SelectWorldScreen$init$lambda$_1_1__init_0 = var_0 => {
     let var_1 = new nmcgs_SelectWorldScreen$init$lambda$_1_1();
@@ -35297,7 +36230,7 @@ nmcgs_SelectWorldScreen$init$lambda$_1_1__init_0 = var_0 => {
     return var_1;
 },
 nmcgs_SelectWorldScreen$init$lambda$_1_1_onPress = (var$0, var$1) => {
-    nmcgs_SelectWorldScreen_lambda$init$1(var$0.$_027, var$1);
+    nmcgs_SelectWorldScreen_lambda$init$1(var$0.$_038, var$1);
 },
 nmcgs_SelectWorldScreen$init$lambda$_1_2 = $rt_classWithoutFields(),
 nmcgs_SelectWorldScreen$init$lambda$_1_2__init_ = var$0 => {
@@ -35313,11 +36246,11 @@ nmcgs_SelectWorldScreen$init$lambda$_1_2_onPress = (var$0, var$1) => {
 };
 function nmcgs_SelectWorldScreen$init$lambda$_1_3() {
     jl_Object.call(this);
-    this.$_034 = null;
+    this.$_048 = null;
 }
 let nmcgs_SelectWorldScreen$init$lambda$_1_3__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_034 = var$1;
+    var$0.$_048 = var$1;
 },
 nmcgs_SelectWorldScreen$init$lambda$_1_3__init_0 = var_0 => {
     let var_1 = new nmcgs_SelectWorldScreen$init$lambda$_1_3();
@@ -35325,7 +36258,23 @@ nmcgs_SelectWorldScreen$init$lambda$_1_3__init_0 = var_0 => {
     return var_1;
 },
 nmcgs_SelectWorldScreen$init$lambda$_1_3_onPress = (var$0, var$1) => {
-    nmcgs_SelectWorldScreen_lambda$init$3(var$0.$_034, var$1);
+    nmcgs_SelectWorldScreen_lambda$init$3(var$0.$_048, var$1);
+};
+function cmc_MabvexOptionsScreen$init$lambda$_3_0() {
+    jl_Object.call(this);
+    this.$_026 = null;
+}
+let cmc_MabvexOptionsScreen$init$lambda$_3_0__init_ = (var$0, var$1) => {
+    jl_Object__init_(var$0);
+    var$0.$_026 = var$1;
+},
+cmc_MabvexOptionsScreen$init$lambda$_3_0__init_0 = var_0 => {
+    let var_1 = new cmc_MabvexOptionsScreen$init$lambda$_3_0();
+    cmc_MabvexOptionsScreen$init$lambda$_3_0__init_(var_1, var_0);
+    return var_1;
+},
+cmc_MabvexOptionsScreen$init$lambda$_3_0_run = var$0 => {
+    cmc_MabvexOptionsScreen_lambda$init$0(var$0.$_026);
 },
 nmcgs_SelectWorldScreen$init$lambda$_1_4 = $rt_classWithoutFields(),
 nmcgs_SelectWorldScreen$init$lambda$_1_4__init_ = var$0 => {
@@ -35339,13 +36288,29 @@ nmcgs_SelectWorldScreen$init$lambda$_1_4__init_0 = () => {
 nmcgs_SelectWorldScreen$init$lambda$_1_4_onPress = (var$0, var$1) => {
     nmcgs_SelectWorldScreen_lambda$init$4(var$1);
 };
+function cmc_MabvexOptionsScreen$init$lambda$_3_1() {
+    jl_Object.call(this);
+    this.$_024 = null;
+}
+let cmc_MabvexOptionsScreen$init$lambda$_3_1__init_ = (var$0, var$1) => {
+    jl_Object__init_(var$0);
+    var$0.$_024 = var$1;
+},
+cmc_MabvexOptionsScreen$init$lambda$_3_1__init_0 = var_0 => {
+    let var_1 = new cmc_MabvexOptionsScreen$init$lambda$_3_1();
+    cmc_MabvexOptionsScreen$init$lambda$_3_1__init_(var_1, var_0);
+    return var_1;
+},
+cmc_MabvexOptionsScreen$init$lambda$_3_1_run = var$0 => {
+    cmc_MabvexOptionsScreen_lambda$init$1(var$0.$_024);
+};
 function nmcgs_SelectWorldScreen$init$lambda$_1_5() {
     jl_Object.call(this);
-    this.$_012 = null;
+    this.$_018 = null;
 }
 let nmcgs_SelectWorldScreen$init$lambda$_1_5__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_012 = var$1;
+    var$0.$_018 = var$1;
 },
 nmcgs_SelectWorldScreen$init$lambda$_1_5__init_0 = var_0 => {
     let var_1 = new nmcgs_SelectWorldScreen$init$lambda$_1_5();
@@ -35353,7 +36318,7 @@ nmcgs_SelectWorldScreen$init$lambda$_1_5__init_0 = var_0 => {
     return var_1;
 },
 nmcgs_SelectWorldScreen$init$lambda$_1_5_onPress = (var$0, var$1) => {
-    nmcgs_SelectWorldScreen_lambda$init$5(var$0.$_012, var$1);
+    nmcgs_SelectWorldScreen_lambda$init$5(var$0.$_018, var$1);
 };
 function nmcgso_AccessibilityOptionsScreen$MenuBackgroundBlurrinessSlider() {
     nmcgc_AbstractSliderButton.call(this);
@@ -35372,7 +36337,7 @@ nmcgso_AccessibilityOptionsScreen$MenuBackgroundBlurrinessSlider_displayString =
     let var$1, var$2;
     var$1 = $this.$options2.$menuBackgroundBlurriness;
     var$2 = jl_StringBuilder__init_();
-    jl_StringBuilder_append0(jl_StringBuilder_append(var$2, $rt_s(1345)), var$1);
+    jl_StringBuilder_append0(jl_StringBuilder_append(var$2, $rt_s(1383)), var$1);
     return jl_StringBuilder_toString(var$2);
 },
 nmcgso_AccessibilityOptionsScreen$MenuBackgroundBlurrinessSlider_applyValue = $this => {
@@ -35384,7 +36349,7 @@ nmcgso_AccessibilityOptionsScreen$MenuBackgroundBlurrinessSlider_applyValue = $t
     }
 },
 nmcgso_AccessibilityOptionsScreen$MenuBackgroundBlurrinessSlider_getTelemetryId = $this => {
-    return $rt_s(1346);
+    return $rt_s(1384);
 },
 cmc_CleanHudRenderer = $rt_classWithoutFields(),
 cmc_CleanHudRenderer_renderHud = ($fps, $x, $y, $z) => {
@@ -35393,25 +36358,25 @@ cmc_CleanHudRenderer_renderHud = ($fps, $x, $y, $z) => {
     $accentAlt = cmc_MabvexTheme_accentAlt();
     $bg = cmc_MabvexTheme_cardBg();
     $border = cmc_MabvexTheme_accentBorder();
-    $wmA = $rt_s(1347);
-    $wmB = $rt_s(1348);
+    $wmA = $rt_s(512);
+    $wmB = $rt_s(1385);
     $wmAW = nleva_EaglerGuiImpl_widthOf($wmA);
     $wmBW = nleva_EaglerGuiImpl_widthOf($wmB);
     $wmW = ($wmAW + $wmBW | 0) + 26 | 0;
     var$14 = jl_StringBuilder__init_();
-    jl_StringBuilder_append0(jl_StringBuilder_append(var$14, $rt_s(1349)), $fps);
+    jl_StringBuilder_append0(jl_StringBuilder_append(var$14, $rt_s(1386)), $fps);
     $fpsText = jl_StringBuilder_toString(var$14);
     $fpsW = nleva_EaglerGuiImpl_widthOf($fpsText) + 14 | 0;
     $bx = jl_Math_floor($x) | 0;
     $by = jl_Math_floor($y) | 0;
     $bz = jl_Math_floor($z) | 0;
     var$14 = jl_StringBuilder__init_();
-    jl_StringBuilder_append0(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$14, $rt_s(1350)), $bx), $rt_s(1323)), $by), $rt_s(1323)), $bz);
+    jl_StringBuilder_append0(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$14, $rt_s(1387)), $bx), $rt_s(1361)), $by), $rt_s(1361)), $bz);
     $coords = jl_StringBuilder_toString(var$14);
     $coordsW = nleva_EaglerGuiImpl_widthOf($coords) + 14 | 0;
     cmc_MabvexCleanModules_$callClinit();
     $showStatus = !cmc_MabvexCleanModules_toggleSprint && !cmc_MabvexCleanModules_toggleSneak ? 0 : 1;
-    $statusText = !cmc_MabvexCleanModules_toggleSneak ? $rt_s(1351) : $rt_s(1352);
+    $statusText = !cmc_MabvexCleanModules_toggleSneak ? $rt_s(1388) : $rt_s(1389);
     $statusW = nleva_EaglerGuiImpl_widthOf($statusText) + 14 | 0;
     $curY = 6;
     $wmY = (-1);
@@ -35484,10 +36449,10 @@ cmc_CleanHudRenderer_renderHud = ($fps, $x, $y, $z) => {
         nmc_KeyMapping_$callClinit();
         cmc_CleanHudRenderer_drawKeyLabel(27, $ksY, 19, 19, $rt_s(179), nmc_KeyMapping_FORWARD.$isDown());
         var$31 = ($ksY + 19 | 0) + 2 | 0;
-        cmc_CleanHudRenderer_drawKeyLabel(6, var$31, 19, 19, $rt_s(982), nmc_KeyMapping_LEFT.$isDown());
+        cmc_CleanHudRenderer_drawKeyLabel(6, var$31, 19, 19, $rt_s(1006), nmc_KeyMapping_LEFT.$isDown());
         cmc_CleanHudRenderer_drawKeyLabel(27, var$31, 19, 19, $rt_s(181), nmc_KeyMapping_BACK.$isDown());
         cmc_CleanHudRenderer_drawKeyLabel(48, var$31, 19, 19, $rt_s(183), nmc_KeyMapping_RIGHT.$isDown());
-        cmc_CleanHudRenderer_drawKeyLabel(6, $ksY + 42 | 0, 61, 15, $rt_s(1353), nmc_KeyMapping_JUMP.$isDown());
+        cmc_CleanHudRenderer_drawKeyLabel(6, $ksY + 42 | 0, 61, 15, $rt_s(1390), nmc_KeyMapping_JUMP.$isDown());
     }
 },
 cmc_CleanHudRenderer_drawKeyBg = ($x, $y, $w, $h, $active, $outline, $fill, $outline_0) => {
@@ -35504,8 +36469,152 @@ cmc_CleanHudRenderer_drawKeyLabel = ($x, $y, $w, $h, $label, $active) => {
     $ty = $y + (($h - 7 | 0) / 2 | 0) | 0;
     $fg = !$active ? (-460036) : (-16316401);
     nleva_EaglerGuiImpl_drawText($label, $tx, $ty, $fg, $active ? 0 : 1);
+};
+function cmc_MabvexOptionsScreen$init$lambda$_3_4() {
+    jl_Object.call(this);
+    this.$_046 = null;
+}
+let cmc_MabvexOptionsScreen$init$lambda$_3_4__init_ = (var$0, var$1) => {
+    jl_Object__init_(var$0);
+    var$0.$_046 = var$1;
 },
-jur_IntHash = $rt_classWithoutFields(),
+cmc_MabvexOptionsScreen$init$lambda$_3_4__init_0 = var_0 => {
+    let var_1 = new cmc_MabvexOptionsScreen$init$lambda$_3_4();
+    cmc_MabvexOptionsScreen$init$lambda$_3_4__init_(var_1, var_0);
+    return var_1;
+},
+cmc_MabvexOptionsScreen$init$lambda$_3_4_run = var$0 => {
+    cmc_MabvexOptionsScreen_lambda$init$4(var$0.$_046);
+};
+function cmc_MabvexOptionsScreen$init$lambda$_3_5() {
+    jl_Object.call(this);
+    this.$_040 = null;
+}
+let cmc_MabvexOptionsScreen$init$lambda$_3_5__init_ = (var$0, var$1) => {
+    jl_Object__init_(var$0);
+    var$0.$_040 = var$1;
+},
+cmc_MabvexOptionsScreen$init$lambda$_3_5__init_0 = var_0 => {
+    let var_1 = new cmc_MabvexOptionsScreen$init$lambda$_3_5();
+    cmc_MabvexOptionsScreen$init$lambda$_3_5__init_(var_1, var_0);
+    return var_1;
+},
+cmc_MabvexOptionsScreen$init$lambda$_3_5_run = var$0 => {
+    cmc_MabvexOptionsScreen_lambda$init$5(var$0.$_040);
+};
+function cmc_MabvexOptionsScreen$init$lambda$_3_2() {
+    jl_Object.call(this);
+    this.$_081 = null;
+}
+let cmc_MabvexOptionsScreen$init$lambda$_3_2__init_ = (var$0, var$1) => {
+    jl_Object__init_(var$0);
+    var$0.$_081 = var$1;
+},
+cmc_MabvexOptionsScreen$init$lambda$_3_2__init_0 = var_0 => {
+    let var_1 = new cmc_MabvexOptionsScreen$init$lambda$_3_2();
+    cmc_MabvexOptionsScreen$init$lambda$_3_2__init_(var_1, var_0);
+    return var_1;
+},
+cmc_MabvexOptionsScreen$init$lambda$_3_2_run = var$0 => {
+    cmc_MabvexOptionsScreen_lambda$init$2(var$0.$_081);
+};
+function cmc_MabvexOptionsScreen$init$lambda$_3_3() {
+    jl_Object.call(this);
+    this.$_074 = null;
+}
+let cmc_MabvexOptionsScreen$init$lambda$_3_3__init_ = (var$0, var$1) => {
+    jl_Object__init_(var$0);
+    var$0.$_074 = var$1;
+},
+cmc_MabvexOptionsScreen$init$lambda$_3_3__init_0 = var_0 => {
+    let var_1 = new cmc_MabvexOptionsScreen$init$lambda$_3_3();
+    cmc_MabvexOptionsScreen$init$lambda$_3_3__init_(var_1, var_0);
+    return var_1;
+},
+cmc_MabvexOptionsScreen$init$lambda$_3_3_run = var$0 => {
+    cmc_MabvexOptionsScreen_lambda$init$3(var$0.$_074);
+};
+function cmc_MabvexOptionsScreen$init$lambda$_3_8() {
+    jl_Object.call(this);
+    this.$_084 = null;
+}
+let cmc_MabvexOptionsScreen$init$lambda$_3_8__init_ = (var$0, var$1) => {
+    jl_Object__init_(var$0);
+    var$0.$_084 = var$1;
+},
+cmc_MabvexOptionsScreen$init$lambda$_3_8__init_0 = var_0 => {
+    let var_1 = new cmc_MabvexOptionsScreen$init$lambda$_3_8();
+    cmc_MabvexOptionsScreen$init$lambda$_3_8__init_(var_1, var_0);
+    return var_1;
+},
+cmc_MabvexOptionsScreen$init$lambda$_3_8_run = var$0 => {
+    var$0.$_084.$onClose();
+};
+function cmc_MabvexProfileScreen$init$lambda$_1_1() {
+    jl_Object.call(this);
+    this.$_086 = null;
+}
+let cmc_MabvexProfileScreen$init$lambda$_1_1__init_ = (var$0, var$1) => {
+    jl_Object__init_(var$0);
+    var$0.$_086 = var$1;
+},
+cmc_MabvexProfileScreen$init$lambda$_1_1__init_0 = var_0 => {
+    let var_1 = new cmc_MabvexProfileScreen$init$lambda$_1_1();
+    cmc_MabvexProfileScreen$init$lambda$_1_1__init_(var_1, var_0);
+    return var_1;
+},
+cmc_MabvexProfileScreen$init$lambda$_1_1_run = var$0 => {
+    var$0.$_086.$onClose();
+};
+function cmc_MabvexOptionsScreen$init$lambda$_3_6() {
+    jl_Object.call(this);
+    this.$_014 = null;
+}
+let cmc_MabvexOptionsScreen$init$lambda$_3_6__init_ = (var$0, var$1) => {
+    jl_Object__init_(var$0);
+    var$0.$_014 = var$1;
+},
+cmc_MabvexOptionsScreen$init$lambda$_3_6__init_0 = var_0 => {
+    let var_1 = new cmc_MabvexOptionsScreen$init$lambda$_3_6();
+    cmc_MabvexOptionsScreen$init$lambda$_3_6__init_(var_1, var_0);
+    return var_1;
+},
+cmc_MabvexOptionsScreen$init$lambda$_3_6_run = var$0 => {
+    cmc_MabvexOptionsScreen_cycleCull(var$0.$_014);
+};
+function cmc_MabvexProfileScreen$init$lambda$_1_0() {
+    jl_Object.call(this);
+    this.$_071 = null;
+}
+let cmc_MabvexProfileScreen$init$lambda$_1_0__init_ = (var$0, var$1) => {
+    jl_Object__init_(var$0);
+    var$0.$_071 = var$1;
+},
+cmc_MabvexProfileScreen$init$lambda$_1_0__init_0 = var_0 => {
+    let var_1 = new cmc_MabvexProfileScreen$init$lambda$_1_0();
+    cmc_MabvexProfileScreen$init$lambda$_1_0__init_(var_1, var_0);
+    return var_1;
+},
+cmc_MabvexProfileScreen$init$lambda$_1_0_run = var$0 => {
+    cmc_MabvexProfileScreen_lambda$init$0(var$0.$_071);
+},
+jur_IntHash = $rt_classWithoutFields();
+function cmc_MabvexOptionsScreen$init$lambda$_3_7() {
+    jl_Object.call(this);
+    this.$_00 = null;
+}
+let cmc_MabvexOptionsScreen$init$lambda$_3_7__init_ = (var$0, var$1) => {
+    jl_Object__init_(var$0);
+    var$0.$_00 = var$1;
+},
+cmc_MabvexOptionsScreen$init$lambda$_3_7__init_0 = var_0 => {
+    let var_1 = new cmc_MabvexOptionsScreen$init$lambda$_3_7();
+    cmc_MabvexOptionsScreen$init$lambda$_3_7__init_(var_1, var_0);
+    return var_1;
+},
+cmc_MabvexOptionsScreen$init$lambda$_3_7_run = var$0 => {
+    cmc_MabvexOptionsScreen_lambda$init$6(var$0.$_00);
+},
 nleva_PlatformWebService = $rt_classWithoutFields(),
 nleva_PlatformWebService_initialized = 0,
 nleva_PlatformWebService_$callClinit = () => {
@@ -35520,31 +36629,31 @@ nleva_PlatformWebService_init = () => {
     console.log("[PlatformWebService] Initializing service locator...");
     var$1 = jl_Class_getSimpleName($rt_cls(nlevi_PlatformOpenGL));
     var$2 = jl_StringBuilder__init_();
-    jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(1354)), var$1);
+    jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(1391)), var$1);
     console.log($rt_ustr(jl_StringBuilder_toString(var$2)));
     var$1 = jl_Class_getSimpleName($rt_cls(nlevi_PlatformRuntime));
     var$2 = jl_StringBuilder__init_();
-    jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(1355)), var$1);
+    jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(1392)), var$1);
     console.log($rt_ustr(jl_StringBuilder_toString(var$2)));
     var$1 = jl_Class_getSimpleName($rt_cls(nlevi_PlatformAudio));
     var$2 = jl_StringBuilder__init_();
-    jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(1356)), var$1);
+    jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(1393)), var$1);
     console.log($rt_ustr(jl_StringBuilder_toString(var$2)));
     var$1 = jl_Class_getSimpleName($rt_cls(nlevi_PlatformNetworking));
     var$2 = jl_StringBuilder__init_();
-    jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(1357)), var$1);
+    jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(1394)), var$1);
     console.log($rt_ustr(jl_StringBuilder_toString(var$2)));
     var$1 = jl_Class_getSimpleName($rt_cls(nlevi_PlatformInput));
     var$2 = jl_StringBuilder__init_();
-    jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(1358)), var$1);
+    jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(1395)), var$1);
     console.log($rt_ustr(jl_StringBuilder_toString(var$2)));
     var$1 = jl_Class_getSimpleName($rt_cls(nlevi_PlatformApplication));
     var$2 = jl_StringBuilder__init_();
-    jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(1359)), var$1);
+    jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(1396)), var$1);
     console.log($rt_ustr(jl_StringBuilder_toString(var$2)));
     var$1 = jl_Class_getSimpleName($rt_cls(nlevi_PlatformFilesystem));
     var$2 = jl_StringBuilder__init_();
-    jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(1360)), var$1);
+    jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(1397)), var$1);
     console.log($rt_ustr(jl_StringBuilder_toString(var$2)));
     nleva_PlatformWebService_initialized = 1;
     console.log("[PlatformWebService] Service locator initialized");
@@ -35645,24 +36754,24 @@ nmcgs_SelectWorldScreen_init = $this => {
     $gridX = $centerX - 154 | 0;
     $row1Y = ($this.$height - 60 | 0) + 8 | 0;
     $row2Y = ($row1Y + 20 | 0) + 4 | 0;
-    $this.$playWorldButton = nmcgc_Button__init_($gridX, $row1Y, 150, 20, $rt_s(1361), nmcgs_SelectWorldScreen$init$lambda$_1_0__init_0($this));
+    $this.$playWorldButton = nmcgc_Button__init_($gridX, $row1Y, 150, 20, $rt_s(1398), nmcgs_SelectWorldScreen$init$lambda$_1_0__init_0($this));
     $this.$playWorldButton.$setActive(0);
     $this.$addRenderableWidget($this.$playWorldButton);
     $create = new nmcgc_Button;
     var$6 = $gridX + 158 | 0;
-    nmcgc_Button__init_0($create, var$6, $row1Y, 150, 20, $rt_s(1362), nmcgs_SelectWorldScreen$init$lambda$_1_1__init_0($this));
+    nmcgc_Button__init_0($create, var$6, $row1Y, 150, 20, $rt_s(1399), nmcgs_SelectWorldScreen$init$lambda$_1_1__init_0($this));
     $this.$addRenderableWidget($create);
-    $edit = nmcgc_Button__init_($gridX, $row2Y, 71, 20, $rt_s(1245), nmcgs_SelectWorldScreen$init$lambda$_1_2__init_0());
+    $edit = nmcgc_Button__init_($gridX, $row2Y, 71, 20, $rt_s(1283), nmcgs_SelectWorldScreen$init$lambda$_1_2__init_0());
     $edit.$setActive(0);
     $this.$addRenderableWidget($edit);
-    $delete = nmcgc_Button__init_($gridX + 79 | 0, $row2Y, 71, 20, $rt_s(1246), nmcgs_SelectWorldScreen$init$lambda$_1_3__init_0($this));
+    $delete = nmcgc_Button__init_($gridX + 79 | 0, $row2Y, 71, 20, $rt_s(1284), nmcgs_SelectWorldScreen$init$lambda$_1_3__init_0($this));
     $delete.$setActive(0);
     $this.$deleteButton = $delete;
     $this.$addRenderableWidget($delete);
-    $recreate = nmcgc_Button__init_(var$6, $row2Y, 71, 20, $rt_s(1363), nmcgs_SelectWorldScreen$init$lambda$_1_4__init_0());
+    $recreate = nmcgc_Button__init_(var$6, $row2Y, 71, 20, $rt_s(1400), nmcgs_SelectWorldScreen$init$lambda$_1_4__init_0());
     $recreate.$setActive(0);
     $this.$addRenderableWidget($recreate);
-    $this.$addRenderableWidget(nmcgc_Button__init_($gridX + 237 | 0, $row2Y, 71, 20, $rt_s(361), nmcgs_SelectWorldScreen$init$lambda$_1_5__init_0($this)));
+    $this.$addRenderableWidget(nmcgc_Button__init_($gridX + 237 | 0, $row2Y, 71, 20, $rt_s(375), nmcgs_SelectWorldScreen$init$lambda$_1_5__init_0($this)));
     $rowLeft = $centerX - 135 | 0;
     $this.$worldEntries.$clear();
     $this.$selectedEntry = null;
@@ -35692,7 +36801,7 @@ nmcgs_SelectWorldScreen_deleteSelectedWorld = $this => {
     if ($this.$minecraft !== null && $this.$selectedEntry !== null) {
         $name = $this.$selectedEntry.$summary.$name0;
         var$2 = jl_StringBuilder__init_();
-        jl_StringBuilder_append1(jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(1364)), $name), 39);
+        jl_StringBuilder_append1(jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(1401)), $name), 39);
         console.log($rt_ustr(jl_StringBuilder_toString(var$2)));
         nlev_WorldStorage_deleteWorld($name);
         $this.$init0($this.$minecraft, $this.$width, $this.$height);
@@ -35703,9 +36812,9 @@ nmcgs_SelectWorldScreen_joinSelectedWorld = $this => {
     let $name, var$2;
     if ($this.$minecraft === null)
         return;
-    $name = $this.$selectedEntry === null ? $rt_s(468) : $this.$selectedEntry.$summary.$name0;
+    $name = $this.$selectedEntry === null ? $rt_s(487) : $this.$selectedEntry.$summary.$name0;
     var$2 = jl_StringBuilder__init_();
-    jl_StringBuilder_append1(jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(1365)), $name), 39);
+    jl_StringBuilder_append1(jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(1402)), $name), 39);
     console.log($rt_ustr(jl_StringBuilder_toString(var$2)));
     $this.$minecraft.$doWorldLoad($name);
 },
@@ -35721,15 +36830,15 @@ nmcgs_SelectWorldScreen_render = ($this, $poseStack, $mouseX, $mouseY, $partialT
         nleva_EaglerGuiImpl_drawSprite($rt_s(35), 0.0, 47.0, $this.$width, 2.0);
         nleva_EaglerGuiImpl_drawSprite($rt_s(36), 0.0, $listBottom, $this.$width, 2.0);
     }
-    $titleWidth = nleva_EaglerGuiImpl_widthOf($rt_s(1366));
-    nleva_EaglerGuiImpl_drawText($rt_s(1366), nmcgs_SelectWorldScreen_centerX($this) - $titleWidth / 2.0, 8.0, (-1), 1);
+    $titleWidth = nleva_EaglerGuiImpl_widthOf($rt_s(1403));
+    nleva_EaglerGuiImpl_drawText($rt_s(1403), nmcgs_SelectWorldScreen_centerX($this) - $titleWidth / 2.0, 8.0, (-1), 1);
     $searchX = nmcgs_SelectWorldScreen_centerX($this) - 100 | 0;
     var$10 = $searchX;
     if (!nleva_EaglerGuiImpl_drawSprite($rt_s(5), var$10, 22.0, 200.0, 20.0)) {
         nleva_EaglerGuiImpl_fillRect(var$10, 22.0, 200.0, 20.0, (-16777216));
         nleva_EaglerGuiImpl_fillRect($searchX + 1 | 0, 23.0, 198.0, 18.0, (-7631989));
     }
-    nleva_EaglerGuiImpl_drawText($rt_s(1367), $searchX + 4 | 0, 28.0, (-6250336), 0);
+    nleva_EaglerGuiImpl_drawText($rt_s(1404), $searchX + 4 | 0, 28.0, (-6250336), 0);
     nmcgs_Screen_render($this, $poseStack, $mouseX, $mouseY, $partialTick);
 },
 nmcgs_SelectWorldScreen_centerX = $this => {
@@ -35748,11 +36857,11 @@ nmcgs_SelectWorldScreen_formatDate = $millis => {
     $year = ($d.$getYear() + 1900 | 0) % 100 | 0;
     $sb = jl_StringBuilder__init_();
     $sb.$append3(jl_String_valueOf($month));
-    $sb.$append3($rt_s(970));
+    $sb.$append3($rt_s(994));
     $sb.$append3(jl_String_valueOf($day));
-    $sb.$append3($rt_s(970));
+    $sb.$append3($rt_s(994));
     if ($year < 10)
-        $sb.$append3($rt_s(358));
+        $sb.$append3($rt_s(372));
     $sb.$append3(jl_String_valueOf($year));
     return $sb.$toString();
 },
@@ -35838,7 +36947,7 @@ nmcgso_ControlsScreen$SprintWindowSlider_displayString = $this => {
     let var$1, var$2;
     var$1 = $this.$options4.$sprintWindow;
     var$2 = jl_StringBuilder__init_();
-    jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$2, $rt_s(1368)), var$1), $rt_s(1369));
+    jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$2, $rt_s(1405)), var$1), $rt_s(1406));
     return jl_StringBuilder_toString(var$2);
 },
 nmcgso_ControlsScreen$SprintWindowSlider_applyValue = $this => {
@@ -35850,7 +36959,7 @@ nmcgso_ControlsScreen$SprintWindowSlider_applyValue = $this => {
     }
 },
 nmcgso_ControlsScreen$SprintWindowSlider_getTelemetryId = $this => {
-    return $rt_s(1370);
+    return $rt_s(1407);
 };
 function ji_File() {
     jl_Object.call(this);
@@ -35979,20 +37088,20 @@ nmcgso_OptionsScreen$FovSlider_toNormalized = $fov => {
 },
 nmcgso_OptionsScreen$FovSlider_fovLabel = $fov => {
     if ($fov == 70)
-        return $rt_s(1371);
+        return $rt_s(1408);
     if ($fov != 110)
         return jl_String_valueOf($fov);
-    return $rt_s(1372);
+    return $rt_s(1409);
 },
 nmcgso_OptionsScreen$FovSlider_displayString = $this => {
     let var$1, var$2;
     var$1 = nmcgso_OptionsScreen$FovSlider_fovLabel($this.$options6.$getFov());
     var$2 = jl_StringBuilder__init_();
-    jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(1373)), var$1);
+    jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(1410)), var$1);
     return jl_StringBuilder_toString(var$2);
 },
 nmcgso_OptionsScreen$FovSlider_getTelemetryId = $this => {
-    return $rt_s(1374);
+    return $rt_s(1411);
 },
 nmcgso_OptionsScreen$FovSlider_applyValue = $this => {
     let $fov;
@@ -36013,7 +37122,7 @@ function nlev_WorldStorage$WorldSummary() {
 }
 let nlev_WorldStorage$WorldSummary__init_0 = $this => {
     jl_Object__init_($this);
-    $this.$version0 = $rt_s(1121);
+    $this.$version0 = $rt_s(1159);
 },
 nlev_WorldStorage$WorldSummary__init_ = () => {
     let var_0 = new nlev_WorldStorage$WorldSummary();
@@ -36109,7 +37218,7 @@ ju_Formatter$FormatWriter_formatValue = ($this, $specifier) => {
     a: {
         switch ($specifier) {
             case 37:
-                $this.$out.$append30($rt_s(1375));
+                $this.$out.$append30($rt_s(1412));
                 break a;
             case 66:
                 break;
@@ -36189,11 +37298,11 @@ ju_Formatter$FormatWriter_formatFloat = ($this, $specifier, $upperCase) => {
     $format.$setMinimumFractionDigits($this.$precision0);
     $format.$setGroupingUsed(!($this.$flags & 64) ? 0 : 1);
     if ($this.$flags & 128) {
-        $format.$setNegativePrefix($rt_s(1376));
-        $format.$setNegativeSuffix($rt_s(1079));
+        $format.$setNegativePrefix($rt_s(1413));
+        $format.$setNegativeSuffix($rt_s(1117));
     }
     if ($this.$flags & 8)
-        $format.$setPositivePrefix($rt_s(1377));
+        $format.$setPositivePrefix($rt_s(1414));
     else if ($this.$flags & 16)
         $format.$setPositivePrefix($rt_s(137));
     $str = jt_Format_format($format, $arg);
@@ -36216,9 +37325,9 @@ ju_Formatter$FormatWriter_predictDecimalSize = ($this, $negative, $format) => {
 },
 ju_Formatter$FormatWriter_verifyFloatFlags = $this => {
     if ($this.$flags & 8 && $this.$flags & 16)
-        $rt_throw(ju_IllegalFormatFlagsException__init_($rt_s(1378)));
+        $rt_throw(ju_IllegalFormatFlagsException__init_($rt_s(1415)));
     if ($this.$flags & 32 && $this.$flags & 1)
-        $rt_throw(ju_IllegalFormatFlagsException__init_($rt_s(1379)));
+        $rt_throw(ju_IllegalFormatFlagsException__init_($rt_s(1416)));
     if ($this.$flags & 1 && $this.$width1 < 0)
         $rt_throw(ju_MissingFormatWidthException__init_(jl_String_substring($this.$format8, $this.$formatSpecifierStart, $this.$index1)));
 },
@@ -36361,7 +37470,7 @@ ju_Formatter$FormatWriter_formatRadixInt = ($this, $specifier, $radixLog2, $uppe
     }
     $sb = jl_StringBuilder__init_();
     if ($this.$flags & 4) {
-        $prefix = $radixLog2 != 4 ? $rt_s(358) : $rt_s(1380);
+        $prefix = $radixLog2 != 4 ? $rt_s(372) : $rt_s(1417);
         var$8 = jl_StringBuilder__init_();
         jl_StringBuilder_append(jl_StringBuilder_append(var$8, $prefix), $str);
         $str = jl_StringBuilder_toString(var$8);
@@ -36382,9 +37491,9 @@ ju_Formatter$FormatWriter_formatRadixInt = ($this, $specifier, $radixLog2, $uppe
 },
 ju_Formatter$FormatWriter_verifyIntFlags = $this => {
     if ($this.$flags & 8 && $this.$flags & 16)
-        $rt_throw(ju_IllegalFormatFlagsException__init_($rt_s(1378)));
+        $rt_throw(ju_IllegalFormatFlagsException__init_($rt_s(1415)));
     if ($this.$flags & 32 && $this.$flags & 1)
-        $rt_throw(ju_IllegalFormatFlagsException__init_($rt_s(1379)));
+        $rt_throw(ju_IllegalFormatFlagsException__init_($rt_s(1416)));
     if ($this.$precision0 >= 0)
         $rt_throw(ju_IllegalFormatPrecisionException__init_0($this.$precision0));
     if ($this.$flags & 1 && $this.$width1 < 0)
@@ -36414,7 +37523,7 @@ ju_Formatter$FormatWriter_verifyFlags = ($this, $conversion, $mask) => {
 ju_Formatter$FormatWriter_flagsToString = ($this, $flags) => {
     let $flagIndex;
     $flagIndex = jl_Integer_numberOfTrailingZeros($flags);
-    return jl_String_valueOf3(jl_String_charAt($rt_s(1381), $flagIndex));
+    return jl_String_valueOf3(jl_String_charAt($rt_s(1418), $flagIndex));
 },
 ju_Formatter$FormatWriter_mayBeAppendSpaces = ($this, $str) => {
     let $diff, $sb, $i;
@@ -36748,14 +37857,14 @@ nmcgso_MouseSettingsScreen_init = $this => {
     $rowY = 34;
     $this.$addRenderableWidget(nmcgso_MouseSettingsScreen$SensitivitySlider__init_0($gridX, $rowY, 150, 20, $this.$options3));
     var$5 = new nmcgc_CycleButton;
-    var$6 = $rt_wrapArray(jl_String, [$rt_s(1068), $rt_s(1069)]);
-    nmcgc_CycleButton__init_(var$5, $rightX, $rowY, 150, 20, $rt_s(1382), var$6, !$this.$options3.$invertMouseY ? 0 : 1, nmcgso_MouseSettingsScreen$init$lambda$_1_0__init_0($this));
+    var$6 = $rt_wrapArray(jl_String, [$rt_s(344), $rt_s(345)]);
+    nmcgc_CycleButton__init_(var$5, $rightX, $rowY, 150, 20, $rt_s(1419), var$6, !$this.$options3.$invertMouseY ? 0 : 1, nmcgso_MouseSettingsScreen$init$lambda$_1_0__init_0($this));
     $this.$addRenderableWidget(var$5);
     $row2Y = 58;
-    $this.$addRenderableWidget(nmcgso_MouseSettingsScreen_disabledButton($this, $gridX, $row2Y, $rt_s(1383)));
-    $this.$addRenderableWidget(nmcgso_MouseSettingsScreen_disabledButton($this, $rightX, $row2Y, $rt_s(1384)));
-    $this.$addRenderableWidget(nmcgso_MouseSettingsScreen_disabledButton($this, $gridX, 82, $rt_s(1385)));
-    $this.$addRenderableWidget(nmcgc_Button__init_($centerX - 100 | 0, ($this.$height - 33 | 0) + 6 | 0, 200, 20, $rt_s(492), nmcgso_MouseSettingsScreen$init$lambda$_1_1__init_0($this)));
+    $this.$addRenderableWidget(nmcgso_MouseSettingsScreen_disabledButton($this, $gridX, $row2Y, $rt_s(1420)));
+    $this.$addRenderableWidget(nmcgso_MouseSettingsScreen_disabledButton($this, $rightX, $row2Y, $rt_s(1421)));
+    $this.$addRenderableWidget(nmcgso_MouseSettingsScreen_disabledButton($this, $gridX, 82, $rt_s(1422)));
+    $this.$addRenderableWidget(nmcgc_Button__init_($centerX - 100 | 0, ($this.$height - 33 | 0) + 6 | 0, 200, 20, $rt_s(354), nmcgso_MouseSettingsScreen$init$lambda$_1_1__init_0($this)));
 },
 nmcgso_MouseSettingsScreen_disabledButton = ($this, $x, $y, $label) => {
     let $button;
@@ -36766,8 +37875,8 @@ nmcgso_MouseSettingsScreen_disabledButton = ($this, $x, $y, $label) => {
 nmcgso_MouseSettingsScreen_render = ($this, $poseStack, $mouseX, $mouseY, $partialTick) => {
     let $titleWidth;
     nleva_EaglerGuiImpl_drawSpriteTiled($rt_s(33), 0.0, 0.0, $this.$width, $this.$height, 0.0, 0.0, 32);
-    $titleWidth = nleva_EaglerGuiImpl_widthOf($rt_s(1386));
-    nleva_EaglerGuiImpl_drawText($rt_s(1386), ($this.$width / 2 | 0) - $titleWidth / 2.0, 8.0, (-1), 1);
+    $titleWidth = nleva_EaglerGuiImpl_widthOf($rt_s(1423));
+    nleva_EaglerGuiImpl_drawText($rt_s(1423), ($this.$width / 2 | 0) - $titleWidth / 2.0, 8.0, (-1), 1);
     nmcgs_Screen_render($this, $poseStack, $mouseX, $mouseY, $partialTick);
 },
 nmcgso_MouseSettingsScreen_keyPressed = ($this, $keyCode, $scanCode, $modifiers) => {
@@ -36812,7 +37921,7 @@ jur_SOLSet_hasConsumed = ($this, $matchResult) => {
     return 0;
 },
 jur_SOLSet_getName = $this => {
-    return $rt_s(1387);
+    return $rt_s(1424);
 };
 function otpp_AsyncCallbackWrapper() {
     jl_Object.call(this);
@@ -36847,7 +37956,7 @@ nmcgsm_EditServerScreen$1__init_0 = (var_0, var_1, var_2, var_3, var_4, var_5) =
     return var_6;
 },
 nmcgsm_EditServerScreen$1_getTelemetryId = $this => {
-    return $rt_s(1388);
+    return $rt_s(1425);
 },
 nlevi_PlatformOpenGL = $rt_classWithoutFields(),
 nlevi_PlatformOpenGL_gl = null,
@@ -36867,7 +37976,7 @@ nlevi_PlatformOpenGL__init = () => {
     nlevi_PlatformOpenGL_$callClinit();
     nlevi_PlatformOpenGL_gl = nlevit_ClientMain_getWebGL2();
     if (nlevi_PlatformOpenGL_gl === null)
-        $rt_throw(jl_RuntimeException__init_1($rt_s(1389)));
+        $rt_throw(jl_RuntimeException__init_1($rt_s(1426)));
     nlevi_PlatformOpenGL_extColorBufferFloat = nlevi_PlatformOpenGL_gl.getExtension("EXT_color_buffer_float");
     nlevi_PlatformOpenGL_extTextureFloatLinear = nlevi_PlatformOpenGL_gl.getExtension("OES_texture_float_linear");
     nlevi_PlatformOpenGL_extMultiDraw = nlevi_PlatformOpenGL_gl.getExtension("WEBGL_multi_draw");
@@ -36880,12 +37989,12 @@ nlevi_PlatformOpenGL__init = () => {
     nlevi_PlatformOpenGL_glRenderer = nlevi_PlatformOpenGL_getParameterString(7937);
     var$1 = nlevi_PlatformOpenGL_glVersion;
     var$2 = jl_StringBuilder__init_();
-    jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(1390)), var$1);
+    jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(1427)), var$1);
     console.log($rt_ustr(jl_StringBuilder_toString(var$2)));
     var$1 = nlevi_PlatformOpenGL_glVendor;
     var$2 = nlevi_PlatformOpenGL_glRenderer;
     var$3 = jl_StringBuilder__init_();
-    jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$3, $rt_s(1391)), var$1), $rt_s(1392)), var$2);
+    jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$3, $rt_s(1428)), var$1), $rt_s(1429)), var$2);
     console.log($rt_ustr(jl_StringBuilder_toString(var$3)));
 },
 nlevi_PlatformOpenGL_getParameterString = $pname => {
@@ -37165,7 +38274,7 @@ nmcgsm_EditServerScreen$2__init_0 = (var_0, var_1, var_2, var_3, var_4, var_5) =
     return var_6;
 },
 nmcgsm_EditServerScreen$2_getTelemetryId = $this => {
-    return $rt_s(1393);
+    return $rt_s(1430);
 },
 otjt_ArrayBuffer = $rt_classWithoutFields();
 function ju_HashMap$HashMapEntrySet() {
@@ -37274,14 +38383,14 @@ jm_RoundingMode_$values = () => {
 jm_RoundingMode__clinit_ = () => {
 try {
 
-    jm_RoundingMode_UP = jm_RoundingMode__init_($rt_s(1394), 0, 0);
-    jm_RoundingMode_DOWN = jm_RoundingMode__init_($rt_s(1395), 1, 1);
-    jm_RoundingMode_CEILING = jm_RoundingMode__init_($rt_s(1396), 2, 2);
-    jm_RoundingMode_FLOOR = jm_RoundingMode__init_($rt_s(1397), 3, 3);
-    jm_RoundingMode_HALF_UP = jm_RoundingMode__init_($rt_s(1398), 4, 4);
-    jm_RoundingMode_HALF_DOWN = jm_RoundingMode__init_($rt_s(1399), 5, 5);
-    jm_RoundingMode_HALF_EVEN = jm_RoundingMode__init_($rt_s(1400), 6, 6);
-    jm_RoundingMode_UNNECESSARY = jm_RoundingMode__init_($rt_s(1401), 7, 7);
+    jm_RoundingMode_UP = jm_RoundingMode__init_($rt_s(1431), 0, 0);
+    jm_RoundingMode_DOWN = jm_RoundingMode__init_($rt_s(1432), 1, 1);
+    jm_RoundingMode_CEILING = jm_RoundingMode__init_($rt_s(1433), 2, 2);
+    jm_RoundingMode_FLOOR = jm_RoundingMode__init_($rt_s(1434), 3, 3);
+    jm_RoundingMode_HALF_UP = jm_RoundingMode__init_($rt_s(1435), 4, 4);
+    jm_RoundingMode_HALF_DOWN = jm_RoundingMode__init_($rt_s(1436), 5, 5);
+    jm_RoundingMode_HALF_EVEN = jm_RoundingMode__init_($rt_s(1437), 6, 6);
+    jm_RoundingMode_UNNECESSARY = jm_RoundingMode__init_($rt_s(1438), 7, 7);
     jm_RoundingMode_$VALUES = jm_RoundingMode_$values();
 
 } catch(__e) { if(typeof window!=="undefined"){if(!window.__eaglerClinitErrors)window.__eaglerClinitErrors=0;if(window.__eaglerClinitErrors<10)console.warn("[ClinitWrap] "+(__e&&__e.message?__e.message:String(__e)));window.__eaglerClinitErrors++;} }};
@@ -37308,7 +38417,7 @@ nmc_KeyboardHandler_charTyped = ($this, $window, $codePoint, $modifiers) => {
     let $c;
     $c = $codePoint & 65535;
     if ($this.$minecraft3.$screen !== null)
-        $this.$minecraft3.$screen.$charTyped0($c, $modifiers);
+        $this.$minecraft3.$screen.$charTyped($c, $modifiers);
 },
 nmc_KeyboardHandler_keyDown = ($this, $key, $scanCode, $modifiers) => {
     let $hotbarKeys, var$5, var$6, $slot;
@@ -37373,7 +38482,7 @@ cgcc_CollectPreconditions = $rt_classWithoutFields(),
 cgcc_CollectPreconditions_checkNonnegative = ($value, $name) => {
     if ($value >= 0)
         return $value;
-    $rt_throw(jl_IllegalArgumentException__init_2(((((jl_StringBuilder__init_()).$append3($name)).$append3($rt_s(1402))).$append1($value)).$toString()));
+    $rt_throw(jl_IllegalArgumentException__init_2(((((jl_StringBuilder__init_()).$append3($name)).$append3($rt_s(1439))).$append1($value)).$toString()));
 };
 function nmcr_TextureManager() {
     let a = this; jl_Object.call(a);
@@ -37551,11 +38660,11 @@ try {
 } catch(__e) { if(typeof window!=="undefined"){if(!window.__eaglerClinitErrors)window.__eaglerClinitErrors=0;if(window.__eaglerClinitErrors<10)console.warn("[ClinitWrap] "+(__e&&__e.message?__e.message:String(__e)));window.__eaglerClinitErrors++;} }};
 function nmcgso_MouseSettingsScreen$init$lambda$_1_1() {
     jl_Object.call(this);
-    this.$_020 = null;
+    this.$_030 = null;
 }
 let nmcgso_MouseSettingsScreen$init$lambda$_1_1__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_020 = var$1;
+    var$0.$_030 = var$1;
 },
 nmcgso_MouseSettingsScreen$init$lambda$_1_1__init_0 = var_0 => {
     let var_1 = new nmcgso_MouseSettingsScreen$init$lambda$_1_1();
@@ -37563,15 +38672,15 @@ nmcgso_MouseSettingsScreen$init$lambda$_1_1__init_0 = var_0 => {
     return var_1;
 },
 nmcgso_MouseSettingsScreen$init$lambda$_1_1_onPress = (var$0, var$1) => {
-    nmcgso_MouseSettingsScreen_lambda$init$1(var$0.$_020, var$1);
+    nmcgso_MouseSettingsScreen_lambda$init$1(var$0.$_030, var$1);
 };
 function nmcgso_MouseSettingsScreen$init$lambda$_1_0() {
     jl_Object.call(this);
-    this.$_030 = null;
+    this.$_043 = null;
 }
 let nmcgso_MouseSettingsScreen$init$lambda$_1_0__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_030 = var$1;
+    var$0.$_043 = var$1;
 },
 nmcgso_MouseSettingsScreen$init$lambda$_1_0__init_0 = var_0 => {
     let var_1 = new nmcgso_MouseSettingsScreen$init$lambda$_1_0();
@@ -37579,7 +38688,7 @@ nmcgso_MouseSettingsScreen$init$lambda$_1_0__init_0 = var_0 => {
     return var_1;
 },
 nmcgso_MouseSettingsScreen$init$lambda$_1_0_onChange = (var$0, var$1, var$2) => {
-    nmcgso_MouseSettingsScreen_lambda$init$0(var$0.$_030, var$1, var$2);
+    nmcgso_MouseSettingsScreen_lambda$init$0(var$0.$_043, var$1, var$2);
 };
 function ju_Optional() {
     jl_Object.call(this);
@@ -37621,44 +38730,44 @@ nmcgso_ControlsScreen_init = $this => {
     $topY = 34;
     $leftX = ($centerX - 150 | 0) - 4 | 0;
     $rightX = $centerX + 4 | 0;
-    $this.$addRenderableWidget(nmcgc_Button__init_($leftX, $topY, 150, 20, $rt_s(1403), nmcgso_ControlsScreen$init$lambda$_1_0__init_0($this)));
-    $this.$addRenderableWidget(nmcgc_Button__init_($rightX, $topY, 150, 20, $rt_s(1404), nmcgso_ControlsScreen$init$lambda$_1_1__init_0($this)));
+    $this.$addRenderableWidget(nmcgc_Button__init_($leftX, $topY, 150, 20, $rt_s(1440), nmcgso_ControlsScreen$init$lambda$_1_0__init_0($this)));
+    $this.$addRenderableWidget(nmcgc_Button__init_($rightX, $topY, 150, 20, $rt_s(1441), nmcgso_ControlsScreen$init$lambda$_1_1__init_0($this)));
     $rowY = 62;
     var$6 = new nmcgc_CycleButton;
-    var$7 = $rt_wrapArray(jl_String, [$rt_s(1405), $rt_s(1406)]);
-    nmcgc_CycleButton__init_(var$6, $leftX, $rowY, 150, 20, $rt_s(1407), var$7, !$this.$options0.$toggleCrouch ? 0 : 1, nmcgso_ControlsScreen$init$lambda$_1_2__init_0($this));
+    var$7 = $rt_wrapArray(jl_String, [$rt_s(1442), $rt_s(1443)]);
+    nmcgc_CycleButton__init_(var$6, $leftX, $rowY, 150, 20, $rt_s(1444), var$7, !$this.$options0.$toggleCrouch ? 0 : 1, nmcgso_ControlsScreen$init$lambda$_1_2__init_0($this));
     $this.$addRenderableWidget(var$6);
     var$6 = new nmcgc_CycleButton;
-    var$7 = $rt_wrapArray(jl_String, [$rt_s(1405), $rt_s(1406)]);
-    nmcgc_CycleButton__init_(var$6, $rightX, $rowY, 150, 20, $rt_s(1408), var$7, !$this.$options0.$toggleSprint ? 0 : 1, nmcgso_ControlsScreen$init$lambda$_1_3__init_0($this));
+    var$7 = $rt_wrapArray(jl_String, [$rt_s(1442), $rt_s(1443)]);
+    nmcgc_CycleButton__init_(var$6, $rightX, $rowY, 150, 20, $rt_s(1445), var$7, !$this.$options0.$toggleSprint ? 0 : 1, nmcgso_ControlsScreen$init$lambda$_1_3__init_0($this));
     $this.$addRenderableWidget(var$6);
     $row2Y = 86;
     var$6 = new nmcgc_CycleButton;
-    var$7 = $rt_wrapArray(jl_String, [$rt_s(1405), $rt_s(1406)]);
-    nmcgc_CycleButton__init_(var$6, $leftX, $row2Y, 150, 20, $rt_s(1409), var$7, !$this.$options0.$toggleAttack ? 0 : 1, nmcgso_ControlsScreen$init$lambda$_1_4__init_0($this));
+    var$7 = $rt_wrapArray(jl_String, [$rt_s(1442), $rt_s(1443)]);
+    nmcgc_CycleButton__init_(var$6, $leftX, $row2Y, 150, 20, $rt_s(1446), var$7, !$this.$options0.$toggleAttack ? 0 : 1, nmcgso_ControlsScreen$init$lambda$_1_4__init_0($this));
     $this.$addRenderableWidget(var$6);
     var$6 = new nmcgc_CycleButton;
-    var$7 = $rt_wrapArray(jl_String, [$rt_s(1405), $rt_s(1406)]);
-    nmcgc_CycleButton__init_(var$6, $rightX, $row2Y, 150, 20, $rt_s(1410), var$7, !$this.$options0.$toggleUse ? 0 : 1, nmcgso_ControlsScreen$init$lambda$_1_5__init_0($this));
+    var$7 = $rt_wrapArray(jl_String, [$rt_s(1442), $rt_s(1443)]);
+    nmcgc_CycleButton__init_(var$6, $rightX, $row2Y, 150, 20, $rt_s(1447), var$7, !$this.$options0.$toggleUse ? 0 : 1, nmcgso_ControlsScreen$init$lambda$_1_5__init_0($this));
     $this.$addRenderableWidget(var$6);
     $row3Y = 110;
     var$6 = new nmcgc_CycleButton;
-    var$7 = $rt_wrapArray(jl_String, [$rt_s(1068), $rt_s(1069)]);
-    nmcgc_CycleButton__init_(var$6, $leftX, $row3Y, 150, 20, $rt_s(1411), var$7, !$this.$options0.$autoJump ? 0 : 1, nmcgso_ControlsScreen$init$lambda$_1_6__init_0($this));
+    var$7 = $rt_wrapArray(jl_String, [$rt_s(344), $rt_s(345)]);
+    nmcgc_CycleButton__init_(var$6, $leftX, $row3Y, 150, 20, $rt_s(1448), var$7, !$this.$options0.$autoJump ? 0 : 1, nmcgso_ControlsScreen$init$lambda$_1_6__init_0($this));
     $this.$addRenderableWidget(var$6);
     $this.$addRenderableWidget(nmcgso_ControlsScreen$SprintWindowSlider__init_0($rightX, $row3Y, 150, 20, $this.$options0));
     $row4Y = 134;
     var$6 = new nmcgc_CycleButton;
-    var$7 = $rt_wrapArray(jl_String, [$rt_s(1068), $rt_s(1069)]);
-    nmcgc_CycleButton__init_(var$6, $leftX, $row4Y, 150, 20, $rt_s(1412), var$7, !$this.$options0.$operatorItemsTab ? 0 : 1, nmcgso_ControlsScreen$init$lambda$_1_7__init_0($this));
+    var$7 = $rt_wrapArray(jl_String, [$rt_s(344), $rt_s(345)]);
+    nmcgc_CycleButton__init_(var$6, $leftX, $row4Y, 150, 20, $rt_s(1449), var$7, !$this.$options0.$operatorItemsTab ? 0 : 1, nmcgso_ControlsScreen$init$lambda$_1_7__init_0($this));
     $this.$addRenderableWidget(var$6);
-    $this.$addRenderableWidget(nmcgc_Button__init_($centerX - 100 | 0, ($this.$height - 33 | 0) + 6 | 0, 200, 20, $rt_s(492), nmcgso_ControlsScreen$init$lambda$_1_8__init_0($this)));
+    $this.$addRenderableWidget(nmcgc_Button__init_($centerX - 100 | 0, ($this.$height - 33 | 0) + 6 | 0, 200, 20, $rt_s(354), nmcgso_ControlsScreen$init$lambda$_1_8__init_0($this)));
 },
 nmcgso_ControlsScreen_render = ($this, $poseStack, $mouseX, $mouseY, $partialTick) => {
     let $titleWidth;
     nleva_EaglerGuiImpl_drawSpriteTiled($rt_s(33), 0.0, 0.0, $this.$width, $this.$height, 0.0, 0.0, 32);
-    $titleWidth = nleva_EaglerGuiImpl_widthOf($rt_s(1413));
-    nleva_EaglerGuiImpl_drawText($rt_s(1413), ($this.$width / 2 | 0) - $titleWidth / 2.0, 8.0, (-1), 1);
+    $titleWidth = nleva_EaglerGuiImpl_widthOf($rt_s(1450));
+    nleva_EaglerGuiImpl_drawText($rt_s(1450), ($this.$width / 2 | 0) - $titleWidth / 2.0, 8.0, (-1), 1);
     nmcgs_Screen_render($this, $poseStack, $mouseX, $mouseY, $partialTick);
 },
 nmcgso_ControlsScreen_keyPressed = ($this, $keyCode, $scanCode, $modifiers) => {
@@ -38138,20 +39247,20 @@ nleva_SkyRenderer_clamp01 = $v => {
 },
 nleva_SkyRenderer_init = $gl => {
     nleva_SkyRenderer_$callClinit();
-    nleva_SkyRenderer_discProgram = nleva_SkyRenderer_buildProgram($gl, $rt_s(1414), $rt_s(1415), $rt_s(1416));
-    nleva_SkyRenderer_tintProgram = nleva_SkyRenderer_buildProgram($gl, $rt_s(1417), $rt_s(1418), $rt_s(1419));
-    nleva_SkyRenderer_celestialProgram = nleva_SkyRenderer_buildProgram($gl, $rt_s(1420), $rt_s(1421), $rt_s(1422));
-    nleva_SkyRenderer_starsProgram = nleva_SkyRenderer_buildProgram($gl, $rt_s(1423), $rt_s(1424), $rt_s(1425));
+    nleva_SkyRenderer_discProgram = nleva_SkyRenderer_buildProgram($gl, $rt_s(1451), $rt_s(1452), $rt_s(1453));
+    nleva_SkyRenderer_tintProgram = nleva_SkyRenderer_buildProgram($gl, $rt_s(1454), $rt_s(1455), $rt_s(1456));
+    nleva_SkyRenderer_celestialProgram = nleva_SkyRenderer_buildProgram($gl, $rt_s(1457), $rt_s(1458), $rt_s(1459));
+    nleva_SkyRenderer_starsProgram = nleva_SkyRenderer_buildProgram($gl, $rt_s(1460), $rt_s(1461), $rt_s(1462));
     if (nleva_SkyRenderer_discProgram !== null && nleva_SkyRenderer_tintProgram !== null && nleva_SkyRenderer_celestialProgram !== null && nleva_SkyRenderer_starsProgram !== null) {
-        nleva_SkyRenderer_discUMvp = nlevi_PlatformOpenGL__wglGetUniformLocation(nleva_SkyRenderer_discProgram, $rt_s(369));
-        nleva_SkyRenderer_discUColor = nlevi_PlatformOpenGL__wglGetUniformLocation(nleva_SkyRenderer_discProgram, $rt_s(1426));
-        nleva_SkyRenderer_discUFogColor = nlevi_PlatformOpenGL__wglGetUniformLocation(nleva_SkyRenderer_discProgram, $rt_s(1427));
-        nleva_SkyRenderer_tintUMvp = nlevi_PlatformOpenGL__wglGetUniformLocation(nleva_SkyRenderer_tintProgram, $rt_s(369));
-        nleva_SkyRenderer_tintUColor = nlevi_PlatformOpenGL__wglGetUniformLocation(nleva_SkyRenderer_tintProgram, $rt_s(1426));
-        nleva_SkyRenderer_celestialUMvp = nlevi_PlatformOpenGL__wglGetUniformLocation(nleva_SkyRenderer_celestialProgram, $rt_s(369));
-        nleva_SkyRenderer_celestialUColor = nlevi_PlatformOpenGL__wglGetUniformLocation(nleva_SkyRenderer_celestialProgram, $rt_s(1426));
-        nleva_SkyRenderer_starsUMvp = nlevi_PlatformOpenGL__wglGetUniformLocation(nleva_SkyRenderer_starsProgram, $rt_s(369));
-        nleva_SkyRenderer_starsUColor = nlevi_PlatformOpenGL__wglGetUniformLocation(nleva_SkyRenderer_starsProgram, $rt_s(1426));
+        nleva_SkyRenderer_discUMvp = nlevi_PlatformOpenGL__wglGetUniformLocation(nleva_SkyRenderer_discProgram, $rt_s(383));
+        nleva_SkyRenderer_discUColor = nlevi_PlatformOpenGL__wglGetUniformLocation(nleva_SkyRenderer_discProgram, $rt_s(1463));
+        nleva_SkyRenderer_discUFogColor = nlevi_PlatformOpenGL__wglGetUniformLocation(nleva_SkyRenderer_discProgram, $rt_s(1464));
+        nleva_SkyRenderer_tintUMvp = nlevi_PlatformOpenGL__wglGetUniformLocation(nleva_SkyRenderer_tintProgram, $rt_s(383));
+        nleva_SkyRenderer_tintUColor = nlevi_PlatformOpenGL__wglGetUniformLocation(nleva_SkyRenderer_tintProgram, $rt_s(1463));
+        nleva_SkyRenderer_celestialUMvp = nlevi_PlatformOpenGL__wglGetUniformLocation(nleva_SkyRenderer_celestialProgram, $rt_s(383));
+        nleva_SkyRenderer_celestialUColor = nlevi_PlatformOpenGL__wglGetUniformLocation(nleva_SkyRenderer_celestialProgram, $rt_s(1463));
+        nleva_SkyRenderer_starsUMvp = nlevi_PlatformOpenGL__wglGetUniformLocation(nleva_SkyRenderer_starsProgram, $rt_s(383));
+        nleva_SkyRenderer_starsUColor = nlevi_PlatformOpenGL__wglGetUniformLocation(nleva_SkyRenderer_starsProgram, $rt_s(1463));
         nleva_SkyRenderer_topDiscVbo = nleva_SkyRenderer_buildDisc($gl, 16.0, 0);
         nleva_SkyRenderer_bottomDiscVbo = nleva_SkyRenderer_buildDisc($gl, (-16.0), 1);
         nleva_SkyRenderer_sunriseVbo = nleva_SkyRenderer_buildSunrise($gl);
@@ -38180,7 +39289,7 @@ nleva_SkyRenderer_buildProgram = ($gl, $vshSrc, $fshSrc, $name) => {
                     break b;
                 var$6 = nlevi_PlatformOpenGL__wglGetShaderInfoLog($vs);
                 var$7 = jl_StringBuilder__init_();
-                jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$7, $rt_s(1428)), $name), $rt_s(1429)), var$6);
+                jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$7, $rt_s(1465)), $name), $rt_s(1466)), var$6);
                 var$6 = jl_StringBuilder_toString(var$7);
                 console.warn($rt_ustr(var$6));
                 var$6 = null;
@@ -38204,7 +39313,7 @@ nleva_SkyRenderer_buildProgram = ($gl, $vshSrc, $fshSrc, $name) => {
                     break c;
                 var$6 = nlevi_PlatformOpenGL__wglGetShaderInfoLog($fs);
                 var$7 = jl_StringBuilder__init_();
-                jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$7, $rt_s(1428)), $name), $rt_s(1430)), var$6);
+                jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$7, $rt_s(1465)), $name), $rt_s(1467)), var$6);
                 var$6 = jl_StringBuilder_toString(var$7);
                 console.warn($rt_ustr(var$6));
                 var$6 = null;
@@ -38241,7 +39350,7 @@ nleva_SkyRenderer_buildProgram = ($gl, $vshSrc, $fshSrc, $name) => {
         try {
             var$6 = nlevi_PlatformOpenGL__wglGetProgramInfoLog($program);
             var$7 = jl_StringBuilder__init_();
-            jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$7, $rt_s(1428)), $name), $rt_s(1431)), var$6);
+            jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$7, $rt_s(1465)), $name), $rt_s(1468)), var$6);
             var$6 = jl_StringBuilder_toString(var$7);
             console.warn($rt_ustr(var$6));
             var$6 = null;
@@ -38258,7 +39367,7 @@ nleva_SkyRenderer_buildProgram = ($gl, $vshSrc, $fshSrc, $name) => {
     }
     var$6 = $t.$getMessage();
     var$7 = jl_StringBuilder__init_();
-    jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$7, $rt_s(1428)), $name), $rt_s(1432)), var$6);
+    jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$7, $rt_s(1465)), $name), $rt_s(1469)), var$6);
     console.warn($rt_ustr(jl_StringBuilder_toString(var$7)));
     return null;
 },
@@ -38449,7 +39558,7 @@ nleva_SkyRenderer_buildStars = $gl => {
     }
     var$54 = $count / 3 | 0;
     var$57 = jl_StringBuilder__init_();
-    jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$57, $rt_s(1428)), var$54), $rt_s(1433));
+    jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$57, $rt_s(1465)), var$54), $rt_s(1470));
     console.log($rt_ustr(jl_StringBuilder_toString(var$57)));
     return nleva_SkyRenderer_upload($gl, $tris);
 },
@@ -38577,11 +39686,11 @@ nleva_SkyRenderer_pollTextures = $gl => {
         $i = 0;
         while ($i < (__safe(nleva_SkyRenderer_MOON_PHASE_NAMES).data||[]).length) {
             var$3 = jl_StringBuilder__init_();
-            jl_StringBuilder_append0(jl_StringBuilder_append(var$3, $rt_s(1434)), $i);
+            jl_StringBuilder_append0(jl_StringBuilder_append(var$3, $rt_s(1471)), $i);
             var$4 = jl_StringBuilder_toString(var$3);
             var$3 = (__safe(nleva_SkyRenderer_MOON_PHASE_NAMES).data||[])[$i];
             var$5 = jl_StringBuilder__init_();
-            jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$5, $rt_s(1435)), var$3), $rt_s(44));
+            jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$5, $rt_s(1472)), var$3), $rt_s(44));
             nleva_SkyRenderer_beginLoad$js_body$_38($rt_ustr(var$4), $rt_ustr(jl_StringBuilder_toString(var$5)));
             $i = $i + 1 | 0;
         }
@@ -38602,13 +39711,13 @@ nleva_SkyRenderer_pollTextures = $gl => {
     while ($i < 8) {
         if (otji_JSWrapper_unwrap((__safe(nleva_SkyRenderer_moonTextures).data||[])[$i]) === null) {
             var$3 = jl_StringBuilder__init_();
-            jl_StringBuilder_append0(jl_StringBuilder_append(var$3, $rt_s(1434)), $i);
+            jl_StringBuilder_append0(jl_StringBuilder_append(var$3, $rt_s(1471)), $i);
             $data = window.__eaglerSkyTextures && window.__eaglerSkyTextures[$rt_ustr(jl_StringBuilder_toString(var$3))] || null;
             if ($data !== null) {
                 if ($data.error ? 1 : 0) {
                     nleva_SkyRenderer_texturesFailed = 1;
                     var$3 = jl_StringBuilder__init_();
-                    jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$3, $rt_s(1436)), $i), $rt_s(1437));
+                    jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$3, $rt_s(1473)), $i), $rt_s(1474));
                     console.warn($rt_ustr(jl_StringBuilder_toString(var$3)));
                     return;
                 }
@@ -38764,7 +39873,7 @@ nleva_SkyRenderer_scale = ($x, $y, $z, $out) => {
 nleva_SkyRenderer__clinit_ = () => {
 try {
 
-    nleva_SkyRenderer_MOON_PHASE_NAMES = $rt_wrapArray(jl_String, [$rt_s(1438), $rt_s(1439), $rt_s(1440), $rt_s(1441), $rt_s(1442), $rt_s(1443), $rt_s(1444), $rt_s(1445)]);
+    nleva_SkyRenderer_MOON_PHASE_NAMES = $rt_wrapArray(jl_String, [$rt_s(1475), $rt_s(1476), $rt_s(1477), $rt_s(1478), $rt_s(1479), $rt_s(1480), $rt_s(1481), $rt_s(1482)]);
     nleva_SkyRenderer_initialized = 0;
     nleva_SkyRenderer_discProgram = null;
     nleva_SkyRenderer_discUColor = null;
@@ -38819,11 +39928,11 @@ nleva_SkyRenderer_beginLoad$js_body$_38 = (var$1, var$2) => {
 };
 function nmn_Connection$connect$lambda$_1_0() {
     jl_Object.call(this);
-    this.$_06 = null;
+    this.$_010 = null;
 }
 let nmn_Connection$connect$lambda$_1_0__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_06 = var$1;
+    var$0.$_010 = var$1;
 },
 nmn_Connection$connect$lambda$_1_0__init_0 = var_0 => {
     let var_1 = new nmn_Connection$connect$lambda$_1_0();
@@ -38831,7 +39940,7 @@ nmn_Connection$connect$lambda$_1_0__init_0 = var_0 => {
     return var_1;
 },
 nmn_Connection$connect$lambda$_1_0_call = (var$0, var$1) => {
-    nmn_Connection_lambda$connect$0(var$0.$_06, var$1);
+    nmn_Connection_lambda$connect$0(var$0.$_010, var$1);
 },
 nmn_Connection$connect$lambda$_1_0_call$exported$0 = (var$1, var$2) => {
     var$1.$call1(var$2);
@@ -38985,9 +40094,9 @@ nmcgs_CreateWorldScreen_init = $this => {
     nmcgs_CreateWorldScreen_applyTabVisibility($this);
     nmcgs_CreateWorldScreen_applyGameModeLocks($this);
     $footerY = ($this.$height - 33 | 0) + 6 | 0;
-    $create = nmcgc_Button__init_($centerX - 154 | 0, $footerY, 150, 20, $rt_s(1362), nmcgs_CreateWorldScreen$init$lambda$_1_0__init_0($this));
+    $create = nmcgc_Button__init_($centerX - 154 | 0, $footerY, 150, 20, $rt_s(1399), nmcgs_CreateWorldScreen$init$lambda$_1_0__init_0($this));
     $this.$addRenderableWidget($create);
-    $cancel = nmcgc_Button__init_($centerX + 4 | 0, $footerY, 150, 20, $rt_s(946), nmcgs_CreateWorldScreen$init$lambda$_1_1__init_0($this));
+    $cancel = nmcgc_Button__init_($centerX + 4 | 0, $footerY, 150, 20, $rt_s(414), nmcgs_CreateWorldScreen$init$lambda$_1_1__init_0($this));
     $this.$addRenderableWidget($cancel);
     if ($this.$nameEdit !== null && !$this.$selectedTab)
         $this.$nameEdit.$setFocused(1);
@@ -39001,20 +40110,20 @@ nmcgs_CreateWorldScreen_contentY = ($this, $contentHeight) => {
 nmcgs_CreateWorldScreen_layoutGameTab = ($this, $centerX) => {
     let $y0, var$3, var$4, var$5, var$6;
     $y0 = nmcgs_CreateWorldScreen_contentY($this, 109);
-    $this.$nameEdit = nmcgc_EditBox__init_0($centerX - 104 | 0, $y0 + 13 | 0, 208, 20, $rt_s(1446));
-    $this.$nameEdit.$setValue0($rt_s(468));
+    $this.$nameEdit = nmcgc_EditBox__init_0($centerX - 104 | 0, $y0 + 13 | 0, 208, 20, $rt_s(1483));
+    $this.$nameEdit.$setValue0($rt_s(487));
     nmcgs_CreateWorldScreen_registerTabWidget($this, 0, $this.$nameEdit);
     var$3 = new nmcgc_CycleButton;
     var$4 = $centerX - 105 | 0;
-    nmcgc_CycleButton__init_(var$3, var$4, $y0 + 41 | 0, 210, 20, $rt_s(1447), nmcgs_CreateWorldScreen_GAME_MODES, $this.$gameModeIndex, nmcgs_CreateWorldScreen$layoutGameTab$lambda$_3_0__init_0($this));
+    nmcgc_CycleButton__init_(var$3, var$4, $y0 + 41 | 0, 210, 20, $rt_s(1484), nmcgs_CreateWorldScreen_GAME_MODES, $this.$gameModeIndex, nmcgs_CreateWorldScreen$layoutGameTab$lambda$_3_0__init_0($this));
     $this.$gameModeButton = var$3;
     nmcgs_CreateWorldScreen_registerTabWidget($this, 0, $this.$gameModeButton);
-    $this.$difficultyButton = nmcgc_CycleButton__init_0(var$4, $y0 + 69 | 0, 210, 20, $rt_s(1448), nmcgs_CreateWorldScreen_DIFFICULTIES, $this.$difficultyIndex, nmcgs_CreateWorldScreen$layoutGameTab$lambda$_3_1__init_0($this));
+    $this.$difficultyButton = nmcgc_CycleButton__init_0(var$4, $y0 + 69 | 0, 210, 20, $rt_s(1485), nmcgs_CreateWorldScreen_DIFFICULTIES, $this.$difficultyIndex, nmcgs_CreateWorldScreen$layoutGameTab$lambda$_3_1__init_0($this));
     nmcgs_CreateWorldScreen_registerTabWidget($this, 0, $this.$difficultyButton);
     var$3 = new nmcgc_CycleButton;
     var$5 = $y0 + 97 | 0;
-    var$6 = $rt_wrapArray(jl_String, [$rt_s(1068), $rt_s(1069)]);
-    nmcgc_CycleButton__init_(var$3, var$4, var$5, 210, 20, $rt_s(1449), var$6, !$this.$allowCommands ? 0 : 1, nmcgs_CreateWorldScreen$layoutGameTab$lambda$_3_2__init_0($this));
+    var$6 = $rt_wrapArray(jl_String, [$rt_s(344), $rt_s(345)]);
+    nmcgc_CycleButton__init_(var$3, var$4, var$5, 210, 20, $rt_s(1486), var$6, !$this.$allowCommands ? 0 : 1, nmcgs_CreateWorldScreen$layoutGameTab$lambda$_3_2__init_0($this));
     $this.$allowCommandsButton = var$3;
     nmcgs_CreateWorldScreen_registerTabWidget($this, 0, $this.$allowCommandsButton);
 },
@@ -39022,25 +40131,25 @@ nmcgs_CreateWorldScreen_layoutWorldTab = ($this, $centerX) => {
     let $y0, $gridLeft, $seedLabelY, var$5, var$6, var$7, var$8, var$9, var$10;
     $y0 = nmcgs_CreateWorldScreen_contentY($this, 113);
     $gridLeft = $centerX - 155 | 0;
-    $this.$worldTypeButton = nmcgc_CycleButton__init_0($gridLeft, $y0, 150, 20, $rt_s(1450), nmcgs_CreateWorldScreen_WORLD_TYPES, 0, null);
+    $this.$worldTypeButton = nmcgc_CycleButton__init_0($gridLeft, $y0, 150, 20, $rt_s(1487), nmcgs_CreateWorldScreen_WORLD_TYPES, 0, null);
     nmcgs_CreateWorldScreen_registerTabWidget($this, 1, $this.$worldTypeButton);
-    $this.$customizeTypeButton = nmcgc_Button__init_($gridLeft + 160 | 0, $y0, 150, 20, $rt_s(1451), nmcgs_CreateWorldScreen$layoutWorldTab$lambda$_4_0__init_0());
+    $this.$customizeTypeButton = nmcgc_Button__init_($gridLeft + 160 | 0, $y0, 150, 20, $rt_s(1488), nmcgs_CreateWorldScreen$layoutWorldTab$lambda$_4_0__init_0());
     $this.$customizeTypeButton.$setActive(0);
     nmcgs_CreateWorldScreen_registerTabWidget($this, 1, $this.$customizeTypeButton);
     $seedLabelY = $y0 + 28 | 0;
-    $this.$seedEdit = nmcgc_EditBox__init_0($centerX - 154 | 0, $seedLabelY + 13 | 0, 308, 20, $rt_s(1452));
+    $this.$seedEdit = nmcgc_EditBox__init_0($centerX - 154 | 0, $seedLabelY + 13 | 0, 308, 20, $rt_s(1489));
     $this.$seedEdit.$setValue0($rt_s(74));
     nmcgs_CreateWorldScreen_registerTabWidget($this, 1, $this.$seedEdit);
     var$5 = new nmcgc_CycleButton;
     var$6 = ($gridLeft + 310 | 0) - 44 | 0;
     var$7 = $y0 + 69 | 0;
-    var$8 = $rt_wrapArray(jl_String, [$rt_s(1069), $rt_s(1068)]);
+    var$8 = $rt_wrapArray(jl_String, [$rt_s(345), $rt_s(344)]);
     nmcgc_CycleButton__init_(var$5, var$6, var$7, 44, 20, $rt_s(74), var$8, !$this.$generateStructures0 ? 1 : 0, nmcgs_CreateWorldScreen$layoutWorldTab$lambda$_4_1__init_0($this));
     $this.$generateStructuresButton = var$5;
     nmcgs_CreateWorldScreen_registerTabWidget($this, 1, $this.$generateStructuresButton);
     var$9 = new nmcgc_CycleButton;
     var$7 = (var$7 + 20 | 0) + 4 | 0;
-    var$10 = $rt_wrapArray(jl_String, [$rt_s(1069), $rt_s(1068)]);
+    var$10 = $rt_wrapArray(jl_String, [$rt_s(345), $rt_s(344)]);
     nmcgc_CycleButton__init_(var$9, var$6, var$7, 44, 20, $rt_s(74), var$10, !$this.$bonusChest0 ? 1 : 0, nmcgs_CreateWorldScreen$layoutWorldTab$lambda$_4_2__init_0($this));
     $this.$bonusChestButton = var$9;
     nmcgs_CreateWorldScreen_registerTabWidget($this, 1, $this.$bonusChestButton);
@@ -39050,9 +40159,9 @@ nmcgs_CreateWorldScreen_layoutMoreTab = ($this, $centerX) => {
     $y0 = nmcgs_CreateWorldScreen_contentY($this, 76);
     $labels = $rt_createArray(jl_String, 3);
     var$4 = (__safe($labels).data||[]);
-    var$4[0] = $rt_s(1453);
-    var$4[1] = $rt_s(1454);
-    var$4[2] = $rt_s(1455);
+    var$4[0] = $rt_s(1490);
+    var$4[1] = $rt_s(1491);
+    var$4[2] = $rt_s(1492);
     $i = 0;
     while ($i < var$4.length) {
         $button = nmcgc_Button__init_($centerX - 105 | 0, $y0 + ($i * 28 | 0) | 0, 210, 20, var$4[$i], nmcgs_CreateWorldScreen$layoutMoreTab$lambda$_5_0__init_0());
@@ -39095,7 +40204,7 @@ nmcgs_CreateWorldScreen_onCreate = $this => {
     let $name, $seed, var$3, var$4, var$5, var$6, var$7, var$8, $summary;
     if ($this.$minecraft === null)
         return;
-    $name = $this.$nameEdit !== null && !jl_String_isEmpty(jl_String_trim($this.$nameEdit.$getValue1())) ? jl_String_trim($this.$nameEdit.$getValue1()) : $rt_s(468);
+    $name = $this.$nameEdit !== null && !jl_String_isEmpty(jl_String_trim($this.$nameEdit.$getValue1())) ? jl_String_trim($this.$nameEdit.$getValue1()) : $rt_s(487);
     $seed = $this.$seedEdit === null ? $rt_s(74) : $this.$seedEdit.$getValue1();
     nmcgs_CreateWorldScreen_$callClinit();
     var$3 = (__safe(nmcgs_CreateWorldScreen_GAME_MODES).data||[])[$this.$gameModeIndex];
@@ -39105,7 +40214,7 @@ nmcgs_CreateWorldScreen_onCreate = $this => {
     var$7 = $this.$worldTypeButton;
     var$7 = var$6[var$7.$getIndex()];
     var$8 = jl_StringBuilder__init_();
-    jl_StringBuilder_append1(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append3(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$8, $rt_s(1456)), $name), $rt_s(1457)), var$3), $rt_s(1458)), var$4), $rt_s(1459)), var$5), $rt_s(1460)), var$7), $rt_s(1461)), $seed), 41);
+    jl_StringBuilder_append1(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append3(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$8, $rt_s(1493)), $name), $rt_s(1494)), var$3), $rt_s(1495)), var$4), $rt_s(1496)), var$5), $rt_s(1497)), var$7), $rt_s(1498)), $seed), 41);
     var$3 = jl_StringBuilder_toString(var$8);
     console.log($rt_ustr(var$3));
     $summary = nlev_WorldStorage$WorldSummary__init_();
@@ -39140,21 +40249,21 @@ nmcgs_CreateWorldScreen_render = ($this, $poseStack, $mouseX, $mouseY, $partialT
         nleva_EaglerGuiImpl_fillRect(0.0, 22.0, $this.$width, 2.0, (-16777216));
     if ($this.$selectedTab == 1 && $this.$generateStructuresButton !== null) {
         $labelY = $this.$generateStructuresButton.$getY0() + 6 | 0;
-        nleva_EaglerGuiImpl_drawText($rt_s(1462), nmcgs_CreateWorldScreen_centerX($this) - 155 | 0, $labelY, (-1), 0);
+        nleva_EaglerGuiImpl_drawText($rt_s(1499), nmcgs_CreateWorldScreen_centerX($this) - 155 | 0, $labelY, (-1), 0);
         $bonusY = $this.$bonusChestButton.$getY0() + 6 | 0;
-        nleva_EaglerGuiImpl_drawText($rt_s(1463), nmcgs_CreateWorldScreen_centerX($this) - 155 | 0, $bonusY, (-1), 0);
+        nleva_EaglerGuiImpl_drawText($rt_s(1500), nmcgs_CreateWorldScreen_centerX($this) - 155 | 0, $bonusY, (-1), 0);
     }
     if ($this.$nameEdit !== null && !$this.$selectedTab) {
         var$11 = nmcgs_CreateWorldScreen_centerX($this);
         var$12 = $this.$nameEdit;
         var$13 = (var$12.$getY0() - 8 | 0) - 4 | 0;
-        nmcgs_CreateWorldScreen_drawCenteredLabel($this, $rt_s(1446), var$11, var$13);
+        nmcgs_CreateWorldScreen_drawCenteredLabel($this, $rt_s(1483), var$11, var$13);
     }
     if ($this.$seedEdit !== null && $this.$selectedTab == 1) {
         var$11 = nmcgs_CreateWorldScreen_centerX($this);
         var$12 = $this.$seedEdit;
         var$13 = (var$12.$getY0() - 8 | 0) - 4 | 0;
-        nmcgs_CreateWorldScreen_drawCenteredLabel($this, $rt_s(1464), var$11, var$13);
+        nmcgs_CreateWorldScreen_drawCenteredLabel($this, $rt_s(1501), var$11, var$13);
     }
     nmcgs_Screen_render($this, $poseStack, $mouseX, $mouseY, $partialTick);
 },
@@ -39206,9 +40315,9 @@ nmcgs_CreateWorldScreen_keyPressed = ($this, $keyCode, $scanCode, $modifiers) =>
     return nmcgs_Screen_keyPressed($this, $keyCode, $scanCode, $modifiers);
 },
 nmcgs_CreateWorldScreen_charTyped = ($this, $codePoint, $modifiers) => {
-    if ($this.$nameEdit !== null && $this.$nameEdit.$charTyped($codePoint))
+    if ($this.$nameEdit !== null && $this.$nameEdit.$charTyped0($codePoint))
         return 1;
-    if ($this.$seedEdit !== null && $this.$seedEdit.$charTyped($codePoint))
+    if ($this.$seedEdit !== null && $this.$seedEdit.$charTyped0($codePoint))
         return 1;
     return nmcgs_Screen_charTyped($this, $codePoint, $modifiers);
 },
@@ -39246,10 +40355,10 @@ nmcgs_CreateWorldScreen_lambda$init$0 = ($this, $button) => {
 nmcgs_CreateWorldScreen__clinit_ = () => {
 try {
 
-    nmcgs_CreateWorldScreen_TAB_LABELS = $rt_wrapArray(jl_String, [$rt_s(1465), $rt_s(1466), $rt_s(1467)]);
-    nmcgs_CreateWorldScreen_GAME_MODES = $rt_wrapArray(jl_String, [$rt_s(956), $rt_s(1468), $rt_s(1469)]);
-    nmcgs_CreateWorldScreen_DIFFICULTIES = $rt_wrapArray(jl_String, [$rt_s(1470), $rt_s(1471), $rt_s(1371), $rt_s(1472)]);
-    nmcgs_CreateWorldScreen_WORLD_TYPES = $rt_wrapArray(jl_String, [$rt_s(1473), $rt_s(1474), $rt_s(1475), $rt_s(1476)]);
+    nmcgs_CreateWorldScreen_TAB_LABELS = $rt_wrapArray(jl_String, [$rt_s(1502), $rt_s(1503), $rt_s(1504)]);
+    nmcgs_CreateWorldScreen_GAME_MODES = $rt_wrapArray(jl_String, [$rt_s(980), $rt_s(1505), $rt_s(1506)]);
+    nmcgs_CreateWorldScreen_DIFFICULTIES = $rt_wrapArray(jl_String, [$rt_s(1507), $rt_s(1508), $rt_s(1408), $rt_s(1509)]);
+    nmcgs_CreateWorldScreen_WORLD_TYPES = $rt_wrapArray(jl_String, [$rt_s(1510), $rt_s(1511), $rt_s(1512), $rt_s(1513)]);
 
 } catch(__e) { if(typeof window!=="undefined"){if(!window.__eaglerClinitErrors)window.__eaglerClinitErrors=0;if(window.__eaglerClinitErrors<10)console.warn("[ClinitWrap] "+(__e&&__e.message?__e.message:String(__e)));window.__eaglerClinitErrors++;} }},
 nlevi_PlatformAudio = $rt_classWithoutFields(),
@@ -39322,7 +40431,7 @@ nlevi_PlatformAudio__init = () => {
                 var$3 = nlevi_PlatformAudio_sampleRate;
                 var$4 = nlevi_PlatformAudio_audioWorkletAvailable;
                 var$5 = jl_StringBuilder__init_();
-                jl_StringBuilder_append1(jl_StringBuilder_append3(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$5, $rt_s(1477)), var$3), $rt_s(1478)), var$4), 41);
+                jl_StringBuilder_append1(jl_StringBuilder_append3(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$5, $rt_s(1514)), var$3), $rt_s(1515)), var$4), 41);
                 console.log($rt_ustr(jl_StringBuilder_toString(var$5)));
                 break a;
             } catch ($$e) {
@@ -39337,7 +40446,7 @@ nlevi_PlatformAudio__init = () => {
         }
         var$5 = $t.$getMessage();
         var$6 = jl_StringBuilder__init_();
-        jl_StringBuilder_append(jl_StringBuilder_append(var$6, $rt_s(1479)), var$5);
+        jl_StringBuilder_append(jl_StringBuilder_append(var$6, $rt_s(1516)), var$5);
         console.warn($rt_ustr(jl_StringBuilder_toString(var$6)));
         nlevi_PlatformAudio_initialized = 0;
     }
@@ -39468,15 +40577,15 @@ jur_UMultiLineEOLSet_hasConsumed = ($this, $matchResult) => {
     return $res;
 },
 jur_UMultiLineEOLSet_getName = $this => {
-    return $rt_s(1480);
+    return $rt_s(1517);
 };
 function nmc_Minecraft$_init_$lambda$_0_0() {
     jl_Object.call(this);
-    this.$_043 = null;
+    this.$_059 = null;
 }
 let nmc_Minecraft$_init_$lambda$_0_0__init_ = (var$0, var$1) => {
     jl_Object__init_(var$0);
-    var$0.$_043 = var$1;
+    var$0.$_059 = var$1;
 },
 nmc_Minecraft$_init_$lambda$_0_0__init_0 = var_0 => {
     let var_1 = new nmc_Minecraft$_init_$lambda$_0_0();
@@ -39484,7 +40593,7 @@ nmc_Minecraft$_init_$lambda$_0_0__init_0 = var_0 => {
     return var_1;
 },
 nmc_Minecraft$_init_$lambda$_0_0_onKeyEvent = (var$0, var$1, var$2, var$3) => {
-    nmc_Minecraft_lambda$new$0(var$0.$_043, var$1, var$2, var$3);
+    nmc_Minecraft_lambda$new$0(var$0.$_059, var$1, var$2, var$3);
 },
 otcit_DoubleAnalyzer = $rt_classWithoutFields(),
 otcit_DoubleAnalyzer_MAX_MANTISSA = Long_ZERO,
@@ -39712,7 +40821,7 @@ cmbp_DisplayData_getHeight = $this => {
 function nmc_Minecraft() {
     let a = this; jl_Object.call(a);
     a.$gameConfig = null;
-    a.$user0 = null;
+    a.$user = null;
     a.$window = null;
     a.$options7 = null;
     a.$gameRenderer = null;
@@ -39750,16 +40859,16 @@ nmc_Minecraft__init_ = ($this, $gameConfig) => {
     console.log("[Minecraft] Constructing Minecraft instance...");
     a: {
         try {
-            $this.$user0 = $gameConfig.$user === null ? nmc_Minecraft_createDefaultUser() : $gameConfig.$user.$user1;
-            var$2 = $this.$user0.$getName();
+            $this.$user = $gameConfig.$user0 === null ? nmc_Minecraft_createDefaultUser() : $gameConfig.$user0.$user1;
+            var$2 = $this.$user.$getName();
             var$3 = jl_StringBuilder__init_();
-            jl_StringBuilder_append(jl_StringBuilder_append(var$3, $rt_s(1481)), var$2);
+            jl_StringBuilder_append(jl_StringBuilder_append(var$3, $rt_s(1518)), var$2);
             console.log($rt_ustr(jl_StringBuilder_toString(var$3)));
-            $this.$window = cmbp_Window__init_0($this, null, $gameConfig.$display, $rt_s(1482));
+            $this.$window = cmbp_Window__init_0($this, null, $gameConfig.$display, $rt_s(1519));
             var$4 = $this.$window.$getWidth();
             var$5 = $this.$window.$getHeight();
             var$2 = jl_StringBuilder__init_();
-            jl_StringBuilder_append0(jl_StringBuilder_append1(jl_StringBuilder_append0(jl_StringBuilder_append(var$2, $rt_s(1483)), var$4), 120), var$5);
+            jl_StringBuilder_append0(jl_StringBuilder_append1(jl_StringBuilder_append0(jl_StringBuilder_append(var$2, $rt_s(1520)), var$4), 120), var$5);
             console.log($rt_ustr(jl_StringBuilder_toString(var$2)));
             $this.$window.$setGuiScale($this.$window.$calculateScale(2147483647, 0));
             var$4 = $this.$window.$getGuiScale();
@@ -39767,10 +40876,10 @@ nmc_Minecraft__init_ = ($this, $gameConfig) => {
             var$5 = var$2.$getGuiScaledWidth();
             var$6 = $this.$window.$getGuiScaledHeight();
             var$2 = jl_StringBuilder__init_();
-            jl_StringBuilder_append0(jl_StringBuilder_append1(jl_StringBuilder_append0(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$2, $rt_s(1484)), var$4), $rt_s(1485)), var$5), 120), var$6);
+            jl_StringBuilder_append0(jl_StringBuilder_append1(jl_StringBuilder_append0(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$2, $rt_s(1521)), var$4), $rt_s(1522)), var$5), 120), var$6);
             var$2 = jl_StringBuilder_toString(var$2);
             console.log($rt_ustr(var$2));
-            $this.$options7 = nmc_Options__init_0($this, ji_File__init_($rt_s(1118)));
+            $this.$options7 = nmc_Options__init_0($this, ji_File__init_($rt_s(1156)));
             console.log("[Minecraft] Options loaded");
             $this.$textureManager = nmcr_TextureManager__init_0();
             $this.$soundManager = nmcs_SoundManager__init_0();
@@ -39808,7 +40917,7 @@ nmc_Minecraft__init_ = ($this, $gameConfig) => {
     }
     var$2 = $t.$getMessage();
     var$3 = jl_StringBuilder__init_();
-    jl_StringBuilder_append(jl_StringBuilder_append(var$3, $rt_s(1486)), var$2);
+    jl_StringBuilder_append(jl_StringBuilder_append(var$3, $rt_s(1523)), var$2);
     console.error($rt_ustr(jl_StringBuilder_toString(var$3)));
     $stack = $t.$getStackTrace();
     $i = 0;
@@ -39818,11 +40927,11 @@ nmc_Minecraft__init_ = ($this, $gameConfig) => {
             break;
         var$2 = jl_StackTraceElement_toString(var$10[$i]);
         var$3 = jl_StringBuilder__init_();
-        jl_StringBuilder_append(jl_StringBuilder_append(var$3, $rt_s(1110)), var$2);
+        jl_StringBuilder_append(jl_StringBuilder_append(var$3, $rt_s(1148)), var$2);
         console.error($rt_ustr(jl_StringBuilder_toString(var$3)));
         $i = $i + 1 | 0;
     }
-    $rt_throw(jl_RuntimeException__init_3($rt_s(1487), $t));
+    $rt_throw(jl_RuntimeException__init_3($rt_s(1524), $t));
 },
 nmc_Minecraft__init_0 = var_0 => {
     let var_1 = new nmc_Minecraft();
@@ -39835,7 +40944,7 @@ nmc_Minecraft_createDefaultUser = () => {
     var$2 = nlev_EaglerProfile_getUsername();
     var$3 = ju_UUID_randomUUID();
     var$4 = ju_Optional_empty();
-    nmc_User__init_(var$1, var$2, var$3, $rt_s(358), var$4, ju_Optional_empty());
+    nmc_User__init_(var$1, var$2, var$3, $rt_s(372), var$4, ju_Optional_empty());
     return var$1;
 },
 nmc_Minecraft_getInstance = () => {
@@ -39892,12 +41001,12 @@ nmc_Minecraft_tick = $this => {
                         if (!(var$5 instanceof jl_String))
                             break d;
                         var$2 = jl_StringBuilder__init_();
-                        jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(1488)), var$5);
+                        jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(1525)), var$5);
                         console.log($rt_ustr(jl_StringBuilder_toString(var$2)));
                         $dead = $this.$connection0;
                         nmc_Minecraft_leaveWorldQuietly($this);
                         $dead.$disconnect(var$5);
-                        $this.$setScreen(nmcgsm_DisconnectedScreen__init_($rt_s(1040), var$5, nmcgs_TitleScreen__init_()));
+                        $this.$setScreen(nmcgsm_DisconnectedScreen__init_($rt_s(1080), var$5, nmcgs_TitleScreen__init_()));
                     } catch ($$e) {
                         $$je = $rt_wrapException($$e);
                         if ($$je instanceof jl_Throwable) {
@@ -40025,7 +41134,7 @@ nmc_Minecraft_tick = $this => {
         }
         var$2 = $t.$getMessage();
         var$5 = jl_StringBuilder__init_();
-        jl_StringBuilder_append(jl_StringBuilder_append(var$5, $rt_s(1489)), var$2);
+        jl_StringBuilder_append(jl_StringBuilder_append(var$5, $rt_s(1526)), var$2);
         console.warn($rt_ustr(jl_StringBuilder_toString(var$5)));
     }
 },
@@ -40047,7 +41156,7 @@ nmc_Minecraft_render = ($this, $renderLevel) => {
                 $t = $$je;
                 var$2 = $t.$getMessage();
                 var$7 = jl_StringBuilder__init_();
-                jl_StringBuilder_append(jl_StringBuilder_append(var$7, $rt_s(1490)), var$2);
+                jl_StringBuilder_append(jl_StringBuilder_append(var$7, $rt_s(1527)), var$2);
                 console.warn($rt_ustr(jl_StringBuilder_toString(var$7)));
                 break a;
             } else {
@@ -40087,7 +41196,7 @@ nmc_Minecraft_syncCanvasSize = $this => {
                 return;
         }
         var$4 = jl_StringBuilder__init_();
-        jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append1(jl_StringBuilder_append0(jl_StringBuilder_append(var$4, $rt_s(1491)), $drawableW), 120), $drawableH), $rt_s(1492)), $newScale), $rt_s(1493));
+        jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append1(jl_StringBuilder_append0(jl_StringBuilder_append(var$4, $rt_s(1528)), $drawableW), 120), $drawableH), $rt_s(1529)), $newScale), $rt_s(1530));
         console.log($rt_ustr(jl_StringBuilder_toString(var$4)));
         $this.$resizeDisplay();
         return;
@@ -40098,6 +41207,9 @@ nmc_Minecraft_getWindow = $this => {
 },
 nmc_Minecraft_getOptions = $this => {
     return $this.$options7;
+},
+nmc_Minecraft_getUser = $this => {
+    return $this.$user;
 },
 nmc_Minecraft_getFps = $this => {
     return $this.$currentFps;
@@ -40117,7 +41229,7 @@ nmc_Minecraft_disconnect = $this => {
     let var$1, $clientLevel;
     console.log("[Minecraft] disconnect -> title screen");
     if ($this.$connection0 !== null) {
-        $this.$connection0.$disconnect($rt_s(944));
+        $this.$connection0.$disconnect($rt_s(969));
         $this.$connection0 = null;
     }
     var$1 = $this.$level;
@@ -40154,7 +41266,7 @@ nmc_Minecraft_getLevelRenderer = $this => {
 nmc_Minecraft_worldGameModeName = $levelName => {
     let $summary;
     $summary = nlev_WorldStorage_findWorld($levelName);
-    return $summary === null ? $rt_s(956) : $summary.$gameMode0;
+    return $summary === null ? $rt_s(980) : $summary.$gameMode0;
 },
 nmc_Minecraft_doWorldLoad = ($this, $levelName) => {
     let var$2, $clientLevel, var$4, $creative, var$6, var$7, var$8, $t, $stack, $i, var$12, $$je;
@@ -40163,14 +41275,14 @@ nmc_Minecraft_doWorldLoad = ($this, $levelName) => {
         return;
     }
     var$2 = jl_StringBuilder__init_();
-    jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(1494)), $levelName);
+    jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(1531)), $levelName);
     console.log($rt_ustr(jl_StringBuilder_toString(var$2)));
     a: {
         try {
-            $clientLevel = nmcm_ClientLevel__init_1($levelName, $rt_s(469));
+            $clientLevel = nmcm_ClientLevel__init_1($levelName, $rt_s(488));
             $this.$setLevel($clientLevel);
             var$4 = nmc_Minecraft_worldGameModeName($levelName);
-            $creative = jl_String_equals($rt_s(1469), var$4);
+            $creative = jl_String_equals($rt_s(1506), var$4);
             $this.$player = nmcp_LocalPlayer__init_0($this, $creative);
             var$2 = $this.$player;
             var$6 = $clientLevel.$getSpawnX();
@@ -40187,7 +41299,7 @@ nmc_Minecraft_doWorldLoad = ($this, $levelName) => {
             var$7 = $this.$player.$y0;
             var$8 = $this.$player.$z;
             var$4 = jl_StringBuilder__init_();
-            jl_StringBuilder_append1(jl_StringBuilder_append5(jl_StringBuilder_append1(jl_StringBuilder_append5(jl_StringBuilder_append1(jl_StringBuilder_append5(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$4, $rt_s(1495)), var$2), $rt_s(1496)), var$6), 32), var$7), 32), var$8), 41);
+            jl_StringBuilder_append1(jl_StringBuilder_append5(jl_StringBuilder_append1(jl_StringBuilder_append5(jl_StringBuilder_append1(jl_StringBuilder_append5(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$4, $rt_s(1532)), var$2), $rt_s(1533)), var$6), 32), var$7), 32), var$8), 41);
             console.log($rt_ustr(jl_StringBuilder_toString(var$4)));
         } catch ($$e) {
             $$je = $rt_wrapException($$e);
@@ -40202,7 +41314,7 @@ nmc_Minecraft_doWorldLoad = ($this, $levelName) => {
     }
     var$2 = $t.$getMessage();
     var$4 = jl_StringBuilder__init_();
-    jl_StringBuilder_append(jl_StringBuilder_append(var$4, $rt_s(1497)), var$2);
+    jl_StringBuilder_append(jl_StringBuilder_append(var$4, $rt_s(1534)), var$2);
     console.error($rt_ustr(jl_StringBuilder_toString(var$4)));
     $stack = $t.$getStackTrace();
     $i = 0;
@@ -40212,11 +41324,11 @@ nmc_Minecraft_doWorldLoad = ($this, $levelName) => {
             break;
         var$2 = jl_StackTraceElement_toString(var$12[$i]);
         var$4 = jl_StringBuilder__init_();
-        jl_StringBuilder_append(jl_StringBuilder_append(var$4, $rt_s(1110)), var$2);
+        jl_StringBuilder_append(jl_StringBuilder_append(var$4, $rt_s(1148)), var$2);
         console.error($rt_ustr(jl_StringBuilder_toString(var$4)));
         $i = $i + 1 | 0;
     }
-    $rt_throw(jl_RuntimeException__init_3($rt_s(1498), $t));
+    $rt_throw(jl_RuntimeException__init_3($rt_s(1535), $t));
 },
 nmc_Minecraft_setLevel = ($this, $clientLevel) => {
     $this.$level = $clientLevel;
@@ -40228,7 +41340,7 @@ nmc_Minecraft_doMultiplayerJoin = ($this, $connection, $serverAddress, $entityId
         return;
     }
     var$13 = jl_StringBuilder__init_();
-    jl_StringBuilder_append1(jl_StringBuilder_append0(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$13, $rt_s(1499)), $serverAddress), $rt_s(1500)), $entityId), $rt_s(1501)), $gameMode), 41);
+    jl_StringBuilder_append1(jl_StringBuilder_append0(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$13, $rt_s(1536)), $serverAddress), $rt_s(1537)), $entityId), $rt_s(1538)), $gameMode), 41);
     console.log($rt_ustr(jl_StringBuilder_toString(var$13)));
     $this.$connection0 = $connection;
     $clientLevel = nmcm_ClientLevel_createRemote($serverAddress);
@@ -40245,7 +41357,7 @@ nmc_Minecraft_doMultiplayerJoin = ($this, $connection, $serverAddress, $entityId
     $this.$setScreen(null);
     var$13 = jl_String_valueOf1($clientLevel);
     var$16 = jl_StringBuilder__init_();
-    jl_StringBuilder_append(jl_StringBuilder_append(var$16, $rt_s(1502)), var$13);
+    jl_StringBuilder_append(jl_StringBuilder_append(var$16, $rt_s(1539)), var$13);
     console.log($rt_ustr(jl_StringBuilder_toString(var$16)));
 },
 nmc_Minecraft_isMultiplayer = $this => {
@@ -40266,7 +41378,7 @@ nmc_Minecraft_startUseItem = $this => {
         var$4 = $this.$hitResultBlock.$blockZ;
         var$2 = $level.$getBlockState(var$2, var$3, var$4);
         $target = nmwlb_Blocks_byId(var$2);
-        if (jl_String_equals($target.$name5, $rt_s(895))) {
+        if (jl_String_equals($target.$name6, $rt_s(920))) {
             $this.$setScreen(nmcgsi_CraftingTableScreen__init_0());
             return;
         }
@@ -40409,7 +41521,7 @@ jur_EOLSet_hasConsumed = ($this, $matchResult) => {
     return $res;
 },
 jur_EOLSet_getName = $this => {
-    return $rt_s(465);
+    return $rt_s(484);
 },
 otr_StringInfo = $rt_classWithoutFields(otrr_ReflectionInfo);
 function jur_Lexer() {
@@ -40828,7 +41940,7 @@ jur_Lexer_movePointer = $this => {
                                         if ($nonCap > 57)
                                             break a;
                                         if ($nameBuilder === null) {
-                                            var$8 = jur_PatternSyntaxException__init_($rt_s(1503), $this.$toString(), $this.$index0);
+                                            var$8 = jur_PatternSyntaxException__init_($rt_s(1540), $this.$toString(), $this.$index0);
                                             $rt_throw(var$8);
                                         }
                                         $nameBuilder.$append0($nonCap);
@@ -40919,7 +42031,7 @@ jur_Lexer_parseCharClassName = $this => {
         if ($this.$pattern0.data[$this.$index0] != 123) {
             var$2 = jl_String__init_0($this.$pattern0, jur_Lexer_nextIndex($this), 1);
             var$3 = jl_StringBuilder__init_();
-            jl_StringBuilder_append(jl_StringBuilder_append(var$3, $rt_s(1504)), var$2);
+            jl_StringBuilder_append(jl_StringBuilder_append(var$3, $rt_s(1541)), var$2);
             return jl_StringBuilder_toString(var$3);
         }
         jur_Lexer_nextIndex($this);
@@ -40940,15 +42052,15 @@ jur_Lexer_parseCharClassName = $this => {
     $res = $sb.$toString();
     if (jl_String_length($res) == 1) {
         var$2 = jl_StringBuilder__init_();
-        jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(1504)), $res);
+        jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(1541)), $res);
         return jl_StringBuilder_toString(var$2);
     }
     b: {
         c: {
             if (jl_String_length($res) > 3) {
-                if (jl_String_startsWith($res, $rt_s(1504)))
+                if (jl_String_startsWith($res, $rt_s(1541)))
                     break c;
-                if (jl_String_startsWith($res, $rt_s(1505)))
+                if (jl_String_startsWith($res, $rt_s(1542)))
                     break c;
             }
             break b;
@@ -41274,7 +42386,7 @@ function nmcgs_PauseScreen() {
 }
 let nmcgs_PauseScreen__init_ = ($this, $showPauseMenu) => {
     nmcgs_Screen__init_($this);
-    $this.$title1 = !$showPauseMenu ? $rt_s(1506) : $rt_s(1507);
+    $this.$title1 = !$showPauseMenu ? $rt_s(1543) : $rt_s(1544);
 },
 nmcgs_PauseScreen__init_0 = var_0 => {
     let var_1 = new nmcgs_PauseScreen();
@@ -41291,32 +42403,32 @@ nmcgs_PauseScreen_init = $this => {
     $colR = ($colL + 98 | 0) + 4 | 0;
     var$7 = new nmcgc_Button;
     var$8 = $gy + 50 | 0;
-    nmcgc_Button__init_0(var$7, $colL, var$8, 204, 20, $rt_s(1508), nmcgs_PauseScreen$init$lambda$_1_0__init_0($this));
+    nmcgc_Button__init_0(var$7, $colL, var$8, 204, 20, $rt_s(1545), nmcgs_PauseScreen$init$lambda$_1_0__init_0($this));
     $this.$addRenderableWidget(var$7);
     $advancements = new nmcgc_Button;
     var$10 = var$8 + 24 | 0;
-    nmcgc_Button__init_0($advancements, $colL, var$10, 98, 20, $rt_s(1509), nmcgs_PauseScreen$init$lambda$_1_1__init_0());
+    nmcgc_Button__init_0($advancements, $colL, var$10, 98, 20, $rt_s(1546), nmcgs_PauseScreen$init$lambda$_1_1__init_0());
     $advancements.$setActive(0);
     $this.$addRenderableWidget($advancements);
-    $stats = nmcgc_Button__init_($colR, var$10, 98, 20, $rt_s(1510), nmcgs_PauseScreen$init$lambda$_1_2__init_0());
+    $stats = nmcgc_Button__init_($colR, var$10, 98, 20, $rt_s(1547), nmcgs_PauseScreen$init$lambda$_1_2__init_0());
     $stats.$setActive(0);
     $this.$addRenderableWidget($stats);
     var$12 = new nmcgc_Button;
     var$10 = var$8 + 48 | 0;
-    nmcgc_Button__init_0(var$12, $colL, var$10, 98, 20, $rt_s(1511), nmcgs_PauseScreen$init$lambda$_1_3__init_0());
+    nmcgc_Button__init_0(var$12, $colL, var$10, 98, 20, $rt_s(1548), nmcgs_PauseScreen$init$lambda$_1_3__init_0());
     $this.$addRenderableWidget(var$12);
-    $this.$addRenderableWidget(nmcgc_Button__init_($colR, var$10, 98, 20, $rt_s(1512), nmcgs_PauseScreen$init$lambda$_1_4__init_0()));
+    $this.$addRenderableWidget(nmcgc_Button__init_($colR, var$10, 98, 20, $rt_s(1549), nmcgs_PauseScreen$init$lambda$_1_4__init_0()));
     var$12 = new nmcgc_Button;
     var$10 = var$8 + 72 | 0;
-    nmcgc_Button__init_0(var$12, $colL, var$10, 98, 20, $rt_s(489), nmcgs_PauseScreen$init$lambda$_1_5__init_0($this));
+    nmcgc_Button__init_0(var$12, $colL, var$10, 98, 20, $rt_s(1550), nmcgs_PauseScreen$init$lambda$_1_5__init_0($this));
     $this.$addRenderableWidget(var$12);
-    $openToLan = nmcgc_Button__init_($colR, var$10, 98, 20, $rt_s(1513), nmcgs_PauseScreen$init$lambda$_1_6__init_0());
+    $openToLan = nmcgc_Button__init_($colR, var$10, 98, 20, $rt_s(1551), nmcgs_PauseScreen$init$lambda$_1_6__init_0());
     $openToLan.$setActive(0);
     $this.$addRenderableWidget($openToLan);
     $remote = $this.$minecraft !== null && $this.$minecraft.$isMultiplayer() ? 1 : 0;
     var$12 = new nmcgc_Button;
     var$10 = var$8 + 96 | 0;
-    nmcgc_Button__init_0(var$12, $colL, var$10, 204, 20, !$remote ? $rt_s(1514) : $rt_s(1515), nmcgs_PauseScreen$init$lambda$_1_7__init_0($this, $remote));
+    nmcgc_Button__init_0(var$12, $colL, var$10, 204, 20, !$remote ? $rt_s(1552) : $rt_s(1553), nmcgs_PauseScreen$init$lambda$_1_7__init_0($this, $remote));
     $this.$addRenderableWidget(var$12);
 },
 nmcgs_PauseScreen_render = ($this, $poseStack, $mouseX, $mouseY, $partialTick) => {
@@ -41337,7 +42449,7 @@ nmcgs_PauseScreen_isPauseScreen = $this => {
     return 1;
 },
 nmcgs_PauseScreen_lambda$init$7 = ($this, $remote, $button) => {
-    console.log($rt_ustr(!$remote ? $rt_s(1516) : $rt_s(1517)));
+    console.log($rt_ustr(!$remote ? $rt_s(1554) : $rt_s(1555)));
     if ($this.$minecraft !== null)
         $this.$minecraft.$disconnect0();
 },
@@ -41355,10 +42467,10 @@ nmcgs_PauseScreen_lambda$init$5 = ($this, $button) => {
     }
 },
 nmcgs_PauseScreen_lambda$init$4 = $button => {
-    nlevi_PlatformInput_openURL($rt_s(1518), $rt_s(1334));
+    nlevi_PlatformInput_openURL($rt_s(1556), $rt_s(1372));
 },
 nmcgs_PauseScreen_lambda$init$3 = $button => {
-    nlevi_PlatformInput_openURL($rt_s(1519), $rt_s(1334));
+    nlevi_PlatformInput_openURL($rt_s(1557), $rt_s(1372));
 },
 nmcgs_PauseScreen_lambda$init$2 = $button => {
     return;
@@ -41380,7 +42492,7 @@ function ju_IllegalFormatFlagsException() {
 let ju_IllegalFormatFlagsException__init_0 = ($this, $flags) => {
     let var$2;
     var$2 = jl_StringBuilder__init_();
-    jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(1520)), $flags);
+    jl_StringBuilder_append(jl_StringBuilder_append(var$2, $rt_s(1558)), $flags);
     ju_IllegalFormatException__init_($this, jl_StringBuilder_toString(var$2));
     $this.$flags4 = $flags;
 },
@@ -41428,11 +42540,11 @@ nmcgs_SelectWorldScreen$WorldEntryWidget_render = ($this, $poseStack, $mouseX, $
     var$10 = $this.$summary.$name0;
     var$12 = nmcgs_SelectWorldScreen_formatDate($this.$summary.$lastPlayed);
     var$13 = jl_StringBuilder__init_();
-    jl_StringBuilder_append1(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$13, var$10), $rt_s(535)), var$12), 41);
+    jl_StringBuilder_append1(jl_StringBuilder_append(jl_StringBuilder_append(jl_StringBuilder_append(var$13, var$10), $rt_s(560)), var$12), 41);
     nleva_EaglerGuiImpl_drawText(jl_StringBuilder_toString(var$13), var$11, ($this.$y + 2 | 0) + 12 | 0, (-8355712), 1);
     var$10 = $this.$summary.$version0;
     var$12 = jl_StringBuilder__init_();
-    jl_StringBuilder_append(jl_StringBuilder_append(var$12, $rt_s(1521)), var$10);
+    jl_StringBuilder_append(jl_StringBuilder_append(var$12, $rt_s(1559)), var$10);
     nleva_EaglerGuiImpl_drawText(jl_StringBuilder_toString(var$12), var$11, ($this.$y + 2 | 0) + 21 | 0, (-8355712), 1);
 },
 nmcgs_SelectWorldScreen$WorldEntryWidget_onClick = $this => {
@@ -41449,13 +42561,13 @@ nmcgs_SelectWorldScreen$WorldEntryWidget_onClick = $this => {
         $this.$this$0.$selectedEntry = $this;
         var$2 = $this.$summary.$name0;
         var$3 = jl_StringBuilder__init_();
-        jl_StringBuilder_append(jl_StringBuilder_append(var$3, $rt_s(1522)), var$2);
+        jl_StringBuilder_append(jl_StringBuilder_append(var$3, $rt_s(1560)), var$2);
         console.log($rt_ustr(jl_StringBuilder_toString(var$3)));
     }
     nmcgs_SelectWorldScreen_updateButtonStatus($this.$this$0);
 },
 nmcgs_SelectWorldScreen$WorldEntryWidget_getTelemetryId = $this => {
-    return jl_String_replaceAll(jl_String_toLowerCase($this.$summary.$name0), $rt_s(957), $rt_s(74));
+    return jl_String_replaceAll(jl_String_toLowerCase($this.$summary.$name0), $rt_s(981), $rt_s(74));
 },
 otji_JSWrapper$Helper$_clinit_$lambda$_3_1 = $rt_classWithoutFields(),
 otji_JSWrapper$Helper$_clinit_$lambda$_3_1__init_ = var$0 => {
@@ -41658,7 +42770,7 @@ nmn_PacketBuffer_readVarInt = $this => {
     $shift = 0;
     while (true) {
         if ($this.$readPos >= $this.$writePos)
-            $rt_throw(nmn_PacketBuffer$PacketDecoderException__init_0($rt_s(1523)));
+            $rt_throw(nmn_PacketBuffer$PacketDecoderException__init_0($rt_s(1561)));
         var$3 = $this.$data0.data;
         var$4 = $this.$readPos;
         $this.$readPos = var$4 + 1 | 0;
@@ -41668,7 +42780,7 @@ nmn_PacketBuffer_readVarInt = $this => {
             break;
         $shift = $shift + 7 | 0;
         if ($shift >= 32)
-            $rt_throw(nmn_PacketBuffer$PacketDecoderException__init_0($rt_s(1524)));
+            $rt_throw(nmn_PacketBuffer$PacketDecoderException__init_0($rt_s(1562)));
     }
     return $value;
 },
@@ -41810,7 +42922,7 @@ nmn_PacketBuffer_writeUtf = ($this, $s) => {
         var$3 = new jl_IllegalArgumentException;
         var$4 = jl_String_length($s);
         var$5 = jl_StringBuilder__init_();
-        jl_StringBuilder_append0(jl_StringBuilder_append(var$5, $rt_s(1525)), var$4);
+        jl_StringBuilder_append0(jl_StringBuilder_append(var$5, $rt_s(1563)), var$4);
         jl_IllegalArgumentException__init_(var$3, jl_StringBuilder_toString(var$5));
         $rt_throw(var$3);
     }
@@ -41828,7 +42940,7 @@ nmn_PacketBuffer_readUtf = $this => {
     }
     var$3 = new nmn_PacketBuffer$PacketDecoderException;
     var$4 = jl_StringBuilder__init_();
-    jl_StringBuilder_append0(jl_StringBuilder_append(var$4, $rt_s(1526)), $len);
+    jl_StringBuilder_append0(jl_StringBuilder_append(var$4, $rt_s(1564)), $len);
     nmn_PacketBuffer$PacketDecoderException__init_(var$3, jl_StringBuilder_toString(var$4));
     $rt_throw(var$3);
 },
@@ -41850,7 +42962,7 @@ nmn_PacketBuffer_readBytes = ($this, $len) => {
     }
     var$3 = new nmn_PacketBuffer$PacketDecoderException;
     var$4 = jl_StringBuilder__init_();
-    jl_StringBuilder_append0(jl_StringBuilder_append(var$4, $rt_s(1527)), $len);
+    jl_StringBuilder_append0(jl_StringBuilder_append(var$4, $rt_s(1565)), $len);
     nmn_PacketBuffer$PacketDecoderException__init_(var$3, jl_StringBuilder_toString(var$4));
     $rt_throw(var$3);
 },
@@ -41935,13 +43047,13 @@ nmn_PacketBuffer_need = ($this, $n) => {
     var$2 = new nmn_PacketBuffer$PacketDecoderException;
     var$3 = $this.$readableBytes();
     var$4 = jl_StringBuilder__init_();
-    jl_StringBuilder_append0(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$4, $rt_s(1528)), $n), $rt_s(1529)), var$3);
+    jl_StringBuilder_append0(jl_StringBuilder_append(jl_StringBuilder_append0(jl_StringBuilder_append(var$4, $rt_s(1566)), $n), $rt_s(1567)), var$3);
     nmn_PacketBuffer$PacketDecoderException__init_(var$2, jl_StringBuilder_toString(var$4));
     $rt_throw(var$2);
 };
-$rt_packages([-1, "java", 0, "util", 1, "regex", 0, "text", 0, "lang", -1, "org", 5, "teavm", 6, "jso", 7, "impl", 6, "classlib", 9, "impl", 10, "unicode", -1, "net", 12, "minecraft", 13, "world", 14, "item", 14, "level", 16, "block", 13, "client", 18, "renderer", 18, "gui", 20, "components", 20, "screens", 22, "options", 22, "inventory", 22, "multiplayer", 18, "multiplayer", 13, "network", 12, "lax1dude", 28, "eaglercraft", 29, "v2_6", 30, "internal", 31, "teavm"
+$rt_packages([-1, "com", 0, "mabvex", 1, "clean", -1, "java", 3, "util", 4, "regex", 3, "text", 3, "lang", -1, "org", 8, "teavm", 9, "jso", 10, "impl", 9, "classlib", 12, "impl", 13, "unicode", -1, "net", 15, "minecraft", 16, "world", 17, "item", 17, "level", 19, "block", 16, "client", 21, "renderer", 21, "gui", 23, "components", 23, "screens", 25, "options", 25, "inventory", 25, "multiplayer", 21, "multiplayer", 16, "network", 15, "lax1dude", 31, "eaglercraft", 32, "v2_6", 33, "internal", 34, "teavm"
 ]);
-$rt_metadata([jl_Object, "Object", 4, 0, [], 1, 0, 0, ["$isEmptyMonitor", $rt_wrapFunction0(jl_Object_isEmptyMonitor), "$getClass", $rt_wrapFunction0(jl_Object_getClass), "$equals", $rt_wrapFunction1(jl_Object_equals), "$toString", $rt_wrapFunction0(jl_Object_toString), "$identity", $rt_wrapFunction0(jl_Object_identity), "$clone0", $rt_wrapFunction0(jl_Object_clone)],
+$rt_metadata([jl_Object, "Object", 7, 0, [], 1, 0, 0, ["$isEmptyMonitor", $rt_wrapFunction0(jl_Object_isEmptyMonitor), "$getClass", $rt_wrapFunction0(jl_Object_getClass), "$equals", $rt_wrapFunction1(jl_Object_equals), "$toString", $rt_wrapFunction0(jl_Object_toString), "$identity", $rt_wrapFunction0(jl_Object_identity), "$clone0", $rt_wrapFunction0(jl_Object_clone)],
 cgcc_Multimap, 0, jl_Object, [], 1537, 0, 0, 0,
 cgcc_AbstractMultimap, 0, jl_Object, [cgcc_Multimap], 1024, 0, 0, ["$_init_0", $rt_wrapFunction0(cgcc_AbstractMultimap__init_)],
 ji_Serializable, 0, jl_Object, [], 1537, 0, 0, 0,
@@ -41957,281 +43069,284 @@ nmcg_Font, 0, jl_Object, [], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nmcg_Font__
 jl_Cloneable, 0, jl_Object, [], 1537, 0, 0, 0,
 jt_Format, 0, jl_Object, [ji_Serializable, jl_Cloneable], 1025, 0, 0, ["$_init_0", $rt_wrapFunction0(jt_Format__init_), "$format7", $rt_wrapFunction1(jt_Format_format)],
 nlev_EaglerProfile, 0, jl_Object, [], 1, 0, () => nlev_EaglerProfile_$callClinit(), 0,
-nmcp_KeyboardInput$Input, 0, jl_Object, [], 17, 0, 0, ["$_init_13", function(var_1, var_2, var_3, var_4, var_5, var_6, var_7) { nmcp_KeyboardInput$Input__init_(this, var_1, var_2, var_3, var_4, var_5, var_6, var_7); }],
+nmcp_KeyboardInput$Input, 0, jl_Object, [], 17, 0, 0, ["$_init_14", function(var_1, var_2, var_3, var_4, var_5, var_6, var_7) { nmcp_KeyboardInput$Input__init_(this, var_1, var_2, var_3, var_4, var_5, var_6, var_7); }],
 jl_Number, 0, jl_Object, [ji_Serializable], 1025, 0, 0, ["$_init_0", $rt_wrapFunction0(jl_Number__init_)],
 jl_Comparable, 0, jl_Object, [], 1537, 0, 0, 0,
-jl_Integer, "Integer", 4, jl_Number, [jl_Comparable], 1, 0, () => jl_Integer_$callClinit(), ["$_init_5", $rt_wrapFunction1(jl_Integer__init_), "$intValue", $rt_wrapFunction0(jl_Integer_intValue), "$longValue", $rt_wrapFunction0(jl_Integer_longValue), "$doubleValue", $rt_wrapFunction0(jl_Integer_doubleValue), "$toString", $rt_wrapFunction0(jl_Integer_toString1), "$hashCode0", $rt_wrapFunction0(jl_Integer_hashCode), "$equals", $rt_wrapFunction1(jl_Integer_equals)],
+jl_Integer, "Integer", 7, jl_Number, [jl_Comparable], 1, 0, () => jl_Integer_$callClinit(), ["$_init_5", $rt_wrapFunction1(jl_Integer__init_), "$intValue", $rt_wrapFunction0(jl_Integer_intValue), "$longValue", $rt_wrapFunction0(jl_Integer_longValue), "$doubleValue", $rt_wrapFunction0(jl_Integer_doubleValue), "$toString", $rt_wrapFunction0(jl_Integer_toString1), "$hashCode0", $rt_wrapFunction0(jl_Integer_hashCode), "$equals", $rt_wrapFunction1(jl_Integer_equals)],
 cmbp_WindowEventHandler, 0, jl_Object, [], 1537, 0, 0, 0,
 jl_AbstractStringBuilder$Constants, 0, jl_Object, [], 0, 0, () => jl_AbstractStringBuilder$Constants_$callClinit(), 0,
 jur_AbstractSet, 0, jl_Object, [], 1024, 0, () => jur_AbstractSet_$callClinit(), ["$_init_0", $rt_wrapFunction0(jur_AbstractSet__init_), "$_init_9", $rt_wrapFunction1(jur_AbstractSet__init_0), "$find", $rt_wrapFunction3(jur_AbstractSet_find), "$findBack", $rt_wrapFunction4(jur_AbstractSet_findBack), "$setType", $rt_wrapFunction1(jur_AbstractSet_setType), "$getType", $rt_wrapFunction0(jur_AbstractSet_getType), "$getQualifiedName", $rt_wrapFunction0(jur_AbstractSet_getQualifiedName), "$toString", $rt_wrapFunction0(jur_AbstractSet_toString),
 "$getNext", $rt_wrapFunction0(jur_AbstractSet_getNext), "$setNext", $rt_wrapFunction1(jur_AbstractSet_setNext), "$first", $rt_wrapFunction1(jur_AbstractSet_first), "$processBackRefReplacement", $rt_wrapFunction0(jur_AbstractSet_processBackRefReplacement), "$processSecondPass", $rt_wrapFunction0(jur_AbstractSet_processSecondPass)],
-jur_JointSet, "JointSet", 2, jur_AbstractSet, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_JointSet__init_), "$_init_27", $rt_wrapFunction2(jur_JointSet__init_0), "$matches", $rt_wrapFunction3(jur_JointSet_matches), "$setNext", $rt_wrapFunction1(jur_JointSet_setNext), "$getName", $rt_wrapFunction0(jur_JointSet_getName), "$first", $rt_wrapFunction1(jur_JointSet_first), "$hasConsumed", $rt_wrapFunction1(jur_JointSet_hasConsumed), "$processSecondPass", $rt_wrapFunction0(jur_JointSet_processSecondPass)],
-jur_SingleSet, "SingleSet", 2, jur_JointSet, [], 0, 0, 0, ["$_init_8", $rt_wrapFunction2(jur_SingleSet__init_), "$matches", $rt_wrapFunction3(jur_SingleSet_matches), "$find", $rt_wrapFunction3(jur_SingleSet_find), "$findBack", $rt_wrapFunction4(jur_SingleSet_findBack), "$first", $rt_wrapFunction1(jur_SingleSet_first), "$processBackRefReplacement", $rt_wrapFunction0(jur_SingleSet_processBackRefReplacement), "$processSecondPass", $rt_wrapFunction0(jur_SingleSet_processSecondPass)],
+jur_JointSet, "JointSet", 5, jur_AbstractSet, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_JointSet__init_), "$_init_32", $rt_wrapFunction2(jur_JointSet__init_0), "$matches", $rt_wrapFunction3(jur_JointSet_matches), "$setNext", $rt_wrapFunction1(jur_JointSet_setNext), "$getName", $rt_wrapFunction0(jur_JointSet_getName), "$first", $rt_wrapFunction1(jur_JointSet_first), "$hasConsumed", $rt_wrapFunction1(jur_JointSet_hasConsumed), "$processSecondPass", $rt_wrapFunction0(jur_JointSet_processSecondPass)],
+jur_SingleSet, "SingleSet", 5, jur_JointSet, [], 0, 0, 0, ["$_init_8", $rt_wrapFunction2(jur_SingleSet__init_), "$matches", $rt_wrapFunction3(jur_SingleSet_matches), "$find", $rt_wrapFunction3(jur_SingleSet_find), "$findBack", $rt_wrapFunction4(jur_SingleSet_findBack), "$first", $rt_wrapFunction1(jur_SingleSet_first), "$processBackRefReplacement", $rt_wrapFunction0(jur_SingleSet_processBackRefReplacement), "$processSecondPass", $rt_wrapFunction0(jur_SingleSet_processSecondPass)],
 jl_Runnable, 0, jl_Object, [], 1537, 0, 0, 0,
-nlevi_PlatformNetworking$scheduleReconnect$lambda$_12_0, "PlatformNetworking$scheduleReconnect$lambda$_12_0", 31, jl_Object, [jl_Runnable], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformNetworking$scheduleReconnect$lambda$_12_0__init_)],
+nlevi_PlatformNetworking$scheduleReconnect$lambda$_12_0, "PlatformNetworking$scheduleReconnect$lambda$_12_0", 34, jl_Object, [jl_Runnable], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformNetworking$scheduleReconnect$lambda$_12_0__init_)],
 nmcr_FaceTables, 0, jl_Object, [], 17, 0, () => nmcr_FaceTables_$callClinit(), 0,
 jl_Thread, 0, jl_Object, [jl_Runnable], 1, 0, () => jl_Thread_$callClinit(), ["$_init_", $rt_wrapFunction1(jl_Thread__init_0), "$_init_7", $rt_wrapFunction2(jl_Thread__init_)],
 jur_AbstractCharClass$LazyAlpha, 0, jur_AbstractCharClass$LazyCharClass, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_AbstractCharClass$LazyAlpha__init_), "$computeValue", $rt_wrapFunction0(jur_AbstractCharClass$LazyAlpha_computeValue)],
 nmcgso_SoundOptionsScreen$VolumeSink, 0, jl_Object, [], 1536, 0, 0, 0,
-nmcgso_SoundOptionsScreen$init$lambda$_1_0, 0, jl_Object, [nmcgso_SoundOptionsScreen$VolumeSink], 1, 0, 0, ["$_init_106", $rt_wrapFunction1(nmcgso_SoundOptionsScreen$init$lambda$_1_0__init_), "$accept", $rt_wrapFunction1(nmcgso_SoundOptionsScreen$init$lambda$_1_0_accept)],
-nmcgso_SoundOptionsScreen$init$lambda$_1_1, 0, jl_Object, [nmcgso_SoundOptionsScreen$VolumeSink], 1, 0, 0, ["$_init_106", $rt_wrapFunction1(nmcgso_SoundOptionsScreen$init$lambda$_1_1__init_), "$accept", $rt_wrapFunction1(nmcgso_SoundOptionsScreen$init$lambda$_1_1_accept)],
+nmcgso_SoundOptionsScreen$init$lambda$_1_0, 0, jl_Object, [nmcgso_SoundOptionsScreen$VolumeSink], 1, 0, 0, ["$_init_110", $rt_wrapFunction1(nmcgso_SoundOptionsScreen$init$lambda$_1_0__init_), "$accept", $rt_wrapFunction1(nmcgso_SoundOptionsScreen$init$lambda$_1_0_accept)],
+nmcgso_SoundOptionsScreen$init$lambda$_1_1, 0, jl_Object, [nmcgso_SoundOptionsScreen$VolumeSink], 1, 0, 0, ["$_init_110", $rt_wrapFunction1(nmcgso_SoundOptionsScreen$init$lambda$_1_1__init_), "$accept", $rt_wrapFunction1(nmcgso_SoundOptionsScreen$init$lambda$_1_1_accept)],
 otj_JSObject, 0, jl_Object, [], 1537, 0, 0, 0,
 otjde_EventListener, 0, jl_Object, [otj_JSObject], 1537, 0, 0, 0,
-nlevi_PlatformInput$suppressContextMenu$lambda$_12_0, "PlatformInput$suppressContextMenu$lambda$_12_0", 31, jl_Object, [otjde_EventListener], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformInput$suppressContextMenu$lambda$_12_0__init_), "$handleEvent", $rt_wrapFunction1(nlevi_PlatformInput$suppressContextMenu$lambda$_12_0_handleEvent)],
-jur_BackReferencedSingleSet, "BackReferencedSingleSet", 2, jur_SingleSet, [], 0, 0, 0, ["$_init_6", $rt_wrapFunction1(jur_BackReferencedSingleSet__init_), "$find", $rt_wrapFunction3(jur_BackReferencedSingleSet_find), "$findBack", $rt_wrapFunction4(jur_BackReferencedSingleSet_findBack), "$processBackRefReplacement", $rt_wrapFunction0(jur_BackReferencedSingleSet_processBackRefReplacement)],
-nmcp_LocalPlayer$Vec3, 0, jl_Object, [], 16, 0, 0, ["$_init_47", $rt_wrapFunction3(nmcp_LocalPlayer$Vec3__init_0)],
-nmcgso_SoundOptionsScreen$init$lambda$_1_4, 0, jl_Object, [nmcgso_SoundOptionsScreen$VolumeSink], 1, 0, 0, ["$_init_106", $rt_wrapFunction1(nmcgso_SoundOptionsScreen$init$lambda$_1_4__init_), "$accept", $rt_wrapFunction1(nmcgso_SoundOptionsScreen$init$lambda$_1_4_accept)],
-nmcgso_SoundOptionsScreen$init$lambda$_1_5, 0, jl_Object, [nmcgso_SoundOptionsScreen$VolumeSink], 1, 0, 0, ["$_init_106", $rt_wrapFunction1(nmcgso_SoundOptionsScreen$init$lambda$_1_5__init_), "$accept", $rt_wrapFunction1(nmcgso_SoundOptionsScreen$init$lambda$_1_5_accept)],
+nlevi_PlatformInput$suppressContextMenu$lambda$_12_0, "PlatformInput$suppressContextMenu$lambda$_12_0", 34, jl_Object, [otjde_EventListener], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformInput$suppressContextMenu$lambda$_12_0__init_), "$handleEvent", $rt_wrapFunction1(nlevi_PlatformInput$suppressContextMenu$lambda$_12_0_handleEvent)],
+jur_BackReferencedSingleSet, "BackReferencedSingleSet", 5, jur_SingleSet, [], 0, 0, 0, ["$_init_6", $rt_wrapFunction1(jur_BackReferencedSingleSet__init_), "$find", $rt_wrapFunction3(jur_BackReferencedSingleSet_find), "$findBack", $rt_wrapFunction4(jur_BackReferencedSingleSet_findBack), "$processBackRefReplacement", $rt_wrapFunction0(jur_BackReferencedSingleSet_processBackRefReplacement)],
+nmcp_LocalPlayer$Vec3, 0, jl_Object, [], 16, 0, 0, ["$_init_52", $rt_wrapFunction3(nmcp_LocalPlayer$Vec3__init_0)],
+nmcgso_SoundOptionsScreen$init$lambda$_1_4, 0, jl_Object, [nmcgso_SoundOptionsScreen$VolumeSink], 1, 0, 0, ["$_init_110", $rt_wrapFunction1(nmcgso_SoundOptionsScreen$init$lambda$_1_4__init_), "$accept", $rt_wrapFunction1(nmcgso_SoundOptionsScreen$init$lambda$_1_4_accept)],
+nmcgso_SoundOptionsScreen$init$lambda$_1_5, 0, jl_Object, [nmcgso_SoundOptionsScreen$VolumeSink], 1, 0, 0, ["$_init_110", $rt_wrapFunction1(nmcgso_SoundOptionsScreen$init$lambda$_1_5__init_), "$accept", $rt_wrapFunction1(nmcgso_SoundOptionsScreen$init$lambda$_1_5_accept)],
 nleva_EaglerShaderImpl, 0, jl_Object, [], 1, 0, () => nleva_EaglerShaderImpl_$callClinit(), 0,
 jur_AbstractCharClass$LazyWord, 0, jur_AbstractCharClass$LazyCharClass, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_AbstractCharClass$LazyWord__init_), "$computeValue", $rt_wrapFunction0(jur_AbstractCharClass$LazyWord_computeValue)],
 jur_AbstractCharClass$LazyNonWord, 0, jur_AbstractCharClass$LazyWord, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_AbstractCharClass$LazyNonWord__init_), "$computeValue", $rt_wrapFunction0(jur_AbstractCharClass$LazyNonWord_computeValue)],
-nmcgso_SoundOptionsScreen$init$lambda$_1_2, 0, jl_Object, [nmcgso_SoundOptionsScreen$VolumeSink], 1, 0, 0, ["$_init_106", $rt_wrapFunction1(nmcgso_SoundOptionsScreen$init$lambda$_1_2__init_), "$accept", $rt_wrapFunction1(nmcgso_SoundOptionsScreen$init$lambda$_1_2_accept)],
-nmcgso_SoundOptionsScreen$init$lambda$_1_3, 0, jl_Object, [nmcgso_SoundOptionsScreen$VolumeSink], 1, 0, 0, ["$_init_106", $rt_wrapFunction1(nmcgso_SoundOptionsScreen$init$lambda$_1_3__init_), "$accept", $rt_wrapFunction1(nmcgso_SoundOptionsScreen$init$lambda$_1_3_accept)],
-nmcgso_SoundOptionsScreen$init$lambda$_1_8, 0, jl_Object, [nmcgso_SoundOptionsScreen$VolumeSink], 1, 0, 0, ["$_init_106", $rt_wrapFunction1(nmcgso_SoundOptionsScreen$init$lambda$_1_8__init_), "$accept", $rt_wrapFunction1(nmcgso_SoundOptionsScreen$init$lambda$_1_8_accept)],
+nmcgso_SoundOptionsScreen$init$lambda$_1_2, 0, jl_Object, [nmcgso_SoundOptionsScreen$VolumeSink], 1, 0, 0, ["$_init_110", $rt_wrapFunction1(nmcgso_SoundOptionsScreen$init$lambda$_1_2__init_), "$accept", $rt_wrapFunction1(nmcgso_SoundOptionsScreen$init$lambda$_1_2_accept)],
+nmcgso_SoundOptionsScreen$init$lambda$_1_3, 0, jl_Object, [nmcgso_SoundOptionsScreen$VolumeSink], 1, 0, 0, ["$_init_110", $rt_wrapFunction1(nmcgso_SoundOptionsScreen$init$lambda$_1_3__init_), "$accept", $rt_wrapFunction1(nmcgso_SoundOptionsScreen$init$lambda$_1_3_accept)],
+nmcgso_SoundOptionsScreen$init$lambda$_1_8, 0, jl_Object, [nmcgso_SoundOptionsScreen$VolumeSink], 1, 0, 0, ["$_init_110", $rt_wrapFunction1(nmcgso_SoundOptionsScreen$init$lambda$_1_8__init_), "$accept", $rt_wrapFunction1(nmcgso_SoundOptionsScreen$init$lambda$_1_8_accept)],
 cgcc_Platform, 0, jl_Object, [], 16, 0, 0, 0,
-nmcgso_SoundOptionsScreen$init$lambda$_1_9, 0, jl_Object, [nmcgso_SoundOptionsScreen$VolumeSink], 1, 0, 0, ["$_init_106", $rt_wrapFunction1(nmcgso_SoundOptionsScreen$init$lambda$_1_9__init_), "$accept", $rt_wrapFunction1(nmcgso_SoundOptionsScreen$init$lambda$_1_9_accept)],
+nmcgso_SoundOptionsScreen$init$lambda$_1_9, 0, jl_Object, [nmcgso_SoundOptionsScreen$VolumeSink], 1, 0, 0, ["$_init_110", $rt_wrapFunction1(nmcgso_SoundOptionsScreen$init$lambda$_1_9__init_), "$accept", $rt_wrapFunction1(nmcgso_SoundOptionsScreen$init$lambda$_1_9_accept)],
 jur_LeafSet, 0, jur_AbstractSet, [], 1024, 0, 0, ["$_init_9", $rt_wrapFunction1(jur_LeafSet__init_0), "$_init_0", $rt_wrapFunction0(jur_LeafSet__init_), "$matches", $rt_wrapFunction3(jur_LeafSet_matches), "$charCount", $rt_wrapFunction0(jur_LeafSet_charCount), "$hasConsumed", $rt_wrapFunction1(jur_LeafSet_hasConsumed)],
-jur_CISequenceSet, "CISequenceSet", 2, jur_LeafSet, [], 0, 0, 0, ["$_init_76", $rt_wrapFunction1(jur_CISequenceSet__init_), "$accepts", $rt_wrapFunction2(jur_CISequenceSet_accepts), "$getName", $rt_wrapFunction0(jur_CISequenceSet_getName)]]);
-$rt_metadata([nmcgso_SoundOptionsScreen$init$lambda$_1_6, 0, jl_Object, [nmcgso_SoundOptionsScreen$VolumeSink], 1, 0, 0, ["$_init_106", $rt_wrapFunction1(nmcgso_SoundOptionsScreen$init$lambda$_1_6__init_), "$accept", $rt_wrapFunction1(nmcgso_SoundOptionsScreen$init$lambda$_1_6_accept)],
-cmbp_Window, 0, jl_Object, [], 1, 0, 0, ["$_init_147", $rt_wrapFunction4(cmbp_Window__init_), "$refreshCachedSize", $rt_wrapFunction0(cmbp_Window_refreshCachedSize), "$getWidth", $rt_wrapFunction0(cmbp_Window_getWidth), "$getHeight", $rt_wrapFunction0(cmbp_Window_getHeight), "$getGuiScale", $rt_wrapFunction0(cmbp_Window_getGuiScale), "$setGuiScale", $rt_wrapFunction1(cmbp_Window_setGuiScale), "$calculateScale", $rt_wrapFunction2(cmbp_Window_calculateScale), "$getGuiScaledWidth", $rt_wrapFunction0(cmbp_Window_getGuiScaledWidth),
+jur_CISequenceSet, "CISequenceSet", 5, jur_LeafSet, [], 0, 0, 0, ["$_init_79", $rt_wrapFunction1(jur_CISequenceSet__init_), "$accepts", $rt_wrapFunction2(jur_CISequenceSet_accepts), "$getName", $rt_wrapFunction0(jur_CISequenceSet_getName)]]);
+$rt_metadata([nmcgso_SoundOptionsScreen$init$lambda$_1_6, 0, jl_Object, [nmcgso_SoundOptionsScreen$VolumeSink], 1, 0, 0, ["$_init_110", $rt_wrapFunction1(nmcgso_SoundOptionsScreen$init$lambda$_1_6__init_), "$accept", $rt_wrapFunction1(nmcgso_SoundOptionsScreen$init$lambda$_1_6_accept)],
+cmbp_Window, 0, jl_Object, [], 1, 0, 0, ["$_init_151", $rt_wrapFunction4(cmbp_Window__init_), "$refreshCachedSize", $rt_wrapFunction0(cmbp_Window_refreshCachedSize), "$getWidth", $rt_wrapFunction0(cmbp_Window_getWidth), "$getHeight", $rt_wrapFunction0(cmbp_Window_getHeight), "$getGuiScale", $rt_wrapFunction0(cmbp_Window_getGuiScale), "$setGuiScale", $rt_wrapFunction1(cmbp_Window_setGuiScale), "$calculateScale", $rt_wrapFunction2(cmbp_Window_calculateScale), "$getGuiScaledWidth", $rt_wrapFunction0(cmbp_Window_getGuiScaledWidth),
 "$getGuiScaledHeight", $rt_wrapFunction0(cmbp_Window_getGuiScaledHeight)],
 otciu_CLDRHelper, 0, jl_Object, [], 17, 0, 0, 0,
-nmcgso_SoundOptionsScreen$init$lambda$_1_7, 0, jl_Object, [nmcgso_SoundOptionsScreen$VolumeSink], 1, 0, 0, ["$_init_106", $rt_wrapFunction1(nmcgso_SoundOptionsScreen$init$lambda$_1_7__init_), "$accept", $rt_wrapFunction1(nmcgso_SoundOptionsScreen$init$lambda$_1_7_accept)],
+nmcgso_SoundOptionsScreen$init$lambda$_1_7, 0, jl_Object, [nmcgso_SoundOptionsScreen$VolumeSink], 1, 0, 0, ["$_init_110", $rt_wrapFunction1(nmcgso_SoundOptionsScreen$init$lambda$_1_7__init_), "$accept", $rt_wrapFunction1(nmcgso_SoundOptionsScreen$init$lambda$_1_7_accept)],
 jl_CharSequence, 0, jl_Object, [], 1537, 0, 0, 0,
 ju_Map, 0, jl_Object, [], 1537, 0, 0, 0,
 ju_SequencedMap, 0, jl_Object, [ju_Map], 1537, 0, 0, 0,
-nlevi_PlatformInput$registerTouchListeners$lambda$_6_2, "PlatformInput$registerTouchListeners$lambda$_6_2", 31, jl_Object, [otjde_EventListener], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformInput$registerTouchListeners$lambda$_6_2__init_), "$handleEvent", $rt_wrapFunction1(nlevi_PlatformInput$registerTouchListeners$lambda$_6_2_handleEvent0), "$handleEvent0", $rt_wrapFunction1(nlevi_PlatformInput$registerTouchListeners$lambda$_6_2_handleEvent)],
-nlevi_PlatformInput$registerTouchListeners$lambda$_6_3, "PlatformInput$registerTouchListeners$lambda$_6_3", 31, jl_Object, [otjde_EventListener], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformInput$registerTouchListeners$lambda$_6_3__init_), "$handleEvent", $rt_wrapFunction1(nlevi_PlatformInput$registerTouchListeners$lambda$_6_3_handleEvent0), "$handleEvent0", $rt_wrapFunction1(nlevi_PlatformInput$registerTouchListeners$lambda$_6_3_handleEvent)],
+nlevi_PlatformInput$registerTouchListeners$lambda$_6_2, "PlatformInput$registerTouchListeners$lambda$_6_2", 34, jl_Object, [otjde_EventListener], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformInput$registerTouchListeners$lambda$_6_2__init_), "$handleEvent", $rt_wrapFunction1(nlevi_PlatformInput$registerTouchListeners$lambda$_6_2_handleEvent0), "$handleEvent0", $rt_wrapFunction1(nlevi_PlatformInput$registerTouchListeners$lambda$_6_2_handleEvent)],
+nlevi_PlatformInput$registerTouchListeners$lambda$_6_3, "PlatformInput$registerTouchListeners$lambda$_6_3", 34, jl_Object, [otjde_EventListener], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformInput$registerTouchListeners$lambda$_6_3__init_), "$handleEvent", $rt_wrapFunction1(nlevi_PlatformInput$registerTouchListeners$lambda$_6_3_handleEvent0), "$handleEvent0", $rt_wrapFunction1(nlevi_PlatformInput$registerTouchListeners$lambda$_6_3_handleEvent)],
 jl_Throwable, 0, jl_Object, [], 1, 0, 0, ["$fillInStackTrace", $rt_wrapFunction0(jl_Throwable_fillInStackTrace), "$getMessage", $rt_wrapFunction0(jl_Throwable_getMessage), "$getLocalizedMessage", $rt_wrapFunction0(jl_Throwable_getLocalizedMessage), "$getCause", $rt_wrapFunction0(jl_Throwable_getCause), "$toString", $rt_wrapFunction0(jl_Throwable_toString), "$getStackTrace", $rt_wrapFunction0(jl_Throwable_getStackTrace)],
 jl_Exception, 0, jl_Throwable, [], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(jl_Exception__init_), "$_init_10", $rt_wrapFunction2(jl_Exception__init_0), "$_init_", $rt_wrapFunction1(jl_Exception__init_1)],
-jl_RuntimeException, "RuntimeException", 4, jl_Exception, [], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(jl_RuntimeException__init_), "$_init_10", $rt_wrapFunction2(jl_RuntimeException__init_2), "$_init_", $rt_wrapFunction1(jl_RuntimeException__init_0)],
-jl_IndexOutOfBoundsException, "IndexOutOfBoundsException", 4, jl_RuntimeException, [], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(jl_IndexOutOfBoundsException__init_0), "$_init_", $rt_wrapFunction1(jl_IndexOutOfBoundsException__init_1)],
-jl_StringIndexOutOfBoundsException, "StringIndexOutOfBoundsException", 4, jl_IndexOutOfBoundsException, [], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(jl_StringIndexOutOfBoundsException__init_0)],
-ju_MissingResourceException, "MissingResourceException", 1, jl_RuntimeException, [], 1, 0, 0, ["$_init_22", $rt_wrapFunction3(ju_MissingResourceException__init_)],
-nlevi_PlatformInput$registerTouchListeners$lambda$_6_0, "PlatformInput$registerTouchListeners$lambda$_6_0", 31, jl_Object, [otjde_EventListener], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformInput$registerTouchListeners$lambda$_6_0__init_), "$handleEvent", $rt_wrapFunction1(nlevi_PlatformInput$registerTouchListeners$lambda$_6_0_handleEvent0), "$handleEvent0", $rt_wrapFunction1(nlevi_PlatformInput$registerTouchListeners$lambda$_6_0_handleEvent)],
-nlevi_PlatformInput$registerTouchListeners$lambda$_6_1, "PlatformInput$registerTouchListeners$lambda$_6_1", 31, jl_Object, [otjde_EventListener], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformInput$registerTouchListeners$lambda$_6_1__init_), "$handleEvent", $rt_wrapFunction1(nlevi_PlatformInput$registerTouchListeners$lambda$_6_1_handleEvent0), "$handleEvent0", $rt_wrapFunction1(nlevi_PlatformInput$registerTouchListeners$lambda$_6_1_handleEvent)],
+jl_RuntimeException, "RuntimeException", 7, jl_Exception, [], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(jl_RuntimeException__init_), "$_init_10", $rt_wrapFunction2(jl_RuntimeException__init_2), "$_init_", $rt_wrapFunction1(jl_RuntimeException__init_0)],
+jl_IndexOutOfBoundsException, "IndexOutOfBoundsException", 7, jl_RuntimeException, [], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(jl_IndexOutOfBoundsException__init_0), "$_init_", $rt_wrapFunction1(jl_IndexOutOfBoundsException__init_1)],
+jl_StringIndexOutOfBoundsException, "StringIndexOutOfBoundsException", 7, jl_IndexOutOfBoundsException, [], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(jl_StringIndexOutOfBoundsException__init_0)],
+ju_MissingResourceException, "MissingResourceException", 4, jl_RuntimeException, [], 1, 0, 0, ["$_init_23", $rt_wrapFunction3(ju_MissingResourceException__init_)],
+nlevi_PlatformInput$registerTouchListeners$lambda$_6_0, "PlatformInput$registerTouchListeners$lambda$_6_0", 34, jl_Object, [otjde_EventListener], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformInput$registerTouchListeners$lambda$_6_0__init_), "$handleEvent", $rt_wrapFunction1(nlevi_PlatformInput$registerTouchListeners$lambda$_6_0_handleEvent0), "$handleEvent0", $rt_wrapFunction1(nlevi_PlatformInput$registerTouchListeners$lambda$_6_0_handleEvent)],
+nlevi_PlatformInput$registerTouchListeners$lambda$_6_1, "PlatformInput$registerTouchListeners$lambda$_6_1", 34, jl_Object, [otjde_EventListener], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformInput$registerTouchListeners$lambda$_6_1__init_), "$handleEvent", $rt_wrapFunction1(nlevi_PlatformInput$registerTouchListeners$lambda$_6_1_handleEvent0), "$handleEvent0", $rt_wrapFunction1(nlevi_PlatformInput$registerTouchListeners$lambda$_6_1_handleEvent)],
 nmcgc_Button$OnPress, 0, jl_Object, [], 1537, 0, 0, 0,
-nmcgsm_DisconnectedScreen$init$lambda$_1_0, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_33", $rt_wrapFunction1(nmcgsm_DisconnectedScreen$init$lambda$_1_0__init_), "$onPress", $rt_wrapFunction1(nmcgsm_DisconnectedScreen$init$lambda$_1_0_onPress)],
-jur_CIBackReferenceSet, "CIBackReferenceSet", 2, jur_JointSet, [], 0, 0, 0, ["$_init_4", $rt_wrapFunction2(jur_CIBackReferenceSet__init_), "$matches", $rt_wrapFunction3(jur_CIBackReferenceSet_matches), "$setNext", $rt_wrapFunction1(jur_CIBackReferenceSet_setNext), "$getString", $rt_wrapFunction1(jur_CIBackReferenceSet_getString), "$getName", $rt_wrapFunction0(jur_CIBackReferenceSet_getName), "$hasConsumed", $rt_wrapFunction1(jur_CIBackReferenceSet_hasConsumed)],
-jur_UCIBackReferenceSet, "UCIBackReferenceSet", 2, jur_CIBackReferenceSet, [], 0, 0, 0, ["$_init_4", $rt_wrapFunction2(jur_UCIBackReferenceSet__init_), "$matches", $rt_wrapFunction3(jur_UCIBackReferenceSet_matches), "$getName", $rt_wrapFunction0(jur_UCIBackReferenceSet_getName)],
-jur_AbstractCharClass$LazyCategory, 0, jur_AbstractCharClass$LazyCharClass, [], 0, 0, 0, ["$_init_23", $rt_wrapFunction2(jur_AbstractCharClass$LazyCategory__init_0), "$_init_24", $rt_wrapFunction3(jur_AbstractCharClass$LazyCategory__init_1), "$computeValue", $rt_wrapFunction0(jur_AbstractCharClass$LazyCategory_computeValue)],
+nmcgsm_DisconnectedScreen$init$lambda$_1_0, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_37", $rt_wrapFunction1(nmcgsm_DisconnectedScreen$init$lambda$_1_0__init_), "$onPress", $rt_wrapFunction1(nmcgsm_DisconnectedScreen$init$lambda$_1_0_onPress)],
+jur_CIBackReferenceSet, "CIBackReferenceSet", 5, jur_JointSet, [], 0, 0, 0, ["$_init_4", $rt_wrapFunction2(jur_CIBackReferenceSet__init_), "$matches", $rt_wrapFunction3(jur_CIBackReferenceSet_matches), "$setNext", $rt_wrapFunction1(jur_CIBackReferenceSet_setNext), "$getString", $rt_wrapFunction1(jur_CIBackReferenceSet_getString), "$getName", $rt_wrapFunction0(jur_CIBackReferenceSet_getName), "$hasConsumed", $rt_wrapFunction1(jur_CIBackReferenceSet_hasConsumed)],
+jur_UCIBackReferenceSet, "UCIBackReferenceSet", 5, jur_CIBackReferenceSet, [], 0, 0, 0, ["$_init_4", $rt_wrapFunction2(jur_UCIBackReferenceSet__init_), "$matches", $rt_wrapFunction3(jur_UCIBackReferenceSet_matches), "$getName", $rt_wrapFunction0(jur_UCIBackReferenceSet_getName)],
+jur_AbstractCharClass$LazyCategory, 0, jur_AbstractCharClass$LazyCharClass, [], 0, 0, 0, ["$_init_24", $rt_wrapFunction2(jur_AbstractCharClass$LazyCategory__init_0), "$_init_25", $rt_wrapFunction3(jur_AbstractCharClass$LazyCategory__init_1), "$computeValue", $rt_wrapFunction0(jur_AbstractCharClass$LazyCategory_computeValue)],
 jur_QuantifierSet, 0, jur_AbstractSet, [], 1024, 0, 0, ["$_init_11", $rt_wrapFunction3(jur_QuantifierSet__init_), "$getInnerSet", $rt_wrapFunction0(jur_QuantifierSet_getInnerSet), "$first", $rt_wrapFunction1(jur_QuantifierSet_first), "$hasConsumed", $rt_wrapFunction1(jur_QuantifierSet_hasConsumed), "$processSecondPass", $rt_wrapFunction0(jur_QuantifierSet_processSecondPass)],
-jur_DotAllQuantifierSet, "DotAllQuantifierSet", 2, jur_QuantifierSet, [], 0, 0, 0, ["$_init_11", $rt_wrapFunction3(jur_DotAllQuantifierSet__init_), "$matches", $rt_wrapFunction3(jur_DotAllQuantifierSet_matches), "$find", $rt_wrapFunction3(jur_DotAllQuantifierSet_find), "$getName", $rt_wrapFunction0(jur_DotAllQuantifierSet_getName)],
+jur_DotAllQuantifierSet, "DotAllQuantifierSet", 5, jur_QuantifierSet, [], 0, 0, 0, ["$_init_11", $rt_wrapFunction3(jur_DotAllQuantifierSet__init_), "$matches", $rt_wrapFunction3(jur_DotAllQuantifierSet_matches), "$find", $rt_wrapFunction3(jur_DotAllQuantifierSet_find), "$getName", $rt_wrapFunction0(jur_DotAllQuantifierSet_getName)],
 otji_JSWrapper$Helper, 0, jl_Object, [], 0, 0, () => otji_JSWrapper$Helper_$callClinit(), 0,
 ju_Comparator, 0, jl_Object, [], 1537, 0, 0, 0,
 jl_String$_clinit_$lambda$_118_0, 0, jl_Object, [ju_Comparator], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(jl_String$_clinit_$lambda$_118_0__init_)],
-jur_FSet, "FSet", 2, jur_AbstractSet, [], 0, 0, () => jur_FSet_$callClinit(), ["$_init_5", $rt_wrapFunction1(jur_FSet__init_), "$matches", $rt_wrapFunction3(jur_FSet_matches), "$getGroupIndex", $rt_wrapFunction0(jur_FSet_getGroupIndex), "$getName", $rt_wrapFunction0(jur_FSet_getName), "$hasConsumed", $rt_wrapFunction1(jur_FSet_hasConsumed)],
-jur_BehindFSet, "BehindFSet", 2, jur_FSet, [], 0, 0, 0, ["$_init_5", $rt_wrapFunction1(jur_BehindFSet__init_), "$matches", $rt_wrapFunction3(jur_BehindFSet_matches), "$getName", $rt_wrapFunction0(jur_BehindFSet_getName)],
+jur_FSet, "FSet", 5, jur_AbstractSet, [], 0, 0, () => jur_FSet_$callClinit(), ["$_init_5", $rt_wrapFunction1(jur_FSet__init_), "$matches", $rt_wrapFunction3(jur_FSet_matches), "$getGroupIndex", $rt_wrapFunction0(jur_FSet_getGroupIndex), "$getName", $rt_wrapFunction0(jur_FSet_getName), "$hasConsumed", $rt_wrapFunction1(jur_FSet_hasConsumed)],
+jur_BehindFSet, "BehindFSet", 5, jur_FSet, [], 0, 0, 0, ["$_init_5", $rt_wrapFunction1(jur_BehindFSet__init_), "$matches", $rt_wrapFunction3(jur_BehindFSet_matches), "$getName", $rt_wrapFunction0(jur_BehindFSet_getName)],
 nlevit_ClientMain$TickFunctor, 0, jl_Object, [otj_JSObject], 1537, 0, 0, 0,
-nlevit_ClientMain$startGameLoop$lambda$_6_0, "ClientMain$startGameLoop$lambda$_6_0", 32, jl_Object, [nlevit_ClientMain$TickFunctor], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevit_ClientMain$startGameLoop$lambda$_6_0__init_), "$tick", $rt_wrapFunction0(nlevit_ClientMain$startGameLoop$lambda$_6_0_tick)],
+nlevit_ClientMain$startGameLoop$lambda$_6_0, "ClientMain$startGameLoop$lambda$_6_0", 35, jl_Object, [nlevit_ClientMain$TickFunctor], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevit_ClientMain$startGameLoop$lambda$_6_0__init_), "$tick", $rt_wrapFunction0(nlevit_ClientMain$startGameLoop$lambda$_6_0_tick)],
 jur_RandomGenerator, 0, jl_Object, [], 1537, 0, 0, 0,
+nmcgc_AbstractWidget, 0, jl_Object, [], 1025, 0, 0, ["$_init_12", $rt_wrapFunction4(nmcgc_AbstractWidget__init_), "$mouseClicked", $rt_wrapFunction3(nmcgc_AbstractWidget_mouseClicked), "$mouseReleased", $rt_wrapFunction3(nmcgc_AbstractWidget_mouseReleased), "$mouseMoved", $rt_wrapFunction2(nmcgc_AbstractWidget_mouseMoved), "$isInside", $rt_wrapFunction2(nmcgc_AbstractWidget_isInside), "$onClick", $rt_wrapFunction0(nmcgc_AbstractWidget_onClick), "$getTelemetryId", $rt_wrapFunction0(nmcgc_AbstractWidget_getTelemetryId),
+"$getX0", $rt_wrapFunction0(nmcgc_AbstractWidget_getX), "$getY0", $rt_wrapFunction0(nmcgc_AbstractWidget_getY), "$getWidth", $rt_wrapFunction0(nmcgc_AbstractWidget_getWidth), "$getHeight", $rt_wrapFunction0(nmcgc_AbstractWidget_getHeight), "$isVisible", $rt_wrapFunction0(nmcgc_AbstractWidget_isVisible), "$setVisible", $rt_wrapFunction1(nmcgc_AbstractWidget_setVisible), "$isActive", $rt_wrapFunction0(nmcgc_AbstractWidget_isActive), "$setActive", $rt_wrapFunction1(nmcgc_AbstractWidget_setActive)],
+cmc_MabvexButton, "MabvexButton", 2, nmcgc_AbstractWidget, [], 1, 0, 0, ["$_init_28", function(var_1, var_2, var_3, var_4, var_5, var_6, var_7, var_8) { cmc_MabvexButton__init_(this, var_1, var_2, var_3, var_4, var_5, var_6, var_7, var_8); }, "$render", $rt_wrapFunction4(cmc_MabvexButton_render), "$onClick", $rt_wrapFunction0(cmc_MabvexButton_onClick)],
 otrfm_AbstractInMemoryVirtualFile, 0, jl_Object, [], 1025, 0, 0, ["$_init_", $rt_wrapFunction1(otrfm_AbstractInMemoryVirtualFile__init_)],
-jur_LowHighSurrogateRangeSet, "LowHighSurrogateRangeSet", 2, jur_JointSet, [], 0, 0, 0, ["$_init_84", $rt_wrapFunction1(jur_LowHighSurrogateRangeSet__init_), "$setNext", $rt_wrapFunction1(jur_LowHighSurrogateRangeSet_setNext), "$matches", $rt_wrapFunction3(jur_LowHighSurrogateRangeSet_matches), "$getName", $rt_wrapFunction0(jur_LowHighSurrogateRangeSet_getName)],
-jur_GroupQuantifierSet, "GroupQuantifierSet", 2, jur_QuantifierSet, [], 0, 0, 0, ["$_init_11", $rt_wrapFunction3(jur_GroupQuantifierSet__init_), "$matches", $rt_wrapFunction3(jur_GroupQuantifierSet_matches), "$getName", $rt_wrapFunction0(jur_GroupQuantifierSet_getName)],
-jur_ReluctantGroupQuantifierSet, "ReluctantGroupQuantifierSet", 2, jur_GroupQuantifierSet, [], 0, 0, 0, ["$_init_11", $rt_wrapFunction3(jur_ReluctantGroupQuantifierSet__init_), "$matches", $rt_wrapFunction3(jur_ReluctantGroupQuantifierSet_matches)],
-nmcgso_KeyBindsScreen$Row, "KeyBindsScreen$Row", 23, jl_Object, [], 16, 0, 0, ["$_init_127", $rt_wrapFunction2(nmcgso_KeyBindsScreen$Row__init_2), "$_init_128", $rt_wrapFunction3(nmcgso_KeyBindsScreen$Row__init_0)],
-nlevi_PlatformApplication$registerErrorListener$lambda$_5_1, "PlatformApplication$registerErrorListener$lambda$_5_1", 31, jl_Object, [otjde_EventListener], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformApplication$registerErrorListener$lambda$_5_1__init_), "$handleEvent", $rt_wrapFunction1(nlevi_PlatformApplication$registerErrorListener$lambda$_5_1_handleEvent)],
-ju_Currency, "Currency", 1, jl_Object, [ji_Serializable], 17, 0, 0, ["$getCurrencyCode", $rt_wrapFunction0(ju_Currency_getCurrencyCode), "$getSymbol", $rt_wrapFunction1(ju_Currency_getSymbol), "$toString", $rt_wrapFunction0(ju_Currency_toString)],
-nmcp_KeyboardInput, 0, jl_Object, [], 1, 0, 0, ["$_init_46", $rt_wrapFunction1(nmcp_KeyboardInput__init_), "$tick", $rt_wrapFunction0(nmcp_KeyboardInput_tick)],
+jur_LowHighSurrogateRangeSet, "LowHighSurrogateRangeSet", 5, jur_JointSet, [], 0, 0, 0, ["$_init_87", $rt_wrapFunction1(jur_LowHighSurrogateRangeSet__init_), "$setNext", $rt_wrapFunction1(jur_LowHighSurrogateRangeSet_setNext), "$matches", $rt_wrapFunction3(jur_LowHighSurrogateRangeSet_matches), "$getName", $rt_wrapFunction0(jur_LowHighSurrogateRangeSet_getName)],
+jur_GroupQuantifierSet, "GroupQuantifierSet", 5, jur_QuantifierSet, [], 0, 0, 0, ["$_init_11", $rt_wrapFunction3(jur_GroupQuantifierSet__init_), "$matches", $rt_wrapFunction3(jur_GroupQuantifierSet_matches), "$getName", $rt_wrapFunction0(jur_GroupQuantifierSet_getName)],
+jur_ReluctantGroupQuantifierSet, "ReluctantGroupQuantifierSet", 5, jur_GroupQuantifierSet, [], 0, 0, 0, ["$_init_11", $rt_wrapFunction3(jur_ReluctantGroupQuantifierSet__init_), "$matches", $rt_wrapFunction3(jur_ReluctantGroupQuantifierSet_matches)],
+nmcgso_KeyBindsScreen$Row, "KeyBindsScreen$Row", 26, jl_Object, [], 16, 0, 0, ["$_init_131", $rt_wrapFunction2(nmcgso_KeyBindsScreen$Row__init_2), "$_init_132", $rt_wrapFunction3(nmcgso_KeyBindsScreen$Row__init_0)],
+nlevi_PlatformApplication$registerErrorListener$lambda$_5_1, "PlatformApplication$registerErrorListener$lambda$_5_1", 34, jl_Object, [otjde_EventListener], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformApplication$registerErrorListener$lambda$_5_1__init_), "$handleEvent", $rt_wrapFunction1(nlevi_PlatformApplication$registerErrorListener$lambda$_5_1_handleEvent)],
+ju_Currency, "Currency", 4, jl_Object, [ji_Serializable], 17, 0, 0, ["$getCurrencyCode", $rt_wrapFunction0(ju_Currency_getCurrencyCode), "$getSymbol", $rt_wrapFunction1(ju_Currency_getSymbol), "$toString", $rt_wrapFunction0(ju_Currency_toString)],
+nmcp_KeyboardInput, 0, jl_Object, [], 1, 0, 0, ["$_init_51", $rt_wrapFunction1(nmcp_KeyboardInput__init_), "$tick", $rt_wrapFunction0(nmcp_KeyboardInput_tick)],
 oj_Matrix4fc, 0, jl_Object, [], 1537, 0, 0, 0,
-jl_ClassCastException, "ClassCastException", 4, jl_RuntimeException, [], 1, 0, 0, 0,
-nlevi_PlatformApplication$registerErrorListener$lambda$_5_0, "PlatformApplication$registerErrorListener$lambda$_5_0", 31, jl_Object, [otjde_EventListener], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformApplication$registerErrorListener$lambda$_5_0__init_), "$handleEvent", $rt_wrapFunction1(nlevi_PlatformApplication$registerErrorListener$lambda$_5_0_handleEvent)],
+jl_ClassCastException, "ClassCastException", 7, jl_RuntimeException, [], 1, 0, 0, 0,
+nlevi_PlatformApplication$registerErrorListener$lambda$_5_0, "PlatformApplication$registerErrorListener$lambda$_5_0", 34, jl_Object, [otjde_EventListener], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformApplication$registerErrorListener$lambda$_5_0__init_), "$handleEvent", $rt_wrapFunction1(nlevi_PlatformApplication$registerErrorListener$lambda$_5_0_handleEvent)],
 ju_AbstractMap, 0, jl_Object, [ju_Map], 1025, 0, 0, ["$_init_0", $rt_wrapFunction0(ju_AbstractMap__init_), "$put", $rt_wrapFunction2(ju_AbstractMap_put)],
-ju_HashMap, 0, ju_AbstractMap, [jl_Cloneable, ji_Serializable], 1, 0, 0, ["$newElementArray", $rt_wrapFunction1(ju_HashMap_newElementArray), "$_init_0", $rt_wrapFunction0(ju_HashMap__init_1), "$_init_5", $rt_wrapFunction1(ju_HashMap__init_0), "$_init_14", $rt_wrapFunction2(ju_HashMap__init_2), "$clear", $rt_wrapFunction0(ju_HashMap_clear), "$containsKey", $rt_wrapFunction1(ju_HashMap_containsKey), "$entrySet", $rt_wrapFunction0(ju_HashMap_entrySet), "$get0", $rt_wrapFunction1(ju_HashMap_get), "$entryByKey",
+ju_HashMap, 0, ju_AbstractMap, [jl_Cloneable, ji_Serializable], 1, 0, 0, ["$newElementArray", $rt_wrapFunction1(ju_HashMap_newElementArray), "$_init_0", $rt_wrapFunction0(ju_HashMap__init_1), "$_init_5", $rt_wrapFunction1(ju_HashMap__init_0), "$_init_15", $rt_wrapFunction2(ju_HashMap__init_2), "$clear", $rt_wrapFunction0(ju_HashMap_clear), "$containsKey", $rt_wrapFunction1(ju_HashMap_containsKey), "$entrySet", $rt_wrapFunction0(ju_HashMap_entrySet), "$get0", $rt_wrapFunction1(ju_HashMap_get), "$entryByKey",
 $rt_wrapFunction1(ju_HashMap_entryByKey), "$findNonNullKeyEntry", $rt_wrapFunction3(ju_HashMap_findNonNullKeyEntry), "$findNullKeyEntry", $rt_wrapFunction0(ju_HashMap_findNullKeyEntry), "$isEmpty", $rt_wrapFunction0(ju_HashMap_isEmpty), "$keySet", $rt_wrapFunction0(ju_HashMap_keySet), "$put", $rt_wrapFunction2(ju_HashMap_put), "$rehash0", $rt_wrapFunction1(ju_HashMap_rehash), "$rehash", $rt_wrapFunction0(ju_HashMap_rehash0), "$remove1", $rt_wrapFunction1(ju_HashMap_remove), "$removeEntry", $rt_wrapFunction1(ju_HashMap_removeEntry),
 "$removeByKey", $rt_wrapFunction1(ju_HashMap_removeByKey), "$size", $rt_wrapFunction0(ju_HashMap_size)],
 ju_LinkedHashMap, 0, ju_HashMap, [ju_SequencedMap], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(ju_LinkedHashMap__init_0), "$newElementArray", $rt_wrapFunction1(ju_LinkedHashMap_newElementArray), "$put", $rt_wrapFunction2(ju_LinkedHashMap_put), "$putImpl0", $rt_wrapFunction4(ju_LinkedHashMap_putImpl), "$removeLinkedEntry", $rt_wrapFunction1(ju_LinkedHashMap_removeLinkedEntry), "$removeEldestEntry", $rt_wrapFunction1(ju_LinkedHashMap_removeEldestEntry)],
-jur_PosPlusGroupQuantifierSet, "PosPlusGroupQuantifierSet", 2, jur_GroupQuantifierSet, [], 0, 0, 0, ["$_init_11", $rt_wrapFunction3(jur_PosPlusGroupQuantifierSet__init_), "$matches", $rt_wrapFunction3(jur_PosPlusGroupQuantifierSet_matches)],
-nmcg_Gui, 0, jl_Object, [], 1, 0, () => nmcg_Gui_$callClinit(), ["$_init_46", $rt_wrapFunction1(nmcg_Gui__init_), "$render2", $rt_wrapFunction2(nmcg_Gui_render), "$tick", $rt_wrapFunction0(nmcg_Gui_tick), "$setMissTime", $rt_wrapFunction1(nmcg_Gui_setMissTime), "$setSelectedHotbarSlot", $rt_wrapFunction1(nmcg_Gui_setSelectedHotbarSlot)],
-jl_AbstractStringBuilder, 0, jl_Object, [ji_Serializable, jl_CharSequence], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jl_AbstractStringBuilder__init_0), "$_init_5", $rt_wrapFunction1(jl_AbstractStringBuilder__init_), "$_init_", $rt_wrapFunction1(jl_AbstractStringBuilder__init_1), "$_init_17", $rt_wrapFunction1(jl_AbstractStringBuilder__init_2), "$append20", $rt_wrapFunction1(jl_AbstractStringBuilder_append9), "$append7", $rt_wrapFunction1(jl_AbstractStringBuilder_append0), "$insert0", $rt_wrapFunction2(jl_AbstractStringBuilder_insert1),
+jur_PosPlusGroupQuantifierSet, "PosPlusGroupQuantifierSet", 5, jur_GroupQuantifierSet, [], 0, 0, 0, ["$_init_11", $rt_wrapFunction3(jur_PosPlusGroupQuantifierSet__init_), "$matches", $rt_wrapFunction3(jur_PosPlusGroupQuantifierSet_matches)],
+nmcg_Gui, 0, jl_Object, [], 1, 0, () => nmcg_Gui_$callClinit(), ["$_init_51", $rt_wrapFunction1(nmcg_Gui__init_), "$render2", $rt_wrapFunction2(nmcg_Gui_render), "$tick", $rt_wrapFunction0(nmcg_Gui_tick), "$setMissTime", $rt_wrapFunction1(nmcg_Gui_setMissTime), "$setSelectedHotbarSlot", $rt_wrapFunction1(nmcg_Gui_setSelectedHotbarSlot)]]);
+$rt_metadata([jl_AbstractStringBuilder, 0, jl_Object, [ji_Serializable, jl_CharSequence], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jl_AbstractStringBuilder__init_0), "$_init_5", $rt_wrapFunction1(jl_AbstractStringBuilder__init_), "$_init_", $rt_wrapFunction1(jl_AbstractStringBuilder__init_1), "$_init_18", $rt_wrapFunction1(jl_AbstractStringBuilder__init_2), "$append20", $rt_wrapFunction1(jl_AbstractStringBuilder_append9), "$append7", $rt_wrapFunction1(jl_AbstractStringBuilder_append0), "$insert0", $rt_wrapFunction2(jl_AbstractStringBuilder_insert1),
 "$append21", $rt_wrapFunction1(jl_AbstractStringBuilder_append5), "$append2", $rt_wrapFunction2(jl_AbstractStringBuilder_append11), "$insert1", $rt_wrapFunction3(jl_AbstractStringBuilder_insert9), "$append22", $rt_wrapFunction1(jl_AbstractStringBuilder_append10), "$insert2", $rt_wrapFunction2(jl_AbstractStringBuilder_insert5), "$insert3", $rt_wrapFunction3(jl_AbstractStringBuilder_insert8), "$append23", $rt_wrapFunction1(jl_AbstractStringBuilder_append8), "$insert4", $rt_wrapFunction2(jl_AbstractStringBuilder_insert7),
 "$append24", $rt_wrapFunction1(jl_AbstractStringBuilder_append6), "$insert5", $rt_wrapFunction2(jl_AbstractStringBuilder_insert6), "$append8", $rt_wrapFunction1(jl_AbstractStringBuilder_append1), "$insert6", $rt_wrapFunction2(jl_AbstractStringBuilder_insert2), "$insert", $rt_wrapFunction2(jl_AbstractStringBuilder_insert4), "$append25", $rt_wrapFunction1(jl_AbstractStringBuilder_append7), "$insert7", $rt_wrapFunction2(jl_AbstractStringBuilder_insert3), "$ensureCapacity", $rt_wrapFunction1(jl_AbstractStringBuilder_ensureCapacity),
 "$toString", $rt_wrapFunction0(jl_AbstractStringBuilder_toString), "$length", $rt_wrapFunction0(jl_AbstractStringBuilder_length), "$charAt", $rt_wrapFunction1(jl_AbstractStringBuilder_charAt), "$append5", $rt_wrapFunction3(jl_AbstractStringBuilder_append), "$insert8", $rt_wrapFunction4(jl_AbstractStringBuilder_insert0), "$append10", $rt_wrapFunction1(jl_AbstractStringBuilder_append4), "$append6", $rt_wrapFunction3(jl_AbstractStringBuilder_append3), "$insert9", $rt_wrapFunction4(jl_AbstractStringBuilder_insert),
 "$append9", $rt_wrapFunction1(jl_AbstractStringBuilder_append2), "$subSequence", $rt_wrapFunction2(jl_AbstractStringBuilder_subSequence), "$setLength", $rt_wrapFunction1(jl_AbstractStringBuilder_setLength), "$deleteCharAt0", $rt_wrapFunction1(jl_AbstractStringBuilder_deleteCharAt), "$delete", $rt_wrapFunction2(jl_AbstractStringBuilder_delete), "$substring", $rt_wrapFunction2(jl_AbstractStringBuilder_substring)],
-jl_Appendable, 0, jl_Object, [], 1537, 0, 0, 0]);
-$rt_metadata([jl_StringBuffer, 0, jl_AbstractStringBuilder, [jl_Appendable], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(jl_StringBuffer__init_0), "$append14", $rt_wrapFunction1(jl_StringBuffer_append), "$append15", $rt_wrapFunction1(jl_StringBuffer_append1), "$append11", $rt_wrapFunction3(jl_StringBuffer_append2), "$append18", $rt_wrapFunction1(jl_StringBuffer_append0), "$append12", $rt_wrapFunction3(jl_StringBuffer_append3), "$append29", $rt_wrapFunction1(jl_StringBuffer_append6), "$insert11", $rt_wrapFunction4(jl_StringBuffer_insert2),
+jl_Appendable, 0, jl_Object, [], 1537, 0, 0, 0,
+jl_StringBuffer, 0, jl_AbstractStringBuilder, [jl_Appendable], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(jl_StringBuffer__init_0), "$append14", $rt_wrapFunction1(jl_StringBuffer_append), "$append15", $rt_wrapFunction1(jl_StringBuffer_append1), "$append11", $rt_wrapFunction3(jl_StringBuffer_append2), "$append18", $rt_wrapFunction1(jl_StringBuffer_append0), "$append12", $rt_wrapFunction3(jl_StringBuffer_append3), "$append29", $rt_wrapFunction1(jl_StringBuffer_append6), "$insert11", $rt_wrapFunction4(jl_StringBuffer_insert2),
 "$insert10", $rt_wrapFunction4(jl_StringBuffer_insert3), "$insert12", $rt_wrapFunction2(jl_StringBuffer_insert6), "$insert13", $rt_wrapFunction2(jl_StringBuffer_insert4), "$insert9", $rt_wrapFunction4(jl_StringBuffer_insert), "$append6", $rt_wrapFunction3(jl_StringBuffer_append4), "$insert8", $rt_wrapFunction4(jl_StringBuffer_insert1), "$append5", $rt_wrapFunction3(jl_StringBuffer_append5), "$charAt", $rt_wrapFunction1(jl_StringBuffer_charAt), "$length", $rt_wrapFunction0(jl_StringBuffer_length), "$toString",
 $rt_wrapFunction0(jl_StringBuffer_toString), "$ensureCapacity", $rt_wrapFunction1(jl_StringBuffer_ensureCapacity), "$insert6", $rt_wrapFunction2(jl_StringBuffer_insert5), "$insert0", $rt_wrapFunction2(jl_StringBuffer_insert0)],
-nlevi_PlatformInput$registerMouseListeners$lambda$_5_0, "PlatformInput$registerMouseListeners$lambda$_5_0", 31, jl_Object, [otjde_EventListener], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformInput$registerMouseListeners$lambda$_5_0__init_), "$handleEvent", $rt_wrapFunction1(nlevi_PlatformInput$registerMouseListeners$lambda$_5_0_handleEvent0), "$handleEvent1", $rt_wrapFunction1(nlevi_PlatformInput$registerMouseListeners$lambda$_5_0_handleEvent)],
+nlevi_PlatformInput$registerMouseListeners$lambda$_5_0, "PlatformInput$registerMouseListeners$lambda$_5_0", 34, jl_Object, [otjde_EventListener], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformInput$registerMouseListeners$lambda$_5_0__init_), "$handleEvent", $rt_wrapFunction1(nlevi_PlatformInput$registerMouseListeners$lambda$_5_0_handleEvent0), "$handleEvent1", $rt_wrapFunction1(nlevi_PlatformInput$registerMouseListeners$lambda$_5_0_handleEvent)],
 jur_SpecialToken, 0, jl_Object, [], 1024, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_SpecialToken__init_)],
 jur_AbstractCharClass, 0, jur_SpecialToken, [], 1024, 0, () => jur_AbstractCharClass_$callClinit(), ["$_init_0", $rt_wrapFunction0(jur_AbstractCharClass__init_), "$getBits", $rt_wrapFunction0(jur_AbstractCharClass_getBits), "$getLowHighSurrogates", $rt_wrapFunction0(jur_AbstractCharClass_getLowHighSurrogates), "$hasLowHighSurrogates", $rt_wrapFunction0(jur_AbstractCharClass_hasLowHighSurrogates), "$mayContainSupplCodepoints", $rt_wrapFunction0(jur_AbstractCharClass_mayContainSupplCodepoints), "$getInstance",
 $rt_wrapFunction0(jur_AbstractCharClass_getInstance), "$getSurrogates", $rt_wrapFunction0(jur_AbstractCharClass_getSurrogates), "$getWithoutSurrogates", $rt_wrapFunction0(jur_AbstractCharClass_getWithoutSurrogates), "$hasUCI", $rt_wrapFunction0(jur_AbstractCharClass_hasUCI), "$setNegative", $rt_wrapFunction1(jur_AbstractCharClass_setNegative), "$isNegative", $rt_wrapFunction0(jur_AbstractCharClass_isNegative)],
-jur_AbstractCharClass$LazyJavaUnicodeIdentifierPart$1, "AbstractCharClass$LazyJavaUnicodeIdentifierPart$1", 2, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_69", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaUnicodeIdentifierPart$1__init_), "$contains1", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaUnicodeIdentifierPart$1_contains)],
-nlevi_PlatformInput$registerMouseListeners$lambda$_5_2, "PlatformInput$registerMouseListeners$lambda$_5_2", 31, jl_Object, [otjde_EventListener], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformInput$registerMouseListeners$lambda$_5_2__init_), "$handleEvent", $rt_wrapFunction1(nlevi_PlatformInput$registerMouseListeners$lambda$_5_2_handleEvent0), "$handleEvent1", $rt_wrapFunction1(nlevi_PlatformInput$registerMouseListeners$lambda$_5_2_handleEvent)],
-jl_Enum, 0, jl_Object, [jl_Comparable, ji_Serializable], 1025, 0, 0, ["$_init_21", $rt_wrapFunction2(jl_Enum__init_), "$name", $rt_wrapFunction0(jl_Enum_name), "$ordinal", $rt_wrapFunction0(jl_Enum_ordinal)],
+jur_AbstractCharClass$LazyJavaUnicodeIdentifierPart$1, "AbstractCharClass$LazyJavaUnicodeIdentifierPart$1", 5, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_72", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaUnicodeIdentifierPart$1__init_), "$contains1", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaUnicodeIdentifierPart$1_contains)],
+nlevi_PlatformInput$registerMouseListeners$lambda$_5_2, "PlatformInput$registerMouseListeners$lambda$_5_2", 34, jl_Object, [otjde_EventListener], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformInput$registerMouseListeners$lambda$_5_2__init_), "$handleEvent", $rt_wrapFunction1(nlevi_PlatformInput$registerMouseListeners$lambda$_5_2_handleEvent0), "$handleEvent1", $rt_wrapFunction1(nlevi_PlatformInput$registerMouseListeners$lambda$_5_2_handleEvent)],
+jl_Enum, 0, jl_Object, [jl_Comparable, ji_Serializable], 1025, 0, 0, ["$_init_22", $rt_wrapFunction2(jl_Enum__init_), "$name", $rt_wrapFunction0(jl_Enum_name), "$ordinal", $rt_wrapFunction0(jl_Enum_ordinal)],
 nmwp_BlockHitResult$Type, 0, jl_Enum, [], 65553, 0, () => nmwp_BlockHitResult$Type_$callClinit(), 0,
 jur_AbstractCharClass$PredefinedCharacterClasses, 0, jl_Object, [], 16, 0, () => jur_AbstractCharClass$PredefinedCharacterClasses_$callClinit(), ["$_init_0", $rt_wrapFunction0(jur_AbstractCharClass$PredefinedCharacterClasses__init_), "$getObject", $rt_wrapFunction1(jur_AbstractCharClass$PredefinedCharacterClasses_getObject)],
-nlevi_PlatformInput$registerMouseListeners$lambda$_5_1, "PlatformInput$registerMouseListeners$lambda$_5_1", 31, jl_Object, [otjde_EventListener], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformInput$registerMouseListeners$lambda$_5_1__init_), "$handleEvent", $rt_wrapFunction1(nlevi_PlatformInput$registerMouseListeners$lambda$_5_1_handleEvent0), "$handleEvent1", $rt_wrapFunction1(nlevi_PlatformInput$registerMouseListeners$lambda$_5_1_handleEvent)],
-nlevi_PlatformInput$registerGamepadListeners$lambda$_11_1, "PlatformInput$registerGamepadListeners$lambda$_11_1", 31, jl_Object, [otjde_EventListener], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformInput$registerGamepadListeners$lambda$_11_1__init_), "$handleEvent", $rt_wrapFunction1(nlevi_PlatformInput$registerGamepadListeners$lambda$_11_1_handleEvent)],
-nlevi_PlatformInput$registerGamepadListeners$lambda$_11_0, "PlatformInput$registerGamepadListeners$lambda$_11_0", 31, jl_Object, [otjde_EventListener], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformInput$registerGamepadListeners$lambda$_11_0__init_), "$handleEvent", $rt_wrapFunction1(nlevi_PlatformInput$registerGamepadListeners$lambda$_11_0_handleEvent)],
+nlevi_PlatformInput$registerMouseListeners$lambda$_5_1, "PlatformInput$registerMouseListeners$lambda$_5_1", 34, jl_Object, [otjde_EventListener], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformInput$registerMouseListeners$lambda$_5_1__init_), "$handleEvent", $rt_wrapFunction1(nlevi_PlatformInput$registerMouseListeners$lambda$_5_1_handleEvent0), "$handleEvent1", $rt_wrapFunction1(nlevi_PlatformInput$registerMouseListeners$lambda$_5_1_handleEvent)],
+nlevi_PlatformInput$registerGamepadListeners$lambda$_11_1, "PlatformInput$registerGamepadListeners$lambda$_11_1", 34, jl_Object, [otjde_EventListener], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformInput$registerGamepadListeners$lambda$_11_1__init_), "$handleEvent", $rt_wrapFunction1(nlevi_PlatformInput$registerGamepadListeners$lambda$_11_1_handleEvent)],
+nlevi_PlatformInput$registerGamepadListeners$lambda$_11_0, "PlatformInput$registerGamepadListeners$lambda$_11_0", 34, jl_Object, [otjde_EventListener], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformInput$registerGamepadListeners$lambda$_11_0__init_), "$handleEvent", $rt_wrapFunction1(nlevi_PlatformInput$registerGamepadListeners$lambda$_11_0_handleEvent)],
 jur_AbstractCharClass$LazyDigit, 0, jur_AbstractCharClass$LazyCharClass, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_AbstractCharClass$LazyDigit__init_), "$computeValue", $rt_wrapFunction0(jur_AbstractCharClass$LazyDigit_computeValue)],
 jur_AbstractCharClass$LazyJavaLetter, 0, jur_AbstractCharClass$LazyCharClass, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_AbstractCharClass$LazyJavaLetter__init_), "$computeValue", $rt_wrapFunction0(jur_AbstractCharClass$LazyJavaLetter_computeValue)],
 ji_Flushable, 0, jl_Object, [], 1537, 0, 0, 0,
-jur_DecomposedCharSet, "DecomposedCharSet", 2, jur_JointSet, [], 0, 0, 0, ["$_init_26", $rt_wrapFunction2(jur_DecomposedCharSet__init_), "$setNext", $rt_wrapFunction1(jur_DecomposedCharSet_setNext), "$matches", $rt_wrapFunction3(jur_DecomposedCharSet_matches), "$getName", $rt_wrapFunction0(jur_DecomposedCharSet_getName), "$codePointAt", $rt_wrapFunction3(jur_DecomposedCharSet_codePointAt), "$first", $rt_wrapFunction1(jur_DecomposedCharSet_first), "$hasConsumed", $rt_wrapFunction1(jur_DecomposedCharSet_hasConsumed)],
-jur_CIDecomposedCharSet, "CIDecomposedCharSet", 2, jur_DecomposedCharSet, [], 0, 0, 0, ["$_init_26", $rt_wrapFunction2(jur_CIDecomposedCharSet__init_)],
+jur_DecomposedCharSet, "DecomposedCharSet", 5, jur_JointSet, [], 0, 0, 0, ["$_init_27", $rt_wrapFunction2(jur_DecomposedCharSet__init_), "$setNext", $rt_wrapFunction1(jur_DecomposedCharSet_setNext), "$matches", $rt_wrapFunction3(jur_DecomposedCharSet_matches), "$getName", $rt_wrapFunction0(jur_DecomposedCharSet_getName), "$codePointAt", $rt_wrapFunction3(jur_DecomposedCharSet_codePointAt), "$first", $rt_wrapFunction1(jur_DecomposedCharSet_first), "$hasConsumed", $rt_wrapFunction1(jur_DecomposedCharSet_hasConsumed)],
+jur_CIDecomposedCharSet, "CIDecomposedCharSet", 5, jur_DecomposedCharSet, [], 0, 0, 0, ["$_init_27", $rt_wrapFunction2(jur_CIDecomposedCharSet__init_)],
+nmcgs_Screen, 0, jl_Object, [], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nmcgs_Screen__init_), "$init0", $rt_wrapFunction3(nmcgs_Screen_init0), "$init", $rt_wrapFunction0(nmcgs_Screen_init), "$addRenderableWidget", $rt_wrapFunction1(nmcgs_Screen_addRenderableWidget), "$clearWidgets", $rt_wrapFunction0(nmcgs_Screen_clearWidgets), "$children", $rt_wrapFunction0(nmcgs_Screen_children), "$resize0", $rt_wrapFunction3(nmcgs_Screen_resize), "$render", $rt_wrapFunction4(nmcgs_Screen_render), "$keyPressed", $rt_wrapFunction3(nmcgs_Screen_keyPressed),
+"$keyReleased", $rt_wrapFunction3(nmcgs_Screen_keyReleased), "$charTyped", $rt_wrapFunction2(nmcgs_Screen_charTyped), "$mouseClicked", $rt_wrapFunction3(nmcgs_Screen_mouseClicked), "$mouseReleased", $rt_wrapFunction3(nmcgs_Screen_mouseReleased), "$mouseMoved", $rt_wrapFunction2(nmcgs_Screen_mouseMoved), "$mouseScrolled", $rt_wrapFunction3(nmcgs_Screen_mouseScrolled), "$tick", $rt_wrapFunction0(nmcgs_Screen_tick), "$isPauseScreen", $rt_wrapFunction0(nmcgs_Screen_isPauseScreen), "$shouldBlurBackground", $rt_wrapFunction0(nmcgs_Screen_shouldBlurBackground),
+"$shouldCloseOnEsc", $rt_wrapFunction0(nmcgs_Screen_shouldCloseOnEsc), "$removed", $rt_wrapFunction0(nmcgs_Screen_removed), "$onClose", $rt_wrapFunction0(nmcgs_Screen_onClose)],
+cmc_MabvexOptionsScreen, "MabvexOptionsScreen", 2, nmcgs_Screen, [], 1, 0, () => cmc_MabvexOptionsScreen_$callClinit(), ["$_init_30", $rt_wrapFunction1(cmc_MabvexOptionsScreen__init_), "$init", $rt_wrapFunction0(cmc_MabvexOptionsScreen_init), "$render", $rt_wrapFunction4(cmc_MabvexOptionsScreen_render), "$keyPressed", $rt_wrapFunction3(cmc_MabvexOptionsScreen_keyPressed), "$shouldBlurBackground", $rt_wrapFunction0(cmc_MabvexOptionsScreen_shouldBlurBackground), "$onClose", $rt_wrapFunction0(cmc_MabvexOptionsScreen_onClose)],
 nmcs_SoundManager, 0, jl_Object, [], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nmcs_SoundManager__init_)],
-jur_AheadFSet, "AheadFSet", 2, jur_FSet, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_AheadFSet__init_), "$matches", $rt_wrapFunction3(jur_AheadFSet_matches), "$getName", $rt_wrapFunction0(jur_AheadFSet_getName)],
-jur_NonCapJointSet, "NonCapJointSet", 2, jur_JointSet, [], 0, 0, 0, ["$_init_27", $rt_wrapFunction2(jur_NonCapJointSet__init_), "$matches", $rt_wrapFunction3(jur_NonCapJointSet_matches), "$getName", $rt_wrapFunction0(jur_NonCapJointSet_getName), "$hasConsumed", $rt_wrapFunction1(jur_NonCapJointSet_hasConsumed)],
-jur_AtomicJointSet, "AtomicJointSet", 2, jur_NonCapJointSet, [], 0, 0, 0, ["$_init_27", $rt_wrapFunction2(jur_AtomicJointSet__init_), "$matches", $rt_wrapFunction3(jur_AtomicJointSet_matches), "$setNext", $rt_wrapFunction1(jur_AtomicJointSet_setNext), "$getName", $rt_wrapFunction0(jur_AtomicJointSet_getName)],
-jur_PositiveLookAhead, "PositiveLookAhead", 2, jur_AtomicJointSet, [], 0, 0, 0, ["$_init_27", $rt_wrapFunction2(jur_PositiveLookAhead__init_), "$matches", $rt_wrapFunction3(jur_PositiveLookAhead_matches), "$hasConsumed", $rt_wrapFunction1(jur_PositiveLookAhead_hasConsumed), "$getName", $rt_wrapFunction0(jur_PositiveLookAhead_getName)],
-jur_NegativeLookAhead, "NegativeLookAhead", 2, jur_AtomicJointSet, [], 0, 0, 0, ["$_init_27", $rt_wrapFunction2(jur_NegativeLookAhead__init_), "$matches", $rt_wrapFunction3(jur_NegativeLookAhead_matches), "$hasConsumed", $rt_wrapFunction1(jur_NegativeLookAhead_hasConsumed), "$getName", $rt_wrapFunction0(jur_NegativeLookAhead_getName)],
-nmcgc_AbstractWidget, 0, jl_Object, [], 1025, 0, 0, ["$_init_28", $rt_wrapFunction4(nmcgc_AbstractWidget__init_), "$mouseClicked", $rt_wrapFunction3(nmcgc_AbstractWidget_mouseClicked), "$mouseReleased", $rt_wrapFunction3(nmcgc_AbstractWidget_mouseReleased), "$mouseMoved", $rt_wrapFunction2(nmcgc_AbstractWidget_mouseMoved), "$isInside", $rt_wrapFunction2(nmcgc_AbstractWidget_isInside), "$onClick", $rt_wrapFunction0(nmcgc_AbstractWidget_onClick), "$getTelemetryId", $rt_wrapFunction0(nmcgc_AbstractWidget_getTelemetryId),
-"$getX0", $rt_wrapFunction0(nmcgc_AbstractWidget_getX), "$getY0", $rt_wrapFunction0(nmcgc_AbstractWidget_getY), "$getWidth", $rt_wrapFunction0(nmcgc_AbstractWidget_getWidth), "$getHeight", $rt_wrapFunction0(nmcgc_AbstractWidget_getHeight), "$setPosition", $rt_wrapFunction2(nmcgc_AbstractWidget_setPosition), "$isVisible", $rt_wrapFunction0(nmcgc_AbstractWidget_isVisible), "$setVisible", $rt_wrapFunction1(nmcgc_AbstractWidget_setVisible), "$isActive", $rt_wrapFunction0(nmcgc_AbstractWidget_isActive), "$setActive",
-$rt_wrapFunction1(nmcgc_AbstractWidget_setActive)],
-nmcgs_CreateWorldScreen$TabButtonWidget, "CreateWorldScreen$TabButtonWidget", 22, nmcgc_AbstractWidget, [], 1, 0, 0, ["$_init_144", function(var_1, var_2, var_3, var_4, var_5, var_6, var_7, var_8) { nmcgs_CreateWorldScreen$TabButtonWidget__init_(this, var_1, var_2, var_3, var_4, var_5, var_6, var_7, var_8); }, "$setSelected0", $rt_wrapFunction1(nmcgs_CreateWorldScreen$TabButtonWidget_setSelected), "$consumedClick", $rt_wrapFunction0(nmcgs_CreateWorldScreen$TabButtonWidget_consumedClick), "$clearConsumed", $rt_wrapFunction0(nmcgs_CreateWorldScreen$TabButtonWidget_clearConsumed),
+jur_AheadFSet, "AheadFSet", 5, jur_FSet, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_AheadFSet__init_), "$matches", $rt_wrapFunction3(jur_AheadFSet_matches), "$getName", $rt_wrapFunction0(jur_AheadFSet_getName)],
+jur_NonCapJointSet, "NonCapJointSet", 5, jur_JointSet, [], 0, 0, 0, ["$_init_32", $rt_wrapFunction2(jur_NonCapJointSet__init_), "$matches", $rt_wrapFunction3(jur_NonCapJointSet_matches), "$getName", $rt_wrapFunction0(jur_NonCapJointSet_getName), "$hasConsumed", $rt_wrapFunction1(jur_NonCapJointSet_hasConsumed)],
+jur_AtomicJointSet, "AtomicJointSet", 5, jur_NonCapJointSet, [], 0, 0, 0, ["$_init_32", $rt_wrapFunction2(jur_AtomicJointSet__init_), "$matches", $rt_wrapFunction3(jur_AtomicJointSet_matches), "$setNext", $rt_wrapFunction1(jur_AtomicJointSet_setNext), "$getName", $rt_wrapFunction0(jur_AtomicJointSet_getName)],
+jur_PositiveLookAhead, "PositiveLookAhead", 5, jur_AtomicJointSet, [], 0, 0, 0, ["$_init_32", $rt_wrapFunction2(jur_PositiveLookAhead__init_), "$matches", $rt_wrapFunction3(jur_PositiveLookAhead_matches), "$hasConsumed", $rt_wrapFunction1(jur_PositiveLookAhead_hasConsumed), "$getName", $rt_wrapFunction0(jur_PositiveLookAhead_getName)],
+jur_NegativeLookAhead, "NegativeLookAhead", 5, jur_AtomicJointSet, [], 0, 0, 0, ["$_init_32", $rt_wrapFunction2(jur_NegativeLookAhead__init_), "$matches", $rt_wrapFunction3(jur_NegativeLookAhead_matches), "$hasConsumed", $rt_wrapFunction1(jur_NegativeLookAhead_hasConsumed), "$getName", $rt_wrapFunction0(jur_NegativeLookAhead_getName)],
+nmcgs_CreateWorldScreen$TabButtonWidget, "CreateWorldScreen$TabButtonWidget", 25, nmcgc_AbstractWidget, [], 1, 0, 0, ["$_init_148", function(var_1, var_2, var_3, var_4, var_5, var_6, var_7, var_8) { nmcgs_CreateWorldScreen$TabButtonWidget__init_(this, var_1, var_2, var_3, var_4, var_5, var_6, var_7, var_8); }, "$setSelected0", $rt_wrapFunction1(nmcgs_CreateWorldScreen$TabButtonWidget_setSelected), "$consumedClick", $rt_wrapFunction0(nmcgs_CreateWorldScreen$TabButtonWidget_consumedClick), "$clearConsumed", $rt_wrapFunction0(nmcgs_CreateWorldScreen$TabButtonWidget_clearConsumed),
 "$render", $rt_wrapFunction4(nmcgs_CreateWorldScreen$TabButtonWidget_render), "$mouseClicked", $rt_wrapFunction3(nmcgs_CreateWorldScreen$TabButtonWidget_mouseClicked), "$getTelemetryId", $rt_wrapFunction0(nmcgs_CreateWorldScreen$TabButtonWidget_getTelemetryId)],
 otjt_ArrayBufferView, 0, jl_Object, [otj_JSObject], 1025, 0, 0, 0,
 otjt_TypedArray, 0, otjt_ArrayBufferView, [], 1025, 0, 0, 0,
-nmwic_CraftingRecipes$Recipe, 0, jl_Object, [], 17, 0, 0, ["$_init_37", function(var_1, var_2, var_3, var_4, var_5, var_6, var_7, var_8) { nmwic_CraftingRecipes$Recipe__init_(this, var_1, var_2, var_3, var_4, var_5, var_6, var_7, var_8); }],
+nmwic_CraftingRecipes$Recipe, 0, jl_Object, [], 17, 0, 0, ["$_init_41", function(var_1, var_2, var_3, var_4, var_5, var_6, var_7, var_8) { nmwic_CraftingRecipes$Recipe__init_(this, var_1, var_2, var_3, var_4, var_5, var_6, var_7, var_8); }],
 jlr_Array, 0, jl_Object, [], 17, 0, 0, 0,
 nlevi_PlatformNetworking$WebSocketErrorCallback, 0, jl_Object, [otj_JSObject], 1537, 0, 0, 0,
 otcit_DoubleAnalyzer$Result, 0, jl_Object, [], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(otcit_DoubleAnalyzer$Result__init_0)],
 nmc_KeyMapping$Category, 0, jl_Enum, [], 65553, 0, () => nmc_KeyMapping$Category_$callClinit(), 0,
-nmcgsm_JoinMultiplayerScreen$init$lambda$_1_6, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_120", $rt_wrapFunction1(nmcgsm_JoinMultiplayerScreen$init$lambda$_1_6__init_), "$onPress", $rt_wrapFunction1(nmcgsm_JoinMultiplayerScreen$init$lambda$_1_6_onPress)],
+nmcgsm_JoinMultiplayerScreen$init$lambda$_1_6, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_124", $rt_wrapFunction1(nmcgsm_JoinMultiplayerScreen$init$lambda$_1_6__init_), "$onPress", $rt_wrapFunction1(nmcgsm_JoinMultiplayerScreen$init$lambda$_1_6_onPress)],
 jur_AbstractCharClass$LazyJavaDigit, 0, jur_AbstractCharClass$LazyCharClass, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_AbstractCharClass$LazyJavaDigit__init_), "$computeValue", $rt_wrapFunction0(jur_AbstractCharClass$LazyJavaDigit_computeValue)],
-nmcgsm_JoinMultiplayerScreen$init$lambda$_1_5, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_120", $rt_wrapFunction1(nmcgsm_JoinMultiplayerScreen$init$lambda$_1_5__init_), "$onPress", $rt_wrapFunction1(nmcgsm_JoinMultiplayerScreen$init$lambda$_1_5_onPress)],
+nmcgsm_JoinMultiplayerScreen$init$lambda$_1_5, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_124", $rt_wrapFunction1(nmcgsm_JoinMultiplayerScreen$init$lambda$_1_5__init_), "$onPress", $rt_wrapFunction1(nmcgsm_JoinMultiplayerScreen$init$lambda$_1_5_onPress)],
 jl_Iterable, 0, jl_Object, [], 1537, 0, 0, 0,
 ju_Collection, 0, jl_Object, [jl_Iterable], 1537, 0, 0, 0,
 ju_AbstractCollection, 0, jl_Object, [ju_Collection], 1025, 0, 0, ["$_init_0", $rt_wrapFunction0(ju_AbstractCollection__init_), "$isEmpty", $rt_wrapFunction0(ju_AbstractCollection_isEmpty), "$contains", $rt_wrapFunction1(ju_AbstractCollection_contains), "$toArray", $rt_wrapFunction1(ju_AbstractCollection_toArray), "$addAll", $rt_wrapFunction1(ju_AbstractCollection_addAll), "$toString", $rt_wrapFunction0(ju_AbstractCollection_toString)],
 nmcgs_ConfirmScreen$ConfirmHandler, 0, jl_Object, [], 1537, 0, 0, 0,
 cmbt_GpuSampler, 0, jl_Object, [], 17, 0, 0, ["$_init_0", $rt_wrapFunction0(cmbt_GpuSampler__init_)],
 otci_IntegerUtil, 0, jl_Object, [], 17, 0, 0, 0,
-jur_LeafQuantifierSet, "LeafQuantifierSet", 2, jur_QuantifierSet, [], 0, 0, 0, ["$_init_31", $rt_wrapFunction3(jur_LeafQuantifierSet__init_), "$matches", $rt_wrapFunction3(jur_LeafQuantifierSet_matches), "$getName", $rt_wrapFunction0(jur_LeafQuantifierSet_getName)],
-jur_AltQuantifierSet, "AltQuantifierSet", 2, jur_LeafQuantifierSet, [], 0, 0, 0, ["$_init_31", $rt_wrapFunction3(jur_AltQuantifierSet__init_), "$matches", $rt_wrapFunction3(jur_AltQuantifierSet_matches), "$setNext", $rt_wrapFunction1(jur_AltQuantifierSet_setNext)],
-jur_PossessiveAltQuantifierSet, "PossessiveAltQuantifierSet", 2, jur_AltQuantifierSet, [], 0, 0, 0, ["$_init_31", $rt_wrapFunction3(jur_PossessiveAltQuantifierSet__init_), "$matches", $rt_wrapFunction3(jur_PossessiveAltQuantifierSet_matches)],
-nmcgs_Screen, 0, jl_Object, [], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nmcgs_Screen__init_), "$init0", $rt_wrapFunction3(nmcgs_Screen_init), "$addRenderableWidget", $rt_wrapFunction1(nmcgs_Screen_addRenderableWidget), "$clearWidgets", $rt_wrapFunction0(nmcgs_Screen_clearWidgets), "$children", $rt_wrapFunction0(nmcgs_Screen_children), "$resize0", $rt_wrapFunction3(nmcgs_Screen_resize), "$render", $rt_wrapFunction4(nmcgs_Screen_render), "$keyPressed", $rt_wrapFunction3(nmcgs_Screen_keyPressed), "$keyReleased",
-$rt_wrapFunction3(nmcgs_Screen_keyReleased), "$charTyped0", $rt_wrapFunction2(nmcgs_Screen_charTyped), "$mouseClicked", $rt_wrapFunction3(nmcgs_Screen_mouseClicked), "$mouseReleased", $rt_wrapFunction3(nmcgs_Screen_mouseReleased), "$mouseMoved", $rt_wrapFunction2(nmcgs_Screen_mouseMoved), "$mouseScrolled", $rt_wrapFunction3(nmcgs_Screen_mouseScrolled), "$tick", $rt_wrapFunction0(nmcgs_Screen_tick), "$shouldBlurBackground", $rt_wrapFunction0(nmcgs_Screen_shouldBlurBackground), "$shouldCloseOnEsc", $rt_wrapFunction0(nmcgs_Screen_shouldCloseOnEsc),
-"$removed", $rt_wrapFunction0(nmcgs_Screen_removed), "$onClose", $rt_wrapFunction0(nmcgs_Screen_onClose)],
-nmcgsm_DisconnectedScreen, "DisconnectedScreen", 25, nmcgs_Screen, [], 1, 0, 0, ["$_init_104", $rt_wrapFunction3(nmcgsm_DisconnectedScreen__init_0), "$init", $rt_wrapFunction0(nmcgsm_DisconnectedScreen_init), "$render", $rt_wrapFunction4(nmcgsm_DisconnectedScreen_render), "$keyPressed", $rt_wrapFunction3(nmcgsm_DisconnectedScreen_keyPressed), "$onClose", $rt_wrapFunction0(nmcgsm_DisconnectedScreen_onClose), "$isPauseScreen", $rt_wrapFunction0(nmcgsm_DisconnectedScreen_isPauseScreen)],
-nmcgsm_JoinMultiplayerScreen$init$lambda$_1_0, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_120", $rt_wrapFunction1(nmcgsm_JoinMultiplayerScreen$init$lambda$_1_0__init_), "$onPress", $rt_wrapFunction1(nmcgsm_JoinMultiplayerScreen$init$lambda$_1_0_onPress)],
-nmcgsm_JoinMultiplayerScreen$init$lambda$_1_2, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_120", $rt_wrapFunction1(nmcgsm_JoinMultiplayerScreen$init$lambda$_1_2__init_), "$onPress", $rt_wrapFunction1(nmcgsm_JoinMultiplayerScreen$init$lambda$_1_2_onPress)],
-otjc_JSObjects, 0, jl_Object, [], 17, 0, 0, 0,
-nmcgsm_JoinMultiplayerScreen$init$lambda$_1_1, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_120", $rt_wrapFunction1(nmcgsm_JoinMultiplayerScreen$init$lambda$_1_1__init_), "$onPress", $rt_wrapFunction1(nmcgsm_JoinMultiplayerScreen$init$lambda$_1_1_onPress)]]);
-$rt_metadata([nmcgsm_JoinMultiplayerScreen$init$lambda$_1_4, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_120", $rt_wrapFunction1(nmcgsm_JoinMultiplayerScreen$init$lambda$_1_4__init_), "$onPress", $rt_wrapFunction1(nmcgsm_JoinMultiplayerScreen$init$lambda$_1_4_onPress)],
-nmcgsm_JoinMultiplayerScreen$init$lambda$_1_3, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_120", $rt_wrapFunction1(nmcgsm_JoinMultiplayerScreen$init$lambda$_1_3__init_), "$onPress", $rt_wrapFunction1(nmcgsm_JoinMultiplayerScreen$init$lambda$_1_3_onPress)],
+jur_LeafQuantifierSet, "LeafQuantifierSet", 5, jur_QuantifierSet, [], 0, 0, 0, ["$_init_35", $rt_wrapFunction3(jur_LeafQuantifierSet__init_), "$matches", $rt_wrapFunction3(jur_LeafQuantifierSet_matches), "$getName", $rt_wrapFunction0(jur_LeafQuantifierSet_getName)],
+jur_AltQuantifierSet, "AltQuantifierSet", 5, jur_LeafQuantifierSet, [], 0, 0, 0, ["$_init_35", $rt_wrapFunction3(jur_AltQuantifierSet__init_), "$matches", $rt_wrapFunction3(jur_AltQuantifierSet_matches), "$setNext", $rt_wrapFunction1(jur_AltQuantifierSet_setNext)],
+jur_PossessiveAltQuantifierSet, "PossessiveAltQuantifierSet", 5, jur_AltQuantifierSet, [], 0, 0, 0, ["$_init_35", $rt_wrapFunction3(jur_PossessiveAltQuantifierSet__init_), "$matches", $rt_wrapFunction3(jur_PossessiveAltQuantifierSet_matches)],
+nmcgsm_DisconnectedScreen, "DisconnectedScreen", 28, nmcgs_Screen, [], 1, 0, 0, ["$_init_108", $rt_wrapFunction3(nmcgsm_DisconnectedScreen__init_0), "$init", $rt_wrapFunction0(nmcgsm_DisconnectedScreen_init), "$render", $rt_wrapFunction4(nmcgsm_DisconnectedScreen_render), "$keyPressed", $rt_wrapFunction3(nmcgsm_DisconnectedScreen_keyPressed), "$onClose", $rt_wrapFunction0(nmcgsm_DisconnectedScreen_onClose), "$isPauseScreen", $rt_wrapFunction0(nmcgsm_DisconnectedScreen_isPauseScreen)],
+nmcgsm_JoinMultiplayerScreen$init$lambda$_1_0, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_124", $rt_wrapFunction1(nmcgsm_JoinMultiplayerScreen$init$lambda$_1_0__init_), "$onPress", $rt_wrapFunction1(nmcgsm_JoinMultiplayerScreen$init$lambda$_1_0_onPress)],
+nmcgsm_JoinMultiplayerScreen$init$lambda$_1_2, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_124", $rt_wrapFunction1(nmcgsm_JoinMultiplayerScreen$init$lambda$_1_2__init_), "$onPress", $rt_wrapFunction1(nmcgsm_JoinMultiplayerScreen$init$lambda$_1_2_onPress)]]);
+$rt_metadata([otjc_JSObjects, 0, jl_Object, [], 17, 0, 0, 0,
+nmcgsm_JoinMultiplayerScreen$init$lambda$_1_1, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_124", $rt_wrapFunction1(nmcgsm_JoinMultiplayerScreen$init$lambda$_1_1__init_), "$onPress", $rt_wrapFunction1(nmcgsm_JoinMultiplayerScreen$init$lambda$_1_1_onPress)],
+nmcgsm_JoinMultiplayerScreen$init$lambda$_1_4, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_124", $rt_wrapFunction1(nmcgsm_JoinMultiplayerScreen$init$lambda$_1_4__init_), "$onPress", $rt_wrapFunction1(nmcgsm_JoinMultiplayerScreen$init$lambda$_1_4_onPress)],
+nmcgsm_JoinMultiplayerScreen$init$lambda$_1_3, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_124", $rt_wrapFunction1(nmcgsm_JoinMultiplayerScreen$init$lambda$_1_3__init_), "$onPress", $rt_wrapFunction1(nmcgsm_JoinMultiplayerScreen$init$lambda$_1_3_onPress)],
 otji_JS, 0, jl_Object, [], 17, 0, 0, 0,
-jur_AbstractCharClass$LazyJavaUnicodeIdentifierStart$1, "AbstractCharClass$LazyJavaUnicodeIdentifierStart$1", 2, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_87", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaUnicodeIdentifierStart$1__init_), "$contains1", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaUnicodeIdentifierStart$1_contains)],
-nmcgsm_DirectConnectScreen$init$lambda$_1_0, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_91", $rt_wrapFunction1(nmcgsm_DirectConnectScreen$init$lambda$_1_0__init_), "$onPress", $rt_wrapFunction1(nmcgsm_DirectConnectScreen$init$lambda$_1_0_onPress)],
-nmcgsm_DirectConnectScreen$init$lambda$_1_1, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_91", $rt_wrapFunction1(nmcgsm_DirectConnectScreen$init$lambda$_1_1__init_), "$onPress", $rt_wrapFunction1(nmcgsm_DirectConnectScreen$init$lambda$_1_1_onPress)],
+jur_AbstractCharClass$LazyJavaUnicodeIdentifierStart$1, "AbstractCharClass$LazyJavaUnicodeIdentifierStart$1", 5, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_90", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaUnicodeIdentifierStart$1__init_), "$contains1", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaUnicodeIdentifierStart$1_contains)],
+nmcgsm_DirectConnectScreen$init$lambda$_1_0, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_94", $rt_wrapFunction1(nmcgsm_DirectConnectScreen$init$lambda$_1_0__init_), "$onPress", $rt_wrapFunction1(nmcgsm_DirectConnectScreen$init$lambda$_1_0_onPress)],
+nmcgsm_DirectConnectScreen$init$lambda$_1_1, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_94", $rt_wrapFunction1(nmcgsm_DirectConnectScreen$init$lambda$_1_1__init_), "$onPress", $rt_wrapFunction1(nmcgsm_DirectConnectScreen$init$lambda$_1_1_onPress)],
 otciu_UnicodeHelper, 0, jl_Object, [], 17, 0, 0, 0,
 otp_PlatformRunnable, 0, jl_Object, [], 1537, 0, 0, 0,
 jl_Object$monitorEnterWait$lambda$_6_0, 0, jl_Object, [otp_PlatformRunnable], 1, 0, 0, ["$_init_1", $rt_wrapFunction4(jl_Object$monitorEnterWait$lambda$_6_0__init_), "$run", $rt_wrapFunction0(jl_Object$monitorEnterWait$lambda$_6_0_run)],
 ju_Objects, 0, jl_Object, [], 17, 0, 0, 0,
-nlevi_PlatformInput$registerPointerLockListener$lambda$_10_0, "PlatformInput$registerPointerLockListener$lambda$_10_0", 31, jl_Object, [otjde_EventListener], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformInput$registerPointerLockListener$lambda$_10_0__init_), "$handleEvent", $rt_wrapFunction1(nlevi_PlatformInput$registerPointerLockListener$lambda$_10_0_handleEvent)],
+nlevi_PlatformInput$registerPointerLockListener$lambda$_10_0, "PlatformInput$registerPointerLockListener$lambda$_10_0", 34, jl_Object, [otjde_EventListener], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformInput$registerPointerLockListener$lambda$_10_0__init_), "$handleEvent", $rt_wrapFunction1(nlevi_PlatformInput$registerPointerLockListener$lambda$_10_0_handleEvent)],
 jur_AbstractCharClass$LazyAlnum, 0, jur_AbstractCharClass$LazyAlpha, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_AbstractCharClass$LazyAlnum__init_), "$computeValue", $rt_wrapFunction0(jur_AbstractCharClass$LazyAlnum_computeValue)],
 jur_AbstractCharClass$LazyGraph, 0, jur_AbstractCharClass$LazyAlnum, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_AbstractCharClass$LazyGraph__init_), "$computeValue", $rt_wrapFunction0(jur_AbstractCharClass$LazyGraph_computeValue)],
 jur_AbstractCharClass$LazyPrint, 0, jur_AbstractCharClass$LazyGraph, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_AbstractCharClass$LazyPrint__init_), "$computeValue", $rt_wrapFunction0(jur_AbstractCharClass$LazyPrint_computeValue)],
 jur_AbstractCharClass$LazyJavaSpaceChar, 0, jur_AbstractCharClass$LazyCharClass, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_AbstractCharClass$LazyJavaSpaceChar__init_), "$computeValue", $rt_wrapFunction0(jur_AbstractCharClass$LazyJavaSpaceChar_computeValue)],
 otjc_JSUndefined, 0, jl_Object, [otj_JSObject], 1, 0, 0, 0,
-jur_PositiveLookBehind, "PositiveLookBehind", 2, jur_AtomicJointSet, [], 0, 0, 0, ["$_init_27", $rt_wrapFunction2(jur_PositiveLookBehind__init_), "$matches", $rt_wrapFunction3(jur_PositiveLookBehind_matches), "$hasConsumed", $rt_wrapFunction1(jur_PositiveLookBehind_hasConsumed), "$getName", $rt_wrapFunction0(jur_PositiveLookBehind_getName)],
-jur_SequenceSet, "SequenceSet", 2, jur_LeafSet, [], 0, 0, 0, ["$_init_76", $rt_wrapFunction1(jur_SequenceSet__init_), "$accepts", $rt_wrapFunction2(jur_SequenceSet_accepts), "$find", $rt_wrapFunction3(jur_SequenceSet_find), "$findBack", $rt_wrapFunction4(jur_SequenceSet_findBack), "$getName", $rt_wrapFunction0(jur_SequenceSet_getName), "$first", $rt_wrapFunction1(jur_SequenceSet_first), "$indexOf1", $rt_wrapFunction3(jur_SequenceSet_indexOf), "$lastIndexOf0", $rt_wrapFunction3(jur_SequenceSet_lastIndexOf), "$startsWith0",
+jur_PositiveLookBehind, "PositiveLookBehind", 5, jur_AtomicJointSet, [], 0, 0, 0, ["$_init_32", $rt_wrapFunction2(jur_PositiveLookBehind__init_), "$matches", $rt_wrapFunction3(jur_PositiveLookBehind_matches), "$hasConsumed", $rt_wrapFunction1(jur_PositiveLookBehind_hasConsumed), "$getName", $rt_wrapFunction0(jur_PositiveLookBehind_getName)],
+jur_SequenceSet, "SequenceSet", 5, jur_LeafSet, [], 0, 0, 0, ["$_init_79", $rt_wrapFunction1(jur_SequenceSet__init_), "$accepts", $rt_wrapFunction2(jur_SequenceSet_accepts), "$find", $rt_wrapFunction3(jur_SequenceSet_find), "$findBack", $rt_wrapFunction4(jur_SequenceSet_findBack), "$getName", $rt_wrapFunction0(jur_SequenceSet_getName), "$first", $rt_wrapFunction1(jur_SequenceSet_first), "$indexOf1", $rt_wrapFunction3(jur_SequenceSet_indexOf), "$lastIndexOf0", $rt_wrapFunction3(jur_SequenceSet_lastIndexOf), "$startsWith0",
 $rt_wrapFunction2(jur_SequenceSet_startsWith)],
 oj_Matrix3fc, 0, jl_Object, [], 1537, 0, 0, 0,
 oj_Matrix3f, 0, jl_Object, [oj_Matrix3fc], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(oj_Matrix3f__init_), "$identity0", $rt_wrapFunction0(oj_Matrix3f_identity)],
-jl_ArrayStoreException, "ArrayStoreException", 4, jl_RuntimeException, [], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(jl_ArrayStoreException__init_0)],
+jl_ArrayStoreException, "ArrayStoreException", 7, jl_RuntimeException, [], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(jl_ArrayStoreException__init_0)],
 ju_SequencedCollection, 0, jl_Object, [ju_Collection], 1537, 0, 0, 0,
-jur_AltGroupQuantifierSet, "AltGroupQuantifierSet", 2, jur_GroupQuantifierSet, [], 0, 0, 0, ["$_init_11", $rt_wrapFunction3(jur_AltGroupQuantifierSet__init_), "$matches", $rt_wrapFunction3(jur_AltGroupQuantifierSet_matches), "$setNext", $rt_wrapFunction1(jur_AltGroupQuantifierSet_setNext)],
+jur_AltGroupQuantifierSet, "AltGroupQuantifierSet", 5, jur_GroupQuantifierSet, [], 0, 0, 0, ["$_init_11", $rt_wrapFunction3(jur_AltGroupQuantifierSet__init_), "$matches", $rt_wrapFunction3(jur_AltGroupQuantifierSet_matches), "$setNext", $rt_wrapFunction1(jur_AltGroupQuantifierSet_setNext)],
 nmn_Connection$Listener, 0, jl_Object, [], 1537, 0, 0, 0,
 nleva_WorldGlRenderer, 0, jl_Object, [], 17, 0, () => nleva_WorldGlRenderer_$callClinit(), 0,
 jur_MatchResult, 0, jl_Object, [], 1537, 0, 0, 0,
-jur_MatchResultImpl, 0, jl_Object, [jur_MatchResult], 0, 0, 0, ["$_init_125", function(var_1, var_2, var_3, var_4, var_5, var_6, var_7) { jur_MatchResultImpl__init_(this, var_1, var_2, var_3, var_4, var_5, var_6, var_7); }, "$setConsumed", $rt_wrapFunction2(jur_MatchResultImpl_setConsumed), "$getConsumed", $rt_wrapFunction1(jur_MatchResultImpl_getConsumed), "$end0", $rt_wrapFunction0(jur_MatchResultImpl_end0), "$end", $rt_wrapFunction1(jur_MatchResultImpl_end), "$setStart", $rt_wrapFunction2(jur_MatchResultImpl_setStart),
+jur_MatchResultImpl, 0, jl_Object, [jur_MatchResult], 0, 0, 0, ["$_init_129", function(var_1, var_2, var_3, var_4, var_5, var_6, var_7) { jur_MatchResultImpl__init_(this, var_1, var_2, var_3, var_4, var_5, var_6, var_7); }, "$setConsumed", $rt_wrapFunction2(jur_MatchResultImpl_setConsumed), "$getConsumed", $rt_wrapFunction1(jur_MatchResultImpl_getConsumed), "$end0", $rt_wrapFunction0(jur_MatchResultImpl_end0), "$end", $rt_wrapFunction1(jur_MatchResultImpl_end), "$setStart", $rt_wrapFunction2(jur_MatchResultImpl_setStart),
 "$setEnd", $rt_wrapFunction2(jur_MatchResultImpl_setEnd), "$getStart", $rt_wrapFunction1(jur_MatchResultImpl_getStart), "$getEnd", $rt_wrapFunction1(jur_MatchResultImpl_getEnd), "$group", $rt_wrapFunction1(jur_MatchResultImpl_group), "$getGroupNoCheck", $rt_wrapFunction1(jur_MatchResultImpl_getGroupNoCheck), "$start0", $rt_wrapFunction0(jur_MatchResultImpl_start0), "$start", $rt_wrapFunction1(jur_MatchResultImpl_start), "$finalizeMatch", $rt_wrapFunction0(jur_MatchResultImpl_finalizeMatch), "$getEnterCounter",
 $rt_wrapFunction1(jur_MatchResultImpl_getEnterCounter), "$setEnterCounter", $rt_wrapFunction2(jur_MatchResultImpl_setEnterCounter), "$setValid", $rt_wrapFunction0(jur_MatchResultImpl_setValid), "$isValid", $rt_wrapFunction0(jur_MatchResultImpl_isValid), "$reset", $rt_wrapFunction3(jur_MatchResultImpl_reset0), "$reset0", $rt_wrapFunction0(jur_MatchResultImpl_reset), "$setStartIndex", $rt_wrapFunction1(jur_MatchResultImpl_setStartIndex), "$getLeftBound", $rt_wrapFunction0(jur_MatchResultImpl_getLeftBound), "$getRightBound",
 $rt_wrapFunction0(jur_MatchResultImpl_getRightBound), "$setMode", $rt_wrapFunction1(jur_MatchResultImpl_setMode), "$mode", $rt_wrapFunction0(jur_MatchResultImpl_mode), "$useAnchoringBounds", $rt_wrapFunction1(jur_MatchResultImpl_useAnchoringBounds), "$hasAnchoringBounds", $rt_wrapFunction0(jur_MatchResultImpl_hasAnchoringBounds), "$hasTransparentBounds", $rt_wrapFunction0(jur_MatchResultImpl_hasTransparentBounds), "$getPreviousMatchEnd", $rt_wrapFunction0(jur_MatchResultImpl_getPreviousMatchEnd)],
 nmwic_CraftingRecipes, 0, jl_Object, [], 17, 0, () => nmwic_CraftingRecipes_$callClinit(), 0,
-jur_UCIRangeSet, "UCIRangeSet", 2, jur_LeafSet, [], 0, 0, 0, ["$_init_84", $rt_wrapFunction1(jur_UCIRangeSet__init_0), "$accepts", $rt_wrapFunction2(jur_UCIRangeSet_accepts), "$getName", $rt_wrapFunction0(jur_UCIRangeSet_getName)],
-nmcgs_ConfirmScreen, "ConfirmScreen", 22, nmcgs_Screen, [], 1, 0, 0, ["$_init_121", $rt_wrapFunction4(nmcgs_ConfirmScreen__init_), "$init", $rt_wrapFunction0(nmcgs_ConfirmScreen_init), "$render", $rt_wrapFunction4(nmcgs_ConfirmScreen_render), "$keyPressed", $rt_wrapFunction3(nmcgs_ConfirmScreen_keyPressed), "$isPauseScreen", $rt_wrapFunction0(nmcgs_ConfirmScreen_isPauseScreen)],
-jur_AbstractCharClass$LazyJavaJavaIdentifierPart$1, "AbstractCharClass$LazyJavaJavaIdentifierPart$1", 2, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_41", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaJavaIdentifierPart$1__init_), "$contains1", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaJavaIdentifierPart$1_contains)],
-nmcgs_PauseScreen$init$lambda$_1_7, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_152", $rt_wrapFunction2(nmcgs_PauseScreen$init$lambda$_1_7__init_), "$onPress", $rt_wrapFunction1(nmcgs_PauseScreen$init$lambda$_1_7_onPress)],
-nmcgso_OptionsScreen$DifficultyCycleButton, "OptionsScreen$DifficultyCycleButton", 23, nmcgc_AbstractWidget, [], 0, 0, () => nmcgso_OptionsScreen$DifficultyCycleButton_$callClinit(), ["$_init_60", function(var_1, var_2, var_3, var_4, var_5) { nmcgso_OptionsScreen$DifficultyCycleButton__init_(this, var_1, var_2, var_3, var_4, var_5); }, "$render", $rt_wrapFunction4(nmcgso_OptionsScreen$DifficultyCycleButton_render), "$onClick", $rt_wrapFunction0(nmcgso_OptionsScreen$DifficultyCycleButton_onClick), "$getTelemetryId",
+jur_UCIRangeSet, "UCIRangeSet", 5, jur_LeafSet, [], 0, 0, 0, ["$_init_87", $rt_wrapFunction1(jur_UCIRangeSet__init_0), "$accepts", $rt_wrapFunction2(jur_UCIRangeSet_accepts), "$getName", $rt_wrapFunction0(jur_UCIRangeSet_getName)],
+cmc_MabvexProfileScreen, "MabvexProfileScreen", 2, nmcgs_Screen, [], 1, 0, 0, ["$_init_30", $rt_wrapFunction1(cmc_MabvexProfileScreen__init_), "$init", $rt_wrapFunction0(cmc_MabvexProfileScreen_init), "$render", $rt_wrapFunction4(cmc_MabvexProfileScreen_render), "$mouseClicked", $rt_wrapFunction3(cmc_MabvexProfileScreen_mouseClicked), "$keyPressed", $rt_wrapFunction3(cmc_MabvexProfileScreen_keyPressed), "$charTyped", $rt_wrapFunction2(cmc_MabvexProfileScreen_charTyped), "$shouldBlurBackground", $rt_wrapFunction0(cmc_MabvexProfileScreen_shouldBlurBackground),
+"$onClose", $rt_wrapFunction0(cmc_MabvexProfileScreen_onClose)],
+nmcgs_ConfirmScreen, "ConfirmScreen", 25, nmcgs_Screen, [], 1, 0, 0, ["$_init_125", $rt_wrapFunction4(nmcgs_ConfirmScreen__init_), "$init", $rt_wrapFunction0(nmcgs_ConfirmScreen_init), "$render", $rt_wrapFunction4(nmcgs_ConfirmScreen_render), "$keyPressed", $rt_wrapFunction3(nmcgs_ConfirmScreen_keyPressed), "$isPauseScreen", $rt_wrapFunction0(nmcgs_ConfirmScreen_isPauseScreen)],
+jur_AbstractCharClass$LazyJavaJavaIdentifierPart$1, "AbstractCharClass$LazyJavaJavaIdentifierPart$1", 5, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_46", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaJavaIdentifierPart$1__init_), "$contains1", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaJavaIdentifierPart$1_contains)],
+nmcgs_PauseScreen$init$lambda$_1_7, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_156", $rt_wrapFunction2(nmcgs_PauseScreen$init$lambda$_1_7__init_), "$onPress", $rt_wrapFunction1(nmcgs_PauseScreen$init$lambda$_1_7_onPress)],
+nmcgso_OptionsScreen$DifficultyCycleButton, "OptionsScreen$DifficultyCycleButton", 26, nmcgc_AbstractWidget, [], 0, 0, () => nmcgso_OptionsScreen$DifficultyCycleButton_$callClinit(), ["$_init_63", function(var_1, var_2, var_3, var_4, var_5) { nmcgso_OptionsScreen$DifficultyCycleButton__init_(this, var_1, var_2, var_3, var_4, var_5); }, "$render", $rt_wrapFunction4(nmcgso_OptionsScreen$DifficultyCycleButton_render), "$onClick", $rt_wrapFunction0(nmcgso_OptionsScreen$DifficultyCycleButton_onClick), "$getTelemetryId",
 $rt_wrapFunction0(nmcgso_OptionsScreen$DifficultyCycleButton_getTelemetryId)],
 otp_Platform, 0, jl_Object, [], 17, 0, 0, 0,
-jl_Boolean, 0, jl_Object, [ji_Serializable, jl_Comparable], 1, 0, () => jl_Boolean_$callClinit(), ["$_init_39", $rt_wrapFunction1(jl_Boolean__init_0)],
+jl_Boolean, 0, jl_Object, [ji_Serializable, jl_Comparable], 1, 0, () => jl_Boolean_$callClinit(), ["$_init_44", $rt_wrapFunction1(jl_Boolean__init_0)],
 nleva_WorldTextures, 0, jl_Object, [], 17, 0, () => nleva_WorldTextures_$callClinit(), 0,
 nlevi_PlatformNetworking$WebSocketCloseCallback, 0, jl_Object, [otj_JSObject], 1537, 0, 0, 0,
-ju_NoSuchElementException, "NoSuchElementException", 1, jl_RuntimeException, [], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(ju_NoSuchElementException__init_0)],
+ju_NoSuchElementException, "NoSuchElementException", 4, jl_RuntimeException, [], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(ju_NoSuchElementException__init_0)],
 oj_Matrix4f, 0, jl_Object, [oj_Matrix4fc], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(oj_Matrix4f__init_0), "$identity2", $rt_wrapFunction0(oj_Matrix4f_identity)],
-nmcgc_AbstractSliderButton, 0, nmcgc_AbstractWidget, [], 1025, 0, 0, ["$_init_40", function(var_1, var_2, var_3, var_4, var_5) { nmcgc_AbstractSliderButton__init_(this, var_1, var_2, var_3, var_4, var_5); }, "$render", $rt_wrapFunction4(nmcgc_AbstractSliderButton_render), "$setValue", $rt_wrapFunction1(nmcgc_AbstractSliderButton_setValue), "$mouseClicked", $rt_wrapFunction3(nmcgc_AbstractSliderButton_mouseClicked), "$mouseReleased", $rt_wrapFunction3(nmcgc_AbstractSliderButton_mouseReleased), "$mouseMoved",
+nmcgc_AbstractSliderButton, 0, nmcgc_AbstractWidget, [], 1025, 0, 0, ["$_init_45", function(var_1, var_2, var_3, var_4, var_5) { nmcgc_AbstractSliderButton__init_(this, var_1, var_2, var_3, var_4, var_5); }, "$render", $rt_wrapFunction4(nmcgc_AbstractSliderButton_render), "$setValue", $rt_wrapFunction1(nmcgc_AbstractSliderButton_setValue), "$mouseClicked", $rt_wrapFunction3(nmcgc_AbstractSliderButton_mouseClicked), "$mouseReleased", $rt_wrapFunction3(nmcgc_AbstractSliderButton_mouseReleased), "$mouseMoved",
 $rt_wrapFunction2(nmcgc_AbstractSliderButton_mouseMoved)],
-nmcgso_MouseSettingsScreen$SensitivitySlider, "MouseSettingsScreen$SensitivitySlider", 23, nmcgc_AbstractSliderButton, [], 0, 0, 0, ["$_init_59", function(var_1, var_2, var_3, var_4, var_5) { nmcgso_MouseSettingsScreen$SensitivitySlider__init_(this, var_1, var_2, var_3, var_4, var_5); }, "$displayString", $rt_wrapFunction0(nmcgso_MouseSettingsScreen$SensitivitySlider_displayString), "$applyValue", $rt_wrapFunction0(nmcgso_MouseSettingsScreen$SensitivitySlider_applyValue), "$getTelemetryId", $rt_wrapFunction0(nmcgso_MouseSettingsScreen$SensitivitySlider_getTelemetryId)],
+nmcgso_MouseSettingsScreen$SensitivitySlider, "MouseSettingsScreen$SensitivitySlider", 26, nmcgc_AbstractSliderButton, [], 0, 0, 0, ["$_init_62", function(var_1, var_2, var_3, var_4, var_5) { nmcgso_MouseSettingsScreen$SensitivitySlider__init_(this, var_1, var_2, var_3, var_4, var_5); }, "$displayString", $rt_wrapFunction0(nmcgso_MouseSettingsScreen$SensitivitySlider_displayString), "$applyValue", $rt_wrapFunction0(nmcgso_MouseSettingsScreen$SensitivitySlider_applyValue), "$getTelemetryId", $rt_wrapFunction0(nmcgso_MouseSettingsScreen$SensitivitySlider_getTelemetryId)],
 nlevit_EPKLoader$LoadErrorNativeCallback, 0, jl_Object, [otj_JSObject], 1536, 0, 0, 0,
 jlr_AnnotatedElement, 0, jl_Object, [], 1537, 0, 0, 0,
 jlr_GenericDeclaration, 0, jl_Object, [jlr_AnnotatedElement], 1537, 0, 0, 0,
 nlevi_PlatformInput$KeyEventObserver, 0, jl_Object, [], 1537, 0, 0, 0,
 jt_DecimalFormat$Constants, 0, jl_Object, [], 0, 0, () => jt_DecimalFormat$Constants_$callClinit(), 0,
-jur_NegativeLookBehind, "NegativeLookBehind", 2, jur_AtomicJointSet, [], 0, 0, 0, ["$_init_27", $rt_wrapFunction2(jur_NegativeLookBehind__init_), "$matches", $rt_wrapFunction3(jur_NegativeLookBehind_matches), "$hasConsumed", $rt_wrapFunction1(jur_NegativeLookBehind_hasConsumed), "$getName", $rt_wrapFunction0(jur_NegativeLookBehind_getName)],
-jur_BackReferenceSet, "BackReferenceSet", 2, jur_CIBackReferenceSet, [], 0, 0, 0, ["$_init_4", $rt_wrapFunction2(jur_BackReferenceSet__init_), "$matches", $rt_wrapFunction3(jur_BackReferenceSet_matches), "$find", $rt_wrapFunction3(jur_BackReferenceSet_find), "$findBack", $rt_wrapFunction4(jur_BackReferenceSet_findBack), "$first", $rt_wrapFunction1(jur_BackReferenceSet_first), "$getName", $rt_wrapFunction0(jur_BackReferenceSet_getName)],
-jur_DotQuantifierSet, "DotQuantifierSet", 2, jur_QuantifierSet, [], 0, 0, 0, ["$_init_80", $rt_wrapFunction4(jur_DotQuantifierSet__init_), "$matches", $rt_wrapFunction3(jur_DotQuantifierSet_matches), "$find", $rt_wrapFunction3(jur_DotQuantifierSet_find), "$getName", $rt_wrapFunction0(jur_DotQuantifierSet_getName)],
-jur_AbstractCharClass$LazyJavaJavaIdentifierPart, 0, jur_AbstractCharClass$LazyCharClass, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_AbstractCharClass$LazyJavaJavaIdentifierPart__init_), "$computeValue", $rt_wrapFunction0(jur_AbstractCharClass$LazyJavaJavaIdentifierPart_computeValue)]]);
-$rt_metadata([jl_IllegalArgumentException, "IllegalArgumentException", 4, jl_RuntimeException, [], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(jl_IllegalArgumentException__init_1), "$_init_", $rt_wrapFunction1(jl_IllegalArgumentException__init_)],
+jur_NegativeLookBehind, "NegativeLookBehind", 5, jur_AtomicJointSet, [], 0, 0, 0, ["$_init_32", $rt_wrapFunction2(jur_NegativeLookBehind__init_), "$matches", $rt_wrapFunction3(jur_NegativeLookBehind_matches), "$hasConsumed", $rt_wrapFunction1(jur_NegativeLookBehind_hasConsumed), "$getName", $rt_wrapFunction0(jur_NegativeLookBehind_getName)]]);
+$rt_metadata([jur_BackReferenceSet, "BackReferenceSet", 5, jur_CIBackReferenceSet, [], 0, 0, 0, ["$_init_4", $rt_wrapFunction2(jur_BackReferenceSet__init_), "$matches", $rt_wrapFunction3(jur_BackReferenceSet_matches), "$find", $rt_wrapFunction3(jur_BackReferenceSet_find), "$findBack", $rt_wrapFunction4(jur_BackReferenceSet_findBack), "$first", $rt_wrapFunction1(jur_BackReferenceSet_first), "$getName", $rt_wrapFunction0(jur_BackReferenceSet_getName)],
+jur_DotQuantifierSet, "DotQuantifierSet", 5, jur_QuantifierSet, [], 0, 0, 0, ["$_init_83", $rt_wrapFunction4(jur_DotQuantifierSet__init_), "$matches", $rt_wrapFunction3(jur_DotQuantifierSet_matches), "$find", $rt_wrapFunction3(jur_DotQuantifierSet_find), "$getName", $rt_wrapFunction0(jur_DotQuantifierSet_getName)],
+jur_AbstractCharClass$LazyJavaJavaIdentifierPart, 0, jur_AbstractCharClass$LazyCharClass, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_AbstractCharClass$LazyJavaJavaIdentifierPart__init_), "$computeValue", $rt_wrapFunction0(jur_AbstractCharClass$LazyJavaJavaIdentifierPart_computeValue)],
+jl_IllegalArgumentException, "IllegalArgumentException", 7, jl_RuntimeException, [], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(jl_IllegalArgumentException__init_1), "$_init_", $rt_wrapFunction1(jl_IllegalArgumentException__init_)],
 ju_IllegalFormatException, 0, jl_IllegalArgumentException, [], 1, 0, 0, ["$_init_", $rt_wrapFunction1(ju_IllegalFormatException__init_)],
-ju_UnknownFormatConversionException, "UnknownFormatConversionException", 1, ju_IllegalFormatException, [], 1, 0, 0, ["$_init_", $rt_wrapFunction1(ju_UnknownFormatConversionException__init_0)],
+ju_UnknownFormatConversionException, "UnknownFormatConversionException", 4, ju_IllegalFormatException, [], 1, 0, 0, ["$_init_", $rt_wrapFunction1(ju_UnknownFormatConversionException__init_0)],
 jt_NumberFormat, 0, jt_Format, [], 1025, 0, 0, ["$_init_0", $rt_wrapFunction0(jt_NumberFormat__init_), "$getCurrency", $rt_wrapFunction0(jt_NumberFormat_getCurrency), "$format", $rt_wrapFunction3(jt_NumberFormat_format), "$getMaximumFractionDigits", $rt_wrapFunction0(jt_NumberFormat_getMaximumFractionDigits), "$getMaximumIntegerDigits", $rt_wrapFunction0(jt_NumberFormat_getMaximumIntegerDigits), "$getMinimumFractionDigits", $rt_wrapFunction0(jt_NumberFormat_getMinimumFractionDigits), "$getMinimumIntegerDigits",
 $rt_wrapFunction0(jt_NumberFormat_getMinimumIntegerDigits), "$isGroupingUsed", $rt_wrapFunction0(jt_NumberFormat_isGroupingUsed), "$setGroupingUsed", $rt_wrapFunction1(jt_NumberFormat_setGroupingUsed), "$setMaximumFractionDigits", $rt_wrapFunction1(jt_NumberFormat_setMaximumFractionDigits), "$setMaximumIntegerDigits", $rt_wrapFunction1(jt_NumberFormat_setMaximumIntegerDigits), "$setMinimumFractionDigits", $rt_wrapFunction1(jt_NumberFormat_setMinimumFractionDigits), "$setMinimumIntegerDigits", $rt_wrapFunction1(jt_NumberFormat_setMinimumIntegerDigits),
 "$getRoundingMode", $rt_wrapFunction0(jt_NumberFormat_getRoundingMode)],
-jt_DecimalFormat, 0, jt_NumberFormat, [], 1, 0, () => jt_DecimalFormat_$callClinit(), ["$_init_0", $rt_wrapFunction0(jt_DecimalFormat__init_1), "$_init_", $rt_wrapFunction1(jt_DecimalFormat__init_0), "$_init_42", $rt_wrapFunction2(jt_DecimalFormat__init_), "$applyPattern", $rt_wrapFunction1(jt_DecimalFormat_applyPattern), "$setDecimalFormatSymbols", $rt_wrapFunction1(jt_DecimalFormat_setDecimalFormatSymbols), "$setPositivePrefix", $rt_wrapFunction1(jt_DecimalFormat_setPositivePrefix), "$setNegativePrefix", $rt_wrapFunction1(jt_DecimalFormat_setNegativePrefix),
+jt_DecimalFormat, 0, jt_NumberFormat, [], 1, 0, () => jt_DecimalFormat_$callClinit(), ["$_init_0", $rt_wrapFunction0(jt_DecimalFormat__init_1), "$_init_", $rt_wrapFunction1(jt_DecimalFormat__init_0), "$_init_47", $rt_wrapFunction2(jt_DecimalFormat__init_), "$applyPattern", $rt_wrapFunction1(jt_DecimalFormat_applyPattern), "$setDecimalFormatSymbols", $rt_wrapFunction1(jt_DecimalFormat_setDecimalFormatSymbols), "$setPositivePrefix", $rt_wrapFunction1(jt_DecimalFormat_setPositivePrefix), "$setNegativePrefix", $rt_wrapFunction1(jt_DecimalFormat_setNegativePrefix),
 "$setNegativeSuffix", $rt_wrapFunction1(jt_DecimalFormat_setNegativeSuffix), "$setMultiplier", $rt_wrapFunction1(jt_DecimalFormat_setMultiplier), "$getGroupingSize", $rt_wrapFunction0(jt_DecimalFormat_getGroupingSize), "$setGroupingSize", $rt_wrapFunction1(jt_DecimalFormat_setGroupingSize), "$isDecimalSeparatorAlwaysShown", $rt_wrapFunction0(jt_DecimalFormat_isDecimalSeparatorAlwaysShown), "$setDecimalSeparatorAlwaysShown", $rt_wrapFunction1(jt_DecimalFormat_setDecimalSeparatorAlwaysShown), "$format", $rt_wrapFunction3(jt_DecimalFormat_format3),
 "$format1", $rt_wrapFunction3(jt_DecimalFormat_format2), "$format0", $rt_wrapFunction3(jt_DecimalFormat_format0)],
 otcit_FloatAnalyzer, 0, jl_Object, [], 17, 0, () => otcit_FloatAnalyzer_$callClinit(), 0,
 jt_DecimalFormat$FormatField, 0, jl_Object, [], 1536, 0, 0, 0,
-jt_DecimalFormat$PerMillField, "DecimalFormat$PerMillField", 3, jl_Object, [jt_DecimalFormat$FormatField], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jt_DecimalFormat$PerMillField__init_), "$render0", $rt_wrapFunction2(jt_DecimalFormat$PerMillField_render), "$equals", $rt_wrapFunction1(jt_DecimalFormat$PerMillField_equals)],
-nmcgso_AccessibilityOptionsScreen$init$lambda$_1_0, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_108", $rt_wrapFunction1(nmcgso_AccessibilityOptionsScreen$init$lambda$_1_0__init_), "$onPress", $rt_wrapFunction1(nmcgso_AccessibilityOptionsScreen$init$lambda$_1_0_onPress)],
-nmcp_LocalPlayer, 0, jl_Object, [], 1, 0, 0, ["$_init_150", $rt_wrapFunction2(nmcp_LocalPlayer__init_), "$absSnapTo", $rt_wrapFunction3(nmcp_LocalPlayer_absSnapTo), "$snapTo", function(var_1, var_2, var_3, var_4, var_5) { nmcp_LocalPlayer_snapTo(this, var_1, var_2, var_3, var_4, var_5); }, "$turn", $rt_wrapFunction2(nmcp_LocalPlayer_turn), "$getEyeY", $rt_wrapFunction0(nmcp_LocalPlayer_getEyeY), "$getEyeX", $rt_wrapFunction1(nmcp_LocalPlayer_getEyeX), "$getEyeY0", $rt_wrapFunction1(nmcp_LocalPlayer_getEyeY0),
+jt_DecimalFormat$PerMillField, "DecimalFormat$PerMillField", 6, jl_Object, [jt_DecimalFormat$FormatField], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jt_DecimalFormat$PerMillField__init_), "$render0", $rt_wrapFunction2(jt_DecimalFormat$PerMillField_render), "$equals", $rt_wrapFunction1(jt_DecimalFormat$PerMillField_equals)],
+nmcgso_AccessibilityOptionsScreen$init$lambda$_1_0, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_112", $rt_wrapFunction1(nmcgso_AccessibilityOptionsScreen$init$lambda$_1_0__init_), "$onPress", $rt_wrapFunction1(nmcgso_AccessibilityOptionsScreen$init$lambda$_1_0_onPress)],
+nmcp_LocalPlayer, 0, jl_Object, [], 1, 0, 0, ["$_init_154", $rt_wrapFunction2(nmcp_LocalPlayer__init_), "$absSnapTo", $rt_wrapFunction3(nmcp_LocalPlayer_absSnapTo), "$snapTo", function(var_1, var_2, var_3, var_4, var_5) { nmcp_LocalPlayer_snapTo(this, var_1, var_2, var_3, var_4, var_5); }, "$turn", $rt_wrapFunction2(nmcp_LocalPlayer_turn), "$getEyeY", $rt_wrapFunction0(nmcp_LocalPlayer_getEyeY), "$getEyeX", $rt_wrapFunction1(nmcp_LocalPlayer_getEyeX), "$getEyeY0", $rt_wrapFunction1(nmcp_LocalPlayer_getEyeY0),
 "$getEyeZ", $rt_wrapFunction1(nmcp_LocalPlayer_getEyeZ), "$setSprinting", $rt_wrapFunction1(nmcp_LocalPlayer_setSprinting), "$getMinX", $rt_wrapFunction0(nmcp_LocalPlayer_getMinX), "$getMaxX", $rt_wrapFunction0(nmcp_LocalPlayer_getMaxX), "$getMinZ", $rt_wrapFunction0(nmcp_LocalPlayer_getMinZ), "$getMaxZ", $rt_wrapFunction0(nmcp_LocalPlayer_getMaxZ), "$getMinY", $rt_wrapFunction0(nmcp_LocalPlayer_getMinY), "$getMaxY", $rt_wrapFunction0(nmcp_LocalPlayer_getMaxY), "$tick1", $rt_wrapFunction1(nmcp_LocalPlayer_tick),
 "$isWithinBlockInteractionRange", $rt_wrapFunction3(nmcp_LocalPlayer_isWithinBlockInteractionRange)],
-nmcgs_PauseScreen$init$lambda$_1_5, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_151", $rt_wrapFunction1(nmcgs_PauseScreen$init$lambda$_1_5__init_), "$onPress", $rt_wrapFunction1(nmcgs_PauseScreen$init$lambda$_1_5_onPress)],
+nmcgs_PauseScreen$init$lambda$_1_5, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_155", $rt_wrapFunction1(nmcgs_PauseScreen$init$lambda$_1_5__init_), "$onPress", $rt_wrapFunction1(nmcgs_PauseScreen$init$lambda$_1_5_onPress)],
 nmcgs_PauseScreen$init$lambda$_1_6, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nmcgs_PauseScreen$init$lambda$_1_6__init_), "$onPress", $rt_wrapFunction1(nmcgs_PauseScreen$init$lambda$_1_6_onPress)],
-nmcgs_TitleScreen$init$lambda$_1_6, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nmcgs_TitleScreen$init$lambda$_1_6__init_), "$onPress", $rt_wrapFunction1(nmcgs_TitleScreen$init$lambda$_1_6_onPress)],
+nmcgs_TitleScreen$init$lambda$_1_6, 0, jl_Object, [jl_Runnable], 1, 0, 0, ["$_init_61", $rt_wrapFunction1(nmcgs_TitleScreen$init$lambda$_1_6__init_), "$run", $rt_wrapFunction0(nmcgs_TitleScreen$init$lambda$_1_6_run)],
 nmcgs_PauseScreen$init$lambda$_1_3, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nmcgs_PauseScreen$init$lambda$_1_3__init_), "$onPress", $rt_wrapFunction1(nmcgs_PauseScreen$init$lambda$_1_3_onPress)],
-nmcgs_TitleScreen$init$lambda$_1_5, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nmcgs_TitleScreen$init$lambda$_1_5__init_), "$onPress", $rt_wrapFunction1(nmcgs_TitleScreen$init$lambda$_1_5_onPress)],
+nmcgs_TitleScreen$init$lambda$_1_5, 0, jl_Object, [jl_Runnable], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nmcgs_TitleScreen$init$lambda$_1_5__init_), "$run", $rt_wrapFunction0(nmcgs_TitleScreen$init$lambda$_1_5_run)],
 nmcgs_PauseScreen$init$lambda$_1_4, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nmcgs_PauseScreen$init$lambda$_1_4__init_), "$onPress", $rt_wrapFunction1(nmcgs_PauseScreen$init$lambda$_1_4_onPress)],
 cgcc_ForwardingObject, 0, jl_Object, [], 1025, 0, 0, ["$_init_0", $rt_wrapFunction0(cgcc_ForwardingObject__init_)],
 cgcc_ForwardingMultimap, 0, cgcc_ForwardingObject, [cgcc_Multimap], 1025, 0, 0, ["$_init_0", $rt_wrapFunction0(cgcc_ForwardingMultimap__init_)],
-ju_IllegalFormatCodePointException, "IllegalFormatCodePointException", 1, ju_IllegalFormatException, [], 1, 0, 0, ["$_init_5", $rt_wrapFunction1(ju_IllegalFormatCodePointException__init_)],
-nmcgs_TitleScreen$init$lambda$_1_4, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_56", $rt_wrapFunction1(nmcgs_TitleScreen$init$lambda$_1_4__init_), "$onPress", $rt_wrapFunction1(nmcgs_TitleScreen$init$lambda$_1_4_onPress)],
+ju_IllegalFormatCodePointException, "IllegalFormatCodePointException", 4, ju_IllegalFormatException, [], 1, 0, 0, ["$_init_5", $rt_wrapFunction1(ju_IllegalFormatCodePointException__init_)],
+nmcgs_TitleScreen$init$lambda$_1_4, 0, jl_Object, [jl_Runnable], 1, 0, 0, ["$_init_61", $rt_wrapFunction1(nmcgs_TitleScreen$init$lambda$_1_4__init_), "$run", $rt_wrapFunction0(nmcgs_TitleScreen$init$lambda$_1_4_run)],
 nmcgs_PauseScreen$init$lambda$_1_1, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nmcgs_PauseScreen$init$lambda$_1_1__init_), "$onPress", $rt_wrapFunction1(nmcgs_PauseScreen$init$lambda$_1_1_onPress)],
-nmcgs_TitleScreen$init$lambda$_1_3, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nmcgs_TitleScreen$init$lambda$_1_3__init_), "$onPress", $rt_wrapFunction1(nmcgs_TitleScreen$init$lambda$_1_3_onPress)],
+nmcgs_TitleScreen$init$lambda$_1_3, 0, jl_Object, [jl_Runnable], 1, 0, 0, ["$_init_61", $rt_wrapFunction1(nmcgs_TitleScreen$init$lambda$_1_3__init_), "$run", $rt_wrapFunction0(nmcgs_TitleScreen$init$lambda$_1_3_run)],
 nmcgs_PauseScreen$init$lambda$_1_2, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nmcgs_PauseScreen$init$lambda$_1_2__init_), "$onPress", $rt_wrapFunction1(nmcgs_PauseScreen$init$lambda$_1_2_onPress)],
-nmcgs_TitleScreen$init$lambda$_1_2, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nmcgs_TitleScreen$init$lambda$_1_2__init_), "$onPress", $rt_wrapFunction1(nmcgs_TitleScreen$init$lambda$_1_2_onPress)],
-nmcgs_TitleScreen$init$lambda$_1_1, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_56", $rt_wrapFunction1(nmcgs_TitleScreen$init$lambda$_1_1__init_), "$onPress", $rt_wrapFunction1(nmcgs_TitleScreen$init$lambda$_1_1_onPress)],
-nmcgs_PauseScreen$init$lambda$_1_0, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_151", $rt_wrapFunction1(nmcgs_PauseScreen$init$lambda$_1_0__init_), "$onPress", $rt_wrapFunction1(nmcgs_PauseScreen$init$lambda$_1_0_onPress)],
+nmcgs_TitleScreen$init$lambda$_1_2, 0, jl_Object, [jl_Runnable], 1, 0, 0, ["$_init_61", $rt_wrapFunction1(nmcgs_TitleScreen$init$lambda$_1_2__init_), "$run", $rt_wrapFunction0(nmcgs_TitleScreen$init$lambda$_1_2_run)],
+nmcgs_TitleScreen$init$lambda$_1_1, 0, jl_Object, [jl_Runnable], 1, 0, 0, ["$_init_61", $rt_wrapFunction1(nmcgs_TitleScreen$init$lambda$_1_1__init_), "$run", $rt_wrapFunction0(nmcgs_TitleScreen$init$lambda$_1_1_run)],
+nmcgs_PauseScreen$init$lambda$_1_0, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_155", $rt_wrapFunction1(nmcgs_PauseScreen$init$lambda$_1_0__init_), "$onPress", $rt_wrapFunction1(nmcgs_PauseScreen$init$lambda$_1_0_onPress)],
 nlevi_PlatformRuntime$SimpleCallback, 0, jl_Object, [otj_JSObject], 1536, 0, 0, 0,
-jur_UnifiedQuantifierSet, "UnifiedQuantifierSet", 2, jur_LeafQuantifierSet, [], 0, 0, 0, ["$_init_79", $rt_wrapFunction1(jur_UnifiedQuantifierSet__init_), "$matches", $rt_wrapFunction3(jur_UnifiedQuantifierSet_matches), "$find", $rt_wrapFunction3(jur_UnifiedQuantifierSet_find)],
-nmcgs_TitleScreen$init$lambda$_1_0, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_56", $rt_wrapFunction1(nmcgs_TitleScreen$init$lambda$_1_0__init_), "$onPress", $rt_wrapFunction1(nmcgs_TitleScreen$init$lambda$_1_0_onPress)],
+jur_UnifiedQuantifierSet, "UnifiedQuantifierSet", 5, jur_LeafQuantifierSet, [], 0, 0, 0, ["$_init_82", $rt_wrapFunction1(jur_UnifiedQuantifierSet__init_), "$matches", $rt_wrapFunction3(jur_UnifiedQuantifierSet_matches), "$find", $rt_wrapFunction3(jur_UnifiedQuantifierSet_find)],
+nmcgs_TitleScreen$init$lambda$_1_0, 0, jl_Object, [jl_Runnable], 1, 0, 0, ["$_init_61", $rt_wrapFunction1(nmcgs_TitleScreen$init$lambda$_1_0__init_), "$run", $rt_wrapFunction0(nmcgs_TitleScreen$init$lambda$_1_0_run)],
 jlr_Type, 0, jl_Object, [], 1537, 0, 0, 0,
-jl_Class, "Class", 4, jl_Object, [jlr_GenericDeclaration, jlr_Type], 17, 0, 0, ["$toString", $rt_wrapFunction0(jl_Class_toString), "$getClassInfo", $rt_wrapFunction0(jl_Class_getClassInfo), "$isInstance", $rt_wrapFunction1(jl_Class_isInstance), "$isAssignableFrom", $rt_wrapFunction1(jl_Class_isAssignableFrom), "$getName", $rt_wrapFunction0(jl_Class_getName), "$getSimpleName", $rt_wrapFunction0(jl_Class_getSimpleName), "$isPrimitive", $rt_wrapFunction0(jl_Class_isPrimitive), "$isInterface", $rt_wrapFunction0(jl_Class_isInterface),
+jl_Class, "Class", 7, jl_Object, [jlr_GenericDeclaration, jlr_Type], 17, 0, 0, ["$toString", $rt_wrapFunction0(jl_Class_toString), "$getClassInfo", $rt_wrapFunction0(jl_Class_getClassInfo), "$isInstance", $rt_wrapFunction1(jl_Class_isInstance), "$isAssignableFrom", $rt_wrapFunction1(jl_Class_isAssignableFrom), "$getName", $rt_wrapFunction0(jl_Class_getName), "$getSimpleName", $rt_wrapFunction0(jl_Class_getSimpleName), "$isPrimitive", $rt_wrapFunction0(jl_Class_isPrimitive), "$isInterface", $rt_wrapFunction0(jl_Class_isInterface),
 "$getComponentType", $rt_wrapFunction0(jl_Class_getComponentType), "$getEnclosingClass", $rt_wrapFunction0(jl_Class_getEnclosingClass)],
 ju_BitSet, 0, jl_Object, [jl_Cloneable, ji_Serializable], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(ju_BitSet__init_0), "$_init_5", $rt_wrapFunction1(ju_BitSet__init_), "$set1", $rt_wrapFunction1(ju_BitSet_set0), "$set", $rt_wrapFunction2(ju_BitSet_set), "$clear0", $rt_wrapFunction1(ju_BitSet_clear0), "$clear1", $rt_wrapFunction2(ju_BitSet_clear), "$get2", $rt_wrapFunction1(ju_BitSet_get), "$nextSetBit", $rt_wrapFunction1(ju_BitSet_nextSetBit), "$nextClearBit", $rt_wrapFunction1(ju_BitSet_nextClearBit), "$intersects",
 $rt_wrapFunction1(ju_BitSet_intersects), "$and", $rt_wrapFunction1(ju_BitSet_and), "$andNot", $rt_wrapFunction1(ju_BitSet_andNot), "$or", $rt_wrapFunction1(ju_BitSet_or), "$xor", $rt_wrapFunction1(ju_BitSet_xor), "$isEmpty", $rt_wrapFunction0(ju_BitSet_isEmpty)],
-jur_AbstractCharClass$LazyJavaJavaIdentifierStart$1, "AbstractCharClass$LazyJavaJavaIdentifierStart$1", 2, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_99", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaJavaIdentifierStart$1__init_), "$contains1", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaJavaIdentifierStart$1_contains)],
+jur_AbstractCharClass$LazyJavaJavaIdentifierStart$1, "AbstractCharClass$LazyJavaJavaIdentifierStart$1", 5, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_102", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaJavaIdentifierStart$1__init_), "$contains1", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaJavaIdentifierStart$1_contains)],
 nmcm_GameConfig$QuickPlayVariant, 0, jl_Enum, [], 65553, 0, () => nmcm_GameConfig$QuickPlayVariant_$callClinit(), 0,
 jl_Float, 0, jl_Number, [jl_Comparable], 1, 0, () => jl_Float_$callClinit(), 0,
 otjdx_Node, 0, jl_Object, [otj_JSObject], 1537, 0, 0, 0,
 otjdx_Document, 0, jl_Object, [otjdx_Node], 1537, 0, 0, 0,
 ju_Arrays, 0, jl_Object, [], 1, 0, 0, 0,
-jur_CharSet, "CharSet", 2, jur_LeafSet, [], 0, 0, 0, ["$_init_78", $rt_wrapFunction1(jur_CharSet__init_0), "$charCount", $rt_wrapFunction0(jur_CharSet_charCount), "$accepts", $rt_wrapFunction2(jur_CharSet_accepts), "$find", $rt_wrapFunction3(jur_CharSet_find), "$findBack", $rt_wrapFunction4(jur_CharSet_findBack), "$getName", $rt_wrapFunction0(jur_CharSet_getName), "$getChar", $rt_wrapFunction0(jur_CharSet_getChar), "$first", $rt_wrapFunction1(jur_CharSet_first)],
-jur_CharClass$3, 0, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_95", $rt_wrapFunction3(jur_CharClass$3__init_), "$contains1", $rt_wrapFunction1(jur_CharClass$3_contains)],
+jur_CharSet, "CharSet", 5, jur_LeafSet, [], 0, 0, 0, ["$_init_81", $rt_wrapFunction1(jur_CharSet__init_0), "$charCount", $rt_wrapFunction0(jur_CharSet_charCount), "$accepts", $rt_wrapFunction2(jur_CharSet_accepts), "$find", $rt_wrapFunction3(jur_CharSet_find), "$findBack", $rt_wrapFunction4(jur_CharSet_findBack), "$getName", $rt_wrapFunction0(jur_CharSet_getName), "$getChar", $rt_wrapFunction0(jur_CharSet_getChar), "$first", $rt_wrapFunction1(jur_CharSet_first)],
+jur_CharClass$3, 0, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_98", $rt_wrapFunction3(jur_CharClass$3__init_), "$contains1", $rt_wrapFunction1(jur_CharClass$3_contains)],
 nmn_Connection, 0, jl_Object, [], 1, 0, 0, ["$sendClientInformation", $rt_wrapFunction0(nmn_Connection_sendClientInformation), "$sendKnownPacksEmpty", $rt_wrapFunction0(nmn_Connection_sendKnownPacksEmpty), "$sendAcknowledgeFinishConfiguration", $rt_wrapFunction0(nmn_Connection_sendAcknowledgeFinishConfiguration), "$sendBrand", $rt_wrapFunction1(nmn_Connection_sendBrand), "$sendPluginMessage", $rt_wrapFunction2(nmn_Connection_sendPluginMessage), "$sendKeepAliveResponse", $rt_wrapFunction1(nmn_Connection_sendKeepAliveResponse),
 "$sendTeleportConfirm", $rt_wrapFunction1(nmn_Connection_sendTeleportConfirm), "$sendMovePosRot", function(var_1, var_2, var_3, var_4, var_5, var_6) { nmn_Connection_sendMovePosRot(this, var_1, var_2, var_3, var_4, var_5, var_6); }, "$sendMoveRot", $rt_wrapFunction3(nmn_Connection_sendMoveRot), "$sendMoveStatusOnly", $rt_wrapFunction1(nmn_Connection_sendMoveStatusOnly), "$sendPlayerAction", function(var_1, var_2, var_3, var_4, var_5) { nmn_Connection_sendPlayerAction(this, var_1, var_2, var_3, var_4, var_5);
 }, "$sendUseItemOn", $rt_wrapFunction4(nmn_Connection_sendUseItemOn), "$sendSwing", $rt_wrapFunction0(nmn_Connection_sendSwing), "$tick", $rt_wrapFunction0(nmn_Connection_tick), "$disconnect", $rt_wrapFunction1(nmn_Connection_disconnect), "$pollDisconnect", $rt_wrapFunction0(nmn_Connection_pollDisconnect)],
-jur_CharClass$4, 0, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_93", $rt_wrapFunction4(jur_CharClass$4__init_), "$contains1", $rt_wrapFunction1(jur_CharClass$4_contains)],
-jur_CharClass$1, 0, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_94", $rt_wrapFunction2(jur_CharClass$1__init_), "$contains1", $rt_wrapFunction1(jur_CharClass$1_contains)],
-jur_CharClass$2, 0, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_95", $rt_wrapFunction3(jur_CharClass$2__init_), "$contains1", $rt_wrapFunction1(jur_CharClass$2_contains)],
-jur_CharClass$7, 0, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_94", $rt_wrapFunction2(jur_CharClass$7__init_), "$contains1", $rt_wrapFunction1(jur_CharClass$7_contains)],
-jur_CharClass$8, 0, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_96", $rt_wrapFunction3(jur_CharClass$8__init_), "$contains1", $rt_wrapFunction1(jur_CharClass$8_contains)],
-jur_CharClass$5, 0, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_93", $rt_wrapFunction4(jur_CharClass$5__init_), "$contains1", $rt_wrapFunction1(jur_CharClass$5_contains)],
-jur_CharClass$6, 0, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_94", $rt_wrapFunction2(jur_CharClass$6__init_), "$contains1", $rt_wrapFunction1(jur_CharClass$6_contains)],
+jur_CharClass$4, 0, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_96", $rt_wrapFunction4(jur_CharClass$4__init_), "$contains1", $rt_wrapFunction1(jur_CharClass$4_contains)],
+jur_CharClass$1, 0, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_97", $rt_wrapFunction2(jur_CharClass$1__init_), "$contains1", $rt_wrapFunction1(jur_CharClass$1_contains)],
+jur_CharClass$2, 0, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_98", $rt_wrapFunction3(jur_CharClass$2__init_), "$contains1", $rt_wrapFunction1(jur_CharClass$2_contains)],
+jur_CharClass$7, 0, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_97", $rt_wrapFunction2(jur_CharClass$7__init_), "$contains1", $rt_wrapFunction1(jur_CharClass$7_contains)],
+jur_CharClass$8, 0, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_99", $rt_wrapFunction3(jur_CharClass$8__init_), "$contains1", $rt_wrapFunction1(jur_CharClass$8_contains)],
+jur_CharClass$5, 0, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_96", $rt_wrapFunction4(jur_CharClass$5__init_), "$contains1", $rt_wrapFunction1(jur_CharClass$5_contains)]]);
+$rt_metadata([jur_CharClass$6, 0, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_97", $rt_wrapFunction2(jur_CharClass$6__init_), "$contains1", $rt_wrapFunction1(jur_CharClass$6_contains)],
 ju_Iterator, 0, jl_Object, [], 1537, 0, 0, 0,
-ju_ListIterator, 0, jl_Object, [ju_Iterator], 1537, 0, 0, 0]);
-$rt_metadata([ju_Collections$5, 0, jl_Object, [ju_ListIterator], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(ju_Collections$5__init_)],
-jm_BigDecimal, 0, jl_Number, [jl_Comparable, ji_Serializable], 1, 0, () => jm_BigDecimal_$callClinit(), ["$_init_44", $rt_wrapFunction1(jm_BigDecimal__init_3), "$_init_45", $rt_wrapFunction2(jm_BigDecimal__init_0), "$multiply0", $rt_wrapFunction1(jm_BigDecimal_multiply), "$signum", $rt_wrapFunction0(jm_BigDecimal_signum), "$scale", $rt_wrapFunction0(jm_BigDecimal_scale), "$precision", $rt_wrapFunction0(jm_BigDecimal_precision), "$unscaledValue", $rt_wrapFunction0(jm_BigDecimal_unscaledValue), "$compareTo", $rt_wrapFunction1(jm_BigDecimal_compareTo)],
-jur_DotSet, "DotSet", 2, jur_JointSet, [], 16, 0, 0, ["$_init_82", $rt_wrapFunction1(jur_DotSet__init_), "$matches", $rt_wrapFunction3(jur_DotSet_matches), "$getName", $rt_wrapFunction0(jur_DotSet_getName), "$setNext", $rt_wrapFunction1(jur_DotSet_setNext), "$getType", $rt_wrapFunction0(jur_DotSet_getType), "$hasConsumed", $rt_wrapFunction1(jur_DotSet_hasConsumed)],
+ju_ListIterator, 0, jl_Object, [ju_Iterator], 1537, 0, 0, 0,
+ju_Collections$5, 0, jl_Object, [ju_ListIterator], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(ju_Collections$5__init_)],
+jm_BigDecimal, 0, jl_Number, [jl_Comparable, ji_Serializable], 1, 0, () => jm_BigDecimal_$callClinit(), ["$_init_49", $rt_wrapFunction1(jm_BigDecimal__init_3), "$_init_50", $rt_wrapFunction2(jm_BigDecimal__init_0), "$multiply0", $rt_wrapFunction1(jm_BigDecimal_multiply), "$signum", $rt_wrapFunction0(jm_BigDecimal_signum), "$scale", $rt_wrapFunction0(jm_BigDecimal_scale), "$precision", $rt_wrapFunction0(jm_BigDecimal_precision), "$unscaledValue", $rt_wrapFunction0(jm_BigDecimal_unscaledValue), "$compareTo", $rt_wrapFunction1(jm_BigDecimal_compareTo)],
+jur_DotSet, "DotSet", 5, jur_JointSet, [], 16, 0, 0, ["$_init_85", $rt_wrapFunction1(jur_DotSet__init_), "$matches", $rt_wrapFunction3(jur_DotSet_matches), "$getName", $rt_wrapFunction0(jur_DotSet_getName), "$setNext", $rt_wrapFunction1(jur_DotSet_setNext), "$getType", $rt_wrapFunction0(jur_DotSet_getType), "$hasConsumed", $rt_wrapFunction1(jur_DotSet_hasConsumed)],
 ju_List, 0, jl_Object, [ju_SequencedCollection], 1537, 0, 0, 0,
 ju_AbstractList, 0, ju_AbstractCollection, [ju_List], 1025, 0, 0, ["$_init_0", $rt_wrapFunction0(ju_AbstractList__init_), "$iterator", $rt_wrapFunction0(ju_AbstractList_iterator), "$equals", $rt_wrapFunction1(ju_AbstractList_equals)],
 ju_RandomAccess, 0, jl_Object, [], 1537, 0, 0, 0,
 ju_TemplateCollections$AbstractImmutableList, 0, ju_AbstractList, [ju_RandomAccess], 1024, 0, 0, ["$_init_0", $rt_wrapFunction0(ju_TemplateCollections$AbstractImmutableList__init_)],
 ju_Collections$3, 0, ju_TemplateCollections$AbstractImmutableList, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(ju_Collections$3__init_)],
-jur_CharClass$9, 0, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_96", $rt_wrapFunction3(jur_CharClass$9__init_), "$contains1", $rt_wrapFunction1(jur_CharClass$9_contains)],
+jur_CharClass$9, 0, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_99", $rt_wrapFunction3(jur_CharClass$9__init_), "$contains1", $rt_wrapFunction1(jur_CharClass$9_contains)],
 nlevi_PlatformInput$TouchUpdateCallback, 0, jl_Object, [otj_JSObject], 1536, 0, 0, 0,
 ju_Collections$4, 0, jl_Object, [ju_Iterator], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(ju_Collections$4__init_)],
 jl_Character, 0, jl_Object, [jl_Comparable], 1, 0, () => jl_Character_$callClinit(), 0,
@@ -42239,446 +43354,469 @@ ju_Set, 0, jl_Object, [ju_Collection], 1537, 0, 0, 0,
 ju_AbstractSet, 0, ju_AbstractCollection, [ju_Set], 1025, 0, 0, ["$_init_0", $rt_wrapFunction0(ju_AbstractSet__init_), "$equals", $rt_wrapFunction1(ju_AbstractSet_equals)],
 ju_TemplateCollections$AbstractImmutableSet, 0, ju_AbstractSet, [], 1024, 0, 0, ["$_init_0", $rt_wrapFunction0(ju_TemplateCollections$AbstractImmutableSet__init_)],
 ju_Collections$1, 0, ju_TemplateCollections$AbstractImmutableSet, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(ju_Collections$1__init_)],
-nlevi_PlatformApplication, "PlatformApplication", 31, jl_Object, [], 1, [0,0,0], () => nlevi_PlatformApplication_$callClinit(), 0,
-jur_CICharSet, "CICharSet", 2, jur_LeafSet, [], 0, 0, 0, ["$_init_78", $rt_wrapFunction1(jur_CICharSet__init_), "$accepts", $rt_wrapFunction2(jur_CICharSet_accepts), "$getName", $rt_wrapFunction0(jur_CICharSet_getName)],
+nlevi_PlatformApplication, "PlatformApplication", 34, jl_Object, [], 1, [0,0,0], () => nlevi_PlatformApplication_$callClinit(), 0,
+jur_CICharSet, "CICharSet", 5, jur_LeafSet, [], 0, 0, 0, ["$_init_81", $rt_wrapFunction1(jur_CICharSet__init_), "$accepts", $rt_wrapFunction2(jur_CICharSet_accepts), "$getName", $rt_wrapFunction0(jur_CICharSet_getName)],
 ju_TemplateCollections$AbstractImmutableMap, 0, ju_AbstractMap, [], 1024, 0, 0, ["$_init_0", $rt_wrapFunction0(ju_TemplateCollections$AbstractImmutableMap__init_), "$put", $rt_wrapFunction2(ju_TemplateCollections$AbstractImmutableMap_put)],
 ju_Collections$2, 0, ju_TemplateCollections$AbstractImmutableMap, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(ju_Collections$2__init_)],
-jur_SupplCharSet, "SupplCharSet", 2, jur_LeafSet, [], 0, 0, 0, ["$_init_5", $rt_wrapFunction1(jur_SupplCharSet__init_), "$accepts", $rt_wrapFunction2(jur_SupplCharSet_accepts), "$find", $rt_wrapFunction3(jur_SupplCharSet_find), "$findBack", $rt_wrapFunction4(jur_SupplCharSet_findBack), "$getName", $rt_wrapFunction0(jur_SupplCharSet_getName), "$getCodePoint", $rt_wrapFunction0(jur_SupplCharSet_getCodePoint), "$first", $rt_wrapFunction1(jur_SupplCharSet_first)],
-nlevi_PlatformRuntime, "PlatformRuntime", 31, jl_Object, [], 1, [0,0,0], () => nlevi_PlatformRuntime_$callClinit(), 0,
+jur_SupplCharSet, "SupplCharSet", 5, jur_LeafSet, [], 0, 0, 0, ["$_init_5", $rt_wrapFunction1(jur_SupplCharSet__init_), "$accepts", $rt_wrapFunction2(jur_SupplCharSet_accepts), "$find", $rt_wrapFunction3(jur_SupplCharSet_find), "$findBack", $rt_wrapFunction4(jur_SupplCharSet_findBack), "$getName", $rt_wrapFunction0(jur_SupplCharSet_getName), "$getCodePoint", $rt_wrapFunction0(jur_SupplCharSet_getCodePoint), "$first", $rt_wrapFunction1(jur_SupplCharSet_first)],
+nlevi_PlatformRuntime, "PlatformRuntime", 34, jl_Object, [], 1, [0,0,0], () => nlevi_PlatformRuntime_$callClinit(), 0,
 otrr_ReflectionInfo, 0, jl_Object, [], 1025, 0, 0, 0,
 otjc_JSNumber, 0, jl_Object, [otj_JSObject], 1025, 0, 0, 0,
-jur_AbstractCharClass$LazyCategoryScope, 0, jur_AbstractCharClass$LazyCharClass, [], 0, 0, 0, ["$_init_23", $rt_wrapFunction2(jur_AbstractCharClass$LazyCategoryScope__init_0), "$_init_24", $rt_wrapFunction3(jur_AbstractCharClass$LazyCategoryScope__init_1), "$computeValue", $rt_wrapFunction0(jur_AbstractCharClass$LazyCategoryScope_computeValue)],
+jur_AbstractCharClass$LazyCategoryScope, 0, jur_AbstractCharClass$LazyCharClass, [], 0, 0, 0, ["$_init_24", $rt_wrapFunction2(jur_AbstractCharClass$LazyCategoryScope__init_0), "$_init_25", $rt_wrapFunction3(jur_AbstractCharClass$LazyCategoryScope__init_1), "$computeValue", $rt_wrapFunction0(jur_AbstractCharClass$LazyCategoryScope_computeValue)],
 jur_AbstractLineTerminator, 0, jl_Object, [], 1024, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_AbstractLineTerminator__init_)],
-jur_AbstractCharClass$LazyJavaTitleCase$1, "AbstractCharClass$LazyJavaTitleCase$1", 2, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_123", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaTitleCase$1__init_), "$contains1", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaTitleCase$1_contains)],
+jur_AbstractCharClass$LazyJavaTitleCase$1, "AbstractCharClass$LazyJavaTitleCase$1", 5, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_127", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaTitleCase$1__init_), "$contains1", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaTitleCase$1_contains)],
 ju_Collections$_clinit_$lambda$_59_0, 0, jl_Object, [ju_Comparator], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(ju_Collections$_clinit_$lambda$_59_0__init_)],
 cmbv_PoseStack$Pose, 0, jl_Object, [], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(cmbv_PoseStack$Pose__init_)],
-jur_AbstractCharClass$LazyJavaMirrored$1, "AbstractCharClass$LazyJavaMirrored$1", 2, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_134", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaMirrored$1__init_), "$contains1", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaMirrored$1_contains)],
-jur_AbstractCharClass$LazyJavaISOControl$1, "AbstractCharClass$LazyJavaISOControl$1", 2, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_135", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaISOControl$1__init_), "$contains1", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaISOControl$1_contains)],
-jur_UEOLSet, "UEOLSet", 2, jur_AbstractSet, [], 16, 0, 0, ["$_init_5", $rt_wrapFunction1(jur_UEOLSet__init_), "$matches", $rt_wrapFunction3(jur_UEOLSet_matches), "$hasConsumed", $rt_wrapFunction1(jur_UEOLSet_hasConsumed), "$getName", $rt_wrapFunction0(jur_UEOLSet_getName)],
-jur_UCICharSet, "UCICharSet", 2, jur_LeafSet, [], 0, 0, 0, ["$_init_78", $rt_wrapFunction1(jur_UCICharSet__init_), "$accepts", $rt_wrapFunction2(jur_UCICharSet_accepts), "$getName", $rt_wrapFunction0(jur_UCICharSet_getName)],
-jur_AtomicFSet, "AtomicFSet", 2, jur_FSet, [], 0, 0, 0, ["$_init_5", $rt_wrapFunction1(jur_AtomicFSet__init_), "$matches", $rt_wrapFunction3(jur_AtomicFSet_matches), "$getIndex", $rt_wrapFunction0(jur_AtomicFSet_getIndex), "$getName", $rt_wrapFunction0(jur_AtomicFSet_getName), "$hasConsumed", $rt_wrapFunction1(jur_AtomicFSet_hasConsumed)],
-jur_LowSurrogateCharSet, "LowSurrogateCharSet", 2, jur_JointSet, [], 0, 0, 0, ["$_init_78", $rt_wrapFunction1(jur_LowSurrogateCharSet__init_), "$setNext", $rt_wrapFunction1(jur_LowSurrogateCharSet_setNext), "$matches", $rt_wrapFunction3(jur_LowSurrogateCharSet_matches), "$find", $rt_wrapFunction3(jur_LowSurrogateCharSet_find), "$findBack", $rt_wrapFunction4(jur_LowSurrogateCharSet_findBack), "$getName", $rt_wrapFunction0(jur_LowSurrogateCharSet_getName), "$first", $rt_wrapFunction1(jur_LowSurrogateCharSet_first),
+jur_AbstractCharClass$LazyJavaMirrored$1, "AbstractCharClass$LazyJavaMirrored$1", 5, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_138", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaMirrored$1__init_), "$contains1", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaMirrored$1_contains)],
+jur_AbstractCharClass$LazyJavaISOControl$1, "AbstractCharClass$LazyJavaISOControl$1", 5, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_139", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaISOControl$1__init_), "$contains1", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaISOControl$1_contains)],
+jur_UEOLSet, "UEOLSet", 5, jur_AbstractSet, [], 16, 0, 0, ["$_init_5", $rt_wrapFunction1(jur_UEOLSet__init_), "$matches", $rt_wrapFunction3(jur_UEOLSet_matches), "$hasConsumed", $rt_wrapFunction1(jur_UEOLSet_hasConsumed), "$getName", $rt_wrapFunction0(jur_UEOLSet_getName)],
+jur_UCICharSet, "UCICharSet", 5, jur_LeafSet, [], 0, 0, 0, ["$_init_81", $rt_wrapFunction1(jur_UCICharSet__init_), "$accepts", $rt_wrapFunction2(jur_UCICharSet_accepts), "$getName", $rt_wrapFunction0(jur_UCICharSet_getName)],
+jur_AtomicFSet, "AtomicFSet", 5, jur_FSet, [], 0, 0, 0, ["$_init_5", $rt_wrapFunction1(jur_AtomicFSet__init_), "$matches", $rt_wrapFunction3(jur_AtomicFSet_matches), "$getIndex", $rt_wrapFunction0(jur_AtomicFSet_getIndex), "$getName", $rt_wrapFunction0(jur_AtomicFSet_getName), "$hasConsumed", $rt_wrapFunction1(jur_AtomicFSet_hasConsumed)],
+jur_LowSurrogateCharSet, "LowSurrogateCharSet", 5, jur_JointSet, [], 0, 0, 0, ["$_init_81", $rt_wrapFunction1(jur_LowSurrogateCharSet__init_), "$setNext", $rt_wrapFunction1(jur_LowSurrogateCharSet_setNext), "$matches", $rt_wrapFunction3(jur_LowSurrogateCharSet_matches), "$find", $rt_wrapFunction3(jur_LowSurrogateCharSet_find), "$findBack", $rt_wrapFunction4(jur_LowSurrogateCharSet_findBack), "$getName", $rt_wrapFunction0(jur_LowSurrogateCharSet_getName), "$first", $rt_wrapFunction1(jur_LowSurrogateCharSet_first),
 "$hasConsumed", $rt_wrapFunction1(jur_LowSurrogateCharSet_hasConsumed)],
 jl_Error, 0, jl_Throwable, [], 1, 0, 0, ["$_init_10", $rt_wrapFunction2(jl_Error__init_)],
 nmwic_Crafting, 0, jl_Object, [], 17, 0, 0, 0,
-nmcm_ClientLevel, "ClientLevel", 26, jl_Object, [], 1, 0, 0, ["$_init_64", $rt_wrapFunction2(nmcm_ClientLevel__init_0), "$isRemote", $rt_wrapFunction0(nmcm_ClientLevel_isRemote), "$hasServerChunks", $rt_wrapFunction0(nmcm_ClientLevel_hasServerChunks), "$setSpawn", $rt_wrapFunction3(nmcm_ClientLevel_setSpawn), "$getBlockState", $rt_wrapFunction3(nmcm_ClientLevel_getBlockState), "$generatedBlock", $rt_wrapFunction3(nmcm_ClientLevel_generatedBlock), "$columnHeight", $rt_wrapFunction2(nmcm_ClientLevel_columnHeight),
+nmcm_ClientLevel, "ClientLevel", 29, jl_Object, [], 1, 0, 0, ["$_init_67", $rt_wrapFunction2(nmcm_ClientLevel__init_0), "$isRemote", $rt_wrapFunction0(nmcm_ClientLevel_isRemote), "$hasServerChunks", $rt_wrapFunction0(nmcm_ClientLevel_hasServerChunks), "$setSpawn", $rt_wrapFunction3(nmcm_ClientLevel_setSpawn), "$getBlockState", $rt_wrapFunction3(nmcm_ClientLevel_getBlockState), "$generatedBlock", $rt_wrapFunction3(nmcm_ClientLevel_generatedBlock), "$columnHeight", $rt_wrapFunction2(nmcm_ClientLevel_columnHeight),
 "$markViewRadiusDirty", $rt_wrapFunction1(nmcm_ClientLevel_markViewRadiusDirty), "$setBlockState", $rt_wrapFunction4(nmcm_ClientLevel_setBlockState), "$pollDirtySection", $rt_wrapFunction0(nmcm_ClientLevel_pollDirtySection), "$dirtyCount", $rt_wrapFunction0(nmcm_ClientLevel_dirtyCount), "$markRangeDirty", function(var_1, var_2, var_3, var_4, var_5, var_6) { nmcm_ClientLevel_markRangeDirty(this, var_1, var_2, var_3, var_4, var_5, var_6); }, "$saveEdits", $rt_wrapFunction0(nmcm_ClientLevel_saveEdits), "$editCount",
 $rt_wrapFunction0(nmcm_ClientLevel_editCount), "$saveDayTime", $rt_wrapFunction0(nmcm_ClientLevel_saveDayTime), "$applyServerSection", function(var_1, var_2, var_3, var_4, var_5) { nmcm_ClientLevel_applyServerSection(this, var_1, var_2, var_3, var_4, var_5); }, "$applyServerBlockUpdate", $rt_wrapFunction4(nmcm_ClientLevel_applyServerBlockUpdate), "$unloadServerColumn", $rt_wrapFunction2(nmcm_ClientLevel_unloadServerColumn), "$noCollision", function(var_1, var_2, var_3, var_4, var_5, var_6) { return nmcm_ClientLevel_noCollision(this,
 var_1, var_2, var_3, var_4, var_5, var_6); }, "$clip", function(var_1, var_2, var_3, var_4, var_5, var_6) { return nmcm_ClientLevel_clip(this, var_1, var_2, var_3, var_4, var_5, var_6); }, "$getBlockStateBelowForMovement", $rt_wrapFunction3(nmcm_ClientLevel_getBlockStateBelowForMovement), "$tick", $rt_wrapFunction0(nmcm_ClientLevel_tick), "$setDayTime", $rt_wrapFunction1(nmcm_ClientLevel_setDayTime), "$getLevelName", $rt_wrapFunction0(nmcm_ClientLevel_getLevelName), "$getDimensionId", $rt_wrapFunction0(nmcm_ClientLevel_getDimensionId),
 "$getGameTime", $rt_wrapFunction0(nmcm_ClientLevel_getGameTime), "$getDayTime", $rt_wrapFunction0(nmcm_ClientLevel_getDayTime), "$getDifficulty", $rt_wrapFunction0(nmcm_ClientLevel_getDifficulty), "$setDifficulty", $rt_wrapFunction1(nmcm_ClientLevel_setDifficulty), "$setGameMode", $rt_wrapFunction1(nmcm_ClientLevel_setGameMode), "$isCreative", $rt_wrapFunction0(nmcm_ClientLevel_isCreative), "$getSpawnX", $rt_wrapFunction0(nmcm_ClientLevel_getSpawnX), "$getSpawnY", $rt_wrapFunction0(nmcm_ClientLevel_getSpawnY),
 "$getSpawnZ", $rt_wrapFunction0(nmcm_ClientLevel_getSpawnZ), "$toString", $rt_wrapFunction0(nmcm_ClientLevel_toString)],
-ju_FormatFlagsConversionMismatchException, "FormatFlagsConversionMismatchException", 1, ju_IllegalFormatException, [], 1, 0, 0, ["$_init_137", $rt_wrapFunction2(ju_FormatFlagsConversionMismatchException__init_)],
-jl_AssertionError, "AssertionError", 4, jl_Error, [], 1, 0, 0, ["$_init_10", $rt_wrapFunction2(jl_AssertionError__init_)],
-jur_CompositeGroupQuantifierSet, "CompositeGroupQuantifierSet", 2, jur_GroupQuantifierSet, [], 0, 0, 0, ["$_init_54", function(var_1, var_2, var_3, var_4, var_5) { jur_CompositeGroupQuantifierSet__init_(this, var_1, var_2, var_3, var_4, var_5); }, "$matches", $rt_wrapFunction3(jur_CompositeGroupQuantifierSet_matches), "$getName", $rt_wrapFunction0(jur_CompositeGroupQuantifierSet_getName)],
-jur_RelCompositeGroupQuantifierSet, "RelCompositeGroupQuantifierSet", 2, jur_CompositeGroupQuantifierSet, [], 0, 0, 0, ["$_init_54", function(var_1, var_2, var_3, var_4, var_5) { jur_RelCompositeGroupQuantifierSet__init_(this, var_1, var_2, var_3, var_4, var_5); }, "$matches", $rt_wrapFunction3(jur_RelCompositeGroupQuantifierSet_matches)],
+ju_FormatFlagsConversionMismatchException, "FormatFlagsConversionMismatchException", 4, ju_IllegalFormatException, [], 1, 0, 0, ["$_init_141", $rt_wrapFunction2(ju_FormatFlagsConversionMismatchException__init_)],
+jl_AssertionError, "AssertionError", 7, jl_Error, [], 1, 0, 0, ["$_init_10", $rt_wrapFunction2(jl_AssertionError__init_)],
+jur_CompositeGroupQuantifierSet, "CompositeGroupQuantifierSet", 5, jur_GroupQuantifierSet, [], 0, 0, 0, ["$_init_59", function(var_1, var_2, var_3, var_4, var_5) { jur_CompositeGroupQuantifierSet__init_(this, var_1, var_2, var_3, var_4, var_5); }, "$matches", $rt_wrapFunction3(jur_CompositeGroupQuantifierSet_matches), "$getName", $rt_wrapFunction0(jur_CompositeGroupQuantifierSet_getName)],
+jur_RelCompositeGroupQuantifierSet, "RelCompositeGroupQuantifierSet", 5, jur_CompositeGroupQuantifierSet, [], 0, 0, 0, ["$_init_59", function(var_1, var_2, var_3, var_4, var_5) { jur_RelCompositeGroupQuantifierSet__init_(this, var_1, var_2, var_3, var_4, var_5); }, "$matches", $rt_wrapFunction3(jur_RelCompositeGroupQuantifierSet_matches)],
 otcit_FloatSynthesizer, 0, jl_Object, [], 17, 0, () => otcit_FloatSynthesizer_$callClinit(), 0,
-ju_ArrayList, "ArrayList", 1, ju_AbstractList, [jl_Cloneable, ji_Serializable, ju_RandomAccess], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(ju_ArrayList__init_1), "$_init_5", $rt_wrapFunction1(ju_ArrayList__init_0), "$ensureCapacity", $rt_wrapFunction1(ju_ArrayList_ensureCapacity), "$get", $rt_wrapFunction1(ju_ArrayList_get), "$size", $rt_wrapFunction0(ju_ArrayList_size), "$set0", $rt_wrapFunction2(ju_ArrayList_set), "$add", $rt_wrapFunction1(ju_ArrayList_add), "$add2", $rt_wrapFunction2(ju_ArrayList_add0), "$remove0",
+ju_ArrayList, "ArrayList", 4, ju_AbstractList, [jl_Cloneable, ji_Serializable, ju_RandomAccess], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(ju_ArrayList__init_1), "$_init_5", $rt_wrapFunction1(ju_ArrayList__init_0), "$ensureCapacity", $rt_wrapFunction1(ju_ArrayList_ensureCapacity), "$get", $rt_wrapFunction1(ju_ArrayList_get), "$size", $rt_wrapFunction0(ju_ArrayList_size), "$set0", $rt_wrapFunction2(ju_ArrayList_set), "$add", $rt_wrapFunction1(ju_ArrayList_add), "$add2", $rt_wrapFunction2(ju_ArrayList_add0), "$remove0",
 $rt_wrapFunction1(ju_ArrayList_remove), "$clear", $rt_wrapFunction0(ju_ArrayList_clear), "$toString", $rt_wrapFunction0(ju_ArrayList_toString)],
 otrf_VirtualFileSystem, 0, jl_Object, [], 1537, 0, 0, 0,
-jl_IllegalMonitorStateException, "IllegalMonitorStateException", 4, jl_RuntimeException, [], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(jl_IllegalMonitorStateException__init_0)],
-jur_CompositeQuantifierSet, "CompositeQuantifierSet", 2, jur_LeafQuantifierSet, [], 0, 0, 0, ["$_init_81", $rt_wrapFunction4(jur_CompositeQuantifierSet__init_), "$matches", $rt_wrapFunction3(jur_CompositeQuantifierSet_matches), "$getName", $rt_wrapFunction0(jur_CompositeQuantifierSet_getName)],
+jl_IllegalMonitorStateException, "IllegalMonitorStateException", 7, jl_RuntimeException, [], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(jl_IllegalMonitorStateException__init_0)],
+cmc_MabvexModsScreen$init$lambda$_2_10, 0, jl_Object, [jl_Runnable], 1, 0, 0, ["$_init_106", $rt_wrapFunction1(cmc_MabvexModsScreen$init$lambda$_2_10__init_), "$run", $rt_wrapFunction0(cmc_MabvexModsScreen$init$lambda$_2_10_run)]]);
+$rt_metadata([jur_CompositeQuantifierSet, "CompositeQuantifierSet", 5, jur_LeafQuantifierSet, [], 0, 0, 0, ["$_init_84", $rt_wrapFunction4(jur_CompositeQuantifierSet__init_), "$matches", $rt_wrapFunction3(jur_CompositeQuantifierSet_matches), "$getName", $rt_wrapFunction0(jur_CompositeQuantifierSet_getName)],
 jm_Division, 0, jl_Object, [], 0, 0, 0, 0,
 jm_BitLevel, 0, jl_Object, [], 0, 0, 0, 0,
-jur_SupplRangeSet, "SupplRangeSet", 2, jur_JointSet, [], 0, 0, 0, ["$_init_84", $rt_wrapFunction1(jur_SupplRangeSet__init_), "$matches", $rt_wrapFunction3(jur_SupplRangeSet_matches), "$getName", $rt_wrapFunction0(jur_SupplRangeSet_getName), "$contains1", $rt_wrapFunction1(jur_SupplRangeSet_contains), "$first", $rt_wrapFunction1(jur_SupplRangeSet_first), "$getChars", $rt_wrapFunction0(jur_SupplRangeSet_getChars), "$setNext", $rt_wrapFunction1(jur_SupplRangeSet_setNext), "$hasConsumed", $rt_wrapFunction1(jur_SupplRangeSet_hasConsumed)]]);
-$rt_metadata([jur_RelAltGroupQuantifierSet, "RelAltGroupQuantifierSet", 2, jur_AltGroupQuantifierSet, [], 0, 0, 0, ["$_init_11", $rt_wrapFunction3(jur_RelAltGroupQuantifierSet__init_), "$matches", $rt_wrapFunction3(jur_RelAltGroupQuantifierSet_matches)],
-jl_String, "String", 4, jl_Object, [ji_Serializable, jl_Comparable, jl_CharSequence], 17, 0, () => jl_String_$callClinit(), ["$_init_0", $rt_wrapFunction0(jl_String__init_4), "$_init_30", $rt_wrapFunction1(jl_String__init_2), "$_init_2", $rt_wrapFunction1(jl_String__init_5), "$_init_18", $rt_wrapFunction3(jl_String__init_3), "$charAt", $rt_wrapFunction1(jl_String_charAt), "$length", $rt_wrapFunction0(jl_String_length), "$isEmpty", $rt_wrapFunction0(jl_String_isEmpty), "$startsWith1", $rt_wrapFunction2(jl_String_startsWith0),
+jur_SupplRangeSet, "SupplRangeSet", 5, jur_JointSet, [], 0, 0, 0, ["$_init_87", $rt_wrapFunction1(jur_SupplRangeSet__init_), "$matches", $rt_wrapFunction3(jur_SupplRangeSet_matches), "$getName", $rt_wrapFunction0(jur_SupplRangeSet_getName), "$contains1", $rt_wrapFunction1(jur_SupplRangeSet_contains), "$first", $rt_wrapFunction1(jur_SupplRangeSet_first), "$getChars", $rt_wrapFunction0(jur_SupplRangeSet_getChars), "$setNext", $rt_wrapFunction1(jur_SupplRangeSet_setNext), "$hasConsumed", $rt_wrapFunction1(jur_SupplRangeSet_hasConsumed)],
+jur_RelAltGroupQuantifierSet, "RelAltGroupQuantifierSet", 5, jur_AltGroupQuantifierSet, [], 0, 0, 0, ["$_init_11", $rt_wrapFunction3(jur_RelAltGroupQuantifierSet__init_), "$matches", $rt_wrapFunction3(jur_RelAltGroupQuantifierSet_matches)],
+jl_String, "String", 7, jl_Object, [ji_Serializable, jl_Comparable, jl_CharSequence], 17, 0, () => jl_String_$callClinit(), ["$_init_0", $rt_wrapFunction0(jl_String__init_4), "$_init_34", $rt_wrapFunction1(jl_String__init_2), "$_init_2", $rt_wrapFunction1(jl_String__init_5), "$_init_19", $rt_wrapFunction3(jl_String__init_3), "$charAt", $rt_wrapFunction1(jl_String_charAt), "$length", $rt_wrapFunction0(jl_String_length), "$isEmpty", $rt_wrapFunction0(jl_String_isEmpty), "$startsWith1", $rt_wrapFunction2(jl_String_startsWith0),
 "$startsWith", $rt_wrapFunction1(jl_String_startsWith), "$regionMatches", function(var_1, var_2, var_3, var_4, var_5) { return jl_String_regionMatches(this, var_1, var_2, var_3, var_4, var_5); }, "$indexOf", $rt_wrapFunction2(jl_String_indexOf), "$indexOf0", $rt_wrapFunction1(jl_String_indexOf0), "$lastIndexOf2", $rt_wrapFunction2(jl_String_lastIndexOf0), "$lastIndexOf", $rt_wrapFunction1(jl_String_lastIndexOf), "$indexOf2", $rt_wrapFunction2(jl_String_indexOf1), "$indexOf3", $rt_wrapFunction1(jl_String_indexOf2),
 "$lastIndexOf1", $rt_wrapFunction2(jl_String_lastIndexOf1), "$substring", $rt_wrapFunction2(jl_String_substring), "$substring0", $rt_wrapFunction1(jl_String_substring0), "$subSequence", $rt_wrapFunction2(jl_String_subSequence), "$replace0", $rt_wrapFunction2(jl_String_replace0), "$contains0", $rt_wrapFunction1(jl_String_contains), "$replace", $rt_wrapFunction2(jl_String_replace), "$trim", $rt_wrapFunction0(jl_String_trim), "$toString", $rt_wrapFunction0(jl_String_toString), "$toCharArray", $rt_wrapFunction0(jl_String_toCharArray),
 "$equals", $rt_wrapFunction1(jl_String_equals), "$hashCode0", $rt_wrapFunction0(jl_String_hashCode), "$toLowerCase0", $rt_wrapFunction0(jl_String_toLowerCase), "$toUpperCase1", $rt_wrapFunction0(jl_String_toUpperCase), "$split", $rt_wrapFunction1(jl_String_split), "$split2", $rt_wrapFunction2(jl_String_split0), "$replaceAll", $rt_wrapFunction2(jl_String_replaceAll)],
-nmcgs_TitleScreen, "TitleScreen", 22, nmcgs_Screen, [], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nmcgs_TitleScreen__init_0), "$init", $rt_wrapFunction0(nmcgs_TitleScreen_init0), "$init0", $rt_wrapFunction3(nmcgs_TitleScreen_init), "$render", $rt_wrapFunction4(nmcgs_TitleScreen_render), "$isPauseScreen", $rt_wrapFunction0(nmcgs_TitleScreen_isPauseScreen), "$shouldBlurBackground", $rt_wrapFunction0(nmcgs_TitleScreen_shouldBlurBackground), "$tick", $rt_wrapFunction0(nmcgs_TitleScreen_tick), "$removed", $rt_wrapFunction0(nmcgs_TitleScreen_removed)],
-nmcgsm_EditServerScreen$init$lambda$_1_0, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_89", $rt_wrapFunction1(nmcgsm_EditServerScreen$init$lambda$_1_0__init_), "$onPress", $rt_wrapFunction1(nmcgsm_EditServerScreen$init$lambda$_1_0_onPress)],
-nmcgsm_EditServerScreen$init$lambda$_1_1, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_89", $rt_wrapFunction1(nmcgsm_EditServerScreen$init$lambda$_1_1__init_), "$onPress", $rt_wrapFunction1(nmcgsm_EditServerScreen$init$lambda$_1_1_onPress)],
-jur_FSet$PossessiveFSet, "FSet$PossessiveFSet", 2, jur_AbstractSet, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_FSet$PossessiveFSet__init_), "$matches", $rt_wrapFunction3(jur_FSet$PossessiveFSet_matches), "$getName", $rt_wrapFunction0(jur_FSet$PossessiveFSet_getName), "$hasConsumed", $rt_wrapFunction1(jur_FSet$PossessiveFSet_hasConsumed)],
-jur_PosCompositeGroupQuantifierSet, "PosCompositeGroupQuantifierSet", 2, jur_CompositeGroupQuantifierSet, [], 0, 0, 0, ["$_init_54", function(var_1, var_2, var_3, var_4, var_5) { jur_PosCompositeGroupQuantifierSet__init_(this, var_1, var_2, var_3, var_4, var_5); }, "$matches", $rt_wrapFunction3(jur_PosCompositeGroupQuantifierSet_matches)],
-nmwlb_Blocks$Block, "Blocks$Block", 17, jl_Object, [], 17, 0, 0, ["$_init_72", function(var_1, var_2, var_3, var_4, var_5, var_6, var_7, var_8, var_9, var_10, var_11) { nmwlb_Blocks$Block__init_0(this, var_1, var_2, var_3, var_4, var_5, var_6, var_7, var_8, var_9, var_10, var_11); }, "$nonOpaque", $rt_wrapFunction0(nmwlb_Blocks$Block_nonOpaque), "$tintFor", $rt_wrapFunction1(nmwlb_Blocks$Block_tintFor), "$tintForTexture", $rt_wrapFunction1(nmwlb_Blocks$Block_tintForTexture)],
-jt_DecimalFormat$TextField, "DecimalFormat$TextField", 3, jl_Object, [jt_DecimalFormat$FormatField], 0, 0, 0, ["$_init_", $rt_wrapFunction1(jt_DecimalFormat$TextField__init_0), "$render0", $rt_wrapFunction2(jt_DecimalFormat$TextField_render), "$equals", $rt_wrapFunction1(jt_DecimalFormat$TextField_equals)],
-nmcgso_OptionsScreen, "OptionsScreen", 23, nmcgs_Screen, [], 1, 0, () => nmcgso_OptionsScreen_$callClinit(), ["$_init_57", $rt_wrapFunction3(nmcgso_OptionsScreen__init_), "$init", $rt_wrapFunction0(nmcgso_OptionsScreen_init), "$render", $rt_wrapFunction4(nmcgso_OptionsScreen_render), "$keyPressed", $rt_wrapFunction3(nmcgso_OptionsScreen_keyPressed), "$onClose", $rt_wrapFunction0(nmcgso_OptionsScreen_onClose), "$isPauseScreen", $rt_wrapFunction0(nmcgso_OptionsScreen_isPauseScreen)],
+nmcgs_TitleScreen, "TitleScreen", 25, nmcgs_Screen, [], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nmcgs_TitleScreen__init_0), "$init", $rt_wrapFunction0(nmcgs_TitleScreen_init0), "$init0", $rt_wrapFunction3(nmcgs_TitleScreen_init), "$render", $rt_wrapFunction4(nmcgs_TitleScreen_render), "$isPauseScreen", $rt_wrapFunction0(nmcgs_TitleScreen_isPauseScreen), "$shouldBlurBackground", $rt_wrapFunction0(nmcgs_TitleScreen_shouldBlurBackground), "$tick", $rt_wrapFunction0(nmcgs_TitleScreen_tick), "$removed", $rt_wrapFunction0(nmcgs_TitleScreen_removed)],
+nmcgsm_EditServerScreen$init$lambda$_1_0, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_92", $rt_wrapFunction1(nmcgsm_EditServerScreen$init$lambda$_1_0__init_), "$onPress", $rt_wrapFunction1(nmcgsm_EditServerScreen$init$lambda$_1_0_onPress)],
+nmcgsm_EditServerScreen$init$lambda$_1_1, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_92", $rt_wrapFunction1(nmcgsm_EditServerScreen$init$lambda$_1_1__init_), "$onPress", $rt_wrapFunction1(nmcgsm_EditServerScreen$init$lambda$_1_1_onPress)],
+jur_FSet$PossessiveFSet, "FSet$PossessiveFSet", 5, jur_AbstractSet, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_FSet$PossessiveFSet__init_), "$matches", $rt_wrapFunction3(jur_FSet$PossessiveFSet_matches), "$getName", $rt_wrapFunction0(jur_FSet$PossessiveFSet_getName), "$hasConsumed", $rt_wrapFunction1(jur_FSet$PossessiveFSet_hasConsumed)],
+jur_PosCompositeGroupQuantifierSet, "PosCompositeGroupQuantifierSet", 5, jur_CompositeGroupQuantifierSet, [], 0, 0, 0, ["$_init_59", function(var_1, var_2, var_3, var_4, var_5) { jur_PosCompositeGroupQuantifierSet__init_(this, var_1, var_2, var_3, var_4, var_5); }, "$matches", $rt_wrapFunction3(jur_PosCompositeGroupQuantifierSet_matches)],
+nmwlb_Blocks$Block, "Blocks$Block", 20, jl_Object, [], 17, 0, 0, ["$_init_75", function(var_1, var_2, var_3, var_4, var_5, var_6, var_7, var_8, var_9, var_10, var_11) { nmwlb_Blocks$Block__init_0(this, var_1, var_2, var_3, var_4, var_5, var_6, var_7, var_8, var_9, var_10, var_11); }, "$nonOpaque", $rt_wrapFunction0(nmwlb_Blocks$Block_nonOpaque), "$tintFor", $rt_wrapFunction1(nmwlb_Blocks$Block_tintFor), "$tintForTexture", $rt_wrapFunction1(nmwlb_Blocks$Block_tintForTexture)],
+jt_DecimalFormat$TextField, "DecimalFormat$TextField", 6, jl_Object, [jt_DecimalFormat$FormatField], 0, 0, 0, ["$_init_", $rt_wrapFunction1(jt_DecimalFormat$TextField__init_0), "$render0", $rt_wrapFunction2(jt_DecimalFormat$TextField_render), "$equals", $rt_wrapFunction1(jt_DecimalFormat$TextField_equals)],
+nmcgso_OptionsScreen, "OptionsScreen", 26, nmcgs_Screen, [], 1, 0, () => nmcgso_OptionsScreen_$callClinit(), ["$_init_31", $rt_wrapFunction3(nmcgso_OptionsScreen__init_), "$init", $rt_wrapFunction0(nmcgso_OptionsScreen_init), "$render", $rt_wrapFunction4(nmcgso_OptionsScreen_render), "$keyPressed", $rt_wrapFunction3(nmcgso_OptionsScreen_keyPressed), "$onClose", $rt_wrapFunction0(nmcgso_OptionsScreen_onClose), "$isPauseScreen", $rt_wrapFunction0(nmcgso_OptionsScreen_isPauseScreen)],
 nmcm_ServerList, 0, jl_Object, [], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nmcm_ServerList__init_), "$load", $rt_wrapFunction0(nmcm_ServerList_load), "$save", $rt_wrapFunction0(nmcm_ServerList_save), "$size", $rt_wrapFunction0(nmcm_ServerList_size), "$get3", $rt_wrapFunction1(nmcm_ServerList_get), "$add5", $rt_wrapFunction1(nmcm_ServerList_add), "$remove3", $rt_wrapFunction1(nmcm_ServerList_remove), "$replace1", $rt_wrapFunction2(nmcm_ServerList_replace)],
-jur_MultiLineEOLSet, "MultiLineEOLSet", 2, jur_AbstractSet, [], 0, 0, 0, ["$_init_5", $rt_wrapFunction1(jur_MultiLineEOLSet__init_), "$matches", $rt_wrapFunction3(jur_MultiLineEOLSet_matches), "$hasConsumed", $rt_wrapFunction1(jur_MultiLineEOLSet_hasConsumed), "$getName", $rt_wrapFunction0(jur_MultiLineEOLSet_getName)],
+jur_MultiLineEOLSet, "MultiLineEOLSet", 5, jur_AbstractSet, [], 0, 0, 0, ["$_init_5", $rt_wrapFunction1(jur_MultiLineEOLSet__init_), "$matches", $rt_wrapFunction3(jur_MultiLineEOLSet_matches), "$hasConsumed", $rt_wrapFunction1(jur_MultiLineEOLSet_hasConsumed), "$getName", $rt_wrapFunction0(jur_MultiLineEOLSet_getName)],
 cmbs_RenderSystem, 0, jl_Object, [], 1, 0, () => cmbs_RenderSystem_$callClinit(), 0,
-nmcgc_EditBox, "EditBox", 21, nmcgc_AbstractWidget, [], 1, 0, 0, ["$_init_65", function(var_1, var_2, var_3, var_4, var_5) { nmcgc_EditBox__init_(this, var_1, var_2, var_3, var_4, var_5); }, "$getValue1", $rt_wrapFunction0(nmcgc_EditBox_getValue), "$setValue0", $rt_wrapFunction1(nmcgc_EditBox_setValue), "$setFocused", $rt_wrapFunction1(nmcgc_EditBox_setFocused), "$isFocused", $rt_wrapFunction0(nmcgc_EditBox_isFocused), "$mouseClicked", $rt_wrapFunction3(nmcgc_EditBox_mouseClicked), "$onClick", $rt_wrapFunction0(nmcgc_EditBox_onClick),
-"$charTyped", $rt_wrapFunction1(nmcgc_EditBox_charTyped), "$keyPressed0", $rt_wrapFunction1(nmcgc_EditBox_keyPressed), "$render", $rt_wrapFunction4(nmcgc_EditBox_render)],
-nmcgsm_DirectConnectScreen$1, "DirectConnectScreen$1", 25, nmcgc_EditBox, [], 0, 0, 0, ["$_init_90", function(var_1, var_2, var_3, var_4, var_5, var_6) { nmcgsm_DirectConnectScreen$1__init_(this, var_1, var_2, var_3, var_4, var_5, var_6); }, "$getTelemetryId", $rt_wrapFunction0(nmcgsm_DirectConnectScreen$1_getTelemetryId)],
-nmcgsi_InventoryScreen, "InventoryScreen", 24, nmcgs_Screen, [], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nmcgsi_InventoryScreen__init_), "$init", $rt_wrapFunction0(nmcgsi_InventoryScreen_init), "$getCraftingContainer", $rt_wrapFunction0(nmcgsi_InventoryScreen_getCraftingContainer), "$onClose", $rt_wrapFunction0(nmcgsi_InventoryScreen_onClose), "$render", $rt_wrapFunction4(nmcgsi_InventoryScreen_render), "$mouseClicked", $rt_wrapFunction3(nmcgsi_InventoryScreen_mouseClicked), "$mouseMoved", $rt_wrapFunction2(nmcgsi_InventoryScreen_mouseMoved),
+nmcgc_EditBox, "EditBox", 24, nmcgc_AbstractWidget, [], 1, 0, 0, ["$_init_68", function(var_1, var_2, var_3, var_4, var_5) { nmcgc_EditBox__init_(this, var_1, var_2, var_3, var_4, var_5); }, "$getValue1", $rt_wrapFunction0(nmcgc_EditBox_getValue), "$setValue0", $rt_wrapFunction1(nmcgc_EditBox_setValue), "$setFocused", $rt_wrapFunction1(nmcgc_EditBox_setFocused), "$isFocused", $rt_wrapFunction0(nmcgc_EditBox_isFocused), "$mouseClicked", $rt_wrapFunction3(nmcgc_EditBox_mouseClicked), "$onClick", $rt_wrapFunction0(nmcgc_EditBox_onClick),
+"$charTyped0", $rt_wrapFunction1(nmcgc_EditBox_charTyped), "$keyPressed0", $rt_wrapFunction1(nmcgc_EditBox_keyPressed), "$render", $rt_wrapFunction4(nmcgc_EditBox_render)],
+nmcgsm_DirectConnectScreen$1, "DirectConnectScreen$1", 28, nmcgc_EditBox, [], 0, 0, 0, ["$_init_93", function(var_1, var_2, var_3, var_4, var_5, var_6) { nmcgsm_DirectConnectScreen$1__init_(this, var_1, var_2, var_3, var_4, var_5, var_6); }, "$getTelemetryId", $rt_wrapFunction0(nmcgsm_DirectConnectScreen$1_getTelemetryId)],
+nmcgsi_InventoryScreen, "InventoryScreen", 27, nmcgs_Screen, [], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nmcgsi_InventoryScreen__init_), "$init", $rt_wrapFunction0(nmcgsi_InventoryScreen_init), "$getCraftingContainer", $rt_wrapFunction0(nmcgsi_InventoryScreen_getCraftingContainer), "$onClose", $rt_wrapFunction0(nmcgsi_InventoryScreen_onClose), "$render", $rt_wrapFunction4(nmcgsi_InventoryScreen_render), "$mouseClicked", $rt_wrapFunction3(nmcgsi_InventoryScreen_mouseClicked), "$mouseMoved", $rt_wrapFunction2(nmcgsi_InventoryScreen_mouseMoved),
 "$keyPressed", $rt_wrapFunction3(nmcgsi_InventoryScreen_keyPressed), "$isPauseScreen", $rt_wrapFunction0(nmcgsi_InventoryScreen_isPauseScreen)],
 ju_Queue, 0, jl_Object, [ju_Collection], 1537, 0, 0, 0,
 ju_Deque, 0, jl_Object, [ju_Queue, ju_SequencedCollection], 1537, 0, 0, 0,
 ju_ArrayDeque, 0, ju_AbstractCollection, [ju_Deque, jl_Cloneable, ji_Serializable], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(ju_ArrayDeque__init_1), "$_init_5", $rt_wrapFunction1(ju_ArrayDeque__init_0), "$addFirst", $rt_wrapFunction1(ju_ArrayDeque_addFirst), "$addLast", $rt_wrapFunction1(ju_ArrayDeque_addLast), "$removeFirst", $rt_wrapFunction0(ju_ArrayDeque_removeFirst), "$pollFirst", $rt_wrapFunction0(ju_ArrayDeque_pollFirst), "$add", $rt_wrapFunction1(ju_ArrayDeque_add), "$remove", $rt_wrapFunction0(ju_ArrayDeque_remove),
 "$poll", $rt_wrapFunction0(ju_ArrayDeque_poll), "$push", $rt_wrapFunction1(ju_ArrayDeque_push), "$size", $rt_wrapFunction0(ju_ArrayDeque_size), "$isEmpty", $rt_wrapFunction0(ju_ArrayDeque_isEmpty)],
-jur_AbstractCharClass$LazyJavaDigit$1, "AbstractCharClass$LazyJavaDigit$1", 2, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_29", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaDigit$1__init_), "$contains1", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaDigit$1_contains)],
-nmcm_GameConfig$UserData, 0, jl_Object, [], 1, 0, 0, ["$_init_113", $rt_wrapFunction2(nmcm_GameConfig$UserData__init_)],
+jur_AbstractCharClass$LazyJavaDigit$1, "AbstractCharClass$LazyJavaDigit$1", 5, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_33", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaDigit$1__init_), "$contains1", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaDigit$1_contains)],
+nmcm_GameConfig$UserData, 0, jl_Object, [], 1, 0, 0, ["$_init_117", $rt_wrapFunction2(nmcm_GameConfig$UserData__init_)],
 nmc_Direction, 0, jl_Object, [], 17, 0, () => nmc_Direction_$callClinit(), ["$getName", $rt_wrapFunction0(nmc_Direction_getName)],
-jt_DecimalFormatSymbols, 0, jl_Object, [jl_Cloneable], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(jt_DecimalFormatSymbols__init_1), "$_init_43", $rt_wrapFunction1(jt_DecimalFormatSymbols__init_0), "$getZeroDigit", $rt_wrapFunction0(jt_DecimalFormatSymbols_getZeroDigit), "$getGroupingSeparator", $rt_wrapFunction0(jt_DecimalFormatSymbols_getGroupingSeparator), "$getPerMill", $rt_wrapFunction0(jt_DecimalFormatSymbols_getPerMill), "$getPercent", $rt_wrapFunction0(jt_DecimalFormatSymbols_getPercent), "$getLocale", $rt_wrapFunction0(jt_DecimalFormatSymbols_getLocale),
+jt_DecimalFormatSymbols, 0, jl_Object, [jl_Cloneable], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(jt_DecimalFormatSymbols__init_1), "$_init_48", $rt_wrapFunction1(jt_DecimalFormatSymbols__init_0), "$getZeroDigit", $rt_wrapFunction0(jt_DecimalFormatSymbols_getZeroDigit), "$getGroupingSeparator", $rt_wrapFunction0(jt_DecimalFormatSymbols_getGroupingSeparator), "$getPerMill", $rt_wrapFunction0(jt_DecimalFormatSymbols_getPerMill), "$getPercent", $rt_wrapFunction0(jt_DecimalFormatSymbols_getPercent), "$getLocale", $rt_wrapFunction0(jt_DecimalFormatSymbols_getLocale),
 "$getDecimalSeparator", $rt_wrapFunction0(jt_DecimalFormatSymbols_getDecimalSeparator), "$getNaN", $rt_wrapFunction0(jt_DecimalFormatSymbols_getNaN), "$getInfinity", $rt_wrapFunction0(jt_DecimalFormatSymbols_getInfinity), "$getMinusSign", $rt_wrapFunction0(jt_DecimalFormatSymbols_getMinusSign), "$getExponentSeparator", $rt_wrapFunction0(jt_DecimalFormatSymbols_getExponentSeparator), "$clone0", $rt_wrapFunction0(jt_DecimalFormatSymbols_clone)],
-ju_HashMap$AbstractMapIterator, 0, jl_Object, [], 0, 0, 0, ["$_init_15", $rt_wrapFunction1(ju_HashMap$AbstractMapIterator__init_), "$hasNext", $rt_wrapFunction0(ju_HashMap$AbstractMapIterator_hasNext), "$checkConcurrentMod", $rt_wrapFunction0(ju_HashMap$AbstractMapIterator_checkConcurrentMod), "$makeNext", $rt_wrapFunction0(ju_HashMap$AbstractMapIterator_makeNext)],
+ju_HashMap$AbstractMapIterator, 0, jl_Object, [], 0, 0, 0, ["$_init_16", $rt_wrapFunction1(ju_HashMap$AbstractMapIterator__init_), "$hasNext", $rt_wrapFunction0(ju_HashMap$AbstractMapIterator_hasNext), "$checkConcurrentMod", $rt_wrapFunction0(ju_HashMap$AbstractMapIterator_checkConcurrentMod), "$makeNext", $rt_wrapFunction0(ju_HashMap$AbstractMapIterator_makeNext)],
 nmwep_Inventory, 0, jl_Object, [], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nmwep_Inventory__init_), "$addItem0", $rt_wrapFunction1(nmwep_Inventory_addItem), "$addItem", $rt_wrapFunction3(nmwep_Inventory_addItem0), "$getSelectedBlock", $rt_wrapFunction0(nmwep_Inventory_getSelectedBlock), "$consumeSelected", $rt_wrapFunction0(nmwep_Inventory_consumeSelected), "$consumeSlot", $rt_wrapFunction1(nmwep_Inventory_consumeSlot), "$swapPaint", $rt_wrapFunction1(nmwep_Inventory_swapPaint), "$getSelected", $rt_wrapFunction0(nmwep_Inventory_getSelected),
 "$setSelected", $rt_wrapFunction1(nmwep_Inventory_setSelected), "$getCount", $rt_wrapFunction1(nmwep_Inventory_getCount), "$getBlockId", $rt_wrapFunction1(nmwep_Inventory_getBlockId), "$setSlot", $rt_wrapFunction3(nmwep_Inventory_setSlot), "$getCarriedBlock", $rt_wrapFunction0(nmwep_Inventory_getCarriedBlock), "$getCarriedCount", $rt_wrapFunction0(nmwep_Inventory_getCarriedCount), "$setCarried", $rt_wrapFunction2(nmwep_Inventory_setCarried), "$clickSlot", $rt_wrapFunction2(nmwep_Inventory_clickSlot), "$quickMove",
 $rt_wrapFunction1(nmwep_Inventory_quickMove), "$creativePickup", $rt_wrapFunction2(nmwep_Inventory_creativePickup), "$telemetrySetSlot", $rt_wrapFunction3(nmwep_Inventory_telemetrySetSlot)],
-jl_NullPointerException, "NullPointerException", 4, jl_RuntimeException, [], 1, 0, 0, ["$_init_", $rt_wrapFunction1(jl_NullPointerException__init_2), "$_init_0", $rt_wrapFunction0(jl_NullPointerException__init_1)],
+jl_NullPointerException, "NullPointerException", 7, jl_RuntimeException, [], 1, 0, 0, ["$_init_", $rt_wrapFunction1(jl_NullPointerException__init_2), "$_init_0", $rt_wrapFunction0(jl_NullPointerException__init_1)],
 jl_AutoCloseable, 0, jl_Object, [], 1537, 0, 0, 0,
 ji_Closeable, 0, jl_Object, [jl_AutoCloseable], 1537, 0, 0, 0,
-ju_Formatter, 0, jl_Object, [ji_Closeable, ji_Flushable], 17, 0, 0, ["$_init_0", $rt_wrapFunction0(ju_Formatter__init_1), "$_init_43", $rt_wrapFunction1(ju_Formatter__init_), "$_init_67", $rt_wrapFunction2(ju_Formatter__init_0), "$toString", $rt_wrapFunction0(ju_Formatter_toString), "$format4", $rt_wrapFunction2(ju_Formatter_format), "$format5", $rt_wrapFunction3(ju_Formatter_format0)],
-jur_AbstractCharClass$LazyJavaSpaceChar$1, "AbstractCharClass$LazyJavaSpaceChar$1", 2, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_36", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaSpaceChar$1__init_), "$contains1", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaSpaceChar$1_contains)],
-ju_IllegalFormatPrecisionException, "IllegalFormatPrecisionException", 1, ju_IllegalFormatException, [], 1, 0, 0, ["$_init_5", $rt_wrapFunction1(ju_IllegalFormatPrecisionException__init_)],
+ju_Formatter, 0, jl_Object, [ji_Closeable, ji_Flushable], 17, 0, 0, ["$_init_0", $rt_wrapFunction0(ju_Formatter__init_1), "$_init_48", $rt_wrapFunction1(ju_Formatter__init_), "$_init_70", $rt_wrapFunction2(ju_Formatter__init_0), "$toString", $rt_wrapFunction0(ju_Formatter_toString), "$format4", $rt_wrapFunction2(ju_Formatter_format), "$format5", $rt_wrapFunction3(ju_Formatter_format0)],
+jur_AbstractCharClass$LazyJavaSpaceChar$1, "AbstractCharClass$LazyJavaSpaceChar$1", 5, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_40", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaSpaceChar$1__init_), "$contains1", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaSpaceChar$1_contains)],
+ju_IllegalFormatPrecisionException, "IllegalFormatPrecisionException", 4, ju_IllegalFormatException, [], 1, 0, 0, ["$_init_5", $rt_wrapFunction1(ju_IllegalFormatPrecisionException__init_)],
 cmap_PropertyMap, 0, cgcc_ForwardingMultimap, [], 1, 0, () => cmap_PropertyMap_$callClinit(), ["$_init_0", $rt_wrapFunction0(cmap_PropertyMap__init_)],
 nleva_PanoramaRenderer, 0, jl_Object, [], 17, 0, () => nleva_PanoramaRenderer_$callClinit(), 0,
 jl_Object$Monitor, 0, jl_Object, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jl_Object$Monitor__init_)],
 jl_Math, 0, jl_Object, [], 17, 0, 0, 0,
 otji_JSWrapper$Helper$FinalizationRegistryConsumer, 0, jl_Object, [otj_JSObject], 1536, 0, 0, 0,
 nlevi_PlatformInput$WheelCallback, 0, jl_Object, [otj_JSObject], 1536, 0, 0, 0,
-nmc_User, 0, jl_Object, [], 1, 0, 0, ["$_init_112", function(var_1, var_2, var_3, var_4, var_5) { nmc_User__init_(this, var_1, var_2, var_3, var_4, var_5); }, "$getName", $rt_wrapFunction0(nmc_User_getName)],
+nmc_User, 0, jl_Object, [], 1, 0, 0, ["$_init_116", function(var_1, var_2, var_3, var_4, var_5) { nmc_User__init_(this, var_1, var_2, var_3, var_4, var_5); }, "$getName", $rt_wrapFunction0(nmc_User_getName)],
 jur_AbstractCharClass$LazyJavaUnicodeIdentifierPart, 0, jur_AbstractCharClass$LazyCharClass, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_AbstractCharClass$LazyJavaUnicodeIdentifierPart__init_), "$computeValue", $rt_wrapFunction0(jur_AbstractCharClass$LazyJavaUnicodeIdentifierPart_computeValue)],
-jur_PatternSyntaxException, "PatternSyntaxException", 2, jl_IllegalArgumentException, [], 1, 0, 0, ["$_init_74", $rt_wrapFunction3(jur_PatternSyntaxException__init_0), "$getMessage", $rt_wrapFunction0(jur_PatternSyntaxException_getMessage)],
+jur_PatternSyntaxException, "PatternSyntaxException", 5, jl_IllegalArgumentException, [], 1, 0, 0, ["$_init_77", $rt_wrapFunction3(jur_PatternSyntaxException__init_0), "$getMessage", $rt_wrapFunction0(jur_PatternSyntaxException_getMessage)],
 nmwp_BlockHitResult, 0, jl_Object, [], 1, 0, 0, 0,
 jur_AbstractCharClass$LazyJavaDefined, 0, jur_AbstractCharClass$LazyCharClass, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_AbstractCharClass$LazyJavaDefined__init_), "$computeValue", $rt_wrapFunction0(jur_AbstractCharClass$LazyJavaDefined_computeValue)],
 nmwlb_Blocks, 0, jl_Object, [], 17, 0, () => nmwlb_Blocks_$callClinit(), 0,
 jt_DecimalFormatParser, 0, jl_Object, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jt_DecimalFormatParser__init_), "$parse", $rt_wrapFunction1(jt_DecimalFormatParser_parse), "$apply", $rt_wrapFunction1(jt_DecimalFormatParser_apply), "$parseText", $rt_wrapFunction2(jt_DecimalFormatParser_parseText)],
 jur_Pattern, 0, jl_Object, [ji_Serializable], 17, 0, 0, ["$matcher", $rt_wrapFunction1(jur_Pattern_matcher), "$split1", $rt_wrapFunction2(jur_Pattern_split), "$split0", $rt_wrapFunction1(jur_Pattern_split0), "$pattern", $rt_wrapFunction0(jur_Pattern_pattern), "$namedGroups", $rt_wrapFunction0(jur_Pattern_namedGroups), "$groupCount", $rt_wrapFunction0(jur_Pattern_groupCount), "$compCount", $rt_wrapFunction0(jur_Pattern_compCount), "$consCount", $rt_wrapFunction0(jur_Pattern_consCount)],
-nleva_MenuBlurRenderer, 0, jl_Object, [], 17, 0, () => nleva_MenuBlurRenderer_$callClinit(), 0,
-otjde_EventTarget, 0, jl_Object, [otj_JSObject], 1537, 0, 0, 0,
+nleva_MenuBlurRenderer, 0, jl_Object, [], 17, 0, () => nleva_MenuBlurRenderer_$callClinit(), 0]);
+$rt_metadata([otjde_EventTarget, 0, jl_Object, [otj_JSObject], 1537, 0, 0, 0,
 nmcgso_KeyBindsScreen$init$lambda$_1_0, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nmcgso_KeyBindsScreen$init$lambda$_1_0__init_), "$onPress", $rt_wrapFunction1(nmcgso_KeyBindsScreen$init$lambda$_1_0_onPress)],
 nlevi_PlatformRuntime$VisibilityChangeCallback, 0, jl_Object, [otj_JSObject], 1536, 0, 0, 0,
-nmcgso_KeyBindsScreen$init$lambda$_1_1, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_126", $rt_wrapFunction1(nmcgso_KeyBindsScreen$init$lambda$_1_1__init_), "$onPress", $rt_wrapFunction1(nmcgso_KeyBindsScreen$init$lambda$_1_1_onPress)]]);
-$rt_metadata([ju_Formattable, 0, jl_Object, [], 1537, 0, 0, 0,
-jur_PosAltGroupQuantifierSet, "PosAltGroupQuantifierSet", 2, jur_AltGroupQuantifierSet, [], 0, 0, 0, ["$_init_11", $rt_wrapFunction3(jur_PosAltGroupQuantifierSet__init_), "$matches", $rt_wrapFunction3(jur_PosAltGroupQuantifierSet_matches), "$setNext", $rt_wrapFunction1(jur_PosAltGroupQuantifierSet_setNext)],
+nmcgso_KeyBindsScreen$init$lambda$_1_1, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_130", $rt_wrapFunction1(nmcgso_KeyBindsScreen$init$lambda$_1_1__init_), "$onPress", $rt_wrapFunction1(nmcgso_KeyBindsScreen$init$lambda$_1_1_onPress)],
+ju_Formattable, 0, jl_Object, [], 1537, 0, 0, 0,
+jur_PosAltGroupQuantifierSet, "PosAltGroupQuantifierSet", 5, jur_AltGroupQuantifierSet, [], 0, 0, 0, ["$_init_11", $rt_wrapFunction3(jur_PosAltGroupQuantifierSet__init_), "$matches", $rt_wrapFunction3(jur_PosAltGroupQuantifierSet_matches), "$setNext", $rt_wrapFunction1(jur_PosAltGroupQuantifierSet_setNext)],
 oj_Matrix4fStack, 0, oj_Matrix4f, [], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(oj_Matrix4fStack__init_)],
 ju_Collections$13, 0, ju_AbstractMap, [], 0, 0, 0, ["$_init_3", $rt_wrapFunction1(ju_Collections$13__init_)],
-nmcm_ClientPacketListener, 0, jl_Object, [nmn_Connection$Listener], 1, 0, 0, ["$_init_103", $rt_wrapFunction2(nmcm_ClientPacketListener__init_), "$attach", $rt_wrapFunction1(nmcm_ClientPacketListener_attach), "$getStageText", $rt_wrapFunction0(nmcm_ClientPacketListener_getStageText), "$getConnection0", $rt_wrapFunction0(nmcm_ClientPacketListener_getConnection), "$packetReceived", $rt_wrapFunction3(nmcm_ClientPacketListener_packetReceived), "$sendPlayerAction", function(var_1, var_2, var_3, var_4, var_5) { nmcm_ClientPacketListener_sendPlayerAction(this,
+nmcm_ClientPacketListener, 0, jl_Object, [nmn_Connection$Listener], 1, 0, 0, ["$_init_107", $rt_wrapFunction2(nmcm_ClientPacketListener__init_), "$attach", $rt_wrapFunction1(nmcm_ClientPacketListener_attach), "$getStageText", $rt_wrapFunction0(nmcm_ClientPacketListener_getStageText), "$getConnection0", $rt_wrapFunction0(nmcm_ClientPacketListener_getConnection), "$packetReceived", $rt_wrapFunction3(nmcm_ClientPacketListener_packetReceived), "$sendPlayerAction", function(var_1, var_2, var_3, var_4, var_5) { nmcm_ClientPacketListener_sendPlayerAction(this,
 var_1, var_2, var_3, var_4, var_5); }, "$sendUseItemOn", $rt_wrapFunction4(nmcm_ClientPacketListener_sendUseItemOn), "$sendSwing", $rt_wrapFunction0(nmcm_ClientPacketListener_sendSwing), "$tickMovement", $rt_wrapFunction0(nmcm_ClientPacketListener_tickMovement), "$disconnect", $rt_wrapFunction1(nmcm_ClientPacketListener_disconnect)],
 cmbv_PoseStack, 0, jl_Object, [], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(cmbv_PoseStack__init_0)],
-nmcgso_SoundOptionsScreen$VolumeSlider, "SoundOptionsScreen$VolumeSlider", 23, nmcgc_AbstractSliderButton, [], 0, 0, 0, ["$_init_105", function(var_1, var_2, var_3, var_4, var_5, var_6, var_7, var_8) { nmcgso_SoundOptionsScreen$VolumeSlider__init_(this, var_1, var_2, var_3, var_4, var_5, var_6, var_7, var_8); }, "$displayString", $rt_wrapFunction0(nmcgso_SoundOptionsScreen$VolumeSlider_displayString), "$applyValue", $rt_wrapFunction0(nmcgso_SoundOptionsScreen$VolumeSlider_applyValue), "$getTelemetryId", $rt_wrapFunction0(nmcgso_SoundOptionsScreen$VolumeSlider_getTelemetryId)],
+nmcgso_SoundOptionsScreen$VolumeSlider, "SoundOptionsScreen$VolumeSlider", 26, nmcgc_AbstractSliderButton, [], 0, 0, 0, ["$_init_109", function(var_1, var_2, var_3, var_4, var_5, var_6, var_7, var_8) { nmcgso_SoundOptionsScreen$VolumeSlider__init_(this, var_1, var_2, var_3, var_4, var_5, var_6, var_7, var_8); }, "$displayString", $rt_wrapFunction0(nmcgso_SoundOptionsScreen$VolumeSlider_displayString), "$applyValue", $rt_wrapFunction0(nmcgso_SoundOptionsScreen$VolumeSlider_applyValue), "$getTelemetryId", $rt_wrapFunction0(nmcgso_SoundOptionsScreen$VolumeSlider_getTelemetryId)],
 jur_AbstractCharClass$LazyJavaLetterOrDigit, 0, jur_AbstractCharClass$LazyCharClass, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_AbstractCharClass$LazyJavaLetterOrDigit__init_), "$computeValue", $rt_wrapFunction0(jur_AbstractCharClass$LazyJavaLetterOrDigit_computeValue)],
 nmcgc_CycleButton$OnValueChange, 0, jl_Object, [], 1537, 0, 0, 0,
-otciu_UnicodeHelper$Range, "UnicodeHelper$Range", 11, jl_Object, [], 1, 0, 0, ["$_init_35", $rt_wrapFunction3(otciu_UnicodeHelper$Range__init_)],
-nmn_PacketBuffer$PacketDecoderException, "PacketBuffer$PacketDecoderException", 27, jl_RuntimeException, [], 1, 0, 0, ["$_init_", $rt_wrapFunction1(nmn_PacketBuffer$PacketDecoderException__init_)],
+otciu_UnicodeHelper$Range, "UnicodeHelper$Range", 14, jl_Object, [], 1, 0, 0, ["$_init_39", $rt_wrapFunction3(otciu_UnicodeHelper$Range__init_)],
+nmn_PacketBuffer$PacketDecoderException, "PacketBuffer$PacketDecoderException", 30, jl_RuntimeException, [], 1, 0, 0, ["$_init_", $rt_wrapFunction1(nmn_PacketBuffer$PacketDecoderException__init_)],
 jur_AbstractLineTerminator$2, 0, jur_AbstractLineTerminator, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_AbstractLineTerminator$2__init_), "$isLineTerminator", $rt_wrapFunction1(jur_AbstractLineTerminator$2_isLineTerminator), "$isAfterLineTerminator", $rt_wrapFunction2(jur_AbstractLineTerminator$2_isAfterLineTerminator)],
-otciu_CharMapping, 0, jl_Object, [], 1, 0, 0, ["$_init_34", $rt_wrapFunction2(otciu_CharMapping__init_)],
+otciu_CharMapping, 0, jl_Object, [], 1, 0, 0, ["$_init_38", $rt_wrapFunction2(otciu_CharMapping__init_)],
 jur_AbstractLineTerminator$1, 0, jur_AbstractLineTerminator, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_AbstractLineTerminator$1__init_), "$isLineTerminator", $rt_wrapFunction1(jur_AbstractLineTerminator$1_isLineTerminator), "$isAfterLineTerminator", $rt_wrapFunction2(jur_AbstractLineTerminator$1_isAfterLineTerminator)],
 jur_AbstractCharClass$LazyJavaUnicodeIdentifierStart, 0, jur_AbstractCharClass$LazyCharClass, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_AbstractCharClass$LazyJavaUnicodeIdentifierStart__init_), "$computeValue", $rt_wrapFunction0(jur_AbstractCharClass$LazyJavaUnicodeIdentifierStart_computeValue)],
-nmcgsm_EditServerScreen, "EditServerScreen", 25, nmcgs_Screen, [], 1, 0, 0, ["$_init_122", $rt_wrapFunction3(nmcgsm_EditServerScreen__init_), "$init", $rt_wrapFunction0(nmcgsm_EditServerScreen_init), "$render", $rt_wrapFunction4(nmcgsm_EditServerScreen_render), "$mouseClicked", $rt_wrapFunction3(nmcgsm_EditServerScreen_mouseClicked), "$charTyped0", $rt_wrapFunction2(nmcgsm_EditServerScreen_charTyped), "$keyPressed", $rt_wrapFunction3(nmcgsm_EditServerScreen_keyPressed), "$onClose", $rt_wrapFunction0(nmcgsm_EditServerScreen_onClose),
+nmcgsm_EditServerScreen, "EditServerScreen", 28, nmcgs_Screen, [], 1, 0, 0, ["$_init_126", $rt_wrapFunction3(nmcgsm_EditServerScreen__init_), "$init", $rt_wrapFunction0(nmcgsm_EditServerScreen_init), "$render", $rt_wrapFunction4(nmcgsm_EditServerScreen_render), "$mouseClicked", $rt_wrapFunction3(nmcgsm_EditServerScreen_mouseClicked), "$charTyped", $rt_wrapFunction2(nmcgsm_EditServerScreen_charTyped), "$keyPressed", $rt_wrapFunction3(nmcgsm_EditServerScreen_keyPressed), "$onClose", $rt_wrapFunction0(nmcgsm_EditServerScreen_onClose),
 "$isPauseScreen", $rt_wrapFunction0(nmcgsm_EditServerScreen_isPauseScreen)],
-nmcgsm_DirectConnectScreen, "DirectConnectScreen", 25, nmcgs_Screen, [], 1, 0, 0, ["$_init_58", $rt_wrapFunction1(nmcgsm_DirectConnectScreen__init_), "$init", $rt_wrapFunction0(nmcgsm_DirectConnectScreen_init), "$render", $rt_wrapFunction4(nmcgsm_DirectConnectScreen_render), "$mouseClicked", $rt_wrapFunction3(nmcgsm_DirectConnectScreen_mouseClicked), "$charTyped0", $rt_wrapFunction2(nmcgsm_DirectConnectScreen_charTyped), "$keyPressed", $rt_wrapFunction3(nmcgsm_DirectConnectScreen_keyPressed), "$onClose", $rt_wrapFunction0(nmcgsm_DirectConnectScreen_onClose),
+nmcgsm_DirectConnectScreen, "DirectConnectScreen", 28, nmcgs_Screen, [], 1, 0, 0, ["$_init_30", $rt_wrapFunction1(nmcgsm_DirectConnectScreen__init_), "$init", $rt_wrapFunction0(nmcgsm_DirectConnectScreen_init), "$render", $rt_wrapFunction4(nmcgsm_DirectConnectScreen_render), "$mouseClicked", $rt_wrapFunction3(nmcgsm_DirectConnectScreen_mouseClicked), "$charTyped", $rt_wrapFunction2(nmcgsm_DirectConnectScreen_charTyped), "$keyPressed", $rt_wrapFunction3(nmcgsm_DirectConnectScreen_keyPressed), "$onClose", $rt_wrapFunction0(nmcgsm_DirectConnectScreen_onClose),
 "$isPauseScreen", $rt_wrapFunction0(nmcgsm_DirectConnectScreen_isPauseScreen)],
 nlev_WorldStorage, 0, jl_Object, [], 17, 0, 0, 0,
 otjc_JSWeakRef, 0, jl_Object, [otj_JSObject], 1025, 0, 0, 0,
-otci_CharFlow, 0, jl_Object, [], 1, 0, 0, ["$_init_30", $rt_wrapFunction1(otci_CharFlow__init_0)],
-jur_RangeSet, "RangeSet", 2, jur_LeafSet, [], 0, 0, 0, ["$_init_84", $rt_wrapFunction1(jur_RangeSet__init_), "$accepts", $rt_wrapFunction2(jur_RangeSet_accepts), "$getName", $rt_wrapFunction0(jur_RangeSet_getName), "$first", $rt_wrapFunction1(jur_RangeSet_first), "$getChars", $rt_wrapFunction0(jur_RangeSet_getChars)],
-jur_UnicodeCategory, "UnicodeCategory", 2, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_5", $rt_wrapFunction1(jur_UnicodeCategory__init_), "$contains1", $rt_wrapFunction1(jur_UnicodeCategory_contains)],
-jur_UnicodeCategoryScope, "UnicodeCategoryScope", 2, jur_UnicodeCategory, [], 0, 0, 0, ["$_init_5", $rt_wrapFunction1(jur_UnicodeCategoryScope__init_), "$contains1", $rt_wrapFunction1(jur_UnicodeCategoryScope_contains)],
-nmcgc_Button, "Button", 21, nmcgc_AbstractWidget, [], 1, 0, 0, ["$_init_32", function(var_1, var_2, var_3, var_4, var_5, var_6) { nmcgc_Button__init_0(this, var_1, var_2, var_3, var_4, var_5, var_6); }, "$setIcon", $rt_wrapFunction1(nmcgc_Button_setIcon), "$render", $rt_wrapFunction4(nmcgc_Button_render), "$onClick", $rt_wrapFunction0(nmcgc_Button_onClick), "$getTelemetryId", $rt_wrapFunction0(nmcgc_Button_getTelemetryId)],
-nmcgc_CycleButton, "CycleButton", 21, nmcgc_Button, [], 1, 0, 0, ["$_init_107", function(var_1, var_2, var_3, var_4, var_5, var_6, var_7, var_8) { nmcgc_CycleButton__init_(this, var_1, var_2, var_3, var_4, var_5, var_6, var_7, var_8); }, "$getIndex", $rt_wrapFunction0(nmcgc_CycleButton_getIndex), "$getValue1", $rt_wrapFunction0(nmcgc_CycleButton_getValue), "$setIndex", $rt_wrapFunction1(nmcgc_CycleButton_setIndex), "$onClick", $rt_wrapFunction0(nmcgc_CycleButton_onClick), "$getTelemetryId", $rt_wrapFunction0(nmcgc_CycleButton_getTelemetryId)],
+otci_CharFlow, 0, jl_Object, [], 1, 0, 0, ["$_init_34", $rt_wrapFunction1(otci_CharFlow__init_0)],
+jur_RangeSet, "RangeSet", 5, jur_LeafSet, [], 0, 0, 0, ["$_init_87", $rt_wrapFunction1(jur_RangeSet__init_), "$accepts", $rt_wrapFunction2(jur_RangeSet_accepts), "$getName", $rt_wrapFunction0(jur_RangeSet_getName), "$first", $rt_wrapFunction1(jur_RangeSet_first), "$getChars", $rt_wrapFunction0(jur_RangeSet_getChars)],
+jur_UnicodeCategory, "UnicodeCategory", 5, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_5", $rt_wrapFunction1(jur_UnicodeCategory__init_), "$contains1", $rt_wrapFunction1(jur_UnicodeCategory_contains)],
+jur_UnicodeCategoryScope, "UnicodeCategoryScope", 5, jur_UnicodeCategory, [], 0, 0, 0, ["$_init_5", $rt_wrapFunction1(jur_UnicodeCategoryScope__init_), "$contains1", $rt_wrapFunction1(jur_UnicodeCategoryScope_contains)],
+nmcgc_Button, "Button", 24, nmcgc_AbstractWidget, [], 1, 0, 0, ["$_init_36", function(var_1, var_2, var_3, var_4, var_5, var_6) { nmcgc_Button__init_0(this, var_1, var_2, var_3, var_4, var_5, var_6); }, "$render", $rt_wrapFunction4(nmcgc_Button_render), "$onClick", $rt_wrapFunction0(nmcgc_Button_onClick), "$getTelemetryId", $rt_wrapFunction0(nmcgc_Button_getTelemetryId)],
+nmcgc_CycleButton, "CycleButton", 24, nmcgc_Button, [], 1, 0, 0, ["$_init_111", function(var_1, var_2, var_3, var_4, var_5, var_6, var_7, var_8) { nmcgc_CycleButton__init_(this, var_1, var_2, var_3, var_4, var_5, var_6, var_7, var_8); }, "$getIndex", $rt_wrapFunction0(nmcgc_CycleButton_getIndex), "$getValue1", $rt_wrapFunction0(nmcgc_CycleButton_getValue), "$setIndex", $rt_wrapFunction1(nmcgc_CycleButton_setIndex), "$onClick", $rt_wrapFunction0(nmcgc_CycleButton_onClick), "$getTelemetryId", $rt_wrapFunction0(nmcgc_CycleButton_getTelemetryId)],
 nmcr_GameRenderer$Camera, 0, jl_Object, [], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nmcr_GameRenderer$Camera__init_)],
 otjt_Float32Array, 0, otjt_TypedArray, [], 1, 0, 0, 0,
 nmcgso_KeyBindsScreen$1, 0, jl_Object, [], 32768, 0, () => nmcgso_KeyBindsScreen$1_$callClinit(), 0,
-nlevi_PlatformNetworking, "PlatformNetworking", 31, jl_Object, [], 1, [0,0,0], () => nlevi_PlatformNetworking_$callClinit(), 0,
-jur_CharClass, "CharClass", 2, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_CharClass__init_1), "$_init_75", $rt_wrapFunction2(jur_CharClass__init_0), "$_init_83", $rt_wrapFunction3(jur_CharClass__init_2), "$add0", $rt_wrapFunction1(jur_CharClass_add), "$add4", $rt_wrapFunction1(jur_CharClass_add1), "$add1", $rt_wrapFunction2(jur_CharClass_add0), "$union", $rt_wrapFunction1(jur_CharClass_union), "$intersection", $rt_wrapFunction1(jur_CharClass_intersection), "$contains1", $rt_wrapFunction1(jur_CharClass_contains),
+nlevi_PlatformNetworking, "PlatformNetworking", 34, jl_Object, [], 1, [0,0,0], () => nlevi_PlatformNetworking_$callClinit(), 0,
+jur_CharClass, "CharClass", 5, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_CharClass__init_1), "$_init_78", $rt_wrapFunction2(jur_CharClass__init_0), "$_init_86", $rt_wrapFunction3(jur_CharClass__init_2), "$add0", $rt_wrapFunction1(jur_CharClass_add), "$add4", $rt_wrapFunction1(jur_CharClass_add1), "$add1", $rt_wrapFunction2(jur_CharClass_add0), "$union", $rt_wrapFunction1(jur_CharClass_union), "$intersection", $rt_wrapFunction1(jur_CharClass_intersection), "$contains1", $rt_wrapFunction1(jur_CharClass_contains),
 "$getBits", $rt_wrapFunction0(jur_CharClass_getBits), "$getLowHighSurrogates", $rt_wrapFunction0(jur_CharClass_getLowHighSurrogates), "$getInstance", $rt_wrapFunction0(jur_CharClass_getInstance), "$toString", $rt_wrapFunction0(jur_CharClass_toString), "$hasUCI", $rt_wrapFunction0(jur_CharClass_hasUCI)],
-nmcgs_CreateWorldScreen$layoutWorldTab$lambda$_4_2, 0, jl_Object, [nmcgc_CycleButton$OnValueChange], 1, 0, 0, ["$_init_145", $rt_wrapFunction1(nmcgs_CreateWorldScreen$layoutWorldTab$lambda$_4_2__init_), "$onChange", $rt_wrapFunction2(nmcgs_CreateWorldScreen$layoutWorldTab$lambda$_4_2_onChange)],
+nmcgs_CreateWorldScreen$layoutWorldTab$lambda$_4_2, 0, jl_Object, [nmcgc_CycleButton$OnValueChange], 1, 0, 0, ["$_init_149", $rt_wrapFunction1(nmcgs_CreateWorldScreen$layoutWorldTab$lambda$_4_2__init_), "$onChange", $rt_wrapFunction2(nmcgs_CreateWorldScreen$layoutWorldTab$lambda$_4_2_onChange)],
 cgcc_Maps, 0, jl_Object, [], 17, 0, 0, 0,
-nmcgs_CreateWorldScreen$layoutWorldTab$lambda$_4_1, 0, jl_Object, [nmcgc_CycleButton$OnValueChange], 1, 0, 0, ["$_init_145", $rt_wrapFunction1(nmcgs_CreateWorldScreen$layoutWorldTab$lambda$_4_1__init_), "$onChange", $rt_wrapFunction2(nmcgs_CreateWorldScreen$layoutWorldTab$lambda$_4_1_onChange)],
+nmcgs_CreateWorldScreen$layoutWorldTab$lambda$_4_1, 0, jl_Object, [nmcgc_CycleButton$OnValueChange], 1, 0, 0, ["$_init_149", $rt_wrapFunction1(nmcgs_CreateWorldScreen$layoutWorldTab$lambda$_4_1__init_), "$onChange", $rt_wrapFunction2(nmcgs_CreateWorldScreen$layoutWorldTab$lambda$_4_1_onChange)],
 otcit_DoubleSynthesizer, 0, jl_Object, [], 17, 0, () => otcit_DoubleSynthesizer_$callClinit(), 0,
 nmcgs_CreateWorldScreen$layoutWorldTab$lambda$_4_0, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nmcgs_CreateWorldScreen$layoutWorldTab$lambda$_4_0__init_), "$onPress", $rt_wrapFunction1(nmcgs_CreateWorldScreen$layoutWorldTab$lambda$_4_0_onPress)],
 otcit_FloatAnalyzer$Result, 0, jl_Object, [], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(otcit_FloatAnalyzer$Result__init_)],
-jur_UCIDecomposedCharSet, "UCIDecomposedCharSet", 2, jur_DecomposedCharSet, [], 0, 0, 0, ["$_init_26", $rt_wrapFunction2(jur_UCIDecomposedCharSet__init_)],
+jur_UCIDecomposedCharSet, "UCIDecomposedCharSet", 5, jur_DecomposedCharSet, [], 0, 0, 0, ["$_init_27", $rt_wrapFunction2(jur_UCIDecomposedCharSet__init_)],
 otrr_ClassInfo, 0, otrr_ReflectionInfo, [], 17, 0, 0, ["$newArrayInstance", $rt_wrapFunction1(otrr_ClassInfo_newArrayInstance)],
 otrfm_InMemoryVirtualFileSystem, 0, jl_Object, [otrf_VirtualFileSystem], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(otrfm_InMemoryVirtualFileSystem__init_), "$isWindows", $rt_wrapFunction0(otrfm_InMemoryVirtualFileSystem_isWindows)],
-nlevi_PlatformInput$updateTouchState$lambda$_61_0, "PlatformInput$updateTouchState$lambda$_61_0", 31, jl_Object, [nlevi_PlatformInput$TouchUpdateCallback], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformInput$updateTouchState$lambda$_61_0__init_), "$call", $rt_wrapFunction4(nlevi_PlatformInput$updateTouchState$lambda$_61_0_call)],
-nmc_KeyMapping, "KeyMapping", 18, jl_Object, [], 1, 0, () => nmc_KeyMapping_$callClinit(), ["$getKey0", $rt_wrapFunction0(nmc_KeyMapping_getKey), "$setKey", $rt_wrapFunction1(nmc_KeyMapping_setKey), "$reset0", $rt_wrapFunction0(nmc_KeyMapping_reset), "$isDown", $rt_wrapFunction0(nmc_KeyMapping_isDown), "$keyName0", $rt_wrapFunction0(nmc_KeyMapping_keyName0)],
-nmcgso_OptionsScreen$init$lambda$_1_0, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_61", $rt_wrapFunction1(nmcgso_OptionsScreen$init$lambda$_1_0__init_), "$onPress", $rt_wrapFunction1(nmcgso_OptionsScreen$init$lambda$_1_0_onPress)],
+nlevi_PlatformInput$updateTouchState$lambda$_61_0, "PlatformInput$updateTouchState$lambda$_61_0", 34, jl_Object, [nlevi_PlatformInput$TouchUpdateCallback], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformInput$updateTouchState$lambda$_61_0__init_), "$call", $rt_wrapFunction4(nlevi_PlatformInput$updateTouchState$lambda$_61_0_call)],
+nmc_KeyMapping, "KeyMapping", 21, jl_Object, [], 1, 0, () => nmc_KeyMapping_$callClinit(), ["$getKey0", $rt_wrapFunction0(nmc_KeyMapping_getKey), "$setKey", $rt_wrapFunction1(nmc_KeyMapping_setKey), "$reset0", $rt_wrapFunction0(nmc_KeyMapping_reset), "$isDown", $rt_wrapFunction0(nmc_KeyMapping_isDown), "$keyName0", $rt_wrapFunction0(nmc_KeyMapping_keyName0)],
+nmcgso_OptionsScreen$init$lambda$_1_0, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_64", $rt_wrapFunction1(nmcgso_OptionsScreen$init$lambda$_1_0__init_), "$onPress", $rt_wrapFunction1(nmcgso_OptionsScreen$init$lambda$_1_0_onPress)],
 nlevi_PlatformNetworking$WebSocketOpenCallback, 0, jl_Object, [otj_JSObject], 1537, 0, 0, 0,
-nlevi_PlatformNetworking$connect$lambda$_2_0, "PlatformNetworking$connect$lambda$_2_0", 31, jl_Object, [nlevi_PlatformNetworking$WebSocketOpenCallback], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformNetworking$connect$lambda$_2_0__init_), "$call0", $rt_wrapFunction0(nlevi_PlatformNetworking$connect$lambda$_2_0_call)],
+nlevi_PlatformNetworking$connect$lambda$_2_0, "PlatformNetworking$connect$lambda$_2_0", 34, jl_Object, [nlevi_PlatformNetworking$WebSocketOpenCallback], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformNetworking$connect$lambda$_2_0__init_), "$call0", $rt_wrapFunction0(nlevi_PlatformNetworking$connect$lambda$_2_0_call)],
 nlevi_PlatformNetworking$WebSocketMessageCallback, 0, jl_Object, [otj_JSObject], 1537, 0, 0, 0,
-nlevi_PlatformNetworking$connect$lambda$_2_1, "PlatformNetworking$connect$lambda$_2_1", 31, jl_Object, [nlevi_PlatformNetworking$WebSocketMessageCallback], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformNetworking$connect$lambda$_2_1__init_), "$call1", $rt_wrapFunction1(nlevi_PlatformNetworking$connect$lambda$_2_1_call)],
-nlevi_PlatformNetworking$connect$lambda$_2_2, "PlatformNetworking$connect$lambda$_2_2", 31, jl_Object, [nlevi_PlatformNetworking$WebSocketCloseCallback], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformNetworking$connect$lambda$_2_2__init_), "$call2", $rt_wrapFunction2(nlevi_PlatformNetworking$connect$lambda$_2_2_call)],
-jur_AbstractCharClass$LazyJavaWhitespace$1, "AbstractCharClass$LazyJavaWhitespace$1", 2, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_131", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaWhitespace$1__init_), "$contains1", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaWhitespace$1_contains)],
-nlevi_PlatformNetworking$connect$lambda$_2_3, "PlatformNetworking$connect$lambda$_2_3", 31, jl_Object, [nlevi_PlatformNetworking$WebSocketErrorCallback], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformNetworking$connect$lambda$_2_3__init_), "$call3", $rt_wrapFunction1(nlevi_PlatformNetworking$connect$lambda$_2_3_call)],
-jur_AbstractCharClass$LazyJavaJavaIdentifierStart, 0, jur_AbstractCharClass$LazyCharClass, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_AbstractCharClass$LazyJavaJavaIdentifierStart__init_), "$computeValue", $rt_wrapFunction0(jur_AbstractCharClass$LazyJavaJavaIdentifierStart_computeValue)]]);
-$rt_metadata([nmcgs_CreateWorldScreen$init$lambda$_1_0, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_145", $rt_wrapFunction1(nmcgs_CreateWorldScreen$init$lambda$_1_0__init_), "$onPress", $rt_wrapFunction1(nmcgs_CreateWorldScreen$init$lambda$_1_0_onPress)],
+nlevi_PlatformNetworking$connect$lambda$_2_1, "PlatformNetworking$connect$lambda$_2_1", 34, jl_Object, [nlevi_PlatformNetworking$WebSocketMessageCallback], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformNetworking$connect$lambda$_2_1__init_), "$call1", $rt_wrapFunction1(nlevi_PlatformNetworking$connect$lambda$_2_1_call)]]);
+$rt_metadata([nlevi_PlatformNetworking$connect$lambda$_2_2, "PlatformNetworking$connect$lambda$_2_2", 34, jl_Object, [nlevi_PlatformNetworking$WebSocketCloseCallback], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformNetworking$connect$lambda$_2_2__init_), "$call2", $rt_wrapFunction2(nlevi_PlatformNetworking$connect$lambda$_2_2_call)],
+jur_AbstractCharClass$LazyJavaWhitespace$1, "AbstractCharClass$LazyJavaWhitespace$1", 5, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_135", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaWhitespace$1__init_), "$contains1", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaWhitespace$1_contains)],
+nlevi_PlatformNetworking$connect$lambda$_2_3, "PlatformNetworking$connect$lambda$_2_3", 34, jl_Object, [nlevi_PlatformNetworking$WebSocketErrorCallback], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformNetworking$connect$lambda$_2_3__init_), "$call3", $rt_wrapFunction1(nlevi_PlatformNetworking$connect$lambda$_2_3_call)],
+jur_AbstractCharClass$LazyJavaJavaIdentifierStart, 0, jur_AbstractCharClass$LazyCharClass, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_AbstractCharClass$LazyJavaJavaIdentifierStart__init_), "$computeValue", $rt_wrapFunction0(jur_AbstractCharClass$LazyJavaJavaIdentifierStart_computeValue)],
+nmcgs_CreateWorldScreen$init$lambda$_1_0, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_149", $rt_wrapFunction1(nmcgs_CreateWorldScreen$init$lambda$_1_0__init_), "$onPress", $rt_wrapFunction1(nmcgs_CreateWorldScreen$init$lambda$_1_0_onPress)],
 cmbs_SamplerCache, 0, jl_Object, [], 1, 0, () => cmbs_SamplerCache_$callClinit(), ["$_init_0", $rt_wrapFunction0(cmbs_SamplerCache__init_)],
-nmcgs_CreateWorldScreen$init$lambda$_1_1, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_145", $rt_wrapFunction1(nmcgs_CreateWorldScreen$init$lambda$_1_1__init_), "$onPress", $rt_wrapFunction1(nmcgs_CreateWorldScreen$init$lambda$_1_1_onPress)],
+nmcgs_CreateWorldScreen$init$lambda$_1_1, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_149", $rt_wrapFunction1(nmcgs_CreateWorldScreen$init$lambda$_1_1__init_), "$onPress", $rt_wrapFunction1(nmcgs_CreateWorldScreen$init$lambda$_1_1_onPress)],
 nmcgc_CycleButton$_init_$lambda$_0_0, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nmcgc_CycleButton$_init_$lambda$_0_0__init_), "$onPress", $rt_wrapFunction1(nmcgc_CycleButton$_init_$lambda$_0_0_onPress)],
 cmc_MabvexCleanModules, 0, jl_Object, [], 1, 0, () => cmc_MabvexCleanModules_$callClinit(), 0,
-nmcm_GameConfig, 0, jl_Object, [], 1, 0, 0, ["$_init_116", function(var_1, var_2, var_3, var_4, var_5) { nmcm_GameConfig__init_(this, var_1, var_2, var_3, var_4, var_5); }],
-jl_CloneNotSupportedException, "CloneNotSupportedException", 4, jl_Exception, [], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(jl_CloneNotSupportedException__init_)],
+nmcm_GameConfig, 0, jl_Object, [], 1, 0, 0, ["$_init_120", function(var_1, var_2, var_3, var_4, var_5) { nmcm_GameConfig__init_(this, var_1, var_2, var_3, var_4, var_5); }],
+jl_CloneNotSupportedException, "CloneNotSupportedException", 7, jl_Exception, [], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(jl_CloneNotSupportedException__init_)],
 otjt_Uint8Array, 0, otjt_TypedArray, [], 1, 0, 0, 0,
 otjdh_HTMLDocument, 0, jl_Object, [otjdx_Document, otjde_EventTarget], 1025, 0, 0, 0,
-jl_Long, "Long", 4, jl_Number, [jl_Comparable], 1, 0, () => jl_Long_$callClinit(), ["$_init_100", $rt_wrapFunction1(jl_Long__init_), "$intValue", $rt_wrapFunction0(jl_Long_intValue), "$longValue", $rt_wrapFunction0(jl_Long_longValue), "$doubleValue", $rt_wrapFunction0(jl_Long_doubleValue), "$toString", $rt_wrapFunction0(jl_Long_toString0), "$hashCode0", $rt_wrapFunction0(jl_Long_hashCode), "$equals", $rt_wrapFunction1(jl_Long_equals)],
-nmcm_MultiPlayerGameMode, 0, jl_Object, [], 1, 0, 0, ["$_init_46", $rt_wrapFunction1(nmcm_MultiPlayerGameMode__init_), "$tick", $rt_wrapFunction0(nmcm_MultiPlayerGameMode_tick), "$isDestroying", $rt_wrapFunction0(nmcm_MultiPlayerGameMode_isDestroying), "$getDestroyX", $rt_wrapFunction0(nmcm_MultiPlayerGameMode_getDestroyX), "$getDestroyY", $rt_wrapFunction0(nmcm_MultiPlayerGameMode_getDestroyY), "$getDestroyZ", $rt_wrapFunction0(nmcm_MultiPlayerGameMode_getDestroyZ), "$getDestroyStage", $rt_wrapFunction0(nmcm_MultiPlayerGameMode_getDestroyStage),
+jl_Long, "Long", 7, jl_Number, [jl_Comparable], 1, 0, () => jl_Long_$callClinit(), ["$_init_103", $rt_wrapFunction1(jl_Long__init_), "$intValue", $rt_wrapFunction0(jl_Long_intValue), "$longValue", $rt_wrapFunction0(jl_Long_longValue), "$doubleValue", $rt_wrapFunction0(jl_Long_doubleValue), "$toString", $rt_wrapFunction0(jl_Long_toString0), "$hashCode0", $rt_wrapFunction0(jl_Long_hashCode), "$equals", $rt_wrapFunction1(jl_Long_equals)],
+nmcm_MultiPlayerGameMode, 0, jl_Object, [], 1, 0, 0, ["$_init_51", $rt_wrapFunction1(nmcm_MultiPlayerGameMode__init_), "$tick", $rt_wrapFunction0(nmcm_MultiPlayerGameMode_tick), "$isDestroying", $rt_wrapFunction0(nmcm_MultiPlayerGameMode_isDestroying), "$getDestroyX", $rt_wrapFunction0(nmcm_MultiPlayerGameMode_getDestroyX), "$getDestroyY", $rt_wrapFunction0(nmcm_MultiPlayerGameMode_getDestroyY), "$getDestroyZ", $rt_wrapFunction0(nmcm_MultiPlayerGameMode_getDestroyZ), "$getDestroyStage", $rt_wrapFunction0(nmcm_MultiPlayerGameMode_getDestroyStage),
 "$startDestroyBlock", $rt_wrapFunction3(nmcm_MultiPlayerGameMode_startDestroyBlock), "$continueDestroyBlock", $rt_wrapFunction3(nmcm_MultiPlayerGameMode_continueDestroyBlock), "$stopDestroyBlock", $rt_wrapFunction3(nmcm_MultiPlayerGameMode_stopDestroyBlock), "$abortDestroyBlock", $rt_wrapFunction0(nmcm_MultiPlayerGameMode_abortDestroyBlock), "$useItemOn", $rt_wrapFunction2(nmcm_MultiPlayerGameMode_useItemOn)],
 jur_SequenceSet$IntHash, 0, jl_Object, [], 0, 0, 0, ["$_init_5", $rt_wrapFunction1(jur_SequenceSet$IntHash__init_), "$put0", $rt_wrapFunction2(jur_SequenceSet$IntHash_put), "$get1", $rt_wrapFunction1(jur_SequenceSet$IntHash_get)],
-jm_BigInteger, 0, jl_Number, [jl_Comparable, ji_Serializable], 1, 0, () => jm_BigInteger_$callClinit(), ["$_init_4", $rt_wrapFunction2(jm_BigInteger__init_3), "$_init_55", $rt_wrapFunction3(jm_BigInteger__init_4), "$_init_101", $rt_wrapFunction2(jm_BigInteger__init_2), "$_init_130", $rt_wrapFunction2(jm_BigInteger__init_5), "$abs3", $rt_wrapFunction0(jm_BigInteger_abs), "$negate", $rt_wrapFunction0(jm_BigInteger_negate), "$add3", $rt_wrapFunction1(jm_BigInteger_add), "$subtract", $rt_wrapFunction1(jm_BigInteger_subtract),
+jm_BigInteger, 0, jl_Number, [jl_Comparable, ji_Serializable], 1, 0, () => jm_BigInteger_$callClinit(), ["$_init_4", $rt_wrapFunction2(jm_BigInteger__init_3), "$_init_60", $rt_wrapFunction3(jm_BigInteger__init_4), "$_init_104", $rt_wrapFunction2(jm_BigInteger__init_2), "$_init_134", $rt_wrapFunction2(jm_BigInteger__init_5), "$abs3", $rt_wrapFunction0(jm_BigInteger_abs), "$negate", $rt_wrapFunction0(jm_BigInteger_negate), "$add3", $rt_wrapFunction1(jm_BigInteger_add), "$subtract", $rt_wrapFunction1(jm_BigInteger_subtract),
 "$signum", $rt_wrapFunction0(jm_BigInteger_signum), "$shiftRight1", $rt_wrapFunction1(jm_BigInteger_shiftRight), "$shiftLeft1", $rt_wrapFunction1(jm_BigInteger_shiftLeft), "$bitLength1", $rt_wrapFunction0(jm_BigInteger_bitLength), "$testBit", $rt_wrapFunction1(jm_BigInteger_testBit), "$intValue", $rt_wrapFunction0(jm_BigInteger_intValue), "$longValue", $rt_wrapFunction0(jm_BigInteger_longValue), "$doubleValue", $rt_wrapFunction0(jm_BigInteger_doubleValue), "$compareTo0", $rt_wrapFunction1(jm_BigInteger_compareTo),
 "$equals", $rt_wrapFunction1(jm_BigInteger_equals), "$equalsArrays", $rt_wrapFunction1(jm_BigInteger_equalsArrays), "$multiply1", $rt_wrapFunction1(jm_BigInteger_multiply), "$pow0", $rt_wrapFunction1(jm_BigInteger_pow), "$divideAndRemainder", $rt_wrapFunction1(jm_BigInteger_divideAndRemainder), "$divide", $rt_wrapFunction1(jm_BigInteger_divide), "$remainder", $rt_wrapFunction1(jm_BigInteger_remainder), "$cutOffLeadingZeroes", $rt_wrapFunction0(jm_BigInteger_cutOffLeadingZeroes), "$isOne", $rt_wrapFunction0(jm_BigInteger_isOne),
 "$getFirstNonzeroDigit", $rt_wrapFunction0(jm_BigInteger_getFirstNonzeroDigit)],
-jl_ArithmeticException, "ArithmeticException", 4, jl_RuntimeException, [], 1, 0, 0, ["$_init_", $rt_wrapFunction1(jl_ArithmeticException__init_0)],
+jl_ArithmeticException, "ArithmeticException", 7, jl_RuntimeException, [], 1, 0, 0, ["$_init_", $rt_wrapFunction1(jl_ArithmeticException__init_0)],
 jur_AbstractCharClass$LazyNonDigit, 0, jur_AbstractCharClass$LazyDigit, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_AbstractCharClass$LazyNonDigit__init_), "$computeValue", $rt_wrapFunction0(jur_AbstractCharClass$LazyNonDigit_computeValue)],
 nlevit_EPKLoader, 0, jl_Object, [], 1, 0, () => nlevit_EPKLoader_$callClinit(), 0,
-jur_AbstractCharClass$1, "AbstractCharClass$1", 2, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_19", $rt_wrapFunction2(jur_AbstractCharClass$1__init_), "$contains1", $rt_wrapFunction1(jur_AbstractCharClass$1_contains)],
-jur_AbstractCharClass$2, "AbstractCharClass$2", 2, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_20", $rt_wrapFunction3(jur_AbstractCharClass$2__init_), "$contains1", $rt_wrapFunction1(jur_AbstractCharClass$2_contains)],
+jur_AbstractCharClass$1, "AbstractCharClass$1", 5, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_20", $rt_wrapFunction2(jur_AbstractCharClass$1__init_), "$contains1", $rt_wrapFunction1(jur_AbstractCharClass$1_contains)],
+jur_AbstractCharClass$2, "AbstractCharClass$2", 5, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_21", $rt_wrapFunction3(jur_AbstractCharClass$2__init_), "$contains1", $rt_wrapFunction1(jur_AbstractCharClass$2_contains)],
 jur_AbstractCharClass$LazyJavaLowerCase, 0, jur_AbstractCharClass$LazyCharClass, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_AbstractCharClass$LazyJavaLowerCase__init_), "$computeValue", $rt_wrapFunction0(jur_AbstractCharClass$LazyJavaLowerCase_computeValue)],
+cmc_MabvexModsScreen, "MabvexModsScreen", 2, nmcgs_Screen, [], 1, 0, 0, ["$_init_30", $rt_wrapFunction1(cmc_MabvexModsScreen__init_0), "$init", $rt_wrapFunction0(cmc_MabvexModsScreen_init), "$render", $rt_wrapFunction4(cmc_MabvexModsScreen_render), "$keyPressed", $rt_wrapFunction3(cmc_MabvexModsScreen_keyPressed), "$shouldBlurBackground", $rt_wrapFunction0(cmc_MabvexModsScreen_shouldBlurBackground), "$onClose", $rt_wrapFunction0(cmc_MabvexModsScreen_onClose)],
 nlevit_EPKLoader$LoadCompleteNativeCallback, 0, jl_Object, [otj_JSObject], 1536, 0, 0, 0,
-nlevit_EPKLoader$loadEPK$lambda$_1_0, "EPKLoader$loadEPK$lambda$_1_0", 32, jl_Object, [nlevit_EPKLoader$LoadCompleteNativeCallback], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevit_EPKLoader$loadEPK$lambda$_1_0__init_), "$call1", $rt_wrapFunction1(nlevit_EPKLoader$loadEPK$lambda$_1_0_call)],
+nlevit_EPKLoader$loadEPK$lambda$_1_0, "EPKLoader$loadEPK$lambda$_1_0", 35, jl_Object, [nlevit_EPKLoader$LoadCompleteNativeCallback], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevit_EPKLoader$loadEPK$lambda$_1_0__init_), "$call1", $rt_wrapFunction1(nlevit_EPKLoader$loadEPK$lambda$_1_0_call)],
 nleva_EaglerGuiImpl, 0, jl_Object, [], 17, 0, () => nleva_EaglerGuiImpl_$callClinit(), 0,
-jur_PossessiveCompositeQuantifierSet, "PossessiveCompositeQuantifierSet", 2, jur_CompositeQuantifierSet, [], 0, 0, 0, ["$_init_81", $rt_wrapFunction4(jur_PossessiveCompositeQuantifierSet__init_), "$matches", $rt_wrapFunction3(jur_PossessiveCompositeQuantifierSet_matches)],
-jt_DecimalFormat$CurrencyField, "DecimalFormat$CurrencyField", 3, jl_Object, [jt_DecimalFormat$FormatField], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jt_DecimalFormat$CurrencyField__init_), "$render0", $rt_wrapFunction2(jt_DecimalFormat$CurrencyField_render), "$equals", $rt_wrapFunction1(jt_DecimalFormat$CurrencyField_equals)],
-jur_AbstractCharClass$LazyJavaLetterOrDigit$1, "AbstractCharClass$LazyJavaLetterOrDigit$1", 2, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_86", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaLetterOrDigit$1__init_), "$contains1", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaLetterOrDigit$1_contains)],
-jur_CharClass$18, "CharClass$18", 2, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_97", $rt_wrapFunction2(jur_CharClass$18__init_), "$contains1", $rt_wrapFunction1(jur_CharClass$18_contains), "$toString", $rt_wrapFunction0(jur_CharClass$18_toString)],
-jur_PossessiveGroupQuantifierSet, "PossessiveGroupQuantifierSet", 2, jur_GroupQuantifierSet, [], 0, 0, 0, ["$_init_11", $rt_wrapFunction3(jur_PossessiveGroupQuantifierSet__init_), "$matches", $rt_wrapFunction3(jur_PossessiveGroupQuantifierSet_matches)],
+jur_PossessiveCompositeQuantifierSet, "PossessiveCompositeQuantifierSet", 5, jur_CompositeQuantifierSet, [], 0, 0, 0, ["$_init_84", $rt_wrapFunction4(jur_PossessiveCompositeQuantifierSet__init_), "$matches", $rt_wrapFunction3(jur_PossessiveCompositeQuantifierSet_matches)],
+jt_DecimalFormat$CurrencyField, "DecimalFormat$CurrencyField", 6, jl_Object, [jt_DecimalFormat$FormatField], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jt_DecimalFormat$CurrencyField__init_), "$render0", $rt_wrapFunction2(jt_DecimalFormat$CurrencyField_render), "$equals", $rt_wrapFunction1(jt_DecimalFormat$CurrencyField_equals)],
+jur_AbstractCharClass$LazyJavaLetterOrDigit$1, "AbstractCharClass$LazyJavaLetterOrDigit$1", 5, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_89", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaLetterOrDigit$1__init_), "$contains1", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaLetterOrDigit$1_contains)],
+jur_CharClass$18, "CharClass$18", 5, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_100", $rt_wrapFunction2(jur_CharClass$18__init_), "$contains1", $rt_wrapFunction1(jur_CharClass$18_contains), "$toString", $rt_wrapFunction0(jur_CharClass$18_toString)],
+jur_PossessiveGroupQuantifierSet, "PossessiveGroupQuantifierSet", 5, jur_GroupQuantifierSet, [], 0, 0, 0, ["$_init_11", $rt_wrapFunction3(jur_PossessiveGroupQuantifierSet__init_), "$matches", $rt_wrapFunction3(jur_PossessiveGroupQuantifierSet_matches)],
 otcic_CurrencyHelper, 0, jl_Object, [], 17, 0, 0, 0,
-nmcgs_CreateWorldScreen$AbstractWidgetWrapper, "CreateWorldScreen$AbstractWidgetWrapper", 22, jl_Object, [], 0, 0, 0, ["$_init_146", $rt_wrapFunction2(nmcgs_CreateWorldScreen$AbstractWidgetWrapper__init_)],
-nmcgsm_ConnectScreen, "ConnectScreen", 25, nmcgs_Screen, [], 1, 0, 0, ["$_init_92", $rt_wrapFunction2(nmcgsm_ConnectScreen__init_0), "$init", $rt_wrapFunction0(nmcgsm_ConnectScreen_init), "$tick", $rt_wrapFunction0(nmcgsm_ConnectScreen_tick), "$render", $rt_wrapFunction4(nmcgsm_ConnectScreen_render), "$keyPressed", $rt_wrapFunction3(nmcgsm_ConnectScreen_keyPressed), "$removed", $rt_wrapFunction0(nmcgsm_ConnectScreen_removed), "$isPauseScreen", $rt_wrapFunction0(nmcgsm_ConnectScreen_isPauseScreen)],
-jur_CharClass$13, 0, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_94", $rt_wrapFunction2(jur_CharClass$13__init_), "$contains1", $rt_wrapFunction1(jur_CharClass$13_contains)],
-jur_CharClass$12, 0, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_94", $rt_wrapFunction2(jur_CharClass$12__init_), "$contains1", $rt_wrapFunction1(jur_CharClass$12_contains)],
-jur_CharClass$11, 0, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_93", $rt_wrapFunction4(jur_CharClass$11__init_), "$contains1", $rt_wrapFunction1(jur_CharClass$11_contains)],
+nmcgs_CreateWorldScreen$AbstractWidgetWrapper, "CreateWorldScreen$AbstractWidgetWrapper", 25, jl_Object, [], 0, 0, 0, ["$_init_150", $rt_wrapFunction2(nmcgs_CreateWorldScreen$AbstractWidgetWrapper__init_)],
+nmcgsm_ConnectScreen, "ConnectScreen", 28, nmcgs_Screen, [], 1, 0, 0, ["$_init_95", $rt_wrapFunction2(nmcgsm_ConnectScreen__init_0), "$init", $rt_wrapFunction0(nmcgsm_ConnectScreen_init), "$tick", $rt_wrapFunction0(nmcgsm_ConnectScreen_tick), "$render", $rt_wrapFunction4(nmcgsm_ConnectScreen_render), "$keyPressed", $rt_wrapFunction3(nmcgsm_ConnectScreen_keyPressed), "$removed", $rt_wrapFunction0(nmcgsm_ConnectScreen_removed), "$isPauseScreen", $rt_wrapFunction0(nmcgsm_ConnectScreen_isPauseScreen)],
+jur_CharClass$13, 0, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_97", $rt_wrapFunction2(jur_CharClass$13__init_), "$contains1", $rt_wrapFunction1(jur_CharClass$13_contains)],
+jur_CharClass$12, 0, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_97", $rt_wrapFunction2(jur_CharClass$12__init_), "$contains1", $rt_wrapFunction1(jur_CharClass$12_contains)],
+jur_CharClass$11, 0, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_96", $rt_wrapFunction4(jur_CharClass$11__init_), "$contains1", $rt_wrapFunction1(jur_CharClass$11_contains)],
 otci_Base46, 0, jl_Object, [], 17, 0, 0, 0,
-jur_CharClass$10, 0, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_93", $rt_wrapFunction4(jur_CharClass$10__init_), "$contains1", $rt_wrapFunction1(jur_CharClass$10_contains)],
-jur_CharClass$17, 0, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_93", $rt_wrapFunction4(jur_CharClass$17__init_), "$contains1", $rt_wrapFunction1(jur_CharClass$17_contains)],
-jur_UCISequenceSet, "UCISequenceSet", 2, jur_LeafSet, [], 0, 0, 0, ["$_init_76", $rt_wrapFunction1(jur_UCISequenceSet__init_), "$accepts", $rt_wrapFunction2(jur_UCISequenceSet_accepts), "$getName", $rt_wrapFunction0(jur_UCISequenceSet_getName)],
-jur_CharClass$16, 0, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_93", $rt_wrapFunction4(jur_CharClass$16__init_), "$contains1", $rt_wrapFunction1(jur_CharClass$16_contains)],
+jur_CharClass$10, 0, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_96", $rt_wrapFunction4(jur_CharClass$10__init_), "$contains1", $rt_wrapFunction1(jur_CharClass$10_contains)],
+jur_CharClass$17, 0, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_96", $rt_wrapFunction4(jur_CharClass$17__init_), "$contains1", $rt_wrapFunction1(jur_CharClass$17_contains)],
+jur_UCISequenceSet, "UCISequenceSet", 5, jur_LeafSet, [], 0, 0, 0, ["$_init_79", $rt_wrapFunction1(jur_UCISequenceSet__init_), "$accepts", $rt_wrapFunction2(jur_UCISequenceSet_accepts), "$getName", $rt_wrapFunction0(jur_UCISequenceSet_getName)],
+jur_CharClass$16, 0, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_96", $rt_wrapFunction4(jur_CharClass$16__init_), "$contains1", $rt_wrapFunction1(jur_CharClass$16_contains)],
 nlevi_PlatformInput$GamepadAxisCallback, 0, jl_Object, [otj_JSObject], 1536, 0, 0, 0,
-nlevi_PlatformInput$pollGamepad$lambda$_14_0, "PlatformInput$pollGamepad$lambda$_14_0", 31, jl_Object, [nlevi_PlatformInput$GamepadAxisCallback], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformInput$pollGamepad$lambda$_14_0__init_), "$call4", $rt_wrapFunction2(nlevi_PlatformInput$pollGamepad$lambda$_14_0_call)],
-jur_CharClass$15, 0, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_96", $rt_wrapFunction3(jur_CharClass$15__init_), "$contains1", $rt_wrapFunction1(jur_CharClass$15_contains)],
-cmbp_RenderTarget, 0, jl_Object, [], 1, 0, () => cmbp_RenderTarget_$callClinit(), ["$_init_149", $rt_wrapFunction4(cmbp_RenderTarget__init_), "$create0", $rt_wrapFunction4(cmbp_RenderTarget_create), "$destroyBuffers", $rt_wrapFunction0(cmbp_RenderTarget_destroyBuffers), "$resize", $rt_wrapFunction2(cmbp_RenderTarget_resize)],
-jur_AbstractCharClass$LazyJavaDefined$1, "AbstractCharClass$LazyJavaDefined$1", 2, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_71", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaDefined$1__init_), "$contains1", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaDefined$1_contains)],
-nmcgso_OptionsScreen$addGridButton$lambda$_2_0, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_62", $rt_wrapFunction2(nmcgso_OptionsScreen$addGridButton$lambda$_2_0__init_), "$onPress", $rt_wrapFunction1(nmcgso_OptionsScreen$addGridButton$lambda$_2_0_onPress)],
-nlevi_PlatformInput$GamepadButtonCallback, 0, jl_Object, [otj_JSObject], 1536, 0, 0, 0,
-nlevi_PlatformInput$pollGamepad$lambda$_14_1, "PlatformInput$pollGamepad$lambda$_14_1", 31, jl_Object, [nlevi_PlatformInput$GamepadButtonCallback], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformInput$pollGamepad$lambda$_14_1__init_), "$call5", $rt_wrapFunction2(nlevi_PlatformInput$pollGamepad$lambda$_14_1_call)],
-jur_CharClass$14, 0, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_96", $rt_wrapFunction3(jur_CharClass$14__init_), "$contains1", $rt_wrapFunction1(jur_CharClass$14_contains)],
-jl_StringBuilder, "StringBuilder", 4, jl_AbstractStringBuilder, [jl_Appendable], 1, 0, 0, ["$_init_5", $rt_wrapFunction1(jl_StringBuilder__init_2), "$_init_0", $rt_wrapFunction0(jl_StringBuilder__init_4), "$_init_", $rt_wrapFunction1(jl_StringBuilder__init_3), "$append", $rt_wrapFunction1(jl_StringBuilder_append), "$append3", $rt_wrapFunction1(jl_StringBuilder_append6), "$append1", $rt_wrapFunction1(jl_StringBuilder_append0), "$append4", $rt_wrapFunction1(jl_StringBuilder_append2), "$append16", $rt_wrapFunction1(jl_StringBuilder_append4),
+nlevi_PlatformInput$pollGamepad$lambda$_14_0, "PlatformInput$pollGamepad$lambda$_14_0", 34, jl_Object, [nlevi_PlatformInput$GamepadAxisCallback], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformInput$pollGamepad$lambda$_14_0__init_), "$call4", $rt_wrapFunction2(nlevi_PlatformInput$pollGamepad$lambda$_14_0_call)],
+jur_CharClass$15, 0, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_99", $rt_wrapFunction3(jur_CharClass$15__init_), "$contains1", $rt_wrapFunction1(jur_CharClass$15_contains)],
+cmbp_RenderTarget, 0, jl_Object, [], 1, 0, () => cmbp_RenderTarget_$callClinit(), ["$_init_153", $rt_wrapFunction4(cmbp_RenderTarget__init_), "$create0", $rt_wrapFunction4(cmbp_RenderTarget_create), "$destroyBuffers", $rt_wrapFunction0(cmbp_RenderTarget_destroyBuffers), "$resize", $rt_wrapFunction2(cmbp_RenderTarget_resize)],
+jur_AbstractCharClass$LazyJavaDefined$1, "AbstractCharClass$LazyJavaDefined$1", 5, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_74", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaDefined$1__init_), "$contains1", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaDefined$1_contains)],
+nmcgso_OptionsScreen$addGridButton$lambda$_2_0, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_65", $rt_wrapFunction2(nmcgso_OptionsScreen$addGridButton$lambda$_2_0__init_), "$onPress", $rt_wrapFunction1(nmcgso_OptionsScreen$addGridButton$lambda$_2_0_onPress)],
+nlevi_PlatformInput$GamepadButtonCallback, 0, jl_Object, [otj_JSObject], 1536, 0, 0, 0]);
+$rt_metadata([nlevi_PlatformInput$pollGamepad$lambda$_14_1, "PlatformInput$pollGamepad$lambda$_14_1", 34, jl_Object, [nlevi_PlatformInput$GamepadButtonCallback], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformInput$pollGamepad$lambda$_14_1__init_), "$call5", $rt_wrapFunction2(nlevi_PlatformInput$pollGamepad$lambda$_14_1_call)],
+jur_CharClass$14, 0, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_99", $rt_wrapFunction3(jur_CharClass$14__init_), "$contains1", $rt_wrapFunction1(jur_CharClass$14_contains)],
+jl_StringBuilder, "StringBuilder", 7, jl_AbstractStringBuilder, [jl_Appendable], 1, 0, 0, ["$_init_5", $rt_wrapFunction1(jl_StringBuilder__init_2), "$_init_0", $rt_wrapFunction0(jl_StringBuilder__init_4), "$_init_", $rt_wrapFunction1(jl_StringBuilder__init_3), "$append", $rt_wrapFunction1(jl_StringBuilder_append), "$append3", $rt_wrapFunction1(jl_StringBuilder_append6), "$append1", $rt_wrapFunction1(jl_StringBuilder_append0), "$append4", $rt_wrapFunction1(jl_StringBuilder_append2), "$append16", $rt_wrapFunction1(jl_StringBuilder_append4),
 "$append17", $rt_wrapFunction1(jl_StringBuilder_append5), "$append0", $rt_wrapFunction1(jl_StringBuilder_append1), "$append26", $rt_wrapFunction3(jl_StringBuilder_append7), "$append13", $rt_wrapFunction1(jl_StringBuilder_append13), "$append27", $rt_wrapFunction3(jl_StringBuilder_append11), "$append28", $rt_wrapFunction1(jl_StringBuilder_append10), "$append19", $rt_wrapFunction1(jl_StringBuilder_append3), "$insert21", $rt_wrapFunction2(jl_StringBuilder_insert5), "$insert20", $rt_wrapFunction2(jl_StringBuilder_insert15),
 "$insert19", $rt_wrapFunction2(jl_StringBuilder_insert0), "$insert15", $rt_wrapFunction4(jl_StringBuilder_insert11), "$insert14", $rt_wrapFunction4(jl_StringBuilder_insert14), "$insert17", $rt_wrapFunction2(jl_StringBuilder_insert16), "$insert16", $rt_wrapFunction2(jl_StringBuilder_insert12), "$insert18", $rt_wrapFunction2(jl_StringBuilder_insert2), "$delete0", $rt_wrapFunction2(jl_StringBuilder_delete), "$deleteCharAt", $rt_wrapFunction1(jl_StringBuilder_deleteCharAt), "$insert22", $rt_wrapFunction2(jl_StringBuilder_insert8),
 "$substring", $rt_wrapFunction2(jl_StringBuilder_substring), "$setLength", $rt_wrapFunction1(jl_StringBuilder_setLength), "$subSequence", $rt_wrapFunction2(jl_StringBuilder_subSequence), "$insert9", $rt_wrapFunction4(jl_StringBuilder_insert7), "$append6", $rt_wrapFunction3(jl_StringBuilder_append9), "$insert8", $rt_wrapFunction4(jl_StringBuilder_insert13), "$append5", $rt_wrapFunction3(jl_StringBuilder_append8), "$charAt", $rt_wrapFunction1(jl_StringBuilder_charAt), "$length", $rt_wrapFunction0(jl_StringBuilder_length),
 "$toString", $rt_wrapFunction0(jl_StringBuilder_toString), "$ensureCapacity", $rt_wrapFunction1(jl_StringBuilder_ensureCapacity), "$insert7", $rt_wrapFunction2(jl_StringBuilder_insert1), "$insert", $rt_wrapFunction2(jl_StringBuilder_insert10), "$insert6", $rt_wrapFunction2(jl_StringBuilder_insert9), "$insert5", $rt_wrapFunction2(jl_StringBuilder_insert3), "$insert4", $rt_wrapFunction2(jl_StringBuilder_insert6), "$insert2", $rt_wrapFunction2(jl_StringBuilder_insert), "$insert0", $rt_wrapFunction2(jl_StringBuilder_insert4),
 "$append30", $rt_wrapFunction1(jl_StringBuilder_append12)],
 otrfm_InMemoryVirtualDirectory, 0, otrfm_AbstractInMemoryVirtualFile, [], 1, 0, 0, ["$_init_", $rt_wrapFunction1(otrfm_InMemoryVirtualDirectory__init_)],
-nlevit_EPKLoader$loadEPK$lambda$_1_2, "EPKLoader$loadEPK$lambda$_1_2", 32, jl_Object, [nlevit_EPKLoader$LoadErrorNativeCallback], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevit_EPKLoader$loadEPK$lambda$_1_2__init_), "$call3", $rt_wrapFunction1(nlevit_EPKLoader$loadEPK$lambda$_1_2_call)]]);
-$rt_metadata([nlevit_EPKLoader$LoadProgressNativeCallback, 0, jl_Object, [otj_JSObject], 1536, 0, 0, 0,
-nlevit_EPKLoader$loadEPK$lambda$_1_1, "EPKLoader$loadEPK$lambda$_1_1", 32, jl_Object, [nlevit_EPKLoader$LoadProgressNativeCallback], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevit_EPKLoader$loadEPK$lambda$_1_1__init_), "$call6", $rt_wrapFunction2(nlevit_EPKLoader$loadEPK$lambda$_1_1_call)],
-jur_CompositeRangeSet, "CompositeRangeSet", 2, jur_JointSet, [], 0, 0, 0, ["$_init_85", $rt_wrapFunction2(jur_CompositeRangeSet__init_0), "$matches", $rt_wrapFunction3(jur_CompositeRangeSet_matches), "$setNext", $rt_wrapFunction1(jur_CompositeRangeSet_setNext), "$getName", $rt_wrapFunction0(jur_CompositeRangeSet_getName), "$hasConsumed", $rt_wrapFunction1(jur_CompositeRangeSet_hasConsumed), "$first", $rt_wrapFunction1(jur_CompositeRangeSet_first)],
-ju_ConcurrentModificationException, "ConcurrentModificationException", 1, jl_RuntimeException, [], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(ju_ConcurrentModificationException__init_0)],
-nmcgso_SoundOptionsScreen, "SoundOptionsScreen", 23, nmcgs_Screen, [], 1, 0, 0, ["$_init_63", $rt_wrapFunction2(nmcgso_SoundOptionsScreen__init_), "$init", $rt_wrapFunction0(nmcgso_SoundOptionsScreen_init), "$render", $rt_wrapFunction4(nmcgso_SoundOptionsScreen_render), "$keyPressed", $rt_wrapFunction3(nmcgso_SoundOptionsScreen_keyPressed), "$onClose", $rt_wrapFunction0(nmcgso_SoundOptionsScreen_onClose), "$isPauseScreen", $rt_wrapFunction0(nmcgso_SoundOptionsScreen_isPauseScreen)],
-nmcgso_ControlsScreen$init$lambda$_1_7, 0, jl_Object, [nmcgc_CycleButton$OnValueChange], 1, 0, 0, ["$_init_142", $rt_wrapFunction1(nmcgso_ControlsScreen$init$lambda$_1_7__init_), "$onChange", $rt_wrapFunction2(nmcgso_ControlsScreen$init$lambda$_1_7_onChange)],
-nmcgso_ControlsScreen$init$lambda$_1_8, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_142", $rt_wrapFunction1(nmcgso_ControlsScreen$init$lambda$_1_8__init_), "$onPress", $rt_wrapFunction1(nmcgso_ControlsScreen$init$lambda$_1_8_onPress)],
-nmcgso_ControlsScreen$init$lambda$_1_5, 0, jl_Object, [nmcgc_CycleButton$OnValueChange], 1, 0, 0, ["$_init_142", $rt_wrapFunction1(nmcgso_ControlsScreen$init$lambda$_1_5__init_), "$onChange", $rt_wrapFunction2(nmcgso_ControlsScreen$init$lambda$_1_5_onChange)],
-nmcgso_ControlsScreen$init$lambda$_1_6, 0, jl_Object, [nmcgc_CycleButton$OnValueChange], 1, 0, 0, ["$_init_142", $rt_wrapFunction1(nmcgso_ControlsScreen$init$lambda$_1_6__init_), "$onChange", $rt_wrapFunction2(nmcgso_ControlsScreen$init$lambda$_1_6_onChange)],
-nmcgso_ControlsScreen$init$lambda$_1_3, 0, jl_Object, [nmcgc_CycleButton$OnValueChange], 1, 0, 0, ["$_init_142", $rt_wrapFunction1(nmcgso_ControlsScreen$init$lambda$_1_3__init_), "$onChange", $rt_wrapFunction2(nmcgso_ControlsScreen$init$lambda$_1_3_onChange)],
-jur_FinalSet, "FinalSet", 2, jur_FSet, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_FinalSet__init_), "$matches", $rt_wrapFunction3(jur_FinalSet_matches), "$getName", $rt_wrapFunction0(jur_FinalSet_getName)],
-nmcgso_AccessibilityOptionsScreen, "AccessibilityOptionsScreen", 23, nmcgs_Screen, [], 1, 0, 0, ["$_init_63", $rt_wrapFunction2(nmcgso_AccessibilityOptionsScreen__init_), "$init", $rt_wrapFunction0(nmcgso_AccessibilityOptionsScreen_init), "$render", $rt_wrapFunction4(nmcgso_AccessibilityOptionsScreen_render), "$keyPressed", $rt_wrapFunction3(nmcgso_AccessibilityOptionsScreen_keyPressed), "$onClose", $rt_wrapFunction0(nmcgso_AccessibilityOptionsScreen_onClose), "$isPauseScreen", $rt_wrapFunction0(nmcgso_AccessibilityOptionsScreen_isPauseScreen)],
-nmcgso_ControlsScreen$init$lambda$_1_4, 0, jl_Object, [nmcgc_CycleButton$OnValueChange], 1, 0, 0, ["$_init_142", $rt_wrapFunction1(nmcgso_ControlsScreen$init$lambda$_1_4__init_), "$onChange", $rt_wrapFunction2(nmcgso_ControlsScreen$init$lambda$_1_4_onChange)],
-nmcgso_ControlsScreen$init$lambda$_1_1, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_142", $rt_wrapFunction1(nmcgso_ControlsScreen$init$lambda$_1_1__init_), "$onPress", $rt_wrapFunction1(nmcgso_ControlsScreen$init$lambda$_1_1_onPress)],
+nlevit_EPKLoader$loadEPK$lambda$_1_2, "EPKLoader$loadEPK$lambda$_1_2", 35, jl_Object, [nlevit_EPKLoader$LoadErrorNativeCallback], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevit_EPKLoader$loadEPK$lambda$_1_2__init_), "$call3", $rt_wrapFunction1(nlevit_EPKLoader$loadEPK$lambda$_1_2_call)],
+nlevit_EPKLoader$LoadProgressNativeCallback, 0, jl_Object, [otj_JSObject], 1536, 0, 0, 0,
+nlevit_EPKLoader$loadEPK$lambda$_1_1, "EPKLoader$loadEPK$lambda$_1_1", 35, jl_Object, [nlevit_EPKLoader$LoadProgressNativeCallback], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevit_EPKLoader$loadEPK$lambda$_1_1__init_), "$call6", $rt_wrapFunction2(nlevit_EPKLoader$loadEPK$lambda$_1_1_call)],
+jur_CompositeRangeSet, "CompositeRangeSet", 5, jur_JointSet, [], 0, 0, 0, ["$_init_88", $rt_wrapFunction2(jur_CompositeRangeSet__init_0), "$matches", $rt_wrapFunction3(jur_CompositeRangeSet_matches), "$setNext", $rt_wrapFunction1(jur_CompositeRangeSet_setNext), "$getName", $rt_wrapFunction0(jur_CompositeRangeSet_getName), "$hasConsumed", $rt_wrapFunction1(jur_CompositeRangeSet_hasConsumed), "$first", $rt_wrapFunction1(jur_CompositeRangeSet_first)],
+ju_ConcurrentModificationException, "ConcurrentModificationException", 4, jl_RuntimeException, [], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(ju_ConcurrentModificationException__init_0)],
+nmcgso_SoundOptionsScreen, "SoundOptionsScreen", 26, nmcgs_Screen, [], 1, 0, 0, ["$_init_66", $rt_wrapFunction2(nmcgso_SoundOptionsScreen__init_), "$init", $rt_wrapFunction0(nmcgso_SoundOptionsScreen_init), "$render", $rt_wrapFunction4(nmcgso_SoundOptionsScreen_render), "$keyPressed", $rt_wrapFunction3(nmcgso_SoundOptionsScreen_keyPressed), "$onClose", $rt_wrapFunction0(nmcgso_SoundOptionsScreen_onClose), "$isPauseScreen", $rt_wrapFunction0(nmcgso_SoundOptionsScreen_isPauseScreen)],
+nmcgso_ControlsScreen$init$lambda$_1_7, 0, jl_Object, [nmcgc_CycleButton$OnValueChange], 1, 0, 0, ["$_init_146", $rt_wrapFunction1(nmcgso_ControlsScreen$init$lambda$_1_7__init_), "$onChange", $rt_wrapFunction2(nmcgso_ControlsScreen$init$lambda$_1_7_onChange)],
+nmcgso_ControlsScreen$init$lambda$_1_8, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_146", $rt_wrapFunction1(nmcgso_ControlsScreen$init$lambda$_1_8__init_), "$onPress", $rt_wrapFunction1(nmcgso_ControlsScreen$init$lambda$_1_8_onPress)],
+nmcgso_ControlsScreen$init$lambda$_1_5, 0, jl_Object, [nmcgc_CycleButton$OnValueChange], 1, 0, 0, ["$_init_146", $rt_wrapFunction1(nmcgso_ControlsScreen$init$lambda$_1_5__init_), "$onChange", $rt_wrapFunction2(nmcgso_ControlsScreen$init$lambda$_1_5_onChange)],
+nmcgso_ControlsScreen$init$lambda$_1_6, 0, jl_Object, [nmcgc_CycleButton$OnValueChange], 1, 0, 0, ["$_init_146", $rt_wrapFunction1(nmcgso_ControlsScreen$init$lambda$_1_6__init_), "$onChange", $rt_wrapFunction2(nmcgso_ControlsScreen$init$lambda$_1_6_onChange)],
+nmcgso_ControlsScreen$init$lambda$_1_3, 0, jl_Object, [nmcgc_CycleButton$OnValueChange], 1, 0, 0, ["$_init_146", $rt_wrapFunction1(nmcgso_ControlsScreen$init$lambda$_1_3__init_), "$onChange", $rt_wrapFunction2(nmcgso_ControlsScreen$init$lambda$_1_3_onChange)],
+jur_FinalSet, "FinalSet", 5, jur_FSet, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_FinalSet__init_), "$matches", $rt_wrapFunction3(jur_FinalSet_matches), "$getName", $rt_wrapFunction0(jur_FinalSet_getName)],
+nmcgso_AccessibilityOptionsScreen, "AccessibilityOptionsScreen", 26, nmcgs_Screen, [], 1, 0, 0, ["$_init_66", $rt_wrapFunction2(nmcgso_AccessibilityOptionsScreen__init_), "$init", $rt_wrapFunction0(nmcgso_AccessibilityOptionsScreen_init), "$render", $rt_wrapFunction4(nmcgso_AccessibilityOptionsScreen_render), "$keyPressed", $rt_wrapFunction3(nmcgso_AccessibilityOptionsScreen_keyPressed), "$onClose", $rt_wrapFunction0(nmcgso_AccessibilityOptionsScreen_onClose), "$isPauseScreen", $rt_wrapFunction0(nmcgso_AccessibilityOptionsScreen_isPauseScreen)],
+nmcgso_ControlsScreen$init$lambda$_1_4, 0, jl_Object, [nmcgc_CycleButton$OnValueChange], 1, 0, 0, ["$_init_146", $rt_wrapFunction1(nmcgso_ControlsScreen$init$lambda$_1_4__init_), "$onChange", $rt_wrapFunction2(nmcgso_ControlsScreen$init$lambda$_1_4_onChange)],
+nmcgso_ControlsScreen$init$lambda$_1_1, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_146", $rt_wrapFunction1(nmcgso_ControlsScreen$init$lambda$_1_1__init_), "$onPress", $rt_wrapFunction1(nmcgso_ControlsScreen$init$lambda$_1_1_onPress)],
 nlevit_EPKLoader$LoadCallback, 0, jl_Object, [otj_JSObject], 1537, 0, 0, 0,
-nmcgso_ControlsScreen$init$lambda$_1_2, 0, jl_Object, [nmcgc_CycleButton$OnValueChange], 1, 0, 0, ["$_init_142", $rt_wrapFunction1(nmcgso_ControlsScreen$init$lambda$_1_2__init_), "$onChange", $rt_wrapFunction2(nmcgso_ControlsScreen$init$lambda$_1_2_onChange)],
-nmcgso_ControlsScreen$init$lambda$_1_0, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_142", $rt_wrapFunction1(nmcgso_ControlsScreen$init$lambda$_1_0__init_), "$onPress", $rt_wrapFunction1(nmcgso_ControlsScreen$init$lambda$_1_0_onPress)],
+nmcgso_ControlsScreen$init$lambda$_1_2, 0, jl_Object, [nmcgc_CycleButton$OnValueChange], 1, 0, 0, ["$_init_146", $rt_wrapFunction1(nmcgso_ControlsScreen$init$lambda$_1_2__init_), "$onChange", $rt_wrapFunction2(nmcgso_ControlsScreen$init$lambda$_1_2_onChange)],
+nmcgso_ControlsScreen$init$lambda$_1_0, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_146", $rt_wrapFunction1(nmcgso_ControlsScreen$init$lambda$_1_0__init_), "$onPress", $rt_wrapFunction1(nmcgso_ControlsScreen$init$lambda$_1_0_onPress)],
 nleva_EaglerFont, 0, jl_Object, [], 17, 0, () => nleva_EaglerFont_$callClinit(), 0,
-jur_EmptySet, "EmptySet", 2, jur_LeafSet, [], 0, 0, 0, ["$_init_9", $rt_wrapFunction1(jur_EmptySet__init_0), "$accepts", $rt_wrapFunction2(jur_EmptySet_accepts), "$find", $rt_wrapFunction3(jur_EmptySet_find), "$findBack", $rt_wrapFunction4(jur_EmptySet_findBack), "$getName", $rt_wrapFunction0(jur_EmptySet_getName), "$hasConsumed", $rt_wrapFunction1(jur_EmptySet_hasConsumed)],
-nmc_MouseHandler, 0, jl_Object, [], 1, 0, 0, ["$_init_46", $rt_wrapFunction1(nmc_MouseHandler__init_), "$handleMouseMove", $rt_wrapFunction3(nmc_MouseHandler_handleMouseMove), "$cursorPressed", $rt_wrapFunction4(nmc_MouseHandler_cursorPressed), "$onScroll", $rt_wrapFunction3(nmc_MouseHandler_onScroll), "$xhandleMouseMove", $rt_wrapFunction0(nmc_MouseHandler_xhandleMouseMove), "$grabMouse", $rt_wrapFunction0(nmc_MouseHandler_grabMouse), "$releaseMouse", $rt_wrapFunction0(nmc_MouseHandler_releaseMouse), "$isMouseGrabbed",
+jur_EmptySet, "EmptySet", 5, jur_LeafSet, [], 0, 0, 0, ["$_init_9", $rt_wrapFunction1(jur_EmptySet__init_0), "$accepts", $rt_wrapFunction2(jur_EmptySet_accepts), "$find", $rt_wrapFunction3(jur_EmptySet_find), "$findBack", $rt_wrapFunction4(jur_EmptySet_findBack), "$getName", $rt_wrapFunction0(jur_EmptySet_getName), "$hasConsumed", $rt_wrapFunction1(jur_EmptySet_hasConsumed)],
+nmc_MouseHandler, 0, jl_Object, [], 1, 0, 0, ["$_init_51", $rt_wrapFunction1(nmc_MouseHandler__init_), "$handleMouseMove", $rt_wrapFunction3(nmc_MouseHandler_handleMouseMove), "$cursorPressed", $rt_wrapFunction4(nmc_MouseHandler_cursorPressed), "$onScroll", $rt_wrapFunction3(nmc_MouseHandler_onScroll), "$xhandleMouseMove", $rt_wrapFunction0(nmc_MouseHandler_xhandleMouseMove), "$grabMouse", $rt_wrapFunction0(nmc_MouseHandler_grabMouse), "$releaseMouse", $rt_wrapFunction0(nmc_MouseHandler_releaseMouse), "$isMouseGrabbed",
 $rt_wrapFunction0(nmc_MouseHandler_isMouseGrabbed), "$isLeftPressed", $rt_wrapFunction0(nmc_MouseHandler_isLeftPressed), "$tick", $rt_wrapFunction0(nmc_MouseHandler_tick), "$xpos", $rt_wrapFunction0(nmc_MouseHandler_xpos), "$ypos", $rt_wrapFunction0(nmc_MouseHandler_ypos)],
-nlevi_PlatformInput$suppressDragDrop$lambda$_13_0, "PlatformInput$suppressDragDrop$lambda$_13_0", 31, jl_Object, [otjde_EventListener], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformInput$suppressDragDrop$lambda$_13_0__init_), "$handleEvent", $rt_wrapFunction1(nlevi_PlatformInput$suppressDragDrop$lambda$_13_0_handleEvent)],
-nlevi_PlatformApplication$registerBeforeUnloadListener$lambda$_2_0, "PlatformApplication$registerBeforeUnloadListener$lambda$_2_0", 31, jl_Object, [otjde_EventListener], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformApplication$registerBeforeUnloadListener$lambda$_2_0__init_), "$handleEvent", $rt_wrapFunction1(nlevi_PlatformApplication$registerBeforeUnloadListener$lambda$_2_0_handleEvent)],
+nlevi_PlatformInput$suppressDragDrop$lambda$_13_0, "PlatformInput$suppressDragDrop$lambda$_13_0", 34, jl_Object, [otjde_EventListener], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformInput$suppressDragDrop$lambda$_13_0__init_), "$handleEvent", $rt_wrapFunction1(nlevi_PlatformInput$suppressDragDrop$lambda$_13_0_handleEvent)],
+nlevi_PlatformApplication$registerBeforeUnloadListener$lambda$_2_0, "PlatformApplication$registerBeforeUnloadListener$lambda$_2_0", 34, jl_Object, [otjde_EventListener], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformApplication$registerBeforeUnloadListener$lambda$_2_0__init_), "$handleEvent", $rt_wrapFunction1(nlevi_PlatformApplication$registerBeforeUnloadListener$lambda$_2_0_handleEvent)],
 jl_StackTraceElement, 0, jl_Object, [ji_Serializable], 17, 0, 0, ["$toString", $rt_wrapFunction0(jl_StackTraceElement_toString)],
-nlevi_PlatformInput$suppressDragDrop$lambda$_13_1, "PlatformInput$suppressDragDrop$lambda$_13_1", 31, jl_Object, [otjde_EventListener], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformInput$suppressDragDrop$lambda$_13_1__init_), "$handleEvent", $rt_wrapFunction1(nlevi_PlatformInput$suppressDragDrop$lambda$_13_1_handleEvent)],
+nlevi_PlatformInput$suppressDragDrop$lambda$_13_1, "PlatformInput$suppressDragDrop$lambda$_13_1", 34, jl_Object, [otjde_EventListener], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformInput$suppressDragDrop$lambda$_13_1__init_), "$handleEvent", $rt_wrapFunction1(nlevi_PlatformInput$suppressDragDrop$lambda$_13_1_handleEvent)],
 nlev_EaglerCraft$ThrowingRunnable, 0, jl_Object, [otj_JSObject], 1536, 0, 0, 0,
 ju_Map$Entry, 0, jl_Object, [], 1537, 0, 0, 0,
-ju_MapEntry, 0, jl_Object, [ju_Map$Entry, jl_Cloneable], 0, 0, 0, ["$_init_109", $rt_wrapFunction2(ju_MapEntry__init_), "$equals", $rt_wrapFunction1(ju_MapEntry_equals), "$getKey", $rt_wrapFunction0(ju_MapEntry_getKey), "$getValue0", $rt_wrapFunction0(ju_MapEntry_getValue), "$toString", $rt_wrapFunction0(ju_MapEntry_toString)],
-ju_HashMap$HashEntry, "HashMap$HashEntry", 1, ju_MapEntry, [], 0, 0, 0, ["$_init_16", $rt_wrapFunction2(ju_HashMap$HashEntry__init_)],
-ju_LinkedHashMap$LinkedHashMapEntry, "LinkedHashMap$LinkedHashMapEntry", 1, ju_HashMap$HashEntry, [], 16, 0, 0, ["$_init_16", $rt_wrapFunction2(ju_LinkedHashMap$LinkedHashMapEntry__init_)],
-nmcr_GameRenderer, 0, jl_Object, [], 1, 0, 0, ["$_init_46", $rt_wrapFunction1(nmcr_GameRenderer__init_), "$render4", $rt_wrapFunction4(nmcr_GameRenderer_render)],
+ju_MapEntry, 0, jl_Object, [ju_Map$Entry, jl_Cloneable], 0, 0, 0, ["$_init_113", $rt_wrapFunction2(ju_MapEntry__init_), "$equals", $rt_wrapFunction1(ju_MapEntry_equals), "$getKey", $rt_wrapFunction0(ju_MapEntry_getKey), "$getValue0", $rt_wrapFunction0(ju_MapEntry_getValue), "$toString", $rt_wrapFunction0(ju_MapEntry_toString)],
+ju_HashMap$HashEntry, "HashMap$HashEntry", 4, ju_MapEntry, [], 0, 0, 0, ["$_init_17", $rt_wrapFunction2(ju_HashMap$HashEntry__init_)],
+ju_LinkedHashMap$LinkedHashMapEntry, "LinkedHashMap$LinkedHashMapEntry", 4, ju_HashMap$HashEntry, [], 16, 0, 0, ["$_init_17", $rt_wrapFunction2(ju_LinkedHashMap$LinkedHashMapEntry__init_)],
+nmcr_GameRenderer, 0, jl_Object, [], 1, 0, 0, ["$_init_51", $rt_wrapFunction1(nmcr_GameRenderer__init_), "$render4", $rt_wrapFunction4(nmcr_GameRenderer_render)],
 jur_AbstractCharClass$LazyASCII, 0, jur_AbstractCharClass$LazyCharClass, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_AbstractCharClass$LazyASCII__init_), "$computeValue", $rt_wrapFunction0(jur_AbstractCharClass$LazyASCII_computeValue)],
 ji_IOException, 0, jl_Exception, [], 1, 0, 0, 0,
-nmc_Options, 0, jl_Object, [], 1, 0, 0, ["$_init_148", $rt_wrapFunction2(nmc_Options__init_), "$load", $rt_wrapFunction0(nmc_Options_load), "$save", $rt_wrapFunction0(nmc_Options_save), "$getFov", $rt_wrapFunction0(nmc_Options_getFov), "$setFov", $rt_wrapFunction1(nmc_Options_setFov), "$setMasterVolume", $rt_wrapFunction1(nmc_Options_setMasterVolume)],
-ju_AbstractList$1, 0, jl_Object, [ju_Iterator], 0, 0, 0, ["$_init_52", $rt_wrapFunction1(ju_AbstractList$1__init_), "$hasNext", $rt_wrapFunction0(ju_AbstractList$1_hasNext), "$next", $rt_wrapFunction0(ju_AbstractList$1_next)],
+nmc_Options, 0, jl_Object, [], 1, 0, 0, ["$_init_152", $rt_wrapFunction2(nmc_Options__init_), "$load", $rt_wrapFunction0(nmc_Options_load), "$save", $rt_wrapFunction0(nmc_Options_save), "$getFov", $rt_wrapFunction0(nmc_Options_getFov), "$setFov", $rt_wrapFunction1(nmc_Options_setFov), "$setMasterVolume", $rt_wrapFunction1(nmc_Options_setMasterVolume)],
+ju_AbstractList$1, 0, jl_Object, [ju_Iterator], 0, 0, 0, ["$_init_57", $rt_wrapFunction1(ju_AbstractList$1__init_), "$hasNext", $rt_wrapFunction0(ju_AbstractList$1_hasNext), "$next", $rt_wrapFunction0(ju_AbstractList$1_next)],
 otjc_Crypto, 0, jl_Object, [otj_JSObject], 1025, 0, 0, 0,
 nlev_EaglerCraft, 0, jl_Object, [], 1, 0, () => nlev_EaglerCraft_$callClinit(), 0,
 cgcb_Preconditions, 0, jl_Object, [], 17, 0, 0, 0,
-nmcgs_CreateWorldScreen$layoutGameTab$lambda$_3_2, 0, jl_Object, [nmcgc_CycleButton$OnValueChange], 1, 0, 0, ["$_init_145", $rt_wrapFunction1(nmcgs_CreateWorldScreen$layoutGameTab$lambda$_3_2__init_), "$onChange", $rt_wrapFunction2(nmcgs_CreateWorldScreen$layoutGameTab$lambda$_3_2_onChange)],
-nmcgs_CreateWorldScreen$layoutGameTab$lambda$_3_0, 0, jl_Object, [nmcgc_CycleButton$OnValueChange], 1, 0, 0, ["$_init_145", $rt_wrapFunction1(nmcgs_CreateWorldScreen$layoutGameTab$lambda$_3_0__init_), "$onChange", $rt_wrapFunction2(nmcgs_CreateWorldScreen$layoutGameTab$lambda$_3_0_onChange)],
-nmcgs_CreateWorldScreen$layoutGameTab$lambda$_3_1, 0, jl_Object, [nmcgc_CycleButton$OnValueChange], 1, 0, 0, ["$_init_145", $rt_wrapFunction1(nmcgs_CreateWorldScreen$layoutGameTab$lambda$_3_1__init_), "$onChange", $rt_wrapFunction2(nmcgs_CreateWorldScreen$layoutGameTab$lambda$_3_1_onChange)],
-jur_Quantifier, "Quantifier", 2, jur_SpecialToken, [jl_Cloneable], 0, 0, 0, ["$_init_4", $rt_wrapFunction2(jur_Quantifier__init_), "$min2", $rt_wrapFunction0(jur_Quantifier_min), "$max3", $rt_wrapFunction0(jur_Quantifier_max), "$toString", $rt_wrapFunction0(jur_Quantifier_toString)],
-jur_AbstractCharClass$LazyJavaUpperCase$1, "AbstractCharClass$LazyJavaUpperCase$1", 2, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_129", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaUpperCase$1__init_), "$contains1", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaUpperCase$1_contains)],
+nmcgs_CreateWorldScreen$layoutGameTab$lambda$_3_2, 0, jl_Object, [nmcgc_CycleButton$OnValueChange], 1, 0, 0, ["$_init_149", $rt_wrapFunction1(nmcgs_CreateWorldScreen$layoutGameTab$lambda$_3_2__init_), "$onChange", $rt_wrapFunction2(nmcgs_CreateWorldScreen$layoutGameTab$lambda$_3_2_onChange)],
+nmcgs_CreateWorldScreen$layoutGameTab$lambda$_3_0, 0, jl_Object, [nmcgc_CycleButton$OnValueChange], 1, 0, 0, ["$_init_149", $rt_wrapFunction1(nmcgs_CreateWorldScreen$layoutGameTab$lambda$_3_0__init_), "$onChange", $rt_wrapFunction2(nmcgs_CreateWorldScreen$layoutGameTab$lambda$_3_0_onChange)],
+nmcgs_CreateWorldScreen$layoutGameTab$lambda$_3_1, 0, jl_Object, [nmcgc_CycleButton$OnValueChange], 1, 0, 0, ["$_init_149", $rt_wrapFunction1(nmcgs_CreateWorldScreen$layoutGameTab$lambda$_3_1__init_), "$onChange", $rt_wrapFunction2(nmcgs_CreateWorldScreen$layoutGameTab$lambda$_3_1_onChange)],
+jur_Quantifier, "Quantifier", 5, jur_SpecialToken, [jl_Cloneable], 0, 0, 0, ["$_init_4", $rt_wrapFunction2(jur_Quantifier__init_), "$min2", $rt_wrapFunction0(jur_Quantifier_min), "$max3", $rt_wrapFunction0(jur_Quantifier_max), "$toString", $rt_wrapFunction0(jur_Quantifier_toString)],
+jur_AbstractCharClass$LazyJavaUpperCase$1, "AbstractCharClass$LazyJavaUpperCase$1", 5, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_133", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaUpperCase$1__init_), "$contains1", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaUpperCase$1_contains)],
 nmwi_Items, 0, jl_Object, [], 17, 0, () => nmwi_Items_$callClinit(), 0,
-ju_Date, 0, jl_Object, [jl_Comparable], 1, 0, () => ju_Date_$callClinit(), ["$_init_100", $rt_wrapFunction1(ju_Date__init_), "$getYear", $rt_wrapFunction0(ju_Date_getYear), "$getMonth", $rt_wrapFunction0(ju_Date_getMonth), "$getDate", $rt_wrapFunction0(ju_Date_getDate)],
-nmcgsm_JoinMultiplayerScreen$confirmDelete$lambda$_3_0, 0, jl_Object, [nmcgs_ConfirmScreen$ConfirmHandler], 1, 0, 0, ["$_init_120", $rt_wrapFunction1(nmcgsm_JoinMultiplayerScreen$confirmDelete$lambda$_3_0__init_), "$onConfirm", $rt_wrapFunction1(nmcgsm_JoinMultiplayerScreen$confirmDelete$lambda$_3_0_onConfirm)],
-nlevi_PlatformFilesystem, "PlatformFilesystem", 31, jl_Object, [], 1, [0,0,0], 0, 0,
+ju_Date, 0, jl_Object, [jl_Comparable], 1, 0, () => ju_Date_$callClinit(), ["$_init_103", $rt_wrapFunction1(ju_Date__init_), "$getYear", $rt_wrapFunction0(ju_Date_getYear), "$getMonth", $rt_wrapFunction0(ju_Date_getMonth), "$getDate", $rt_wrapFunction0(ju_Date_getDate)],
+nmcgsm_JoinMultiplayerScreen$confirmDelete$lambda$_3_0, 0, jl_Object, [nmcgs_ConfirmScreen$ConfirmHandler], 1, 0, 0, ["$_init_124", $rt_wrapFunction1(nmcgsm_JoinMultiplayerScreen$confirmDelete$lambda$_3_0__init_), "$onConfirm", $rt_wrapFunction1(nmcgsm_JoinMultiplayerScreen$confirmDelete$lambda$_3_0_onConfirm)]]);
+$rt_metadata([nlevi_PlatformFilesystem, "PlatformFilesystem", 34, jl_Object, [], 1, [0,0,0], 0, 0,
 nmcgs_CreateWorldScreen$layoutMoreTab$lambda$_5_0, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nmcgs_CreateWorldScreen$layoutMoreTab$lambda$_5_0__init_), "$onPress", $rt_wrapFunction1(nmcgs_CreateWorldScreen$layoutMoreTab$lambda$_5_0_onPress)],
-ju_Random, 0, jl_Object, [jur_RandomGenerator, ji_Serializable], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(ju_Random__init_0), "$_init_100", $rt_wrapFunction1(ju_Random__init_), "$setSeed", $rt_wrapFunction1(ju_Random_setSeed), "$nextInt", $rt_wrapFunction0(ju_Random_nextInt), "$next1", $rt_wrapFunction1(ju_Random_next), "$nextLong", $rt_wrapFunction0(ju_Random_nextLong), "$nextFloat", $rt_wrapFunction0(ju_Random_nextFloat), "$nextDouble", $rt_wrapFunction0(ju_Random_nextDouble)],
-nlevi_PlatformApplication$registerFullscreenChangeListener$lambda$_7_0, "PlatformApplication$registerFullscreenChangeListener$lambda$_7_0", 31, jl_Object, [otjde_EventListener], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformApplication$registerFullscreenChangeListener$lambda$_7_0__init_), "$handleEvent", $rt_wrapFunction1(nlevi_PlatformApplication$registerFullscreenChangeListener$lambda$_7_0_handleEvent)],
-otpp_ResourceAccessor, 0, jl_Object, [], 16, 0, 0, 0]);
-$rt_metadata([nmcm_GameConfig$QuickPlayData, 0, jl_Object, [], 1, 0, 0, ["$_init_115", $rt_wrapFunction2(nmcm_GameConfig$QuickPlayData__init_)],
-jur_PossessiveQuantifierSet, "PossessiveQuantifierSet", 2, jur_LeafQuantifierSet, [], 0, 0, 0, ["$_init_31", $rt_wrapFunction3(jur_PossessiveQuantifierSet__init_), "$matches", $rt_wrapFunction3(jur_PossessiveQuantifierSet_matches)],
-ju_Locale, 0, jl_Object, [jl_Cloneable, ji_Serializable], 17, 0, () => ju_Locale_$callClinit(), ["$_init_64", $rt_wrapFunction2(ju_Locale__init_1), "$_init_22", $rt_wrapFunction3(ju_Locale__init_0), "$getCountry", $rt_wrapFunction0(ju_Locale_getCountry), "$getLanguage", $rt_wrapFunction0(ju_Locale_getLanguage)],
+ju_Random, 0, jl_Object, [jur_RandomGenerator, ji_Serializable], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(ju_Random__init_0), "$_init_103", $rt_wrapFunction1(ju_Random__init_), "$setSeed", $rt_wrapFunction1(ju_Random_setSeed), "$nextInt", $rt_wrapFunction0(ju_Random_nextInt), "$next1", $rt_wrapFunction1(ju_Random_next), "$nextLong", $rt_wrapFunction0(ju_Random_nextLong), "$nextFloat", $rt_wrapFunction0(ju_Random_nextFloat), "$nextDouble", $rt_wrapFunction0(ju_Random_nextDouble)],
+nlevi_PlatformApplication$registerFullscreenChangeListener$lambda$_7_0, "PlatformApplication$registerFullscreenChangeListener$lambda$_7_0", 34, jl_Object, [otjde_EventListener], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformApplication$registerFullscreenChangeListener$lambda$_7_0__init_), "$handleEvent", $rt_wrapFunction1(nlevi_PlatformApplication$registerFullscreenChangeListener$lambda$_7_0_handleEvent)],
+otpp_ResourceAccessor, 0, jl_Object, [], 16, 0, 0, 0,
+nmcm_GameConfig$QuickPlayData, 0, jl_Object, [], 1, 0, 0, ["$_init_119", $rt_wrapFunction2(nmcm_GameConfig$QuickPlayData__init_)],
+jur_PossessiveQuantifierSet, "PossessiveQuantifierSet", 5, jur_LeafQuantifierSet, [], 0, 0, 0, ["$_init_35", $rt_wrapFunction3(jur_PossessiveQuantifierSet__init_), "$matches", $rt_wrapFunction3(jur_PossessiveQuantifierSet_matches)],
+ju_Locale, 0, jl_Object, [jl_Cloneable, ji_Serializable], 17, 0, () => ju_Locale_$callClinit(), ["$_init_67", $rt_wrapFunction2(ju_Locale__init_1), "$_init_23", $rt_wrapFunction3(ju_Locale__init_0), "$getCountry", $rt_wrapFunction0(ju_Locale_getCountry), "$getLanguage", $rt_wrapFunction0(ju_Locale_getLanguage)],
 jl_Short, 0, jl_Number, [jl_Comparable], 1, 0, () => jl_Short_$callClinit(), 0,
-jur_AbstractCharClass$LazyJavaIdentifierIgnorable$1, "AbstractCharClass$LazyJavaIdentifierIgnorable$1", 2, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_143", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaIdentifierIgnorable$1__init_), "$contains1", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaIdentifierIgnorable$1_contains)],
+jur_AbstractCharClass$LazyJavaIdentifierIgnorable$1, "AbstractCharClass$LazyJavaIdentifierIgnorable$1", 5, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_147", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaIdentifierIgnorable$1__init_), "$contains1", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaIdentifierIgnorable$1_contains)],
 nlev_EaglerCraft$BlockQueryFn, 0, jl_Object, [otj_JSObject], 1536, 0, 0, 0,
-nlev_EaglerCraft$pushGameTelemetry$lambda$_21_0, "EaglerCraft$pushGameTelemetry$lambda$_21_0", 30, jl_Object, [nlev_EaglerCraft$BlockQueryFn], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlev_EaglerCraft$pushGameTelemetry$lambda$_21_0__init_), "$query", $rt_wrapFunction3(nlev_EaglerCraft$pushGameTelemetry$lambda$_21_0_query)],
+nlev_EaglerCraft$pushGameTelemetry$lambda$_21_0, "EaglerCraft$pushGameTelemetry$lambda$_21_0", 33, jl_Object, [nlev_EaglerCraft$BlockQueryFn], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlev_EaglerCraft$pushGameTelemetry$lambda$_21_0__init_), "$query", $rt_wrapFunction3(nlev_EaglerCraft$pushGameTelemetry$lambda$_21_0_query)],
 jl_Thread$UncaughtExceptionHandler, 0, jl_Object, [], 1537, 0, 0, 0,
 jl_DefaultUncaughtExceptionHandler, 0, jl_Object, [jl_Thread$UncaughtExceptionHandler], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(jl_DefaultUncaughtExceptionHandler__init_)],
 jt_DecimalFormat$1, 0, jl_Object, [], 32768, 0, () => jt_DecimalFormat$1_$callClinit(), 0,
-nlevi_PlatformRuntime$registerResizeListener$lambda$_54_0, "PlatformRuntime$registerResizeListener$lambda$_54_0", 31, jl_Object, [nlevi_PlatformRuntime$SimpleCallback], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformRuntime$registerResizeListener$lambda$_54_0__init_), "$call0", $rt_wrapFunction0(nlevi_PlatformRuntime$registerResizeListener$lambda$_54_0_call)],
+nlevi_PlatformRuntime$registerResizeListener$lambda$_54_0, "PlatformRuntime$registerResizeListener$lambda$_54_0", 34, jl_Object, [nlevi_PlatformRuntime$SimpleCallback], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformRuntime$registerResizeListener$lambda$_54_0__init_), "$call0", $rt_wrapFunction0(nlevi_PlatformRuntime$registerResizeListener$lambda$_54_0_call)],
 nlev_EaglerCraft$DebugMeshFn, 0, jl_Object, [otj_JSObject], 1536, 0, 0, 0,
-nlev_EaglerCraft$pushGameTelemetry$lambda$_21_1, "EaglerCraft$pushGameTelemetry$lambda$_21_1", 30, jl_Object, [nlev_EaglerCraft$DebugMeshFn], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlev_EaglerCraft$pushGameTelemetry$lambda$_21_1__init_), "$dump", $rt_wrapFunction3(nlev_EaglerCraft$pushGameTelemetry$lambda$_21_1_dump)],
-jur_AbstractCharClass$LazyJavaLetter$1, "AbstractCharClass$LazyJavaLetter$1", 2, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_25", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaLetter$1__init_), "$contains1", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaLetter$1_contains)],
-jur_ReluctantQuantifierSet, "ReluctantQuantifierSet", 2, jur_LeafQuantifierSet, [], 0, 0, 0, ["$_init_31", $rt_wrapFunction3(jur_ReluctantQuantifierSet__init_), "$matches", $rt_wrapFunction3(jur_ReluctantQuantifierSet_matches)],
-nlevit_ClientMain$beginAssetBundleLoad$lambda$_7_0, "ClientMain$beginAssetBundleLoad$lambda$_7_0", 32, jl_Object, [nlevit_EPKLoader$LoadCallback], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevit_ClientMain$beginAssetBundleLoad$lambda$_7_0__init_), "$call1", $rt_wrapFunction1(nlevit_ClientMain$beginAssetBundleLoad$lambda$_7_0_call)],
+nlev_EaglerCraft$pushGameTelemetry$lambda$_21_1, "EaglerCraft$pushGameTelemetry$lambda$_21_1", 33, jl_Object, [nlev_EaglerCraft$DebugMeshFn], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlev_EaglerCraft$pushGameTelemetry$lambda$_21_1__init_), "$dump", $rt_wrapFunction3(nlev_EaglerCraft$pushGameTelemetry$lambda$_21_1_dump)],
+jur_AbstractCharClass$LazyJavaLetter$1, "AbstractCharClass$LazyJavaLetter$1", 5, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_26", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaLetter$1__init_), "$contains1", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaLetter$1_contains)],
+jur_ReluctantQuantifierSet, "ReluctantQuantifierSet", 5, jur_LeafQuantifierSet, [], 0, 0, 0, ["$_init_35", $rt_wrapFunction3(jur_ReluctantQuantifierSet__init_), "$matches", $rt_wrapFunction3(jur_ReluctantQuantifierSet_matches)],
+nlevit_ClientMain$beginAssetBundleLoad$lambda$_7_0, "ClientMain$beginAssetBundleLoad$lambda$_7_0", 35, jl_Object, [nlevit_EPKLoader$LoadCallback], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevit_ClientMain$beginAssetBundleLoad$lambda$_7_0__init_), "$call1", $rt_wrapFunction1(nlevit_ClientMain$beginAssetBundleLoad$lambda$_7_0_call)],
 nlevit_EPKLoader$ProgressCallback, 0, jl_Object, [otj_JSObject], 1537, 0, 0, 0,
-nlevit_ClientMain$beginAssetBundleLoad$lambda$_7_1, "ClientMain$beginAssetBundleLoad$lambda$_7_1", 32, jl_Object, [nlevit_EPKLoader$ProgressCallback], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevit_ClientMain$beginAssetBundleLoad$lambda$_7_1__init_), "$call6", $rt_wrapFunction2(nlevit_ClientMain$beginAssetBundleLoad$lambda$_7_1_call)],
+nlevit_ClientMain$beginAssetBundleLoad$lambda$_7_1, "ClientMain$beginAssetBundleLoad$lambda$_7_1", 35, jl_Object, [nlevit_EPKLoader$ProgressCallback], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevit_ClientMain$beginAssetBundleLoad$lambda$_7_1__init_), "$call6", $rt_wrapFunction2(nlevit_ClientMain$beginAssetBundleLoad$lambda$_7_1_call)],
 ju_UUID, 0, jl_Object, [], 1, 0, 0, 0,
-nmcm_ServerList$ServerData, "ServerList$ServerData", 26, jl_Object, [], 17, 0, 0, ["$_init_64", $rt_wrapFunction2(nmcm_ServerList$ServerData__init_0)],
+nmcm_ServerList$ServerData, "ServerList$ServerData", 29, jl_Object, [], 17, 0, 0, ["$_init_67", $rt_wrapFunction2(nmcm_ServerList$ServerData__init_0)],
 cmc_MabvexTheme, 0, jl_Object, [], 1, 0, () => cmc_MabvexTheme_$callClinit(), 0,
-jur_EOISet, "EOISet", 2, jur_AbstractSet, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_EOISet__init_), "$matches", $rt_wrapFunction3(jur_EOISet_matches), "$hasConsumed", $rt_wrapFunction1(jur_EOISet_hasConsumed), "$getName", $rt_wrapFunction0(jur_EOISet_getName)],
+jur_EOISet, "EOISet", 5, jur_AbstractSet, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_EOISet__init_), "$matches", $rt_wrapFunction3(jur_EOISet_matches), "$hasConsumed", $rt_wrapFunction1(jur_EOISet_hasConsumed), "$getName", $rt_wrapFunction0(jur_EOISet_getName)],
 jur_AbstractCharClass$LazyUpper, 0, jur_AbstractCharClass$LazyCharClass, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_AbstractCharClass$LazyUpper__init_), "$computeValue", $rt_wrapFunction0(jur_AbstractCharClass$LazyUpper_computeValue)],
-ju_HashMap$KeyIterator, 0, ju_HashMap$AbstractMapIterator, [ju_Iterator], 0, 0, 0, ["$_init_15", $rt_wrapFunction1(ju_HashMap$KeyIterator__init_), "$next", $rt_wrapFunction0(ju_HashMap$KeyIterator_next)],
-nmcm_GameConfig$GameData, 0, jl_Object, [], 1, 0, 0, ["$_init_114", function(var_1, var_2, var_3, var_4, var_5, var_6, var_7, var_8) { nmcm_GameConfig$GameData__init_(this, var_1, var_2, var_3, var_4, var_5, var_6, var_7, var_8); }],
-otji_JSWrapper, "JSWrapper", 8, jl_Object, [], 17, 0, 0, ["$equals", $rt_wrapFunction1(otji_JSWrapper_equals), "$toString", $rt_wrapFunction0(otji_JSWrapper_toString)],
+ju_HashMap$KeyIterator, 0, ju_HashMap$AbstractMapIterator, [ju_Iterator], 0, 0, 0, ["$_init_16", $rt_wrapFunction1(ju_HashMap$KeyIterator__init_), "$next", $rt_wrapFunction0(ju_HashMap$KeyIterator_next)],
+nmcm_GameConfig$GameData, 0, jl_Object, [], 1, 0, 0, ["$_init_118", function(var_1, var_2, var_3, var_4, var_5, var_6, var_7, var_8) { nmcm_GameConfig$GameData__init_(this, var_1, var_2, var_3, var_4, var_5, var_6, var_7, var_8); }],
+cmc_MabvexModsScreen$init$lambda$_2_0, 0, jl_Object, [jl_Runnable], 1, 0, 0, ["$_init_106", $rt_wrapFunction1(cmc_MabvexModsScreen$init$lambda$_2_0__init_), "$run", $rt_wrapFunction0(cmc_MabvexModsScreen$init$lambda$_2_0_run)],
+cmc_MabvexModsScreen$init$lambda$_2_1, 0, jl_Object, [jl_Runnable], 1, 0, 0, ["$_init_106", $rt_wrapFunction1(cmc_MabvexModsScreen$init$lambda$_2_1__init_), "$run", $rt_wrapFunction0(cmc_MabvexModsScreen$init$lambda$_2_1_run)],
+otji_JSWrapper, "JSWrapper", 11, jl_Object, [], 17, 0, 0, ["$equals", $rt_wrapFunction1(otji_JSWrapper_equals), "$toString", $rt_wrapFunction0(otji_JSWrapper_toString)],
 ju_OptionalInt, 0, jl_Object, [], 1, 0, 0, ["$orElse", $rt_wrapFunction1(ju_OptionalInt_orElse)],
-ju_HashSet, "HashSet", 1, ju_AbstractSet, [jl_Cloneable, ji_Serializable], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(ju_HashSet__init_0), "$_init_15", $rt_wrapFunction1(ju_HashSet__init_), "$add", $rt_wrapFunction1(ju_HashSet_add), "$contains", $rt_wrapFunction1(ju_HashSet_contains), "$isEmpty", $rt_wrapFunction0(ju_HashSet_isEmpty), "$iterator", $rt_wrapFunction0(ju_HashSet_iterator), "$remove2", $rt_wrapFunction1(ju_HashSet_remove), "$size", $rt_wrapFunction0(ju_HashSet_size)],
+ju_HashSet, "HashSet", 4, ju_AbstractSet, [jl_Cloneable, ji_Serializable], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(ju_HashSet__init_0), "$_init_16", $rt_wrapFunction1(ju_HashSet__init_), "$add", $rt_wrapFunction1(ju_HashSet_add), "$contains", $rt_wrapFunction1(ju_HashSet_contains), "$isEmpty", $rt_wrapFunction0(ju_HashSet_isEmpty), "$iterator", $rt_wrapFunction0(ju_HashSet_iterator), "$remove2", $rt_wrapFunction1(ju_HashSet_remove), "$size", $rt_wrapFunction0(ju_HashSet_size)],
+cmc_MabvexModsScreen$init$lambda$_2_6, 0, jl_Object, [jl_Runnable], 1, 0, 0, ["$_init_106", $rt_wrapFunction1(cmc_MabvexModsScreen$init$lambda$_2_6__init_), "$run", $rt_wrapFunction0(cmc_MabvexModsScreen$init$lambda$_2_6_run)],
 nmcgso_SoundOptionsScreen$disabledButton$lambda$_3_0, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nmcgso_SoundOptionsScreen$disabledButton$lambda$_3_0__init_), "$onPress", $rt_wrapFunction1(nmcgso_SoundOptionsScreen$disabledButton$lambda$_3_0_onPress)],
-jur_MultiLineSOLSet, "MultiLineSOLSet", 2, jur_AbstractSet, [], 0, 0, 0, ["$_init_82", $rt_wrapFunction1(jur_MultiLineSOLSet__init_), "$matches", $rt_wrapFunction3(jur_MultiLineSOLSet_matches), "$hasConsumed", $rt_wrapFunction1(jur_MultiLineSOLSet_hasConsumed), "$getName", $rt_wrapFunction0(jur_MultiLineSOLSet_getName)],
-nmcgsm_JoinMultiplayerScreen, "JoinMultiplayerScreen", 25, nmcgs_Screen, [], 1, 0, 0, ["$_init_58", $rt_wrapFunction1(nmcgsm_JoinMultiplayerScreen__init_), "$init", $rt_wrapFunction0(nmcgsm_JoinMultiplayerScreen_init), "$render", $rt_wrapFunction4(nmcgsm_JoinMultiplayerScreen_render), "$mouseClicked", $rt_wrapFunction3(nmcgsm_JoinMultiplayerScreen_mouseClicked), "$mouseScrolled", $rt_wrapFunction3(nmcgsm_JoinMultiplayerScreen_mouseScrolled), "$keyPressed", $rt_wrapFunction3(nmcgsm_JoinMultiplayerScreen_keyPressed),
+cmc_MabvexModsScreen$init$lambda$_2_7, 0, jl_Object, [jl_Runnable], 1, 0, 0, ["$_init_106", $rt_wrapFunction1(cmc_MabvexModsScreen$init$lambda$_2_7__init_), "$run", $rt_wrapFunction0(cmc_MabvexModsScreen$init$lambda$_2_7_run)],
+cmc_MabvexModsScreen$init$lambda$_2_8, 0, jl_Object, [jl_Runnable], 1, 0, 0, ["$_init_106", $rt_wrapFunction1(cmc_MabvexModsScreen$init$lambda$_2_8__init_), "$run", $rt_wrapFunction0(cmc_MabvexModsScreen$init$lambda$_2_8_run)],
+cmc_MabvexModsScreen$init$lambda$_2_9, 0, jl_Object, [jl_Runnable], 1, 0, 0, ["$_init_106", $rt_wrapFunction1(cmc_MabvexModsScreen$init$lambda$_2_9__init_), "$run", $rt_wrapFunction0(cmc_MabvexModsScreen$init$lambda$_2_9_run)],
+cmc_MabvexModsScreen$init$lambda$_2_2, 0, jl_Object, [jl_Runnable], 1, 0, 0, ["$_init_106", $rt_wrapFunction1(cmc_MabvexModsScreen$init$lambda$_2_2__init_), "$run", $rt_wrapFunction0(cmc_MabvexModsScreen$init$lambda$_2_2_run)],
+cmc_MabvexModsScreen$init$lambda$_2_3, 0, jl_Object, [jl_Runnable], 1, 0, 0, ["$_init_106", $rt_wrapFunction1(cmc_MabvexModsScreen$init$lambda$_2_3__init_), "$run", $rt_wrapFunction0(cmc_MabvexModsScreen$init$lambda$_2_3_run)],
+cmc_MabvexModsScreen$init$lambda$_2_4, 0, jl_Object, [jl_Runnable], 1, 0, 0, ["$_init_106", $rt_wrapFunction1(cmc_MabvexModsScreen$init$lambda$_2_4__init_), "$run", $rt_wrapFunction0(cmc_MabvexModsScreen$init$lambda$_2_4_run)],
+cmc_MabvexModsScreen$init$lambda$_2_5, 0, jl_Object, [jl_Runnable], 1, 0, 0, ["$_init_106", $rt_wrapFunction1(cmc_MabvexModsScreen$init$lambda$_2_5__init_), "$run", $rt_wrapFunction0(cmc_MabvexModsScreen$init$lambda$_2_5_run)],
+jur_MultiLineSOLSet, "MultiLineSOLSet", 5, jur_AbstractSet, [], 0, 0, 0, ["$_init_85", $rt_wrapFunction1(jur_MultiLineSOLSet__init_), "$matches", $rt_wrapFunction3(jur_MultiLineSOLSet_matches), "$hasConsumed", $rt_wrapFunction1(jur_MultiLineSOLSet_hasConsumed), "$getName", $rt_wrapFunction0(jur_MultiLineSOLSet_getName)],
+nmcgsm_JoinMultiplayerScreen, "JoinMultiplayerScreen", 28, nmcgs_Screen, [], 1, 0, 0, ["$_init_30", $rt_wrapFunction1(nmcgsm_JoinMultiplayerScreen__init_), "$init", $rt_wrapFunction0(nmcgsm_JoinMultiplayerScreen_init), "$render", $rt_wrapFunction4(nmcgsm_JoinMultiplayerScreen_render), "$mouseClicked", $rt_wrapFunction3(nmcgsm_JoinMultiplayerScreen_mouseClicked), "$mouseScrolled", $rt_wrapFunction3(nmcgsm_JoinMultiplayerScreen_mouseScrolled), "$keyPressed", $rt_wrapFunction3(nmcgsm_JoinMultiplayerScreen_keyPressed),
 "$onClose", $rt_wrapFunction0(nmcgsm_JoinMultiplayerScreen_onClose), "$isPauseScreen", $rt_wrapFunction0(nmcgsm_JoinMultiplayerScreen_isPauseScreen)],
 jur_AbstractCharClass$LazyLower, 0, jur_AbstractCharClass$LazyCharClass, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_AbstractCharClass$LazyLower__init_), "$computeValue", $rt_wrapFunction0(jur_AbstractCharClass$LazyLower_computeValue)],
 oti_AsyncCallback, 0, jl_Object, [], 1537, 0, 0, 0,
-ju_IllegalFormatConversionException, "IllegalFormatConversionException", 1, ju_IllegalFormatException, [], 1, 0, 0, ["$_init_136", $rt_wrapFunction2(ju_IllegalFormatConversionException__init_0)],
-jt_DecimalFormat$PercentField, "DecimalFormat$PercentField", 3, jl_Object, [jt_DecimalFormat$FormatField], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jt_DecimalFormat$PercentField__init_), "$render0", $rt_wrapFunction2(jt_DecimalFormat$PercentField_render), "$equals", $rt_wrapFunction1(jt_DecimalFormat$PercentField_equals)],
-jur_AbstractCharClass$LazyJavaTitleCase, 0, jur_AbstractCharClass$LazyCharClass, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_AbstractCharClass$LazyJavaTitleCase__init_), "$computeValue", $rt_wrapFunction0(jur_AbstractCharClass$LazyJavaTitleCase_computeValue)],
-jur_PreviousMatch, "PreviousMatch", 2, jur_AbstractSet, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_PreviousMatch__init_), "$matches", $rt_wrapFunction3(jur_PreviousMatch_matches), "$hasConsumed", $rt_wrapFunction1(jur_PreviousMatch_hasConsumed), "$getName", $rt_wrapFunction0(jur_PreviousMatch_getName)],
+ju_IllegalFormatConversionException, "IllegalFormatConversionException", 4, ju_IllegalFormatException, [], 1, 0, 0, ["$_init_140", $rt_wrapFunction2(ju_IllegalFormatConversionException__init_0)],
+jt_DecimalFormat$PercentField, "DecimalFormat$PercentField", 6, jl_Object, [jt_DecimalFormat$FormatField], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jt_DecimalFormat$PercentField__init_), "$render0", $rt_wrapFunction2(jt_DecimalFormat$PercentField_render), "$equals", $rt_wrapFunction1(jt_DecimalFormat$PercentField_equals)]]);
+$rt_metadata([jur_AbstractCharClass$LazyJavaTitleCase, 0, jur_AbstractCharClass$LazyCharClass, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_AbstractCharClass$LazyJavaTitleCase__init_), "$computeValue", $rt_wrapFunction0(jur_AbstractCharClass$LazyJavaTitleCase_computeValue)],
+jur_PreviousMatch, "PreviousMatch", 5, jur_AbstractSet, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_PreviousMatch__init_), "$matches", $rt_wrapFunction3(jur_PreviousMatch_matches), "$hasConsumed", $rt_wrapFunction1(jur_PreviousMatch_hasConsumed), "$getName", $rt_wrapFunction0(jur_PreviousMatch_getName)],
 nlevit_MainClass, 0, jl_Object, [], 1, 0, () => nlevit_MainClass_$callClinit(), 0,
-jur_NonCapFSet, "NonCapFSet", 2, jur_FSet, [], 0, 0, 0, ["$_init_5", $rt_wrapFunction1(jur_NonCapFSet__init_), "$matches", $rt_wrapFunction3(jur_NonCapFSet_matches), "$getName", $rt_wrapFunction0(jur_NonCapFSet_getName), "$hasConsumed", $rt_wrapFunction1(jur_NonCapFSet_hasConsumed)],
-nmwi_Items$Item, "Items$Item", 15, jl_Object, [], 17, 0, 0, ["$_init_118", $rt_wrapFunction4(nmwi_Items$Item__init_)],
-nlev_EaglerCraft$createMinecraftInstance$lambda$_5_0, "EaglerCraft$createMinecraftInstance$lambda$_5_0", 30, jl_Object, [nlev_EaglerCraft$ThrowingRunnable], 1, 0, 0, ["$_init_117", $rt_wrapFunction1(nlev_EaglerCraft$createMinecraftInstance$lambda$_5_0__init_), "$run", $rt_wrapFunction0(nlev_EaglerCraft$createMinecraftInstance$lambda$_5_0_run)],
-jur_UCISupplCharSet, "UCISupplCharSet", 2, jur_LeafSet, [], 0, 0, 0, ["$_init_5", $rt_wrapFunction1(jur_UCISupplCharSet__init_), "$accepts", $rt_wrapFunction2(jur_UCISupplCharSet_accepts), "$getName", $rt_wrapFunction0(jur_UCISupplCharSet_getName)],
+jur_NonCapFSet, "NonCapFSet", 5, jur_FSet, [], 0, 0, 0, ["$_init_5", $rt_wrapFunction1(jur_NonCapFSet__init_), "$matches", $rt_wrapFunction3(jur_NonCapFSet_matches), "$getName", $rt_wrapFunction0(jur_NonCapFSet_getName), "$hasConsumed", $rt_wrapFunction1(jur_NonCapFSet_hasConsumed)],
+nmwi_Items$Item, "Items$Item", 18, jl_Object, [], 17, 0, 0, ["$_init_122", $rt_wrapFunction4(nmwi_Items$Item__init_)],
+nlev_EaglerCraft$createMinecraftInstance$lambda$_5_0, "EaglerCraft$createMinecraftInstance$lambda$_5_0", 33, jl_Object, [nlev_EaglerCraft$ThrowingRunnable], 1, 0, 0, ["$_init_121", $rt_wrapFunction1(nlev_EaglerCraft$createMinecraftInstance$lambda$_5_0__init_), "$run", $rt_wrapFunction0(nlev_EaglerCraft$createMinecraftInstance$lambda$_5_0_run)],
+jur_UCISupplCharSet, "UCISupplCharSet", 5, jur_LeafSet, [], 0, 0, 0, ["$_init_5", $rt_wrapFunction1(jur_UCISupplCharSet__init_), "$accepts", $rt_wrapFunction2(jur_UCISupplCharSet_accepts), "$getName", $rt_wrapFunction0(jur_UCISupplCharSet_getName)],
 jl_System, 0, jl_Object, [], 17, 0, 0, 0,
 jm_Conversion, 0, jl_Object, [], 0, 0, () => jm_Conversion_$callClinit(), 0,
-nmcgs_ConfirmScreen$init$lambda$_1_1, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_38", $rt_wrapFunction1(nmcgs_ConfirmScreen$init$lambda$_1_1__init_), "$onPress", $rt_wrapFunction1(nmcgs_ConfirmScreen$init$lambda$_1_1_onPress)],
-nlevi_PlatformRuntime$registerOrientationChangeListener$lambda$_57_0, "PlatformRuntime$registerOrientationChangeListener$lambda$_57_0", 31, jl_Object, [nlevi_PlatformRuntime$SimpleCallback], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformRuntime$registerOrientationChangeListener$lambda$_57_0__init_), "$call0", $rt_wrapFunction0(nlevi_PlatformRuntime$registerOrientationChangeListener$lambda$_57_0_call)],
+nmcgs_ConfirmScreen$init$lambda$_1_1, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_43", $rt_wrapFunction1(nmcgs_ConfirmScreen$init$lambda$_1_1__init_), "$onPress", $rt_wrapFunction1(nmcgs_ConfirmScreen$init$lambda$_1_1_onPress)],
+nlevi_PlatformRuntime$registerOrientationChangeListener$lambda$_57_0, "PlatformRuntime$registerOrientationChangeListener$lambda$_57_0", 34, jl_Object, [nlevi_PlatformRuntime$SimpleCallback], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformRuntime$registerOrientationChangeListener$lambda$_57_0__init_), "$call0", $rt_wrapFunction0(nlevi_PlatformRuntime$registerOrientationChangeListener$lambda$_57_0_call)],
 jur_AbstractCharClass$LazyRange, 0, jur_AbstractCharClass$LazyCharClass, [], 0, 0, 0, ["$_init_4", $rt_wrapFunction2(jur_AbstractCharClass$LazyRange__init_0), "$computeValue", $rt_wrapFunction0(jur_AbstractCharClass$LazyRange_computeValue)],
-nlevi_PlatformInput$registerWheelListener$lambda$_7_0, "PlatformInput$registerWheelListener$lambda$_7_0", 31, jl_Object, [nlevi_PlatformInput$WheelCallback], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformInput$registerWheelListener$lambda$_7_0__init_), "$call7", $rt_wrapFunction1(nlevi_PlatformInput$registerWheelListener$lambda$_7_0_call)],
+nlevi_PlatformInput$registerWheelListener$lambda$_7_0, "PlatformInput$registerWheelListener$lambda$_7_0", 34, jl_Object, [nlevi_PlatformInput$WheelCallback], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformInput$registerWheelListener$lambda$_7_0__init_), "$call7", $rt_wrapFunction1(nlevi_PlatformInput$registerWheelListener$lambda$_7_0_call)],
 jur_AbstractCharClass$LazyXDigit, 0, jur_AbstractCharClass$LazyCharClass, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_AbstractCharClass$LazyXDigit__init_), "$computeValue", $rt_wrapFunction0(jur_AbstractCharClass$LazyXDigit_computeValue)],
 jur_Matcher, 0, jl_Object, [jur_MatchResult], 17, 0, 0, ["$appendReplacement", $rt_wrapFunction2(jur_Matcher_appendReplacement), "$reset1", $rt_wrapFunction0(jur_Matcher_reset), "$appendTail", $rt_wrapFunction1(jur_Matcher_appendTail), "$replaceAll0", $rt_wrapFunction1(jur_Matcher_replaceAll), "$group", $rt_wrapFunction1(jur_Matcher_group), "$find1", $rt_wrapFunction1(jur_Matcher_find), "$find0", $rt_wrapFunction0(jur_Matcher_find0), "$start", $rt_wrapFunction1(jur_Matcher_start0), "$end", $rt_wrapFunction1(jur_Matcher_end0),
-"$start0", $rt_wrapFunction0(jur_Matcher_start), "$end0", $rt_wrapFunction0(jur_Matcher_end), "$hasTransparentBounds", $rt_wrapFunction0(jur_Matcher_hasTransparentBounds), "$_init_73", $rt_wrapFunction2(jur_Matcher__init_)]]);
-$rt_metadata([jur_DotAllSet, "DotAllSet", 2, jur_JointSet, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_DotAllSet__init_), "$matches", $rt_wrapFunction3(jur_DotAllSet_matches), "$getName", $rt_wrapFunction0(jur_DotAllSet_getName), "$setNext", $rt_wrapFunction1(jur_DotAllSet_setNext), "$getType", $rt_wrapFunction0(jur_DotAllSet_getType), "$hasConsumed", $rt_wrapFunction1(jur_DotAllSet_hasConsumed)],
+"$start0", $rt_wrapFunction0(jur_Matcher_start), "$end0", $rt_wrapFunction0(jur_Matcher_end), "$hasTransparentBounds", $rt_wrapFunction0(jur_Matcher_hasTransparentBounds), "$_init_76", $rt_wrapFunction2(jur_Matcher__init_)],
+jur_DotAllSet, "DotAllSet", 5, jur_JointSet, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_DotAllSet__init_), "$matches", $rt_wrapFunction3(jur_DotAllSet_matches), "$getName", $rt_wrapFunction0(jur_DotAllSet_getName), "$setNext", $rt_wrapFunction1(jur_DotAllSet_setNext), "$getType", $rt_wrapFunction0(jur_DotAllSet_getType), "$hasConsumed", $rt_wrapFunction1(jur_DotAllSet_hasConsumed)],
 jt_FieldPosition, 0, jl_Object, [], 1, 0, 0, ["$_init_5", $rt_wrapFunction1(jt_FieldPosition__init_)],
-jur_AbstractCharClass$LazyJavaLowerCase$1, "AbstractCharClass$LazyJavaLowerCase$1", 2, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_102", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaLowerCase$1__init_), "$contains1", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaLowerCase$1_contains)],
-nmcgs_ConfirmScreen$init$lambda$_1_0, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_38", $rt_wrapFunction1(nmcgs_ConfirmScreen$init$lambda$_1_0__init_), "$onPress", $rt_wrapFunction1(nmcgs_ConfirmScreen$init$lambda$_1_0_onPress)],
-nmcgso_KeyBindsScreen, "KeyBindsScreen", 23, nmcgs_Screen, [], 1, 0, 0, ["$_init_63", $rt_wrapFunction2(nmcgso_KeyBindsScreen__init_), "$init", $rt_wrapFunction0(nmcgso_KeyBindsScreen_init), "$render", $rt_wrapFunction4(nmcgso_KeyBindsScreen_render), "$mouseClicked", $rt_wrapFunction3(nmcgso_KeyBindsScreen_mouseClicked), "$mouseScrolled", $rt_wrapFunction3(nmcgso_KeyBindsScreen_mouseScrolled), "$keyPressed", $rt_wrapFunction3(nmcgso_KeyBindsScreen_keyPressed), "$onClose", $rt_wrapFunction0(nmcgso_KeyBindsScreen_onClose),
+jur_AbstractCharClass$LazyJavaLowerCase$1, "AbstractCharClass$LazyJavaLowerCase$1", 5, jur_AbstractCharClass, [], 0, 0, 0, ["$_init_105", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaLowerCase$1__init_), "$contains1", $rt_wrapFunction1(jur_AbstractCharClass$LazyJavaLowerCase$1_contains)],
+nmcgs_ConfirmScreen$init$lambda$_1_0, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_43", $rt_wrapFunction1(nmcgs_ConfirmScreen$init$lambda$_1_0__init_), "$onPress", $rt_wrapFunction1(nmcgs_ConfirmScreen$init$lambda$_1_0_onPress)],
+nmcgso_KeyBindsScreen, "KeyBindsScreen", 26, nmcgs_Screen, [], 1, 0, 0, ["$_init_66", $rt_wrapFunction2(nmcgso_KeyBindsScreen__init_), "$init", $rt_wrapFunction0(nmcgso_KeyBindsScreen_init), "$render", $rt_wrapFunction4(nmcgso_KeyBindsScreen_render), "$mouseClicked", $rt_wrapFunction3(nmcgso_KeyBindsScreen_mouseClicked), "$mouseScrolled", $rt_wrapFunction3(nmcgso_KeyBindsScreen_mouseScrolled), "$keyPressed", $rt_wrapFunction3(nmcgso_KeyBindsScreen_keyPressed), "$onClose", $rt_wrapFunction0(nmcgso_KeyBindsScreen_onClose),
 "$isPauseScreen", $rt_wrapFunction0(nmcgso_KeyBindsScreen_isPauseScreen)],
 jl_Object$monitorExit$lambda$_8_1, 0, jl_Object, [otp_PlatformRunnable], 1, 0, 0, ["$_init_2", $rt_wrapFunction1(jl_Object$monitorExit$lambda$_8_1__init_), "$run", $rt_wrapFunction0(jl_Object$monitorExit$lambda$_8_1_run)],
-jur_UCISupplRangeSet, "UCISupplRangeSet", 2, jur_SupplRangeSet, [], 0, 0, 0, ["$_init_84", $rt_wrapFunction1(jur_UCISupplRangeSet__init_), "$contains1", $rt_wrapFunction1(jur_UCISupplRangeSet_contains), "$getName", $rt_wrapFunction0(jur_UCISupplRangeSet_getName)],
+jur_UCISupplRangeSet, "UCISupplRangeSet", 5, jur_SupplRangeSet, [], 0, 0, 0, ["$_init_87", $rt_wrapFunction1(jur_UCISupplRangeSet__init_), "$contains1", $rt_wrapFunction1(jur_UCISupplRangeSet_contains), "$getName", $rt_wrapFunction0(jur_UCISupplRangeSet_getName)],
 jur_AbstractCharClass$LazyJavaUpperCase, 0, jur_AbstractCharClass$LazyCharClass, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_AbstractCharClass$LazyJavaUpperCase__init_), "$computeValue", $rt_wrapFunction0(jur_AbstractCharClass$LazyJavaUpperCase_computeValue)],
-ju_DuplicateFormatFlagsException, "DuplicateFormatFlagsException", 1, ju_IllegalFormatException, [], 1, 0, 0, ["$_init_", $rt_wrapFunction1(ju_DuplicateFormatFlagsException__init_)],
-jur_HangulDecomposedCharSet, "HangulDecomposedCharSet", 2, jur_JointSet, [], 0, 0, 0, ["$_init_77", $rt_wrapFunction2(jur_HangulDecomposedCharSet__init_), "$setNext", $rt_wrapFunction1(jur_HangulDecomposedCharSet_setNext), "$getName", $rt_wrapFunction0(jur_HangulDecomposedCharSet_getName), "$matches", $rt_wrapFunction3(jur_HangulDecomposedCharSet_matches), "$first", $rt_wrapFunction1(jur_HangulDecomposedCharSet_first), "$hasConsumed", $rt_wrapFunction1(jur_HangulDecomposedCharSet_hasConsumed)],
-nmcgsi_CraftingTableScreen, "CraftingTableScreen", 24, nmcgs_Screen, [], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nmcgsi_CraftingTableScreen__init_), "$init", $rt_wrapFunction0(nmcgsi_CraftingTableScreen_init), "$getCraftingContainer", $rt_wrapFunction0(nmcgsi_CraftingTableScreen_getCraftingContainer), "$onClose", $rt_wrapFunction0(nmcgsi_CraftingTableScreen_onClose), "$render", $rt_wrapFunction4(nmcgsi_CraftingTableScreen_render), "$mouseClicked", $rt_wrapFunction3(nmcgsi_CraftingTableScreen_mouseClicked), "$mouseMoved",
+ju_DuplicateFormatFlagsException, "DuplicateFormatFlagsException", 4, ju_IllegalFormatException, [], 1, 0, 0, ["$_init_", $rt_wrapFunction1(ju_DuplicateFormatFlagsException__init_)],
+jur_HangulDecomposedCharSet, "HangulDecomposedCharSet", 5, jur_JointSet, [], 0, 0, 0, ["$_init_80", $rt_wrapFunction2(jur_HangulDecomposedCharSet__init_), "$setNext", $rt_wrapFunction1(jur_HangulDecomposedCharSet_setNext), "$getName", $rt_wrapFunction0(jur_HangulDecomposedCharSet_getName), "$matches", $rt_wrapFunction3(jur_HangulDecomposedCharSet_matches), "$first", $rt_wrapFunction1(jur_HangulDecomposedCharSet_first), "$hasConsumed", $rt_wrapFunction1(jur_HangulDecomposedCharSet_hasConsumed)],
+nmcgsi_CraftingTableScreen, "CraftingTableScreen", 27, nmcgs_Screen, [], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nmcgsi_CraftingTableScreen__init_), "$init", $rt_wrapFunction0(nmcgsi_CraftingTableScreen_init), "$getCraftingContainer", $rt_wrapFunction0(nmcgsi_CraftingTableScreen_getCraftingContainer), "$onClose", $rt_wrapFunction0(nmcgsi_CraftingTableScreen_onClose), "$render", $rt_wrapFunction4(nmcgsi_CraftingTableScreen_render), "$mouseClicked", $rt_wrapFunction3(nmcgsi_CraftingTableScreen_mouseClicked), "$mouseMoved",
 $rt_wrapFunction2(nmcgsi_CraftingTableScreen_mouseMoved), "$keyPressed", $rt_wrapFunction3(nmcgsi_CraftingTableScreen_keyPressed), "$isPauseScreen", $rt_wrapFunction0(nmcgsi_CraftingTableScreen_isPauseScreen)],
-nmcgso_SoundOptionsScreen$init$lambda$_1_13, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_106", $rt_wrapFunction1(nmcgso_SoundOptionsScreen$init$lambda$_1_13__init_), "$onPress", $rt_wrapFunction1(nmcgso_SoundOptionsScreen$init$lambda$_1_13_onPress)],
+nmcgso_SoundOptionsScreen$init$lambda$_1_13, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_110", $rt_wrapFunction1(nmcgso_SoundOptionsScreen$init$lambda$_1_13__init_), "$onPress", $rt_wrapFunction1(nmcgso_SoundOptionsScreen$init$lambda$_1_13_onPress)],
 jur_AbstractCharClass$LazyPunct, 0, jur_AbstractCharClass$LazyCharClass, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_AbstractCharClass$LazyPunct__init_), "$computeValue", $rt_wrapFunction0(jur_AbstractCharClass$LazyPunct_computeValue)],
-ju_MissingFormatWidthException, "MissingFormatWidthException", 1, ju_IllegalFormatException, [], 1, 0, 0, ["$_init_", $rt_wrapFunction1(ju_MissingFormatWidthException__init_0)],
-nmcr_LevelRenderer, 0, jl_Object, [], 1, 0, () => nmcr_LevelRenderer_$callClinit(), ["$_init_46", $rt_wrapFunction1(nmcr_LevelRenderer__init_), "$renderLevel", function(var_1, var_2, var_3, var_4, var_5, var_6, var_7, var_8, var_9) { nmcr_LevelRenderer_renderLevel(this, var_1, var_2, var_3, var_4, var_5, var_6, var_7, var_8, var_9); }, "$renderDestroyProgress", function(var_1, var_2, var_3, var_4, var_5) { nmcr_LevelRenderer_renderDestroyProgress(this, var_1, var_2, var_3, var_4, var_5); }, "$renderHitOutline",
+ju_MissingFormatWidthException, "MissingFormatWidthException", 4, ju_IllegalFormatException, [], 1, 0, 0, ["$_init_", $rt_wrapFunction1(ju_MissingFormatWidthException__init_0)],
+nmcr_LevelRenderer, 0, jl_Object, [], 1, 0, () => nmcr_LevelRenderer_$callClinit(), ["$_init_51", $rt_wrapFunction1(nmcr_LevelRenderer__init_), "$renderLevel", function(var_1, var_2, var_3, var_4, var_5, var_6, var_7, var_8, var_9) { nmcr_LevelRenderer_renderLevel(this, var_1, var_2, var_3, var_4, var_5, var_6, var_7, var_8, var_9); }, "$renderDestroyProgress", function(var_1, var_2, var_3, var_4, var_5) { nmcr_LevelRenderer_renderDestroyProgress(this, var_1, var_2, var_3, var_4, var_5); }, "$renderHitOutline",
 $rt_wrapFunction4(nmcr_LevelRenderer_renderHitOutline), "$debugMeshJson", $rt_wrapFunction3(nmcr_LevelRenderer_debugMeshJson)],
-nmcgso_SoundOptionsScreen$init$lambda$_1_12, 0, jl_Object, [nmcgc_CycleButton$OnValueChange], 1, 0, 0, ["$_init_106", $rt_wrapFunction1(nmcgso_SoundOptionsScreen$init$lambda$_1_12__init_), "$onChange", $rt_wrapFunction2(nmcgso_SoundOptionsScreen$init$lambda$_1_12_onChange)],
+nmcgso_SoundOptionsScreen$init$lambda$_1_12, 0, jl_Object, [nmcgc_CycleButton$OnValueChange], 1, 0, 0, ["$_init_110", $rt_wrapFunction1(nmcgso_SoundOptionsScreen$init$lambda$_1_12__init_), "$onChange", $rt_wrapFunction2(nmcgso_SoundOptionsScreen$init$lambda$_1_12_onChange)],
 nlevit_ClientMain, 0, jl_Object, [], 1, 0, () => nlevit_ClientMain_$callClinit(), 0,
-nmcgso_SoundOptionsScreen$init$lambda$_1_11, 0, jl_Object, [nmcgc_CycleButton$OnValueChange], 1, 0, 0, ["$_init_106", $rt_wrapFunction1(nmcgso_SoundOptionsScreen$init$lambda$_1_11__init_), "$onChange", $rt_wrapFunction2(nmcgso_SoundOptionsScreen$init$lambda$_1_11_onChange)],
+nmcgso_SoundOptionsScreen$init$lambda$_1_11, 0, jl_Object, [nmcgc_CycleButton$OnValueChange], 1, 0, 0, ["$_init_110", $rt_wrapFunction1(nmcgso_SoundOptionsScreen$init$lambda$_1_11__init_), "$onChange", $rt_wrapFunction2(nmcgso_SoundOptionsScreen$init$lambda$_1_11_onChange)],
 nmcgso_SoundOptionsScreen$init$lambda$_1_10, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nmcgso_SoundOptionsScreen$init$lambda$_1_10__init_), "$onPress", $rt_wrapFunction1(nmcgso_SoundOptionsScreen$init$lambda$_1_10_onPress)],
 jm_Multiplication, 0, jl_Object, [], 0, 0, () => jm_Multiplication_$callClinit(), 0,
-jur_WordBoundary, "WordBoundary", 2, jur_AbstractSet, [], 0, 0, 0, ["$_init_39", $rt_wrapFunction1(jur_WordBoundary__init_), "$matches", $rt_wrapFunction3(jur_WordBoundary_matches), "$hasConsumed", $rt_wrapFunction1(jur_WordBoundary_hasConsumed), "$getName", $rt_wrapFunction0(jur_WordBoundary_getName)],
+jur_WordBoundary, "WordBoundary", 5, jur_AbstractSet, [], 0, 0, 0, ["$_init_44", $rt_wrapFunction1(jur_WordBoundary__init_), "$matches", $rt_wrapFunction3(jur_WordBoundary_matches), "$hasConsumed", $rt_wrapFunction1(jur_WordBoundary_hasConsumed), "$getName", $rt_wrapFunction0(jur_WordBoundary_getName)],
 jur_AbstractCharClass$LazySpace, 0, jur_AbstractCharClass$LazyCharClass, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_AbstractCharClass$LazySpace__init_), "$computeValue", $rt_wrapFunction0(jur_AbstractCharClass$LazySpace_computeValue)],
 otrf_VirtualFileSystemProvider, 0, jl_Object, [], 17, 0, 0, 0,
-ju_HashMap$1, 0, ju_AbstractSet, [], 0, 0, 0, ["$_init_15", $rt_wrapFunction1(ju_HashMap$1__init_), "$iterator", $rt_wrapFunction0(ju_HashMap$1_iterator)],
-nlevi_PlatformInput, "PlatformInput", 31, jl_Object, [], 1, [0,0,0], () => nlevi_PlatformInput_$callClinit(), 0,
-nmcgsi_CreativeModeInventoryScreen, "CreativeModeInventoryScreen", 24, nmcgs_Screen, [], 1, 0, () => nmcgsi_CreativeModeInventoryScreen_$callClinit(), ["$_init_0", $rt_wrapFunction0(nmcgsi_CreativeModeInventoryScreen__init_), "$init", $rt_wrapFunction0(nmcgsi_CreativeModeInventoryScreen_init), "$render", $rt_wrapFunction4(nmcgsi_CreativeModeInventoryScreen_render), "$mouseClicked", $rt_wrapFunction3(nmcgsi_CreativeModeInventoryScreen_mouseClicked), "$mouseScrolled", $rt_wrapFunction3(nmcgsi_CreativeModeInventoryScreen_mouseScrolled),
+ju_HashMap$1, 0, ju_AbstractSet, [], 0, 0, 0, ["$_init_16", $rt_wrapFunction1(ju_HashMap$1__init_), "$iterator", $rt_wrapFunction0(ju_HashMap$1_iterator)],
+nlevi_PlatformInput, "PlatformInput", 34, jl_Object, [], 1, [0,0,0], () => nlevi_PlatformInput_$callClinit(), 0,
+nmcgsi_CreativeModeInventoryScreen, "CreativeModeInventoryScreen", 27, nmcgs_Screen, [], 1, 0, () => nmcgsi_CreativeModeInventoryScreen_$callClinit(), ["$_init_0", $rt_wrapFunction0(nmcgsi_CreativeModeInventoryScreen__init_), "$init", $rt_wrapFunction0(nmcgsi_CreativeModeInventoryScreen_init), "$render", $rt_wrapFunction4(nmcgsi_CreativeModeInventoryScreen_render), "$mouseClicked", $rt_wrapFunction3(nmcgsi_CreativeModeInventoryScreen_mouseClicked), "$mouseScrolled", $rt_wrapFunction3(nmcgsi_CreativeModeInventoryScreen_mouseScrolled),
 "$mouseMoved", $rt_wrapFunction2(nmcgsi_CreativeModeInventoryScreen_mouseMoved), "$keyPressed", $rt_wrapFunction3(nmcgsi_CreativeModeInventoryScreen_keyPressed), "$isPauseScreen", $rt_wrapFunction0(nmcgsi_CreativeModeInventoryScreen_isPauseScreen)],
 jl_Double, 0, jl_Number, [jl_Comparable], 1, 0, () => jl_Double_$callClinit(), 0,
 jm_Elementary, 0, jl_Object, [], 0, 0, 0, 0,
-nmcgs_SelectWorldScreen$init$lambda$_1_0, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_132", $rt_wrapFunction1(nmcgs_SelectWorldScreen$init$lambda$_1_0__init_), "$onPress", $rt_wrapFunction1(nmcgs_SelectWorldScreen$init$lambda$_1_0_onPress)],
-nmcgs_SelectWorldScreen$init$lambda$_1_1, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_132", $rt_wrapFunction1(nmcgs_SelectWorldScreen$init$lambda$_1_1__init_), "$onPress", $rt_wrapFunction1(nmcgs_SelectWorldScreen$init$lambda$_1_1_onPress)],
+nmcgs_SelectWorldScreen$init$lambda$_1_0, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_136", $rt_wrapFunction1(nmcgs_SelectWorldScreen$init$lambda$_1_0__init_), "$onPress", $rt_wrapFunction1(nmcgs_SelectWorldScreen$init$lambda$_1_0_onPress)],
+nmcgs_SelectWorldScreen$init$lambda$_1_1, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_136", $rt_wrapFunction1(nmcgs_SelectWorldScreen$init$lambda$_1_1__init_), "$onPress", $rt_wrapFunction1(nmcgs_SelectWorldScreen$init$lambda$_1_1_onPress)],
 nmcgs_SelectWorldScreen$init$lambda$_1_2, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nmcgs_SelectWorldScreen$init$lambda$_1_2__init_), "$onPress", $rt_wrapFunction1(nmcgs_SelectWorldScreen$init$lambda$_1_2_onPress)],
-nmcgs_SelectWorldScreen$init$lambda$_1_3, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_132", $rt_wrapFunction1(nmcgs_SelectWorldScreen$init$lambda$_1_3__init_), "$onPress", $rt_wrapFunction1(nmcgs_SelectWorldScreen$init$lambda$_1_3_onPress)],
+nmcgs_SelectWorldScreen$init$lambda$_1_3, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_136", $rt_wrapFunction1(nmcgs_SelectWorldScreen$init$lambda$_1_3__init_), "$onPress", $rt_wrapFunction1(nmcgs_SelectWorldScreen$init$lambda$_1_3_onPress)],
+cmc_MabvexOptionsScreen$init$lambda$_3_0, 0, jl_Object, [jl_Runnable], 1, 0, 0, ["$_init_29", $rt_wrapFunction1(cmc_MabvexOptionsScreen$init$lambda$_3_0__init_), "$run", $rt_wrapFunction0(cmc_MabvexOptionsScreen$init$lambda$_3_0_run)],
 nmcgs_SelectWorldScreen$init$lambda$_1_4, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nmcgs_SelectWorldScreen$init$lambda$_1_4__init_), "$onPress", $rt_wrapFunction1(nmcgs_SelectWorldScreen$init$lambda$_1_4_onPress)],
-nmcgs_SelectWorldScreen$init$lambda$_1_5, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_132", $rt_wrapFunction1(nmcgs_SelectWorldScreen$init$lambda$_1_5__init_), "$onPress", $rt_wrapFunction1(nmcgs_SelectWorldScreen$init$lambda$_1_5_onPress)],
-nmcgso_AccessibilityOptionsScreen$MenuBackgroundBlurrinessSlider, "AccessibilityOptionsScreen$MenuBackgroundBlurrinessSlider", 23, nmcgc_AbstractSliderButton, [], 0, 0, 0, ["$_init_59", function(var_1, var_2, var_3, var_4, var_5) { nmcgso_AccessibilityOptionsScreen$MenuBackgroundBlurrinessSlider__init_(this, var_1, var_2, var_3, var_4, var_5); }, "$displayString", $rt_wrapFunction0(nmcgso_AccessibilityOptionsScreen$MenuBackgroundBlurrinessSlider_displayString), "$applyValue", $rt_wrapFunction0(nmcgso_AccessibilityOptionsScreen$MenuBackgroundBlurrinessSlider_applyValue),
+cmc_MabvexOptionsScreen$init$lambda$_3_1, 0, jl_Object, [jl_Runnable], 1, 0, 0, ["$_init_29", $rt_wrapFunction1(cmc_MabvexOptionsScreen$init$lambda$_3_1__init_), "$run", $rt_wrapFunction0(cmc_MabvexOptionsScreen$init$lambda$_3_1_run)]]);
+$rt_metadata([nmcgs_SelectWorldScreen$init$lambda$_1_5, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_136", $rt_wrapFunction1(nmcgs_SelectWorldScreen$init$lambda$_1_5__init_), "$onPress", $rt_wrapFunction1(nmcgs_SelectWorldScreen$init$lambda$_1_5_onPress)],
+nmcgso_AccessibilityOptionsScreen$MenuBackgroundBlurrinessSlider, "AccessibilityOptionsScreen$MenuBackgroundBlurrinessSlider", 26, nmcgc_AbstractSliderButton, [], 0, 0, 0, ["$_init_62", function(var_1, var_2, var_3, var_4, var_5) { nmcgso_AccessibilityOptionsScreen$MenuBackgroundBlurrinessSlider__init_(this, var_1, var_2, var_3, var_4, var_5); }, "$displayString", $rt_wrapFunction0(nmcgso_AccessibilityOptionsScreen$MenuBackgroundBlurrinessSlider_displayString), "$applyValue", $rt_wrapFunction0(nmcgso_AccessibilityOptionsScreen$MenuBackgroundBlurrinessSlider_applyValue),
 "$getTelemetryId", $rt_wrapFunction0(nmcgso_AccessibilityOptionsScreen$MenuBackgroundBlurrinessSlider_getTelemetryId)],
 cmc_CleanHudRenderer, 0, jl_Object, [], 1, 0, 0, 0,
+cmc_MabvexOptionsScreen$init$lambda$_3_4, 0, jl_Object, [jl_Runnable], 1, 0, 0, ["$_init_29", $rt_wrapFunction1(cmc_MabvexOptionsScreen$init$lambda$_3_4__init_), "$run", $rt_wrapFunction0(cmc_MabvexOptionsScreen$init$lambda$_3_4_run)],
+cmc_MabvexOptionsScreen$init$lambda$_3_5, 0, jl_Object, [jl_Runnable], 1, 0, 0, ["$_init_29", $rt_wrapFunction1(cmc_MabvexOptionsScreen$init$lambda$_3_5__init_), "$run", $rt_wrapFunction0(cmc_MabvexOptionsScreen$init$lambda$_3_5_run)],
+cmc_MabvexOptionsScreen$init$lambda$_3_2, 0, jl_Object, [jl_Runnable], 1, 0, 0, ["$_init_29", $rt_wrapFunction1(cmc_MabvexOptionsScreen$init$lambda$_3_2__init_), "$run", $rt_wrapFunction0(cmc_MabvexOptionsScreen$init$lambda$_3_2_run)],
+cmc_MabvexOptionsScreen$init$lambda$_3_3, 0, jl_Object, [jl_Runnable], 1, 0, 0, ["$_init_29", $rt_wrapFunction1(cmc_MabvexOptionsScreen$init$lambda$_3_3__init_), "$run", $rt_wrapFunction0(cmc_MabvexOptionsScreen$init$lambda$_3_3_run)],
+cmc_MabvexOptionsScreen$init$lambda$_3_8, 0, jl_Object, [jl_Runnable], 1, 0, 0, ["$_init_29", $rt_wrapFunction1(cmc_MabvexOptionsScreen$init$lambda$_3_8__init_), "$run", $rt_wrapFunction0(cmc_MabvexOptionsScreen$init$lambda$_3_8_run)],
+cmc_MabvexProfileScreen$init$lambda$_1_1, 0, jl_Object, [jl_Runnable], 1, 0, 0, ["$_init_42", $rt_wrapFunction1(cmc_MabvexProfileScreen$init$lambda$_1_1__init_), "$run", $rt_wrapFunction0(cmc_MabvexProfileScreen$init$lambda$_1_1_run)],
+cmc_MabvexOptionsScreen$init$lambda$_3_6, 0, jl_Object, [jl_Runnable], 1, 0, 0, ["$_init_29", $rt_wrapFunction1(cmc_MabvexOptionsScreen$init$lambda$_3_6__init_), "$run", $rt_wrapFunction0(cmc_MabvexOptionsScreen$init$lambda$_3_6_run)],
+cmc_MabvexProfileScreen$init$lambda$_1_0, 0, jl_Object, [jl_Runnable], 1, 0, 0, ["$_init_42", $rt_wrapFunction1(cmc_MabvexProfileScreen$init$lambda$_1_0__init_), "$run", $rt_wrapFunction0(cmc_MabvexProfileScreen$init$lambda$_1_0_run)],
 jur_IntHash, 0, jl_Object, [], 0, 0, 0, 0,
+cmc_MabvexOptionsScreen$init$lambda$_3_7, 0, jl_Object, [jl_Runnable], 1, 0, 0, ["$_init_29", $rt_wrapFunction1(cmc_MabvexOptionsScreen$init$lambda$_3_7__init_), "$run", $rt_wrapFunction0(cmc_MabvexOptionsScreen$init$lambda$_3_7_run)],
 nleva_PlatformWebService, 0, jl_Object, [], 17, 0, () => nleva_PlatformWebService_$callClinit(), 0,
-jur_ReluctantAltQuantifierSet, "ReluctantAltQuantifierSet", 2, jur_AltQuantifierSet, [], 0, 0, 0, ["$_init_31", $rt_wrapFunction3(jur_ReluctantAltQuantifierSet__init_), "$matches", $rt_wrapFunction3(jur_ReluctantAltQuantifierSet_matches)],
-jl_NegativeArraySizeException, "NegativeArraySizeException", 4, jl_RuntimeException, [], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(jl_NegativeArraySizeException__init_)],
+jur_ReluctantAltQuantifierSet, "ReluctantAltQuantifierSet", 5, jur_AltQuantifierSet, [], 0, 0, 0, ["$_init_35", $rt_wrapFunction3(jur_ReluctantAltQuantifierSet__init_), "$matches", $rt_wrapFunction3(jur_ReluctantAltQuantifierSet_matches)],
+jl_NegativeArraySizeException, "NegativeArraySizeException", 7, jl_RuntimeException, [], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(jl_NegativeArraySizeException__init_)],
 jur_AbstractCharClass$LazyJavaWhitespace, 0, jur_AbstractCharClass$LazyCharClass, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_AbstractCharClass$LazyJavaWhitespace__init_), "$computeValue", $rt_wrapFunction0(jur_AbstractCharClass$LazyJavaWhitespace_computeValue)],
-jur_Matcher$1, "Matcher$1", 2, jl_Object, [], 0, 0, 0, ["$_init_124", $rt_wrapFunction2(jur_Matcher$1__init_), "$toString", $rt_wrapFunction0(jur_Matcher$1_toString)],
-jl_UnsupportedOperationException, "UnsupportedOperationException", 4, jl_RuntimeException, [], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(jl_UnsupportedOperationException__init_)],
-nmcgs_SelectWorldScreen, "SelectWorldScreen", 22, nmcgs_Screen, [], 1, 0, 0, ["$_init_58", $rt_wrapFunction1(nmcgs_SelectWorldScreen__init_), "$init", $rt_wrapFunction0(nmcgs_SelectWorldScreen_init), "$render", $rt_wrapFunction4(nmcgs_SelectWorldScreen_render), "$isPauseScreen", $rt_wrapFunction0(nmcgs_SelectWorldScreen_isPauseScreen)],
-jl_NumberFormatException, "NumberFormatException", 4, jl_IllegalArgumentException, [], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(jl_NumberFormatException__init_2), "$_init_", $rt_wrapFunction1(jl_NumberFormatException__init_0)],
-jl_IllegalStateException, "IllegalStateException", 4, jl_RuntimeException, [], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(jl_IllegalStateException__init_), "$_init_", $rt_wrapFunction1(jl_IllegalStateException__init_0)],
-ju_FormatterClosedException, "FormatterClosedException", 1, jl_IllegalStateException, [], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(ju_FormatterClosedException__init_)],
-nmcgso_ControlsScreen$SprintWindowSlider, "ControlsScreen$SprintWindowSlider", 23, nmcgc_AbstractSliderButton, [], 0, 0, 0, ["$_init_59", function(var_1, var_2, var_3, var_4, var_5) { nmcgso_ControlsScreen$SprintWindowSlider__init_(this, var_1, var_2, var_3, var_4, var_5); }, "$displayString", $rt_wrapFunction0(nmcgso_ControlsScreen$SprintWindowSlider_displayString), "$applyValue", $rt_wrapFunction0(nmcgso_ControlsScreen$SprintWindowSlider_applyValue), "$getTelemetryId", $rt_wrapFunction0(nmcgso_ControlsScreen$SprintWindowSlider_getTelemetryId)],
+jur_Matcher$1, "Matcher$1", 5, jl_Object, [], 0, 0, 0, ["$_init_128", $rt_wrapFunction2(jur_Matcher$1__init_), "$toString", $rt_wrapFunction0(jur_Matcher$1_toString)],
+jl_UnsupportedOperationException, "UnsupportedOperationException", 7, jl_RuntimeException, [], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(jl_UnsupportedOperationException__init_)],
+nmcgs_SelectWorldScreen, "SelectWorldScreen", 25, nmcgs_Screen, [], 1, 0, 0, ["$_init_30", $rt_wrapFunction1(nmcgs_SelectWorldScreen__init_), "$init", $rt_wrapFunction0(nmcgs_SelectWorldScreen_init), "$render", $rt_wrapFunction4(nmcgs_SelectWorldScreen_render), "$isPauseScreen", $rt_wrapFunction0(nmcgs_SelectWorldScreen_isPauseScreen)],
+jl_NumberFormatException, "NumberFormatException", 7, jl_IllegalArgumentException, [], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(jl_NumberFormatException__init_2), "$_init_", $rt_wrapFunction1(jl_NumberFormatException__init_0)],
+jl_IllegalStateException, "IllegalStateException", 7, jl_RuntimeException, [], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(jl_IllegalStateException__init_), "$_init_", $rt_wrapFunction1(jl_IllegalStateException__init_0)],
+ju_FormatterClosedException, "FormatterClosedException", 4, jl_IllegalStateException, [], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(ju_FormatterClosedException__init_)],
+nmcgso_ControlsScreen$SprintWindowSlider, "ControlsScreen$SprintWindowSlider", 26, nmcgc_AbstractSliderButton, [], 0, 0, 0, ["$_init_62", function(var_1, var_2, var_3, var_4, var_5) { nmcgso_ControlsScreen$SprintWindowSlider__init_(this, var_1, var_2, var_3, var_4, var_5); }, "$displayString", $rt_wrapFunction0(nmcgso_ControlsScreen$SprintWindowSlider_displayString), "$applyValue", $rt_wrapFunction0(nmcgso_ControlsScreen$SprintWindowSlider_applyValue), "$getTelemetryId", $rt_wrapFunction0(nmcgso_ControlsScreen$SprintWindowSlider_getTelemetryId)],
 ji_File, 0, jl_Object, [ji_Serializable, jl_Comparable], 1, 0, () => ji_File_$callClinit(), ["$_init_", $rt_wrapFunction1(ji_File__init_0)],
-nmcm_GameConfig$FolderData, 0, jl_Object, [], 1, 0, 0, ["$_init_110", $rt_wrapFunction4(nmcm_GameConfig$FolderData__init_)]]);
-$rt_metadata([jur_IntArrHash, 0, jl_Object, [], 0, 0, 0, 0,
-nmcgso_OptionsScreen$FovSlider, "OptionsScreen$FovSlider", 23, nmcgc_AbstractSliderButton, [], 0, 0, 0, ["$_init_59", function(var_1, var_2, var_3, var_4, var_5) { nmcgso_OptionsScreen$FovSlider__init_(this, var_1, var_2, var_3, var_4, var_5); }, "$displayString", $rt_wrapFunction0(nmcgso_OptionsScreen$FovSlider_displayString), "$getTelemetryId", $rt_wrapFunction0(nmcgso_OptionsScreen$FovSlider_getTelemetryId), "$applyValue", $rt_wrapFunction0(nmcgso_OptionsScreen$FovSlider_applyValue)],
+nmcm_GameConfig$FolderData, 0, jl_Object, [], 1, 0, 0, ["$_init_114", $rt_wrapFunction4(nmcm_GameConfig$FolderData__init_)],
+jur_IntArrHash, 0, jl_Object, [], 0, 0, 0, 0,
+nmcgso_OptionsScreen$FovSlider, "OptionsScreen$FovSlider", 26, nmcgc_AbstractSliderButton, [], 0, 0, 0, ["$_init_62", function(var_1, var_2, var_3, var_4, var_5) { nmcgso_OptionsScreen$FovSlider__init_(this, var_1, var_2, var_3, var_4, var_5); }, "$displayString", $rt_wrapFunction0(nmcgso_OptionsScreen$FovSlider_displayString), "$getTelemetryId", $rt_wrapFunction0(nmcgso_OptionsScreen$FovSlider_getTelemetryId), "$applyValue", $rt_wrapFunction0(nmcgso_OptionsScreen$FovSlider_applyValue)],
 nlev_WorldStorage$WorldSummary, 0, jl_Object, [], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlev_WorldStorage$WorldSummary__init_0)],
-nlevi_PlatformRuntime$registerVisibilityChangeListener$lambda$_51_0, "PlatformRuntime$registerVisibilityChangeListener$lambda$_51_0", 31, jl_Object, [nlevi_PlatformRuntime$VisibilityChangeCallback], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformRuntime$registerVisibilityChangeListener$lambda$_51_0__init_), "$call8", $rt_wrapFunction1(nlevi_PlatformRuntime$registerVisibilityChangeListener$lambda$_51_0_call)],
+nlevi_PlatformRuntime$registerVisibilityChangeListener$lambda$_51_0, "PlatformRuntime$registerVisibilityChangeListener$lambda$_51_0", 34, jl_Object, [nlevi_PlatformRuntime$VisibilityChangeCallback], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformRuntime$registerVisibilityChangeListener$lambda$_51_0__init_), "$call8", $rt_wrapFunction1(nlevi_PlatformRuntime$registerVisibilityChangeListener$lambda$_51_0_call)],
 jur_AbstractCharClass$LazyJavaMirrored, 0, jur_AbstractCharClass$LazyCharClass, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_AbstractCharClass$LazyJavaMirrored__init_), "$computeValue", $rt_wrapFunction0(jur_AbstractCharClass$LazyJavaMirrored_computeValue)],
 jur_AbstractCharClass$LazyJavaISOControl, 0, jur_AbstractCharClass$LazyCharClass, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_AbstractCharClass$LazyJavaISOControl__init_), "$computeValue", $rt_wrapFunction0(jur_AbstractCharClass$LazyJavaISOControl_computeValue)],
-ju_Formatter$FormatWriter, 0, jl_Object, [], 0, 0, 0, ["$_init_68", function(var_1, var_2, var_3, var_4, var_5) { ju_Formatter$FormatWriter__init_(this, var_1, var_2, var_3, var_4, var_5); }, "$write", $rt_wrapFunction0(ju_Formatter$FormatWriter_write)],
-jur_HighSurrogateCharSet, "HighSurrogateCharSet", 2, jur_JointSet, [], 0, 0, 0, ["$_init_78", $rt_wrapFunction1(jur_HighSurrogateCharSet__init_), "$setNext", $rt_wrapFunction1(jur_HighSurrogateCharSet_setNext), "$matches", $rt_wrapFunction3(jur_HighSurrogateCharSet_matches), "$find", $rt_wrapFunction3(jur_HighSurrogateCharSet_find), "$findBack", $rt_wrapFunction4(jur_HighSurrogateCharSet_findBack), "$getName", $rt_wrapFunction0(jur_HighSurrogateCharSet_getName), "$first", $rt_wrapFunction1(jur_HighSurrogateCharSet_first),
+ju_Formatter$FormatWriter, 0, jl_Object, [], 0, 0, 0, ["$_init_71", function(var_1, var_2, var_3, var_4, var_5) { ju_Formatter$FormatWriter__init_(this, var_1, var_2, var_3, var_4, var_5); }, "$write", $rt_wrapFunction0(ju_Formatter$FormatWriter_write)],
+jur_HighSurrogateCharSet, "HighSurrogateCharSet", 5, jur_JointSet, [], 0, 0, 0, ["$_init_81", $rt_wrapFunction1(jur_HighSurrogateCharSet__init_), "$setNext", $rt_wrapFunction1(jur_HighSurrogateCharSet_setNext), "$matches", $rt_wrapFunction3(jur_HighSurrogateCharSet_matches), "$find", $rt_wrapFunction3(jur_HighSurrogateCharSet_find), "$findBack", $rt_wrapFunction4(jur_HighSurrogateCharSet_findBack), "$getName", $rt_wrapFunction0(jur_HighSurrogateCharSet_getName), "$first", $rt_wrapFunction1(jur_HighSurrogateCharSet_first),
 "$hasConsumed", $rt_wrapFunction1(jur_HighSurrogateCharSet_hasConsumed)],
-jur_ReluctantCompositeQuantifierSet, "ReluctantCompositeQuantifierSet", 2, jur_CompositeQuantifierSet, [], 0, 0, 0, ["$_init_81", $rt_wrapFunction4(jur_ReluctantCompositeQuantifierSet__init_), "$matches", $rt_wrapFunction3(jur_ReluctantCompositeQuantifierSet_matches)],
-nlevi_PlatformApplication$registerResizeListener$lambda$_18_0, "PlatformApplication$registerResizeListener$lambda$_18_0", 31, jl_Object, [otjde_EventListener], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformApplication$registerResizeListener$lambda$_18_0__init_), "$handleEvent", $rt_wrapFunction1(nlevi_PlatformApplication$registerResizeListener$lambda$_18_0_handleEvent)],
-nmcgso_MouseSettingsScreen, "MouseSettingsScreen", 23, nmcgs_Screen, [], 1, 0, 0, ["$_init_63", $rt_wrapFunction2(nmcgso_MouseSettingsScreen__init_), "$init", $rt_wrapFunction0(nmcgso_MouseSettingsScreen_init), "$render", $rt_wrapFunction4(nmcgso_MouseSettingsScreen_render), "$keyPressed", $rt_wrapFunction3(nmcgso_MouseSettingsScreen_keyPressed), "$onClose", $rt_wrapFunction0(nmcgso_MouseSettingsScreen_onClose), "$isPauseScreen", $rt_wrapFunction0(nmcgso_MouseSettingsScreen_isPauseScreen)],
-jur_SOLSet, "SOLSet", 2, jur_AbstractSet, [], 16, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_SOLSet__init_), "$matches", $rt_wrapFunction3(jur_SOLSet_matches), "$hasConsumed", $rt_wrapFunction1(jur_SOLSet_hasConsumed), "$getName", $rt_wrapFunction0(jur_SOLSet_getName)],
-otpp_AsyncCallbackWrapper, 0, jl_Object, [oti_AsyncCallback], 0, 0, 0, ["$_init_139", $rt_wrapFunction1(otpp_AsyncCallbackWrapper__init_), "$complete", $rt_wrapFunction1(otpp_AsyncCallbackWrapper_complete), "$error", $rt_wrapFunction1(otpp_AsyncCallbackWrapper_error)],
-nmcgsm_EditServerScreen$1, "EditServerScreen$1", 25, nmcgc_EditBox, [], 0, 0, 0, ["$_init_88", function(var_1, var_2, var_3, var_4, var_5, var_6) { nmcgsm_EditServerScreen$1__init_(this, var_1, var_2, var_3, var_4, var_5, var_6); }, "$getTelemetryId", $rt_wrapFunction0(nmcgsm_EditServerScreen$1_getTelemetryId)],
-nlevi_PlatformOpenGL, "PlatformOpenGL", 31, jl_Object, [], 1, [0,0,0], () => nlevi_PlatformOpenGL_$callClinit(), 0,
-nmcgsm_EditServerScreen$2, "EditServerScreen$2", 25, nmcgc_EditBox, [], 0, 0, 0, ["$_init_88", function(var_1, var_2, var_3, var_4, var_5, var_6) { nmcgsm_EditServerScreen$2__init_(this, var_1, var_2, var_3, var_4, var_5, var_6); }, "$getTelemetryId", $rt_wrapFunction0(nmcgsm_EditServerScreen$2_getTelemetryId)],
+jur_ReluctantCompositeQuantifierSet, "ReluctantCompositeQuantifierSet", 5, jur_CompositeQuantifierSet, [], 0, 0, 0, ["$_init_84", $rt_wrapFunction4(jur_ReluctantCompositeQuantifierSet__init_), "$matches", $rt_wrapFunction3(jur_ReluctantCompositeQuantifierSet_matches)],
+nlevi_PlatformApplication$registerResizeListener$lambda$_18_0, "PlatformApplication$registerResizeListener$lambda$_18_0", 34, jl_Object, [otjde_EventListener], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformApplication$registerResizeListener$lambda$_18_0__init_), "$handleEvent", $rt_wrapFunction1(nlevi_PlatformApplication$registerResizeListener$lambda$_18_0_handleEvent)],
+nmcgso_MouseSettingsScreen, "MouseSettingsScreen", 26, nmcgs_Screen, [], 1, 0, 0, ["$_init_66", $rt_wrapFunction2(nmcgso_MouseSettingsScreen__init_), "$init", $rt_wrapFunction0(nmcgso_MouseSettingsScreen_init), "$render", $rt_wrapFunction4(nmcgso_MouseSettingsScreen_render), "$keyPressed", $rt_wrapFunction3(nmcgso_MouseSettingsScreen_keyPressed), "$onClose", $rt_wrapFunction0(nmcgso_MouseSettingsScreen_onClose), "$isPauseScreen", $rt_wrapFunction0(nmcgso_MouseSettingsScreen_isPauseScreen)],
+jur_SOLSet, "SOLSet", 5, jur_AbstractSet, [], 16, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_SOLSet__init_), "$matches", $rt_wrapFunction3(jur_SOLSet_matches), "$hasConsumed", $rt_wrapFunction1(jur_SOLSet_hasConsumed), "$getName", $rt_wrapFunction0(jur_SOLSet_getName)],
+otpp_AsyncCallbackWrapper, 0, jl_Object, [oti_AsyncCallback], 0, 0, 0, ["$_init_143", $rt_wrapFunction1(otpp_AsyncCallbackWrapper__init_), "$complete", $rt_wrapFunction1(otpp_AsyncCallbackWrapper_complete), "$error", $rt_wrapFunction1(otpp_AsyncCallbackWrapper_error)],
+nmcgsm_EditServerScreen$1, "EditServerScreen$1", 28, nmcgc_EditBox, [], 0, 0, 0, ["$_init_91", function(var_1, var_2, var_3, var_4, var_5, var_6) { nmcgsm_EditServerScreen$1__init_(this, var_1, var_2, var_3, var_4, var_5, var_6); }, "$getTelemetryId", $rt_wrapFunction0(nmcgsm_EditServerScreen$1_getTelemetryId)],
+nlevi_PlatformOpenGL, "PlatformOpenGL", 34, jl_Object, [], 1, [0,0,0], () => nlevi_PlatformOpenGL_$callClinit(), 0,
+nmcgsm_EditServerScreen$2, "EditServerScreen$2", 28, nmcgc_EditBox, [], 0, 0, 0, ["$_init_91", function(var_1, var_2, var_3, var_4, var_5, var_6) { nmcgsm_EditServerScreen$2__init_(this, var_1, var_2, var_3, var_4, var_5, var_6); }, "$getTelemetryId", $rt_wrapFunction0(nmcgsm_EditServerScreen$2_getTelemetryId)],
 otjt_ArrayBuffer, 0, jl_Object, [otj_JSObject], 1, 0, 0, 0,
-ju_HashMap$HashMapEntrySet, 0, ju_AbstractSet, [], 0, 0, 0, ["$_init_15", $rt_wrapFunction1(ju_HashMap$HashMapEntrySet__init_), "$iterator", $rt_wrapFunction0(ju_HashMap$HashMapEntrySet_iterator)],
-jl_Byte, 0, jl_Number, [jl_Comparable], 1, 0, () => jl_Byte_$callClinit(), ["$_init_140", $rt_wrapFunction1(jl_Byte__init_)],
+ju_HashMap$HashMapEntrySet, 0, ju_AbstractSet, [], 0, 0, 0, ["$_init_16", $rt_wrapFunction1(ju_HashMap$HashMapEntrySet__init_), "$iterator", $rt_wrapFunction0(ju_HashMap$HashMapEntrySet_iterator)],
+jl_Byte, 0, jl_Number, [jl_Comparable], 1, 0, () => jl_Byte_$callClinit(), ["$_init_144", $rt_wrapFunction1(jl_Byte__init_)],
 jm_RoundingMode, 0, jl_Enum, [], 65553, 0, () => jm_RoundingMode_$callClinit(), 0,
-nmc_KeyboardHandler, 0, jl_Object, [], 1, 0, 0, ["$_init_46", $rt_wrapFunction1(nmc_KeyboardHandler__init_), "$keyPress", function(var_1, var_2, var_3, var_4, var_5) { nmc_KeyboardHandler_keyPress(this, var_1, var_2, var_3, var_4, var_5); }, "$charTyped1", $rt_wrapFunction3(nmc_KeyboardHandler_charTyped), "$tick", $rt_wrapFunction0(nmc_KeyboardHandler_tick)],
+nmc_KeyboardHandler, 0, jl_Object, [], 1, 0, 0, ["$_init_51", $rt_wrapFunction1(nmc_KeyboardHandler__init_), "$keyPress", function(var_1, var_2, var_3, var_4, var_5) { nmc_KeyboardHandler_keyPress(this, var_1, var_2, var_3, var_4, var_5); }, "$charTyped1", $rt_wrapFunction3(nmc_KeyboardHandler_charTyped), "$tick", $rt_wrapFunction0(nmc_KeyboardHandler_tick)],
 cgcc_CollectPreconditions, 0, jl_Object, [], 16, 0, 0, 0,
 nmcr_TextureManager, 0, jl_Object, [], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nmcr_TextureManager__init_)],
 nmwi_CraftingContainer, 0, jl_Object, [], 1, 0, 0, ["$_init_4", $rt_wrapFunction2(nmwi_CraftingContainer__init_), "$getWidth", $rt_wrapFunction0(nmwi_CraftingContainer_getWidth), "$getSize", $rt_wrapFunction0(nmwi_CraftingContainer_getSize), "$getCellId", $rt_wrapFunction1(nmwi_CraftingContainer_getCellId), "$getCellCount", $rt_wrapFunction1(nmwi_CraftingContainer_getCellCount), "$getResultId", $rt_wrapFunction0(nmwi_CraftingContainer_getResultId), "$getResultCount", $rt_wrapFunction0(nmwi_CraftingContainer_getResultCount),
-"$recompute", $rt_wrapFunction0(nmwi_CraftingContainer_recompute), "$clickCell", $rt_wrapFunction3(nmwi_CraftingContainer_clickCell), "$clickResult", $rt_wrapFunction2(nmwi_CraftingContainer_clickResult), "$returnContents", $rt_wrapFunction1(nmwi_CraftingContainer_returnContents)],
-nmc_BlockPos, 0, jl_Object, [], 17, 0, 0, 0,
+"$recompute", $rt_wrapFunction0(nmwi_CraftingContainer_recompute), "$clickCell", $rt_wrapFunction3(nmwi_CraftingContainer_clickCell), "$clickResult", $rt_wrapFunction2(nmwi_CraftingContainer_clickResult), "$returnContents", $rt_wrapFunction1(nmwi_CraftingContainer_returnContents)]]);
+$rt_metadata([nmc_BlockPos, 0, jl_Object, [], 17, 0, 0, 0,
 nmcr_SkyTimeline, 0, jl_Object, [], 17, 0, () => nmcr_SkyTimeline_$callClinit(), 0,
-nmcgso_MouseSettingsScreen$init$lambda$_1_1, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_138", $rt_wrapFunction1(nmcgso_MouseSettingsScreen$init$lambda$_1_1__init_), "$onPress", $rt_wrapFunction1(nmcgso_MouseSettingsScreen$init$lambda$_1_1_onPress)],
-nmcgso_MouseSettingsScreen$init$lambda$_1_0, 0, jl_Object, [nmcgc_CycleButton$OnValueChange], 1, 0, 0, ["$_init_138", $rt_wrapFunction1(nmcgso_MouseSettingsScreen$init$lambda$_1_0__init_), "$onChange", $rt_wrapFunction2(nmcgso_MouseSettingsScreen$init$lambda$_1_0_onChange)],
+nmcgso_MouseSettingsScreen$init$lambda$_1_1, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_142", $rt_wrapFunction1(nmcgso_MouseSettingsScreen$init$lambda$_1_1__init_), "$onPress", $rt_wrapFunction1(nmcgso_MouseSettingsScreen$init$lambda$_1_1_onPress)],
+nmcgso_MouseSettingsScreen$init$lambda$_1_0, 0, jl_Object, [nmcgc_CycleButton$OnValueChange], 1, 0, 0, ["$_init_142", $rt_wrapFunction1(nmcgso_MouseSettingsScreen$init$lambda$_1_0__init_), "$onChange", $rt_wrapFunction2(nmcgso_MouseSettingsScreen$init$lambda$_1_0_onChange)],
 ju_Optional, 0, jl_Object, [], 17, 0, 0, 0,
-nmcgso_ControlsScreen, "ControlsScreen", 23, nmcgs_Screen, [], 1, 0, 0, ["$_init_63", $rt_wrapFunction2(nmcgso_ControlsScreen__init_), "$init", $rt_wrapFunction0(nmcgso_ControlsScreen_init), "$render", $rt_wrapFunction4(nmcgso_ControlsScreen_render), "$keyPressed", $rt_wrapFunction3(nmcgso_ControlsScreen_keyPressed), "$onClose", $rt_wrapFunction0(nmcgso_ControlsScreen_onClose), "$isPauseScreen", $rt_wrapFunction0(nmcgso_ControlsScreen_isPauseScreen)],
-nmcr_LevelRenderer$Mesh, "LevelRenderer$Mesh", 19, jl_Object, [], 16, 0, 0, 0,
+nmcgso_ControlsScreen, "ControlsScreen", 26, nmcgs_Screen, [], 1, 0, 0, ["$_init_66", $rt_wrapFunction2(nmcgso_ControlsScreen__init_), "$init", $rt_wrapFunction0(nmcgso_ControlsScreen_init), "$render", $rt_wrapFunction4(nmcgso_ControlsScreen_render), "$keyPressed", $rt_wrapFunction3(nmcgso_ControlsScreen_keyPressed), "$onClose", $rt_wrapFunction0(nmcgso_ControlsScreen_onClose), "$isPauseScreen", $rt_wrapFunction0(nmcgso_ControlsScreen_isPauseScreen)],
+nmcr_LevelRenderer$Mesh, "LevelRenderer$Mesh", 22, jl_Object, [], 16, 0, 0, 0,
 nmcgso_MouseSettingsScreen$disabledButton$lambda$_2_0, 0, jl_Object, [nmcgc_Button$OnPress], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nmcgso_MouseSettingsScreen$disabledButton$lambda$_2_0__init_), "$onPress", $rt_wrapFunction1(nmcgso_MouseSettingsScreen$disabledButton$lambda$_2_0_onPress)],
 nleva_SkyRenderer, 0, jl_Object, [], 17, 0, () => nleva_SkyRenderer_$callClinit(), 0,
-nmn_Connection$connect$lambda$_1_0, "Connection$connect$lambda$_1_0", 27, jl_Object, [nlevi_PlatformNetworking$WebSocketMessageCallback], 1, 0, 0, ["$_init_49", $rt_wrapFunction1(nmn_Connection$connect$lambda$_1_0__init_), "$call1", $rt_wrapFunction1(nmn_Connection$connect$lambda$_1_0_call)],
-nlevi_PlatformInput$registerKeyListeners$lambda$_4_1, "PlatformInput$registerKeyListeners$lambda$_4_1", 31, jl_Object, [otjde_EventListener], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformInput$registerKeyListeners$lambda$_4_1__init_), "$handleEvent", $rt_wrapFunction1(nlevi_PlatformInput$registerKeyListeners$lambda$_4_1_handleEvent0), "$handleEvent2", $rt_wrapFunction1(nlevi_PlatformInput$registerKeyListeners$lambda$_4_1_handleEvent)],
+nmn_Connection$connect$lambda$_1_0, "Connection$connect$lambda$_1_0", 30, jl_Object, [nlevi_PlatformNetworking$WebSocketMessageCallback], 1, 0, 0, ["$_init_54", $rt_wrapFunction1(nmn_Connection$connect$lambda$_1_0__init_), "$call1", $rt_wrapFunction1(nmn_Connection$connect$lambda$_1_0_call)],
+nlevi_PlatformInput$registerKeyListeners$lambda$_4_1, "PlatformInput$registerKeyListeners$lambda$_4_1", 34, jl_Object, [otjde_EventListener], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformInput$registerKeyListeners$lambda$_4_1__init_), "$handleEvent", $rt_wrapFunction1(nlevi_PlatformInput$registerKeyListeners$lambda$_4_1_handleEvent0), "$handleEvent2", $rt_wrapFunction1(nlevi_PlatformInput$registerKeyListeners$lambda$_4_1_handleEvent)],
 jur_AbstractCharClass$LazyJavaIdentifierIgnorable, 0, jur_AbstractCharClass$LazyCharClass, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_AbstractCharClass$LazyJavaIdentifierIgnorable__init_), "$computeValue", $rt_wrapFunction0(jur_AbstractCharClass$LazyJavaIdentifierIgnorable_computeValue)],
-nlevi_PlatformInput$registerKeyListeners$lambda$_4_0, "PlatformInput$registerKeyListeners$lambda$_4_0", 31, jl_Object, [otjde_EventListener], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformInput$registerKeyListeners$lambda$_4_0__init_), "$handleEvent", $rt_wrapFunction1(nlevi_PlatformInput$registerKeyListeners$lambda$_4_0_handleEvent0), "$handleEvent2", $rt_wrapFunction1(nlevi_PlatformInput$registerKeyListeners$lambda$_4_0_handleEvent)],
-jt_DecimalFormat$MinusField, "DecimalFormat$MinusField", 3, jl_Object, [jt_DecimalFormat$FormatField], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jt_DecimalFormat$MinusField__init_), "$render0", $rt_wrapFunction2(jt_DecimalFormat$MinusField_render), "$equals", $rt_wrapFunction1(jt_DecimalFormat$MinusField_equals)],
-nmcgs_CreateWorldScreen, "CreateWorldScreen", 22, nmcgs_Screen, [], 1, 0, () => nmcgs_CreateWorldScreen_$callClinit(), ["$_init_58", $rt_wrapFunction1(nmcgs_CreateWorldScreen__init_), "$init", $rt_wrapFunction0(nmcgs_CreateWorldScreen_init), "$render", $rt_wrapFunction4(nmcgs_CreateWorldScreen_render), "$mouseClicked", $rt_wrapFunction3(nmcgs_CreateWorldScreen_mouseClicked), "$keyPressed", $rt_wrapFunction3(nmcgs_CreateWorldScreen_keyPressed), "$charTyped0", $rt_wrapFunction2(nmcgs_CreateWorldScreen_charTyped),
+nlevi_PlatformInput$registerKeyListeners$lambda$_4_0, "PlatformInput$registerKeyListeners$lambda$_4_0", 34, jl_Object, [otjde_EventListener], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformInput$registerKeyListeners$lambda$_4_0__init_), "$handleEvent", $rt_wrapFunction1(nlevi_PlatformInput$registerKeyListeners$lambda$_4_0_handleEvent0), "$handleEvent2", $rt_wrapFunction1(nlevi_PlatformInput$registerKeyListeners$lambda$_4_0_handleEvent)],
+jt_DecimalFormat$MinusField, "DecimalFormat$MinusField", 6, jl_Object, [jt_DecimalFormat$FormatField], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jt_DecimalFormat$MinusField__init_), "$render0", $rt_wrapFunction2(jt_DecimalFormat$MinusField_render), "$equals", $rt_wrapFunction1(jt_DecimalFormat$MinusField_equals)],
+nmcgs_CreateWorldScreen, "CreateWorldScreen", 25, nmcgs_Screen, [], 1, 0, () => nmcgs_CreateWorldScreen_$callClinit(), ["$_init_30", $rt_wrapFunction1(nmcgs_CreateWorldScreen__init_), "$init", $rt_wrapFunction0(nmcgs_CreateWorldScreen_init), "$render", $rt_wrapFunction4(nmcgs_CreateWorldScreen_render), "$mouseClicked", $rt_wrapFunction3(nmcgs_CreateWorldScreen_mouseClicked), "$keyPressed", $rt_wrapFunction3(nmcgs_CreateWorldScreen_keyPressed), "$charTyped", $rt_wrapFunction2(nmcgs_CreateWorldScreen_charTyped),
 "$isPauseScreen", $rt_wrapFunction0(nmcgs_CreateWorldScreen_isPauseScreen)],
-nlevi_PlatformAudio, "PlatformAudio", 31, jl_Object, [], 1, [0,0,0], () => nlevi_PlatformAudio_$callClinit(), 0,
-jur_UMultiLineEOLSet, "UMultiLineEOLSet", 2, jur_AbstractSet, [], 0, 0, 0, ["$_init_5", $rt_wrapFunction1(jur_UMultiLineEOLSet__init_), "$matches", $rt_wrapFunction3(jur_UMultiLineEOLSet_matches), "$hasConsumed", $rt_wrapFunction1(jur_UMultiLineEOLSet_hasConsumed), "$getName", $rt_wrapFunction0(jur_UMultiLineEOLSet_getName)],
-nmc_Minecraft$_init_$lambda$_0_0, 0, jl_Object, [nlevi_PlatformInput$KeyEventObserver], 1, 0, 0, ["$_init_46", $rt_wrapFunction1(nmc_Minecraft$_init_$lambda$_0_0__init_), "$onKeyEvent", $rt_wrapFunction3(nmc_Minecraft$_init_$lambda$_0_0_onKeyEvent)],
+nlevi_PlatformAudio, "PlatformAudio", 34, jl_Object, [], 1, [0,0,0], () => nlevi_PlatformAudio_$callClinit(), 0,
+jur_UMultiLineEOLSet, "UMultiLineEOLSet", 5, jur_AbstractSet, [], 0, 0, 0, ["$_init_5", $rt_wrapFunction1(jur_UMultiLineEOLSet__init_), "$matches", $rt_wrapFunction3(jur_UMultiLineEOLSet_matches), "$hasConsumed", $rt_wrapFunction1(jur_UMultiLineEOLSet_hasConsumed), "$getName", $rt_wrapFunction0(jur_UMultiLineEOLSet_getName)],
+nmc_Minecraft$_init_$lambda$_0_0, 0, jl_Object, [nlevi_PlatformInput$KeyEventObserver], 1, 0, 0, ["$_init_51", $rt_wrapFunction1(nmc_Minecraft$_init_$lambda$_0_0__init_), "$onKeyEvent", $rt_wrapFunction3(nmc_Minecraft$_init_$lambda$_0_0_onKeyEvent)],
 otcit_DoubleAnalyzer, 0, jl_Object, [], 17, 0, () => otcit_DoubleAnalyzer_$callClinit(), 0,
-cmbp_DisplayData, 0, jl_Object, [], 1, 0, 0, ["$_init_111", function(var_1, var_2, var_3, var_4, var_5) { cmbp_DisplayData__init_(this, var_1, var_2, var_3, var_4, var_5); }, "$getWidth", $rt_wrapFunction0(cmbp_DisplayData_getWidth), "$getHeight", $rt_wrapFunction0(cmbp_DisplayData_getHeight)],
-nmc_Minecraft, 0, jl_Object, [cmbp_WindowEventHandler], 1, 0, 0, ["$_init_117", $rt_wrapFunction1(nmc_Minecraft__init_), "$tick", $rt_wrapFunction0(nmc_Minecraft_tick), "$render3", $rt_wrapFunction1(nmc_Minecraft_render), "$resizeDisplay", $rt_wrapFunction0(nmc_Minecraft_resizeDisplay), "$getWindow", $rt_wrapFunction0(nmc_Minecraft_getWindow), "$getOptions", $rt_wrapFunction0(nmc_Minecraft_getOptions), "$getFps", $rt_wrapFunction0(nmc_Minecraft_getFps), "$setScreen", $rt_wrapFunction1(nmc_Minecraft_setScreen),
-"$disconnect0", $rt_wrapFunction0(nmc_Minecraft_disconnect), "$getConnection", $rt_wrapFunction0(nmc_Minecraft_getConnection), "$getBlockHit", $rt_wrapFunction0(nmc_Minecraft_getBlockHit), "$getScreen", $rt_wrapFunction0(nmc_Minecraft_getScreen), "$getLevelRenderer", $rt_wrapFunction0(nmc_Minecraft_getLevelRenderer), "$doWorldLoad", $rt_wrapFunction1(nmc_Minecraft_doWorldLoad), "$setLevel", $rt_wrapFunction1(nmc_Minecraft_setLevel), "$doMultiplayerJoin", function(var_1, var_2, var_3, var_4, var_5, var_6, var_7,
-var_8, var_9, var_10, var_11, var_12) { nmc_Minecraft_doMultiplayerJoin(this, var_1, var_2, var_3, var_4, var_5, var_6, var_7, var_8, var_9, var_10, var_11, var_12); }, "$isMultiplayer", $rt_wrapFunction0(nmc_Minecraft_isMultiplayer), "$getLevel", $rt_wrapFunction0(nmc_Minecraft_getLevel), "$isLevelLoaded", $rt_wrapFunction0(nmc_Minecraft_isLevelLoaded), "$startUseItem", $rt_wrapFunction0(nmc_Minecraft_startUseItem), "$startAttack", $rt_wrapFunction0(nmc_Minecraft_startAttack), "$stopAttack", $rt_wrapFunction0(nmc_Minecraft_stopAttack),
-"$pickBlock", $rt_wrapFunction0(nmc_Minecraft_pickBlock), "$getPlayer", $rt_wrapFunction0(nmc_Minecraft_getPlayer), "$getInventory", $rt_wrapFunction0(nmc_Minecraft_getInventory), "$getGameMode", $rt_wrapFunction0(nmc_Minecraft_getGameMode), "$getHitResult", $rt_wrapFunction0(nmc_Minecraft_getHitResult), "$playerSelectedSlotChanged", $rt_wrapFunction0(nmc_Minecraft_playerSelectedSlotChanged), "$pickFromEye", function(var_1, var_2, var_3, var_4, var_5, var_6, var_7) { nmc_Minecraft_pickFromEye(this, var_1, var_2,
-var_3, var_4, var_5, var_6, var_7); }, "$getMouseHandler", $rt_wrapFunction0(nmc_Minecraft_getMouseHandler), "$getGui", $rt_wrapFunction0(nmc_Minecraft_getGui)],
-jur_EOLSet, "EOLSet", 2, jur_AbstractSet, [], 16, 0, 0, ["$_init_5", $rt_wrapFunction1(jur_EOLSet__init_), "$matches", $rt_wrapFunction3(jur_EOLSet_matches), "$hasConsumed", $rt_wrapFunction1(jur_EOLSet_hasConsumed), "$getName", $rt_wrapFunction0(jur_EOLSet_getName)],
+cmbp_DisplayData, 0, jl_Object, [], 1, 0, 0, ["$_init_115", function(var_1, var_2, var_3, var_4, var_5) { cmbp_DisplayData__init_(this, var_1, var_2, var_3, var_4, var_5); }, "$getWidth", $rt_wrapFunction0(cmbp_DisplayData_getWidth), "$getHeight", $rt_wrapFunction0(cmbp_DisplayData_getHeight)],
+nmc_Minecraft, 0, jl_Object, [cmbp_WindowEventHandler], 1, 0, 0, ["$_init_121", $rt_wrapFunction1(nmc_Minecraft__init_), "$tick", $rt_wrapFunction0(nmc_Minecraft_tick), "$render3", $rt_wrapFunction1(nmc_Minecraft_render), "$resizeDisplay", $rt_wrapFunction0(nmc_Minecraft_resizeDisplay), "$getWindow", $rt_wrapFunction0(nmc_Minecraft_getWindow), "$getOptions", $rt_wrapFunction0(nmc_Minecraft_getOptions), "$getUser", $rt_wrapFunction0(nmc_Minecraft_getUser), "$getFps", $rt_wrapFunction0(nmc_Minecraft_getFps), "$setScreen",
+$rt_wrapFunction1(nmc_Minecraft_setScreen), "$disconnect0", $rt_wrapFunction0(nmc_Minecraft_disconnect), "$getConnection", $rt_wrapFunction0(nmc_Minecraft_getConnection), "$getBlockHit", $rt_wrapFunction0(nmc_Minecraft_getBlockHit), "$getScreen", $rt_wrapFunction0(nmc_Minecraft_getScreen), "$getLevelRenderer", $rt_wrapFunction0(nmc_Minecraft_getLevelRenderer), "$doWorldLoad", $rt_wrapFunction1(nmc_Minecraft_doWorldLoad), "$setLevel", $rt_wrapFunction1(nmc_Minecraft_setLevel), "$doMultiplayerJoin", function(var_1,
+var_2, var_3, var_4, var_5, var_6, var_7, var_8, var_9, var_10, var_11, var_12) { nmc_Minecraft_doMultiplayerJoin(this, var_1, var_2, var_3, var_4, var_5, var_6, var_7, var_8, var_9, var_10, var_11, var_12); }, "$isMultiplayer", $rt_wrapFunction0(nmc_Minecraft_isMultiplayer), "$getLevel", $rt_wrapFunction0(nmc_Minecraft_getLevel), "$isLevelLoaded", $rt_wrapFunction0(nmc_Minecraft_isLevelLoaded), "$startUseItem", $rt_wrapFunction0(nmc_Minecraft_startUseItem), "$startAttack", $rt_wrapFunction0(nmc_Minecraft_startAttack),
+"$stopAttack", $rt_wrapFunction0(nmc_Minecraft_stopAttack), "$pickBlock", $rt_wrapFunction0(nmc_Minecraft_pickBlock), "$getPlayer", $rt_wrapFunction0(nmc_Minecraft_getPlayer), "$getInventory", $rt_wrapFunction0(nmc_Minecraft_getInventory), "$getGameMode", $rt_wrapFunction0(nmc_Minecraft_getGameMode), "$getHitResult", $rt_wrapFunction0(nmc_Minecraft_getHitResult), "$playerSelectedSlotChanged", $rt_wrapFunction0(nmc_Minecraft_playerSelectedSlotChanged), "$pickFromEye", function(var_1, var_2, var_3, var_4, var_5,
+var_6, var_7) { nmc_Minecraft_pickFromEye(this, var_1, var_2, var_3, var_4, var_5, var_6, var_7); }, "$getMouseHandler", $rt_wrapFunction0(nmc_Minecraft_getMouseHandler), "$getGui", $rt_wrapFunction0(nmc_Minecraft_getGui)],
+jur_EOLSet, "EOLSet", 5, jur_AbstractSet, [], 16, 0, 0, ["$_init_5", $rt_wrapFunction1(jur_EOLSet__init_), "$matches", $rt_wrapFunction3(jur_EOLSet_matches), "$hasConsumed", $rt_wrapFunction1(jur_EOLSet_hasConsumed), "$getName", $rt_wrapFunction0(jur_EOLSet_getName)],
 otr_StringInfo, 0, otrr_ReflectionInfo, [], 17, 0, 0, 0,
-jur_Lexer, 0, jl_Object, [], 0, 0, 0, ["$_init_21", $rt_wrapFunction2(jur_Lexer__init_), "$peek", $rt_wrapFunction0(jur_Lexer_peek), "$setMode", $rt_wrapFunction1(jur_Lexer_setMode), "$restoreFlags", $rt_wrapFunction1(jur_Lexer_restoreFlags), "$peekSpecial", $rt_wrapFunction0(jur_Lexer_peekSpecial), "$isSpecial", $rt_wrapFunction0(jur_Lexer_isSpecial), "$isNextSpecial", $rt_wrapFunction0(jur_Lexer_isNextSpecial), "$next0", $rt_wrapFunction0(jur_Lexer_next), "$nextSpecial", $rt_wrapFunction0(jur_Lexer_nextSpecial),
+jur_Lexer, 0, jl_Object, [], 0, 0, 0, ["$_init_22", $rt_wrapFunction2(jur_Lexer__init_), "$peek", $rt_wrapFunction0(jur_Lexer_peek), "$setMode", $rt_wrapFunction1(jur_Lexer_setMode), "$restoreFlags", $rt_wrapFunction1(jur_Lexer_restoreFlags), "$peekSpecial", $rt_wrapFunction0(jur_Lexer_peekSpecial), "$isSpecial", $rt_wrapFunction0(jur_Lexer_isSpecial), "$isNextSpecial", $rt_wrapFunction0(jur_Lexer_isNextSpecial), "$next0", $rt_wrapFunction0(jur_Lexer_next), "$nextSpecial", $rt_wrapFunction0(jur_Lexer_nextSpecial),
 "$lookAhead", $rt_wrapFunction0(jur_Lexer_lookAhead), "$back", $rt_wrapFunction0(jur_Lexer_back), "$toString", $rt_wrapFunction0(jur_Lexer_toString), "$isEmpty", $rt_wrapFunction0(jur_Lexer_isEmpty), "$isLetter", $rt_wrapFunction0(jur_Lexer_isLetter0), "$isHighSurrogate0", $rt_wrapFunction0(jur_Lexer_isHighSurrogate0), "$isLowSurrogate0", $rt_wrapFunction0(jur_Lexer_isLowSurrogate0), "$getIndex", $rt_wrapFunction0(jur_Lexer_getIndex)],
 jur_AbstractCharClass$LazySpecialsBlock, 0, jur_AbstractCharClass$LazyCharClass, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_AbstractCharClass$LazySpecialsBlock__init_), "$computeValue", $rt_wrapFunction0(jur_AbstractCharClass$LazySpecialsBlock_computeValue)],
-jur_AbstractCharClass$LazyNonSpace, 0, jur_AbstractCharClass$LazySpace, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_AbstractCharClass$LazyNonSpace__init_), "$computeValue", $rt_wrapFunction0(jur_AbstractCharClass$LazyNonSpace_computeValue)]]);
-$rt_metadata([nmcgs_PauseScreen, "PauseScreen", 22, nmcgs_Screen, [], 1, 0, 0, ["$_init_39", $rt_wrapFunction1(nmcgs_PauseScreen__init_), "$init", $rt_wrapFunction0(nmcgs_PauseScreen_init), "$render", $rt_wrapFunction4(nmcgs_PauseScreen_render), "$keyPressed", $rt_wrapFunction3(nmcgs_PauseScreen_keyPressed), "$isPauseScreen", $rt_wrapFunction0(nmcgs_PauseScreen_isPauseScreen)],
-ju_IllegalFormatFlagsException, "IllegalFormatFlagsException", 1, ju_IllegalFormatException, [], 1, 0, 0, ["$_init_", $rt_wrapFunction1(ju_IllegalFormatFlagsException__init_0)],
-nmcgs_SelectWorldScreen$WorldEntryWidget, "SelectWorldScreen$WorldEntryWidget", 22, nmcgc_AbstractWidget, [], 1, 0, 0, ["$_init_133", function(var_1, var_2, var_3, var_4, var_5, var_6) { nmcgs_SelectWorldScreen$WorldEntryWidget__init_(this, var_1, var_2, var_3, var_4, var_5, var_6); }, "$render", $rt_wrapFunction4(nmcgs_SelectWorldScreen$WorldEntryWidget_render), "$onClick", $rt_wrapFunction0(nmcgs_SelectWorldScreen$WorldEntryWidget_onClick), "$getTelemetryId", $rt_wrapFunction0(nmcgs_SelectWorldScreen$WorldEntryWidget_getTelemetryId)],
-otji_JSWrapper$Helper$_clinit_$lambda$_3_1, "JSWrapper$Helper$<clinit>$lambda$_3_1", 8, jl_Object, [otji_JSWrapper$Helper$FinalizationRegistryConsumer], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(otji_JSWrapper$Helper$_clinit_$lambda$_3_1__init_), "$accept0", $rt_wrapFunction1(otji_JSWrapper$Helper$_clinit_$lambda$_3_1_accept)],
-otji_JSWrapper$Helper$_clinit_$lambda$_3_0, "JSWrapper$Helper$<clinit>$lambda$_3_0", 8, jl_Object, [otji_JSWrapper$Helper$FinalizationRegistryConsumer], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(otji_JSWrapper$Helper$_clinit_$lambda$_3_0__init_), "$accept0", $rt_wrapFunction1(otji_JSWrapper$Helper$_clinit_$lambda$_3_0_accept)],
-nlevi_PlatformInput$registerKeyListeners$lambda$_4_4, "PlatformInput$registerKeyListeners$lambda$_4_4", 31, jl_Object, [otjde_EventListener], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformInput$registerKeyListeners$lambda$_4_4__init_), "$handleEvent", $rt_wrapFunction1(nlevi_PlatformInput$registerKeyListeners$lambda$_4_4_handleEvent)],
-nlevi_PlatformInput$registerKeyListeners$lambda$_4_3, "PlatformInput$registerKeyListeners$lambda$_4_3", 31, jl_Object, [otjde_EventListener], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformInput$registerKeyListeners$lambda$_4_3__init_), "$handleEvent", $rt_wrapFunction1(nlevi_PlatformInput$registerKeyListeners$lambda$_4_3_handleEvent)],
-nlevi_PlatformInput$registerKeyListeners$lambda$_4_2, "PlatformInput$registerKeyListeners$lambda$_4_2", 31, jl_Object, [otjde_EventListener], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformInput$registerKeyListeners$lambda$_4_2__init_), "$handleEvent", $rt_wrapFunction1(nlevi_PlatformInput$registerKeyListeners$lambda$_4_2_handleEvent)],
-ju_HashMap$EntryIterator, 0, ju_HashMap$AbstractMapIterator, [ju_Iterator], 0, 0, 0, ["$_init_15", $rt_wrapFunction1(ju_HashMap$EntryIterator__init_), "$next2", $rt_wrapFunction0(ju_HashMap$EntryIterator_next), "$next", $rt_wrapFunction0(ju_HashMap$EntryIterator_next0)],
+jur_AbstractCharClass$LazyNonSpace, 0, jur_AbstractCharClass$LazySpace, [], 0, 0, 0, ["$_init_0", $rt_wrapFunction0(jur_AbstractCharClass$LazyNonSpace__init_), "$computeValue", $rt_wrapFunction0(jur_AbstractCharClass$LazyNonSpace_computeValue)],
+nmcgs_PauseScreen, "PauseScreen", 25, nmcgs_Screen, [], 1, 0, 0, ["$_init_44", $rt_wrapFunction1(nmcgs_PauseScreen__init_), "$init", $rt_wrapFunction0(nmcgs_PauseScreen_init), "$render", $rt_wrapFunction4(nmcgs_PauseScreen_render), "$keyPressed", $rt_wrapFunction3(nmcgs_PauseScreen_keyPressed), "$isPauseScreen", $rt_wrapFunction0(nmcgs_PauseScreen_isPauseScreen)],
+ju_IllegalFormatFlagsException, "IllegalFormatFlagsException", 4, ju_IllegalFormatException, [], 1, 0, 0, ["$_init_", $rt_wrapFunction1(ju_IllegalFormatFlagsException__init_0)],
+nmcgs_SelectWorldScreen$WorldEntryWidget, "SelectWorldScreen$WorldEntryWidget", 25, nmcgc_AbstractWidget, [], 1, 0, 0, ["$_init_137", function(var_1, var_2, var_3, var_4, var_5, var_6) { nmcgs_SelectWorldScreen$WorldEntryWidget__init_(this, var_1, var_2, var_3, var_4, var_5, var_6); }, "$render", $rt_wrapFunction4(nmcgs_SelectWorldScreen$WorldEntryWidget_render), "$onClick", $rt_wrapFunction0(nmcgs_SelectWorldScreen$WorldEntryWidget_onClick), "$getTelemetryId", $rt_wrapFunction0(nmcgs_SelectWorldScreen$WorldEntryWidget_getTelemetryId)],
+otji_JSWrapper$Helper$_clinit_$lambda$_3_1, "JSWrapper$Helper$<clinit>$lambda$_3_1", 11, jl_Object, [otji_JSWrapper$Helper$FinalizationRegistryConsumer], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(otji_JSWrapper$Helper$_clinit_$lambda$_3_1__init_), "$accept0", $rt_wrapFunction1(otji_JSWrapper$Helper$_clinit_$lambda$_3_1_accept)],
+otji_JSWrapper$Helper$_clinit_$lambda$_3_0, "JSWrapper$Helper$<clinit>$lambda$_3_0", 11, jl_Object, [otji_JSWrapper$Helper$FinalizationRegistryConsumer], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(otji_JSWrapper$Helper$_clinit_$lambda$_3_0__init_), "$accept0", $rt_wrapFunction1(otji_JSWrapper$Helper$_clinit_$lambda$_3_0_accept)],
+nlevi_PlatformInput$registerKeyListeners$lambda$_4_4, "PlatformInput$registerKeyListeners$lambda$_4_4", 34, jl_Object, [otjde_EventListener], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformInput$registerKeyListeners$lambda$_4_4__init_), "$handleEvent", $rt_wrapFunction1(nlevi_PlatformInput$registerKeyListeners$lambda$_4_4_handleEvent)],
+nlevi_PlatformInput$registerKeyListeners$lambda$_4_3, "PlatformInput$registerKeyListeners$lambda$_4_3", 34, jl_Object, [otjde_EventListener], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformInput$registerKeyListeners$lambda$_4_3__init_), "$handleEvent", $rt_wrapFunction1(nlevi_PlatformInput$registerKeyListeners$lambda$_4_3_handleEvent)],
+nlevi_PlatformInput$registerKeyListeners$lambda$_4_2, "PlatformInput$registerKeyListeners$lambda$_4_2", 34, jl_Object, [otjde_EventListener], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nlevi_PlatformInput$registerKeyListeners$lambda$_4_2__init_), "$handleEvent", $rt_wrapFunction1(nlevi_PlatformInput$registerKeyListeners$lambda$_4_2_handleEvent)],
+ju_HashMap$EntryIterator, 0, ju_HashMap$AbstractMapIterator, [ju_Iterator], 0, 0, 0, ["$_init_16", $rt_wrapFunction1(ju_HashMap$EntryIterator__init_), "$next2", $rt_wrapFunction0(ju_HashMap$EntryIterator_next), "$next", $rt_wrapFunction0(ju_HashMap$EntryIterator_next0)],
 ju_Collections, 0, jl_Object, [], 17, 0, () => ju_Collections_$callClinit(), 0,
-nmn_PacketBuffer, 0, jl_Object, [], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nmn_PacketBuffer__init_2), "$_init_5", $rt_wrapFunction1(nmn_PacketBuffer__init_0), "$_init_50", $rt_wrapFunction1(nmn_PacketBuffer__init_4), "$readableBytes", $rt_wrapFunction0(nmn_PacketBuffer_readableBytes), "$toArray0", $rt_wrapFunction0(nmn_PacketBuffer_toArray), "$writeVarInt", $rt_wrapFunction1(nmn_PacketBuffer_writeVarInt), "$readVarInt", $rt_wrapFunction0(nmn_PacketBuffer_readVarInt), "$writeBoolean", $rt_wrapFunction1(nmn_PacketBuffer_writeBoolean),
+nmn_PacketBuffer, 0, jl_Object, [], 1, 0, 0, ["$_init_0", $rt_wrapFunction0(nmn_PacketBuffer__init_2), "$_init_5", $rt_wrapFunction1(nmn_PacketBuffer__init_0), "$_init_55", $rt_wrapFunction1(nmn_PacketBuffer__init_4), "$readableBytes", $rt_wrapFunction0(nmn_PacketBuffer_readableBytes), "$toArray0", $rt_wrapFunction0(nmn_PacketBuffer_toArray), "$writeVarInt", $rt_wrapFunction1(nmn_PacketBuffer_writeVarInt), "$readVarInt", $rt_wrapFunction0(nmn_PacketBuffer_readVarInt), "$writeBoolean", $rt_wrapFunction1(nmn_PacketBuffer_writeBoolean),
 "$readBoolean", $rt_wrapFunction0(nmn_PacketBuffer_readBoolean), "$writeByte", $rt_wrapFunction1(nmn_PacketBuffer_writeByte), "$readByte", $rt_wrapFunction0(nmn_PacketBuffer_readByte), "$readUByte", $rt_wrapFunction0(nmn_PacketBuffer_readUByte), "$writeShort", $rt_wrapFunction1(nmn_PacketBuffer_writeShort), "$readShort", $rt_wrapFunction0(nmn_PacketBuffer_readShort), "$writeInt", $rt_wrapFunction1(nmn_PacketBuffer_writeInt), "$readInt", $rt_wrapFunction0(nmn_PacketBuffer_readInt), "$writeLong", $rt_wrapFunction1(nmn_PacketBuffer_writeLong),
 "$readLong", $rt_wrapFunction0(nmn_PacketBuffer_readLong), "$writeFloat", $rt_wrapFunction1(nmn_PacketBuffer_writeFloat), "$readFloat", $rt_wrapFunction0(nmn_PacketBuffer_readFloat), "$writeDouble", $rt_wrapFunction1(nmn_PacketBuffer_writeDouble), "$readDouble", $rt_wrapFunction0(nmn_PacketBuffer_readDouble), "$writeUtf", $rt_wrapFunction1(nmn_PacketBuffer_writeUtf), "$readUtf", $rt_wrapFunction0(nmn_PacketBuffer_readUtf), "$writeBytes", $rt_wrapFunction1(nmn_PacketBuffer_writeBytes), "$readBytes", $rt_wrapFunction1(nmn_PacketBuffer_readBytes),
 "$readRemaining", $rt_wrapFunction0(nmn_PacketBuffer_readRemaining)]]);
@@ -42703,16 +43841,16 @@ $rt_stringPool(["Can\'t enter monitor from another thread synchronously", "expec
 "NumberForms", "Arrows", "MathematicalOperators", "MiscellaneousTechnical", "ControlPictures", "OpticalCharacterRecognition", "EnclosedAlphanumerics", "BoxDrawing", "BlockElements", "GeometricShapes", "MiscellaneousSymbols", "Dingbats", "MiscellaneousMathematicalSymbols-A", "SupplementalArrows-A", "BraillePatterns", "SupplementalArrows-B", "MiscellaneousMathematicalSymbols-B", "SupplementalMathematicalOperators", "MiscellaneousSymbolsandArrows", "Glagolitic", "Coptic", "GeorgianSupplement", "Tifinagh", "EthiopicExtended",
 "SupplementalPunctuation", "CJKRadicalsSupplement", "KangxiRadicals", "IdeographicDescriptionCharacters", "CJKSymbolsandPunctuation", "Hiragana", "Katakana", "Bopomofo", "HangulCompatibilityJamo", "Kanbun", "BopomofoExtended", "CJKStrokes", "KatakanaPhoneticExtensions", "EnclosedCJKLettersandMonths", "CJKCompatibility", "CJKUnifiedIdeographsExtensionA", "YijingHexagramSymbols", "CJKUnifiedIdeographs", "YiSyllables", "YiRadicals", "ModifierToneLetters", "SylotiNagri", "HangulSyllables", "HighSurrogates", "HighPrivateUseSurrogates",
 "LowSurrogates", "PrivateUseArea", "CJKCompatibilityIdeographs", "AlphabeticPresentationForms", "ArabicPresentationForms-A", "VariationSelectors", "VerticalForms", "CombiningHalfMarks", "CJKCompatibilityForms", "SmallFormVariants", "ArabicPresentationForms-B", "HalfwidthandFullwidthForms", "all", "Specials", "Cn", "IsL", "Lu", "Ll", "Lt", "Lm", "Lo", "IsM", "Mn", "Me", "Mc", "N", "Nd", "Nl", "No", "IsZ", "Zs", "Zl", "Zp", "IsC", "Cc", "Cf", "Co", "Cs", "IsP", "Pd", "Ps", "Pe", "Pc", "Po", "IsS", "Sm", "Sc",
-"Sk", "So", "Pi", "Pf", "decomposed char:", "AheadFSet", "NonCapJointSet", "PosLookaheadJointSet", "NegLookaheadJointSet", "tab_", "MOVEMENT", "GAMEPLAY", "INVENTORY", "INTERFACE", "CREATIVE", "MULTIPLAYER", "MISC", "(this Collection)", ", ", "0", "<Quant>", "Disconnected", "Back", "PosBehindJointSet", "sequence: ", "#version 300 es\nprecision highp float;layout(location=0) in vec3 a_pos;layout(location=1) in vec2 a_uv;layout(location=2) in float a_layer;layout(location=3) in vec4 a_color;uniform mat4 u_mvp;out vec2 v_uv;out float v_layer;out vec4 v_color;void main() {  gl_Position = u_mvp * vec4(a_pos, 1.0);  v_uv = a_uv;  v_layer = a_layer;  v_color = a_color;}",
-"[WorldGl] vsh: ", "#version 300 es\nprecision highp float;precision highp sampler2DArray;uniform sampler2DArray u_tex;uniform vec3 u_skyLight;in vec2 v_uv;in float v_layer;in vec4 v_color;out vec4 frag;void main() {  vec4 c = texture(u_tex, vec3(v_uv, v_layer));  if (c.a < 0.5) discard;  frag = vec4(c.rgb * v_color.rgb * u_skyLight, c.a * v_color.a);}", "[WorldGl] fsh: ", "[WorldGl] link: ", "u_mvp", "u_tex", "u_skyLight", "[WorldGl] program init failed: ", "data/minecraft/recipe/oak_planks.json", "data/minecraft/recipe/spruce_planks.json",
-"data/minecraft/recipe/birch_planks.json", "data/minecraft/recipe/jungle_planks.json", "data/minecraft/recipe/acacia_planks.json", "data/minecraft/recipe/dark_oak_planks.json", "data/minecraft/recipe/mangrove_planks.json", "data/minecraft/recipe/cherry_planks.json", "data/minecraft/recipe/stick.json", "data/minecraft/recipe/crafting_table.json", "data/minecraft/recipe/wooden_pickaxe.json", "data/minecraft/recipe/wooden_axe.json", "data/minecraft/recipe/wooden_shovel.json", "data/minecraft/recipe/wooden_sword.json",
-"data/minecraft/recipe/wooden_hoe.json", "data/minecraft/recipe/stone_pickaxe.json", "data/minecraft/recipe/stone_axe.json", "data/minecraft/recipe/stone_shovel.json", "data/minecraft/recipe/stone_sword.json", "data/minecraft/recipe/stone_hoe.json", "data/minecraft/recipe/iron_pickaxe.json", "data/minecraft/recipe/iron_axe.json", "data/minecraft/recipe/iron_shovel.json", "data/minecraft/recipe/iron_sword.json", "data/minecraft/recipe/iron_hoe.json", "UCI range:", "Yes", "difficultycycle", "Difficulty: Peaceful",
-"Difficulty: Easy", "Difficulty: Normal", "Difficulty: Hard", "destroy_stage_", "assets/world/textures/", "[WorldTextures] requested ", " block texture PNGs", "[WorldTextures] failed to load \'", "\' - layer stays blank", "[WorldTextures] block texture array ready (", " layers)", "Yaw Speed: *yawn*", "HYPERSPEED!!!", "Sensitivity: ", "sensitivity", "NegBehindJointSet", "back reference: ", "<DotQuant>", "Unknown format conversion: ", "-", "Can\'t avoid rounding", "Can\'t convert code point ", " to char", "interface ",
-"class ", "[L", "[]", "DISABLED", "SINGLEPLAYER", "REALMS", "Infinity", "NaN", "en_us", "minecraft:brand", "[Connection] malformed packet: ", "Internal error: bad packet data", "[Connection] unexpected packet 0x", " in HANDSHAKE", "Protocol error: unexpected server packet", "[Connection] login plugin request \'", "\' answered empty", "[Connection] logged in as ", " - configuration phase", "[Connection] unknown packet 0x", " in state ", "Protocol error: unknown packet id", "disconnect.endOfStream", "[Connection] disconnected: ",
-"Connection failed: the server did not respond", "Connection lost: the server closed the connection", "text", "translate", "Overflow", "Underflow", ".", "EaglerCraftX 26.1.2", "[PlatformApplication] Unhandled promise rejection: ", "[PlatformApplication] Uncaught error: ", " at ", "[PlatformApplication] Stack: ", "CI ", "[PlatformRuntime] Runtime initialized (namespace: ", "eaglercraft", "<EOL>", "UCI ", "AtomicFSet", "New World", "minecraft:overworld", "eaglercraft.world.blocks.", "Server: ", "[ClientLevel] restored ",
-" block edits for ", "[ClientLevel] edit restore failed: ", "[ClientLevel] saved ", " block edits", "eaglercraft.world.time.", "[ClientLevel] restored day time ", "[ClientLevel] bad day time \'", "ClientLevel[", " in ", ", gameTime=", ", edits=", "Illegal format flags ", " for conversion ", "Singleplayer", "Multiplayer", "Realms", "Options...", "Quit Game", "posFSet", "Done", "Accessibility...", "Controls...", "Sound Settings...", "Options", "Skin Customization", "Video Settings", "Language...", "Resource Packs",
-"Telemetry", "Chat Settings...", "Credits & Attribution", "serverlist", "\u0001", "<MultiLine $>", "WebGL2 (EaglerCraft)", "directaddress", "Crafting", "Inventory", "take", "craft-all", "[InventoryScreen] result ", "[InventoryScreen] craft cell ", " button ", "[InventoryScreen] closed with key ", "up", "north", "south", "west", "east", "down", "This exception should not been thrown", "Illegal precision: ", "#version 300 es\nprecision highp float;\nin vec2 a_pos;\nout vec2 v_ndc;\nvoid main() {\n  v_ndc = a_pos;\n  gl_Position = vec4(a_pos, 0.0, 1.0);\n}\n",
-"#version 300 es\nprecision highp float;\nin vec2 v_ndc;\nuniform highp sampler2DArray u_faces;\nuniform float u_yaw;\nuniform float u_pitch;\nuniform float u_tanHalfFov;\nuniform float u_aspect;\nout vec4 fragColor;\nfloat wrapDeg(float d) {\n  d = mod(d + 180.0, 360.0) - 180.0;\n  return d;\n}\nvoid main() {\n  vec3 dir = normalize(vec3(v_ndc.x * u_tanHalfFov * u_aspect,\n                             v_ndc.y * u_tanHalfFov, -1.0));\n  float cp = cos(u_pitch), sp = sin(u_pitch);\n  vec3 d1 = vec3(dir.x, dir.y * cp - dir.z *"
+"Sk", "So", "Pi", "Pf", "decomposed char:", "OFF", "ON", "Fullbright: ", "Watermark: ", "Theme: ", "Edit Profile...", "Vanilla Options...", "HUD & Mods...", "Cull Dist: ", "Crimson Mode: ", "Done", "OPTIONS", "QUICK CONTROLS", "MINECRAFT 26.1.2", "AheadFSet", "NonCapJointSet", "PosLookaheadJointSet", "NegLookaheadJointSet", "tab_", "MOVEMENT", "GAMEPLAY", "INVENTORY", "INTERFACE", "CREATIVE", "MULTIPLAYER", "MISC", "(this Collection)", ", ", "0", "<Quant>", "Disconnected", "Back", "PosBehindJointSet", "sequence: ",
+"#version 300 es\nprecision highp float;layout(location=0) in vec3 a_pos;layout(location=1) in vec2 a_uv;layout(location=2) in float a_layer;layout(location=3) in vec4 a_color;uniform mat4 u_mvp;out vec2 v_uv;out float v_layer;out vec4 v_color;void main() {  gl_Position = u_mvp * vec4(a_pos, 1.0);  v_uv = a_uv;  v_layer = a_layer;  v_color = a_color;}", "[WorldGl] vsh: ", "#version 300 es\nprecision highp float;precision highp sampler2DArray;uniform sampler2DArray u_tex;uniform vec3 u_skyLight;in vec2 v_uv;in float v_layer;in vec4 v_color;out vec4 frag;void main() {  vec4 c = texture(u_tex, vec3(v_uv, v_layer));  if (c.a < 0.5) discard;  frag = vec4(c.rgb * v_color.rgb * u_skyLight, c.a * v_color.a);}",
+"[WorldGl] fsh: ", "[WorldGl] link: ", "u_mvp", "u_tex", "u_skyLight", "[WorldGl] program init failed: ", "data/minecraft/recipe/oak_planks.json", "data/minecraft/recipe/spruce_planks.json", "data/minecraft/recipe/birch_planks.json", "data/minecraft/recipe/jungle_planks.json", "data/minecraft/recipe/acacia_planks.json", "data/minecraft/recipe/dark_oak_planks.json", "data/minecraft/recipe/mangrove_planks.json", "data/minecraft/recipe/cherry_planks.json", "data/minecraft/recipe/stick.json", "data/minecraft/recipe/crafting_table.json",
+"data/minecraft/recipe/wooden_pickaxe.json", "data/minecraft/recipe/wooden_axe.json", "data/minecraft/recipe/wooden_shovel.json", "data/minecraft/recipe/wooden_sword.json", "data/minecraft/recipe/wooden_hoe.json", "data/minecraft/recipe/stone_pickaxe.json", "data/minecraft/recipe/stone_axe.json", "data/minecraft/recipe/stone_shovel.json", "data/minecraft/recipe/stone_sword.json", "data/minecraft/recipe/stone_hoe.json", "data/minecraft/recipe/iron_pickaxe.json", "data/minecraft/recipe/iron_axe.json", "data/minecraft/recipe/iron_shovel.json",
+"data/minecraft/recipe/iron_sword.json", "data/minecraft/recipe/iron_hoe.json", "UCI range:", "Save", "Cancel", "MABVEX ACCOUNT PROFILE", "Display Name (max 16 chars)", "_", "Yes", "difficultycycle", "Difficulty: Peaceful", "Difficulty: Easy", "Difficulty: Normal", "Difficulty: Hard", "destroy_stage_", "assets/world/textures/", "[WorldTextures] requested ", " block texture PNGs", "[WorldTextures] failed to load \'", "\' - layer stays blank", "[WorldTextures] block texture array ready (", " layers)", "Yaw Speed: *yawn*",
+"HYPERSPEED!!!", "Sensitivity: ", "sensitivity", "NegBehindJointSet", "back reference: ", "<DotQuant>", "Unknown format conversion: ", "-", "Can\'t avoid rounding", "Can\'t convert code point ", " to char", "interface ", "class ", "[L", "[]", "DISABLED", "SINGLEPLAYER", "REALMS", "Infinity", "NaN", "en_us", "minecraft:brand", "[Connection] malformed packet: ", "Internal error: bad packet data", "[Connection] unexpected packet 0x", " in HANDSHAKE", "Protocol error: unexpected server packet", "[Connection] login plugin request \'",
+"\' answered empty", "[Connection] logged in as ", " - configuration phase", "[Connection] unknown packet 0x", " in state ", "Protocol error: unknown packet id", "disconnect.endOfStream", "[Connection] disconnected: ", "Connection failed: the server did not respond", "Connection lost: the server closed the connection", "text", "translate", "Overflow", "Underflow", ".", "EaglerCraftX 26.1.2", "[PlatformApplication] Unhandled promise rejection: ", "[PlatformApplication] Uncaught error: ", " at ", "[PlatformApplication] Stack: ",
+"CI ", "[PlatformRuntime] Runtime initialized (namespace: ", "eaglercraft", "<EOL>", "UCI ", "AtomicFSet", "New World", "minecraft:overworld", "eaglercraft.world.blocks.", "Server: ", "[ClientLevel] restored ", " block edits for ", "[ClientLevel] edit restore failed: ", "[ClientLevel] saved ", " block edits", "eaglercraft.world.time.", "[ClientLevel] restored day time ", "[ClientLevel] bad day time \'", "ClientLevel[", " in ", ", gameTime=", ", edits=", "Illegal format flags ", " for conversion ", "Multiplayer",
+"Singleplayer", "Mods", "Options", "Packs", "Quit", "● ", "Mabvex", "Client", "Welcome back, ", "Welcome to Mabvex, ", "Mabvex Client 26.1.2 • TeaVM", "Packs not available in 26.1.2 TeaVM yet", "posFSet", "Accessibility...", "Controls...", "Sound Settings...", "Skin Customization", "Video Settings", "Language...", "Resource Packs", "Telemetry", "Chat Settings...", "Credits & Attribution", "serverlist", "\u0001", "<MultiLine $>", "WebGL2 (EaglerCraft)", "directaddress", "Crafting", "Inventory", "take", "craft-all",
+"[InventoryScreen] result ", "[InventoryScreen] craft cell ", " button ", "[InventoryScreen] closed with key ", "up", "north", "south", "west", "east", "down", "This exception should not been thrown", "Illegal precision: ", "#version 300 es\nprecision highp float;\nin vec2 a_pos;\nout vec2 v_ndc;\nvoid main() {\n  v_ndc = a_pos;\n  gl_Position = vec4(a_pos, 0.0, 1.0);\n}\n", "#version 300 es\nprecision highp float;\nin vec2 v_ndc;\nuniform highp sampler2DArray u_faces;\nuniform float u_yaw;\nuniform float u_pitch;\nuniform float u_tanHalfFov;\nuniform float u_aspect;\nout vec4 fragColor;\nfloat wrapDeg(float d) {\n  d = mod(d + 180.0, 360.0) - 180.0;\n  return d;\n}\nvoid main() {\n  vec3 dir = normalize(vec3(v_ndc.x * u_tanHalfFov * u_aspect,\n                             v_ndc.y * u_tanHalfFov, -1.0));\n  float cp = cos(u_pitch), sp = sin(u_pitch);\n  vec3 d1 = vec3(dir.x, dir.y * cp - dir.z *"
 + " sp, dir.y * sp + dir.z * cp);\n  float cy = cos(u_yaw), sy = sin(u_yaw);\n  vec3 d2 = vec3(d1.x * cy + d1.z * sy, d1.y, -d1.x * sy + d1.z * cy);\n  float pitchDeg = degrees(asin(clamp(d2.y, -1.0, 1.0)));\n  float yawDeg = wrapDeg(degrees(atan(-d2.x, d2.z)));\n  float layer;\n  float centerYaw;\n  if (yawDeg > -45.0 && yawDeg <= 45.0) { layer = 0.0; centerYaw = 0.0; }\n  else if (yawDeg > -135.0 && yawDeg <= -45.0) { layer = 1.0; centerYaw = -90.0; }\n  else if (yawDeg > 45.0 && yawDeg <= 135.0) { layer = 3.0; cente"
 + "rYaw = 90.0; }\n  else { layer = 2.0; centerYaw = 180.0; }\n  float rel = wrapDeg(yawDeg - centerYaw);\n  float u = 0.5 - rel / 90.0;\n  // Row 0 of each uploaded face is the rendered view\'s\n  // top (pitch +45), so v ramps down as the ray pitches down\n  float v = clamp((45.0 - pitchDeg) / 90.0, 0.0, 1.0);\n  fragColor = texture(u_faces, vec3(u, v, layer));\n}\n", "panorama_faces", "u_yaw", "u_pitch", "u_tanHalfFov", "u_aspect", "[PanoramaRenderer] face array built (", " x6)", "[PanoramaRenderer] face size mismatch on layer ",
 " (", " vs ", "[PanoramaRenderer] face \'", "\' failed to load - keeping the flat stub background", "1", "2", "3", "4", "5", "air", "Air", "stone", "Stone", "cobblestone", "Cobblestone", "grass_block", "Grass Block", "grass_block_top", "grass_block_side", "dirt", "Dirt", "oak_planks", "Oak Planks", "bedrock", "Bedrock", "smooth_stone", "Smooth Stone", "stone_bricks", "Stone Bricks", "mossy_stone_bricks", "Mossy Stone Bricks", "cracked_stone_bricks", "Cracked Stone Bricks", "coarse_dirt", "Coarse Dirt", "podzol",
@@ -42730,31 +43868,31 @@ $rt_stringPool(["Can\'t enter monitor from another thread synchronously", "expec
 "Unexpected \'#\' at non-optional digit part at ", "Pattern does not specify integer digits at ", "Group separator at the end of number at ", "Group separator found at fractional part at ", "Unexpected second decimal separator at ", "Unexpected \'0\' at optional digit part at ", "Unexpected char at exponent at ", "Pattern does not specify exponent digits at ", "Patter is null", "\\Q", "\\E", "\\\\E\\Q", "[MenuBlurRenderer] targets ready (", "[MenuBlurRenderer] framebuffer incomplete: A=", " B=", " - blur disabled",
 "#version 300 es\nprecision highp float;\nin vec2 a_pos;\nin vec2 a_uv;\nout vec2 texCoord;\nvoid main() {\n  gl_Position = vec4(a_pos, 0.0, 1.0);\n  texCoord = a_uv;\n}\n", "#version 300 es\nprecision highp float;\nuniform sampler2D InSampler;\nuniform vec2 u_blurDir;\nuniform float u_radius;\nuniform vec2 u_inSize;\nin vec2 texCoord;\nout vec4 fragColor;\nvoid main() {\n  vec2 oneTexel = 1.0 / u_inSize;\n  vec2 sampleStep = oneTexel * u_blurDir;\n  vec4 blurred = vec4(0.0);\n  float actualRadius = u_radius >= 0.5 ? floor(u_radius + 0.5) : 5.0;\n  for (float a = -actualRadius + 0.5; a <= actualRadius; a += 2.0) {\n    blurred += texture(InSampler, texCoord + sampleStep * a);\n  }\n  blurred +="
 + " texture(InSampler, texCoord + sampleStep * actualRadius) / 2.0;\n  fragColor = blurred / (actualRadius + 0.5);\n}\n", "#version 300 es\nprecision highp float;\nuniform sampler2D InSampler;\nin vec2 texCoord;\nout vec4 fragColor;\nvoid main() {\n  fragColor = texture(InSampler, texCoord);\n}\n", "menu_box_blur", "menu_blit", "InSampler", "u_blurDir", "u_radius", "u_inSize", "a_uv", "Connecting to the server...", "[ClientPacketListener] server brand: ", "Joining world...", "eaglercraft-26.1.2-web", "[ClientPacketListener] registry ",
-" entries)", "[chat] ", "[ClientPacketListener] unhandled play packet 0x", "[ClientPacketListener] play login: entity=", " gamemode=", " dimension=", " levelType=", " view=", "disconnect.quitting", ": OFF", "Cancel", "Minecraft Server", "Add Server", "Edit Server Info", "Server Name", "Server Address", "Join Server", "Direct Connection", "eaglercraft.worlds", "eaglercraft.worlds.seeded", "Survival", "[^a-z0-9]+", "[PlatformNetworking] Failed to connect: ", "[PlatformNetworking] Outgoing message too large: ",
-" bytes", "[PlatformNetworking] Send failed: ", "[PlatformNetworking] Reconnecting in ", "ms (attempt ", "[PlatformNetworking] Connection error: ", "[PlatformNetworking] Disconnected (code=", ", reason=", "[PlatformNetworking] Connected to ", " (compression=", "expectedSize", "/", "options.keybinds", "[KeyMapping] Saved ", " binds", ";", "[KeyMapping] Loaded ", "???", "Tab", "Q", "E", "T", "Left Ctrl", "A", "Left Shift", "\\", "F2", "F5", "F11", "Key #", "Esc", "key.forward", "key.left", "key.back", "key.right",
-"key.jump", "key.sneak", "key.sprint", "key.inventory", "key.drop", "key.hotbar.1", "key.hotbar.2", "key.hotbar.3", "key.hotbar.4", "key.hotbar.5", "key.hotbar.6", "key.hotbar.7", "key.hotbar.8", "key.hotbar.9", "key.chat", "key.playerlist", "key.screenshot", "key.togglePerspective", "key.fullscreen", "mabvex_clean_cfg", ",", "The value is too big for long type: ", "The value is too big for long type", "Negative bit address", "Negative exponent", "BigInteger divide by zero", "[EPKLoader] Asset bundle header invalid (",
-" bytes) - continuing without assets", "[EPKLoader] Asset bundle parsed: ", " bytes, ", " entries", "not present", "[EPKLoader] lang/en_US.json: ", "EPK load failed: ", "#version 300 es\nprecision highp float;\nin vec2 a_pos;\nin vec4 a_color;\nin vec2 a_uv;\nuniform vec2 u_resolution;\nout vec4 v_color;\nout vec2 v_uv;\nvoid main() {\n  vec2 ndc = vec2(a_pos.x / u_resolution.x * 2.0 - 1.0, 1.0 - a_pos.y / u_resolution.y * 2.0);\n  gl_Position = vec4(ndc, 0.0, 1.0);\n  v_color = a_color;\n  v_uv = a_uv;\n}\n",
+" entries)", "[chat] ", "[ClientPacketListener] unhandled play packet 0x", "[ClientPacketListener] play login: entity=", " gamemode=", " dimension=", " levelType=", " view=", "disconnect.quitting", ": OFF", "Minecraft Server", "Add Server", "Edit Server Info", "Server Name", "Server Address", "Join Server", "Direct Connection", "eaglercraft.worlds", "eaglercraft.worlds.seeded", "Survival", "[^a-z0-9]+", "[PlatformNetworking] Failed to connect: ", "[PlatformNetworking] Outgoing message too large: ", " bytes",
+"[PlatformNetworking] Send failed: ", "[PlatformNetworking] Reconnecting in ", "ms (attempt ", "[PlatformNetworking] Connection error: ", "[PlatformNetworking] Disconnected (code=", ", reason=", "[PlatformNetworking] Connected to ", " (compression=", "expectedSize", "/", "options.keybinds", "[KeyMapping] Saved ", " binds", ";", "[KeyMapping] Loaded ", "???", "Tab", "Q", "E", "T", "Left Ctrl", "A", "Left Shift", "\\", "F2", "F5", "F11", "Key #", "Esc", "key.forward", "key.left", "key.back", "key.right", "key.jump",
+"key.sneak", "key.sprint", "key.inventory", "key.drop", "key.hotbar.1", "key.hotbar.2", "key.hotbar.3", "key.hotbar.4", "key.hotbar.5", "key.hotbar.6", "key.hotbar.7", "key.hotbar.8", "key.hotbar.9", "key.chat", "key.playerlist", "key.screenshot", "key.togglePerspective", "key.fullscreen", "Crimson Dual", "mabvex_username", "mabvex_clean_cfg", "mabvex_welcomed", ",", "Cyan-Violet", "Arctic Blue", "Emerald", "Sunset", "Crimson", "The value is too big for long type: ", "The value is too big for long type", "Negative bit address",
+"Negative exponent", "BigInteger divide by zero", "[EPKLoader] Asset bundle header invalid (", " bytes) - continuing without assets", "[EPKLoader] Asset bundle parsed: ", " bytes, ", " entries", "not present", "[EPKLoader] lang/en_US.json: ", "EPK load failed: ", "FPS Counter: ", "Coordinates: ", "Keystrokes: ", "Toggle Sprint: ", "Toggle Sneak: ", "Reset Defaults", "MABVEX MODS", "ClickGUI + drag HUD editor next", "#version 300 es\nprecision highp float;\nin vec2 a_pos;\nin vec4 a_color;\nin vec2 a_uv;\nuniform vec2 u_resolution;\nout vec4 v_color;\nout vec2 v_uv;\nvoid main() {\n  vec2 ndc = vec2(a_pos.x / u_resolution.x * 2.0 - 1.0, 1.0 - a_pos.y / u_resolution.y * 2.0);\n  gl_Position = vec4(ndc, 0.0, 1.0);\n  v_color = a_color;\n  v_uv = a_uv;\n}\n",
 "#version 300 es\nprecision mediump float;\nin vec4 v_color;\nin vec2 v_uv;\nuniform sampler2D u_tex;\nout vec4 fragColor;\nvoid main() {\n  fragColor = texture(u_tex, v_uv) * v_color;\n}\n", "gui_2d", "a_color", "Connecting to ", "...", "Connection failed: invalid server address \"", "ws://", "wss://", "://", "https:", "Connection timed out", "Connection Lost", "Connecting to server", "disconnect.genericReason", "UCI sequence: ", "[RenderTarget] Framebuffer incomplete: ", "CompositeRangeSet:  <nonsurrogate> ",
-" <surrogate> ", "Master", "mastervolume", "Music", "musicvolume", "Records", "recordvolume", "Weather", "weathervolume", "Blocks", "blockvolume", "Hostile", "hostilevolume", "Neutral", "neutralvolume", "Players", "playervolume", "Ambient", "ambientvolume", "Voice", "voicevolume", "Sound Device...", "OFF", "ON", "Subtitles", "Directional Audio", "Music Frequency...", "Music Toast...", "Sound Settings", "FinalSet", "Accessibility Settings", "<Empty set>", "Unknown Source", ")", "[GameRenderer] render error: ",
-"options.gamma", "options.clouds", "options.chatScale", "options.chatWidth", "options.mainHand", "options.menuBackgroundBlurriness", "options.sensitivity", "options.invertMouseY", "options.toggleCrouch", "options.toggleSprint", "options.toggleAttack", "options.toggleUse", "options.autoJump", "options.sprintWindow", "options.showSubtitles", "options.directionalAudio", "[Options] Failed to load: ", "options.recordVolume", "options.weatherVolume", "options.blockVolume", "options.hostileVolume", "options.neutralVolume",
-"options.playerVolume", "options.voiceVolume", "[Options] Failed to save: ", "%08x-0000-3000-8000-%012x", "[EaglerCraft] Already initialized or in progress (state=", "[EaglerCraft] ", "EaglerCraft initialization failed!\n\n", "  at ", "[EaglerCraft] Rendering pipeline configured (viewport: ", "[EaglerCraft] WebGL2 Version: ", "[EaglerCraft] GL Vendor: ", "[EaglerCraft] GL Renderer: ", "[EaglerCraft] Applying audio settings: master=", ", music=", ", sfx=", "/eaglercraft", "/eaglercraft/resourcepacks", "/eaglercraft/assets",
-"26.1.2", "EaglerCraftX", "[EaglerCraft] Constructing Minecraft(", ")...", "[EaglerCraft] MC constructor failed, using stub: ", "[EaglerCraft] Minecraft init failed: ", "[EaglerCraft] JS stack: ", "[EaglerCraft] Caused by: ", "[EaglerCraft] MC tick error: ", "[EaglerCraft] telemetry push failed: ", "EaglerCraftX/26.1.2", "Protocol 775", "none", "in-game", "{\"creative\":", ",\"edits\":", ",\"spawn\":[", ",\"player\":{\"x\":", ",\"y\":", ",\"z\":", ",\"yaw\":", ",\"pitch\":", ",\"onGround\":", ",\"flying\":",
-",\"crouching\":", ",\"hotbar\":{\"selected\":", ",\"slots\":[", ",\"main\":[", ",\"carried\":[", ",\"carried\":null", ",\"craft\":{\"w\":", ",\"grid\":[", "],\"result\":", ",\"hit\":{\"x\":", ",\"face\":\"", ",\"hit\":null", ",\"destroy\":null", ",\"destroy\":{\"stage\":", ",\"x\":", ",\"dayTime\":", ",\"sky\":{\"dayTime\":", ",\"skyColor\":", ",\"fogColor\":", ",\"sunAngle\":", ",\"starBrightness\":", ",\"moonPhase\":", ",\"skyLight\":", "{\"error\":\"", "\"}", "\\\\", "\"", "\\\"", "[EaglerCraft] setDayTime(",
-") via telemetry bridge", "[EaglerCraft] setScene: applied ", " block(s) via telemetry bridge", "[EaglerCraft] setScene: dirty radius ", " via telemetry bridge", "[", "{\"id\":\"", ",\"label\":\"", ",\"active\":", ",\"w\":", ",\"h\":", "}", "]", "stick", "Stick", "wooden_pickaxe", "Wooden Pickaxe", "wooden_axe", "Wooden Axe", "wooden_shovel", "Wooden Shovel", "wooden_sword", "Wooden Sword", "wooden_hoe", "Wooden Hoe", "stone_pickaxe", "Stone Pickaxe", "stone_axe", "Stone Axe", "stone_shovel", "Stone Shovel",
-"stone_sword", "Stone Sword", "stone_hoe", "Stone Hoe", "iron_ingot", "Iron Ingot", "iron_pickaxe", "Iron Pickaxe", "iron_axe", "Iron Axe", "iron_shovel", "Iron Shovel", "iron_sword", "Iron Sword", "iron_hoe", "Iron Hoe", "en", "CA", "fr", "zh", "CN", "FR", "de", "DE", "it", "IT", "ja", "JP", "ko", "KR", "TW", "GB", "US", "EOI", "object", "function", "string", "number", "undefined", "^", "Edit", "Delete", "Refresh", "\" will be lost forever! (A long time!)", "Are you sure you want to delete this server?", "Play Multiplayer",
-"No servers added - use \"Add Server\" below", "Can\'t format argument of ", " using ", " conversion", "PreviousMatch", "NonCapFSet", "Either src or dest is null", "DotAll", "Reset All...", "Attack", "Use", "Pick Block", "Gameplay", "Interface", "Creative Mode", "Miscellaneous", "Movement", "Walk Forwards", "Strafe Left", "Walk Backwards", "Strafe Right", "Jump", "Sneak", "Sprint", "Open/Close Inventory", "Drop Selected Item", "Hotbar Slot 1", "Hotbar Slot 2", "Hotbar Slot 3", "Hotbar Slot 4", "Hotbar Slot 5",
-"Hotbar Slot 6", "Hotbar Slot 7", "Hotbar Slot 8", "Hotbar Slot 9", "Chat", "Player List", "Take Screenshot", "Toggle Perspective", "Toggle Fullscreen", "Button 1", "Button 2", "Button 3", "Key Binds", "> ??? <", "Duplicate format flags: ", "decomposed Hangul syllable:", "[CraftingTableScreen] craft cell ", "[CraftingTableScreen] result ", "[CraftingTableScreen] closed with key ", "Missing format with for specifier ", "{}", "{\"section\":", ",\"meshVerts\":", ",\"meshCount\":", ",\"dirtyCount\":", ",\"id\":",
-",\"neighbors\":[", ",\"occludes\":[", ",\"layers\":", "{\"top\":", ",\"side\":", ",\"bottom\":", ",\"localVerts\":[", "[ClientMain] Canvas created. WebGL2: ", "WebGL2 is not supported by your browser!\n\nEaglerCraft 26.1.2 requires WebGL2.\nPlease use a modern browser (Chrome 56+, Firefox 51+, Edge 79+, Safari 15+).", "[ClientMain] CRASH: ", "Failed to initialize EaglerCraft 26.1.2!\n\n", "game_frame", "assets.epk", "[ClientMain] Asset bundle load could not start: ", "[ClientMain] Asset bundle: ", " / ", " MiB",
-"[ClientMain] Asset bundle ready: ", "power of ten too big", "WordBoundary", "Canvas is null during PlatformInput init!", "F12", "KeyR", "KeyI", "KeyJ", "KeyC", "_blank", "[PlatformInput] Gamepad disconnected: index=", "[PlatformInput] Gamepad connected: index=", "unselected_", "selected_", "container/creative_inventory/tab_top_", "[CreativeScreen] tab -> ", "[CreativeScreen] closed with key ", "Building Blocks", "Colored Blocks", "Natural Blocks", "Menu Background Blurriness: ", "menubackgroundblurriness",
-"Mabvex", " Client 26.1", "FPS ", "XYZ ", "Sprint: Toggled", "Sneak: Toggled", "SPACE", "[PlatformWebService] Rendering:  ", "[PlatformWebService] Runtime:     ", "[PlatformWebService] Audio:       ", "[PlatformWebService] Networking:  ", "[PlatformWebService] Input:       ", "[PlatformWebService] Application: ", "[PlatformWebService] Filesystem:  ", "Play Selected World", "Create New World", "Re-Create", "[SelectWorldScreen] Delete pressed -> world \'", "[SelectWorldScreen] Play pressed -> loading world \'",
-"Select World", "Search...", "Sprint Window: ", " Ticks", "sprintwindow", "Normal", "Quake Pro", "FOV: ", "fovslider", "%", "(", "+", "+ ", "0-", "0x", "--#+ 0,(<", "Invert Mouse Y", "Discrete Scrolling: OFF", "Scrolling Smoothness: OFF", "Raw Input: ON", "Mouse Settings", "<SOL>", "servername", "WebGL2 context is null during PlatformOpenGL init!", "[PlatformOpenGL] WebGL2 initialized: ", "[PlatformOpenGL] Vendor: ", ", Renderer: ", "serveraddress", "UP", "DOWN", "CEILING", "FLOOR", "HALF_UP", "HALF_DOWN", "HALF_EVEN",
-"UNNECESSARY", " cannot be negative but was: ", "Mouse Settings...", "Key Binds...", "Hold", "Toggle", "Toggle Crouch", "Toggle Sprint", "Toggle Attack", "Toggle Use", "Auto-Jump", "Operator Items Tab", "Controls", "#version 300 es\nprecision highp float;layout(location=0) in vec3 a_pos;uniform mat4 u_mvp;out float v_sph;out float v_cyl;void main() {  gl_Position = u_mvp * vec4(a_pos, 1.0);  v_sph = length(a_pos);  v_cyl = max(length(a_pos.xz), abs(a_pos.y));}", "#version 300 es\nprecision highp float;in float v_sph;in float v_cyl;uniform vec3 u_color;uniform vec3 u_fogColor;out vec4 fragColor;float lin(float d, float s, float e) {  return d <= s ? 0.0 : (d >= e ? 1.0 : (d - s) / (e - s));}void main() {  float fog = max(lin(v_sph, 0.0, 512.0), v_cyl >= 512.0 ? 1.0 : 0.0);  fragColor = vec4(mix(u_color, u_fogColor, fog), 1.0);}",
+" <surrogate> ", "Master", "mastervolume", "Music", "musicvolume", "Records", "recordvolume", "Weather", "weathervolume", "Blocks", "blockvolume", "Hostile", "hostilevolume", "Neutral", "neutralvolume", "Players", "playervolume", "Ambient", "ambientvolume", "Voice", "voicevolume", "Sound Device...", "Subtitles", "Directional Audio", "Music Frequency...", "Music Toast...", "Sound Settings", "FinalSet", "Accessibility Settings", "<Empty set>", "Unknown Source", ")", "[GameRenderer] render error: ", "options.gamma",
+"options.clouds", "options.chatScale", "options.chatWidth", "options.mainHand", "options.menuBackgroundBlurriness", "options.sensitivity", "options.invertMouseY", "options.toggleCrouch", "options.toggleSprint", "options.toggleAttack", "options.toggleUse", "options.autoJump", "options.sprintWindow", "options.showSubtitles", "options.directionalAudio", "[Options] Failed to load: ", "options.recordVolume", "options.weatherVolume", "options.blockVolume", "options.hostileVolume", "options.neutralVolume", "options.playerVolume",
+"options.voiceVolume", "[Options] Failed to save: ", "%08x-0000-3000-8000-%012x", "[EaglerCraft] Already initialized or in progress (state=", "[EaglerCraft] ", "EaglerCraft initialization failed!\n\n", "  at ", "[EaglerCraft] Rendering pipeline configured (viewport: ", "[EaglerCraft] WebGL2 Version: ", "[EaglerCraft] GL Vendor: ", "[EaglerCraft] GL Renderer: ", "[EaglerCraft] Applying audio settings: master=", ", music=", ", sfx=", "/eaglercraft", "/eaglercraft/resourcepacks", "/eaglercraft/assets", "26.1.2",
+"EaglerCraftX", "[EaglerCraft] Constructing Minecraft(", ")...", "[EaglerCraft] MC constructor failed, using stub: ", "[EaglerCraft] Minecraft init failed: ", "[EaglerCraft] JS stack: ", "[EaglerCraft] Caused by: ", "[EaglerCraft] MC tick error: ", "[EaglerCraft] telemetry push failed: ", "EaglerCraftX/26.1.2", "Protocol 775", "none", "in-game", "{\"creative\":", ",\"edits\":", ",\"spawn\":[", ",\"player\":{\"x\":", ",\"y\":", ",\"z\":", ",\"yaw\":", ",\"pitch\":", ",\"onGround\":", ",\"flying\":", ",\"crouching\":",
+",\"hotbar\":{\"selected\":", ",\"slots\":[", ",\"main\":[", ",\"carried\":[", ",\"carried\":null", ",\"craft\":{\"w\":", ",\"grid\":[", "],\"result\":", ",\"hit\":{\"x\":", ",\"face\":\"", ",\"hit\":null", ",\"destroy\":null", ",\"destroy\":{\"stage\":", ",\"x\":", ",\"dayTime\":", ",\"sky\":{\"dayTime\":", ",\"skyColor\":", ",\"fogColor\":", ",\"sunAngle\":", ",\"starBrightness\":", ",\"moonPhase\":", ",\"skyLight\":", "{\"error\":\"", "\"}", "\\\\", "\"", "\\\"", "[EaglerCraft] setDayTime(", ") via telemetry bridge",
+"[EaglerCraft] setScene: applied ", " block(s) via telemetry bridge", "[EaglerCraft] setScene: dirty radius ", " via telemetry bridge", "[", "{\"id\":\"", ",\"label\":\"", ",\"active\":", ",\"w\":", ",\"h\":", "}", "]", "stick", "Stick", "wooden_pickaxe", "Wooden Pickaxe", "wooden_axe", "Wooden Axe", "wooden_shovel", "Wooden Shovel", "wooden_sword", "Wooden Sword", "wooden_hoe", "Wooden Hoe", "stone_pickaxe", "Stone Pickaxe", "stone_axe", "Stone Axe", "stone_shovel", "Stone Shovel", "stone_sword", "Stone Sword",
+"stone_hoe", "Stone Hoe", "iron_ingot", "Iron Ingot", "iron_pickaxe", "Iron Pickaxe", "iron_axe", "Iron Axe", "iron_shovel", "Iron Shovel", "iron_sword", "Iron Sword", "iron_hoe", "Iron Hoe", "en", "CA", "fr", "zh", "CN", "FR", "de", "DE", "it", "IT", "ja", "JP", "ko", "KR", "TW", "GB", "US", "EOI", "object", "function", "string", "number", "undefined", "^", "Edit", "Delete", "Refresh", "\" will be lost forever! (A long time!)", "Are you sure you want to delete this server?", "Play Multiplayer", "No servers added - use \"Add Server\" below",
+"Can\'t format argument of ", " using ", " conversion", "PreviousMatch", "NonCapFSet", "Either src or dest is null", "DotAll", "Reset All...", "Attack", "Use", "Pick Block", "Gameplay", "Interface", "Creative Mode", "Miscellaneous", "Movement", "Walk Forwards", "Strafe Left", "Walk Backwards", "Strafe Right", "Jump", "Sneak", "Sprint", "Open/Close Inventory", "Drop Selected Item", "Hotbar Slot 1", "Hotbar Slot 2", "Hotbar Slot 3", "Hotbar Slot 4", "Hotbar Slot 5", "Hotbar Slot 6", "Hotbar Slot 7", "Hotbar Slot 8",
+"Hotbar Slot 9", "Chat", "Player List", "Take Screenshot", "Toggle Perspective", "Toggle Fullscreen", "Button 1", "Button 2", "Button 3", "Key Binds", "> ??? <", "Duplicate format flags: ", "decomposed Hangul syllable:", "[CraftingTableScreen] craft cell ", "[CraftingTableScreen] result ", "[CraftingTableScreen] closed with key ", "Missing format with for specifier ", "{}", "{\"section\":", ",\"meshVerts\":", ",\"meshCount\":", ",\"dirtyCount\":", ",\"id\":", ",\"neighbors\":[", ",\"occludes\":[", ",\"layers\":",
+"{\"top\":", ",\"side\":", ",\"bottom\":", ",\"localVerts\":[", "[ClientMain] Canvas created. WebGL2: ", "WebGL2 is not supported by your browser!\n\nEaglerCraft 26.1.2 requires WebGL2.\nPlease use a modern browser (Chrome 56+, Firefox 51+, Edge 79+, Safari 15+).", "[ClientMain] CRASH: ", "Failed to initialize EaglerCraft 26.1.2!\n\n", "game_frame", "assets.epk", "[ClientMain] Asset bundle load could not start: ", "[ClientMain] Asset bundle: ", " / ", " MiB", "[ClientMain] Asset bundle ready: ", "power of ten too big",
+"WordBoundary", "Canvas is null during PlatformInput init!", "F12", "KeyR", "KeyI", "KeyJ", "KeyC", "_blank", "[PlatformInput] Gamepad disconnected: index=", "[PlatformInput] Gamepad connected: index=", "unselected_", "selected_", "container/creative_inventory/tab_top_", "[CreativeScreen] tab -> ", "[CreativeScreen] closed with key ", "Building Blocks", "Colored Blocks", "Natural Blocks", "Menu Background Blurriness: ", "menubackgroundblurriness", " Client 26.1", "FPS ", "XYZ ", "Sprint: Toggled", "Sneak: Toggled",
+"SPACE", "[PlatformWebService] Rendering:  ", "[PlatformWebService] Runtime:     ", "[PlatformWebService] Audio:       ", "[PlatformWebService] Networking:  ", "[PlatformWebService] Input:       ", "[PlatformWebService] Application: ", "[PlatformWebService] Filesystem:  ", "Play Selected World", "Create New World", "Re-Create", "[SelectWorldScreen] Delete pressed -> world \'", "[SelectWorldScreen] Play pressed -> loading world \'", "Select World", "Search...", "Sprint Window: ", " Ticks", "sprintwindow", "Normal",
+"Quake Pro", "FOV: ", "fovslider", "%", "(", "+", "+ ", "0-", "0x", "--#+ 0,(<", "Invert Mouse Y", "Discrete Scrolling: OFF", "Scrolling Smoothness: OFF", "Raw Input: ON", "Mouse Settings", "<SOL>", "servername", "WebGL2 context is null during PlatformOpenGL init!", "[PlatformOpenGL] WebGL2 initialized: ", "[PlatformOpenGL] Vendor: ", ", Renderer: ", "serveraddress", "UP", "DOWN", "CEILING", "FLOOR", "HALF_UP", "HALF_DOWN", "HALF_EVEN", "UNNECESSARY", " cannot be negative but was: ", "Mouse Settings...", "Key Binds...",
+"Hold", "Toggle", "Toggle Crouch", "Toggle Sprint", "Toggle Attack", "Toggle Use", "Auto-Jump", "Operator Items Tab", "Controls", "#version 300 es\nprecision highp float;layout(location=0) in vec3 a_pos;uniform mat4 u_mvp;out float v_sph;out float v_cyl;void main() {  gl_Position = u_mvp * vec4(a_pos, 1.0);  v_sph = length(a_pos);  v_cyl = max(length(a_pos.xz), abs(a_pos.y));}", "#version 300 es\nprecision highp float;in float v_sph;in float v_cyl;uniform vec3 u_color;uniform vec3 u_fogColor;out vec4 fragColor;float lin(float d, float s, float e) {  return d <= s ? 0.0 : (d >= e ? 1.0 : (d - s) / (e - s));}void main() {  float fog = max(lin(v_sph, 0.0, 512.0), v_cyl >= 512.0 ? 1.0 : 0.0);  fragColor = vec4(mix(u_color, u_fogColor, fog), 1.0);}",
 "sky_disc", "#version 300 es\nprecision highp float;layout(location=0) in vec3 a_pos;layout(location=1) in vec4 a_color;uniform mat4 u_mvp;out vec4 v_color;void main() {  gl_Position = u_mvp * vec4(a_pos, 1.0);  v_color = a_color;}", "#version 300 es\nprecision highp float;in vec4 v_color;uniform vec4 u_color;out vec4 fragColor;void main() {  fragColor = v_color * u_color;}", "sky_tint", "#version 300 es\nprecision highp float;layout(location=0) in vec3 a_pos;layout(location=1) in vec2 a_uv;uniform mat4 u_mvp;out vec2 v_uv;void main() {  gl_Position = u_mvp * vec4(a_pos, 1.0);  v_uv = a_uv;}",
 "#version 300 es\nprecision highp float;in vec2 v_uv;uniform sampler2D u_tex;uniform vec4 u_color;out vec4 fragColor;void main() {  fragColor = texture(u_tex, v_uv) * u_color;}", "sky_celestial", "#version 300 es\nprecision highp float;layout(location=0) in vec3 a_pos;uniform mat4 u_mvp;void main() {  gl_Position = u_mvp * vec4(a_pos, 1.0);}", "#version 300 es\nprecision highp float;uniform vec4 u_color;out vec4 fragColor;void main() {  fragColor = u_color;}", "sky_stars", "u_color", "u_fogColor", "[SkyRenderer] ",
 " vsh: ", " fsh: ", " link: ", " init failed: ", " star vertices from 1500 seeds", "moon_", "assets/world/environment/moon/", "[SkyRenderer] moon texture \'", "\' failed", "full_moon", "waning_gibbous", "third_quarter", "waning_crescent", "new_moon", "waxing_crescent", "first_quarter", "waxing_gibbous", "World Name", "Game Mode", "Difficulty", "Allow Cheats", "World Type", "Customize", "Leave blank for a random seed", "Game Rules", "Experiments", "Data Packs", "[CreateWorldScreen] Create pressed -> world \'",
 "\' (mode=", ", difficulty=", ", cheats=", ", type=", ", seed=", "Generate Structures", "Bonus Chest", "Seed for the world generator", "Game", "World", "More", "Hardcore", "Creative", "Peaceful", "Easy", "Hard", "Default", "Superflat", "Large Biomes", "AMPLIFIED", "[PlatformAudio] Audio initialized (sampleRate=", ", worklet=", "[PlatformAudio] Audio init failed (non-fatal): ", "<Unix MultiLine $>", "[Minecraft] User: ", "EaglerCraft 26.1.2", "[Minecraft] Window: ", "[Minecraft] GUI scale: ", " -> ", "[Minecraft] Construction failed: ",
 "Minecraft construction failed", "[Minecraft] gateway disconnected: ", "[Minecraft] tick() error: ", "[Minecraft] render() error: ", "[Minecraft] Canvas settled at ", ", GUI scale ", " -> re-initializing screens", "[Minecraft] Loading world: ", "[Minecraft] World loaded: ", " (HUD active, player at ", "[Minecraft] World load failed: ", "World load failed", "[Minecraft] joining multiplayer world on ", " (entity ", ", gamemode ", "[Minecraft] multiplayer world joined: ", "Name capturing group should start with letter",
-"Is", "In", "Paused", "Game Menu", "Back to Game", "Advancements", "Statistics", "Send Feedback", "Report Bugs", "Open to LAN", "Save and Quit to Title", "Disconnect", "[PauseScreen] Save and Quit to Title", "[PauseScreen] Disconnect", "https://bugs.mojang.com", "https://feedback.minecraft.net", "Illegal format flags: ", "Version: ", "[SelectWorldScreen] world entry selected: ", "VarInt truncated", "VarInt too wide (>5 bytes)", "String too long: ", "String length out of bounds: ", "Array length out of bounds: ",
+"Is", "In", "Paused", "Game Menu", "Back to Game", "Advancements", "Statistics", "Send Feedback", "Report Bugs", "Options...", "Open to LAN", "Save and Quit to Title", "Disconnect", "[PauseScreen] Save and Quit to Title", "[PauseScreen] Disconnect", "https://bugs.mojang.com", "https://feedback.minecraft.net", "Illegal format flags: ", "Version: ", "[SelectWorldScreen] world entry selected: ", "VarInt truncated", "VarInt too wide (>5 bytes)", "String too long: ", "String length out of bounds: ", "Array length out of bounds: ",
 "Buffer underflow: need ", ", have "]);
 jl_String.prototype.toString = function() {
     return $rt_ustr(this);
